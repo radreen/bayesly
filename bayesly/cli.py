@@ -300,8 +300,10 @@ def run_publishing(args, settings) -> int:
         print(f"  {line}")
     for line in poster.stories_run(report, helper.generate if helper else None):   # due story slots too
         print(f"  {line}")
-    failed = any(not r.ok for _, results in report.published for r in results)
-    return 1 if failed or report.errors else 0
+    # Red run (and a GitHub e-mail) only when a post went nowhere. One platform failing (e.g. Meta's
+    # hourly limit) is retried next run and reported in Telegram; it is not worth an alarm e-mail.
+    nothing_out = any(results and not any(r.ok for r in results) for _, results in report.published)
+    return 1 if nothing_out else 0
 
 
 def main(argv: list[str] | None = None) -> int:

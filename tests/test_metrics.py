@@ -70,7 +70,7 @@ def test_morning_summary_once_a_day_with_deltas(tmp_path, monkeypatch):
         "T1/insights": {"data": [{"name": "views", "values": [{"value": 340}]},
                                  {"name": "likes", "values": [{"value": 9}]}]},
         "iu": {"followers_count": 5},
-        "I1": {"like_count": 4, "comments_count": 1},
+        "iu/media": {"data": [{"id": "I1", "like_count": 4, "comments_count": 1}, {"id": "other", "like_count": 99}]},
     })
     day = datetime.now(timezone.utc).replace(hour=7)
     (tmp_path / "metrics.json").write_text(json.dumps({"days": {(day.date() - timedelta(days=1)).isoformat(): {
@@ -80,6 +80,8 @@ def test_morning_summary_once_a_day_with_deltas(tmp_path, monkeypatch):
     assert out and len(sent) == 1
     text = sent[0][0]
     assert "followers 12 (+2)" in text and "views 340 (+40)" in text and "Posts in the last 24 h: <b>1</b>" in text
+    assert "likes 4" in text and "comments 1" in text and "likes 99" not in text   # one media call, ours only
+    assert not any(path == "I1" for _, path in reader.calls)
     assert "Big chip news" in text and sent[0][1] == [[("Open top post", "https://threads/p")]]
     assert metrics.morning_summary(settings, cfg, lambda t, b: sent.append((t, b)), reader=reader, now=day) is None
     early = day.replace(hour=3) + timedelta(days=1)

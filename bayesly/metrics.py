@@ -228,13 +228,16 @@ def collect_stats(settings: Any, cfg: PublishConfig, reader: MetaReader | None =
                 snap["followers"]["instagram"] = int(data["followers_count"])
         except RuntimeError as exc:
             log.warning("instagram followers: %s", exc)
-        for post in recent_posts(settings.state_dir, "instagram", STATS_DAYS):
-            try:
-                data = reader.get("instagram", post["post_id"], fields="like_count,comments_count")
-                snap["posts"][f"instagram:{post['post_id']}"] = {
-                    "likes": int(data.get("like_count") or 0), "replies": int(data.get("comments_count") or 0)}
-            except RuntimeError as exc:
-                log.warning("instagram media %s: %s", post["post_id"], exc)
+        # ONE call for all recent media (was one per post: ~40 calls at 06:00 UTC hit Meta's app limit)
+        ours = {p["post_id"] for p in recent_posts(settings.state_dir, "instagram", STATS_DAYS)}
+        try:
+            media = reader.get("instagram", f"{cfg.instagram_user_id}/media", fields="id,like_count,comments_count", limit=50)
+            for m in media.get("data") or []:
+                if str(m.get("id")) in ours:
+                    snap["posts"][f"instagram:{m['id']}"] = {
+                        "likes": int(m.get("like_count") or 0), "replies": int(m.get("comments_count") or 0)}
+        except RuntimeError as exc:
+            log.warning("instagram media list: %s", exc)
     return snap
 
 

@@ -541,3 +541,13 @@ def test_quiz_is_validated_and_built_only_from_our_facts():
     assert q["answer"] == 1 and "51 percent" in prompts[0] and "ONLY the facts" in prompts[0]
     assert stories.make_quiz(recs, lambda p: '{"question": "x", "options": ["a", "b"], "answer": 3}') is None
     assert stories.number_of_the_day([{"draft": {"card": {"number": {"value": "51%", "caption": "of orders"}}}}])["value"] == "51%"
+
+
+def test_meta_app_limit_does_not_use_up_an_attempt(tmp_path):
+    led = Ledger(tmp_path)
+    limit = 'HTTP 403: {"error":{"message":"Application request limit reached","code":4}}'
+    for _ in range(5):
+        led.record("d", PublishResult("instagram", ok=False, error=limit))
+    assert led.entry("d", "instagram")["attempts"] == 0 and not led.done("d", "instagram")
+    led.record("d", PublishResult("instagram", ok=False, error="real error"))
+    assert led.entry("d", "instagram")["attempts"] == 1

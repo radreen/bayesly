@@ -151,7 +151,9 @@ class Ledger:
         data = self._load()
         prev = data.get(draft_id, {}).get(result.platform) or {}
         entry = asdict(result)
-        entry["attempts"] = prev.get("attempts", 0) + 1
+        # Meta's per-hour app limit is not the post's fault: retry next run without using up an attempt.
+        transient = not result.ok and "request limit reached" in (result.error or "").lower()
+        entry["attempts"] = prev.get("attempts", 0) + (0 if transient else 1)
         entry["at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         data.setdefault(draft_id, {})[result.platform] = entry
         self.path.parent.mkdir(parents=True, exist_ok=True)

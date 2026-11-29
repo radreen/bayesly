@@ -189,8 +189,8 @@ class InstagramPublisher(_MetaPublisher):
     recent_text_field = "caption"
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        kwargs.setdefault("poll_every", 15)   # docs: check status_code ~once a minute, up to 5 minutes
-        kwargs.setdefault("poll_max", 20)
+        kwargs.setdefault("poll_every", 30)   # docs: check status_code ~once a minute; fewer calls = under the app limit
+        kwargs.setdefault("poll_max", 10)
         super().__init__(*args, **kwargs)
 
     def publish_story(self, *, video_url: str = "", image_url: str = "") -> PublishResult:
