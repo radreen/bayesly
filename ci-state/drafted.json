@@ -502,5 +502,13 @@
   "be14b1acf90b5698": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s.json",
     "drafted_at": "2026-11-29T06:32:10+00:00"
+  },
+  "012dfa0d5860410b": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-11-29T07:02:14+00:00"
+  },
+  "5ed2a6fb17190bca": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/5ed2a6fb17190bca-source-samsung-presented-its-humanoid-robot-protot.json",
+    "drafted_at": "2026-11-29T07:02:25+00:00"
   }
 }

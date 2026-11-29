@@ -433,5 +433,24 @@
     "held_at": "2026-11-28T19:05:54+00:00",
     "message_id": 161,
     "decided_at": "2026-11-28T19:20:30+00:00"
+  },
+  "71c7aad5f1d4cec4": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claim that code-driven outputs 'Instead of just rendering pixels like ChatGPT Images, code-driven outputs offer higher utility' goes beyond the source text."
+    ],
+    "held_at": "2026-11-29T07:02:58+00:00",
+    "message_id": 176
+  },
+  "be14b1acf90b5698": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: assess whether the model could escape control or act deceptively (in threads_post)",
+      "lint: Fact-check: not in the source: test if its flagship model could... operate beyond developer control (in instagram_caption)"
+    ],
+    "held_at": "2026-11-29T07:03:01+00:00",
+    "message_id": 177
   }
 }
