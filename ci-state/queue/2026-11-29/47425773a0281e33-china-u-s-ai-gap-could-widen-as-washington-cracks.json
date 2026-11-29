@@ -1,0 +1,78 @@
+{
+  "id": "47425773a0281e33",
+  "status": "pending_review",
+  "created_at": "2026-11-29T23:32:00+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+    "published": "2026-11-29T23:03:44+00:00",
+    "text": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027."
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "U.S. chip restrictions could widen the AI gap with China through 2027.",
+    "threads_post": "U.S. chip restrictions and controls on model distillation could widen the gap between leading American and Chinese AI models through 2027. Washington is continuing to restrict access to advanced hardware and training techniques.\n\nWill trade restrictions keep U.S. AI models ahead through 2027?",
+    "x_post": "U.S. chip curbs and rules on model distillation could widen the AI gap between American and Chinese models through 2027. Washington is continuing its crackdown on chip access.\n\nWill trade restrictions keep U.S. AI models ahead?",
+    "instagram_caption": "U.S. chip restrictions and efforts to curb model distillation could widen the gap between leading U.S. and Chinese AI models through 2027.\n\nWashington is continuing to crack down on chip access to slow foreign development.\n\nWill trade restrictions keep U.S. AI models ahead through 2027?\n\n#ai #chips #policy",
+    "question": "Will trade restrictions keep U.S. AI models ahead through 2027?",
+    "topic_tag": "AI Policy",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "U.S. chip curbs could widen the AI gap with China through 2027.",
+      "Washington is targeting chip access and model distillation."
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is a single sentence snippet.",
+    "facts_used": [
+      "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "China-U.S. AI gap could widen as Washington cracks down on chip access"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source item contains only a single-sentence snippet from CNBC.",
+    "card": {
+      "category": "Policy",
+      "headline": "U.S. chip curbs could widen AI gap with China through 2027",
+      "highlight": "widen AI gap",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Washington is continuing to restrict access to advanced hardware and training techniques.",
+      "Washington is continuing its crackdown on chip access.",
+      "Washington is continuing to crack down on chip access to slow foreign development."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: Washington is continuing to restrict access to advanced hardware and training techniques.",
+    "Fact-check: not in the source: Washington is continuing its crackdown on chip access.",
+    "Fact-check: not in the source: Washington is continuing to crack down on chip access to slow foreign development."
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
