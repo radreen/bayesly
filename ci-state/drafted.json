@@ -522,5 +522,13 @@
   "a396a1fb216dcbb3": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod.json",
     "drafted_at": "2026-11-29T12:46:50+00:00"
+  },
+  "weekly-2026-w48": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48.json",
+    "drafted_at": "2026-11-29T14:04:03+00:00"
+  },
+  "681c340c9fe74865": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/681c340c9fe74865-philosopher-thomas-nagel-calls-the-idea-of-ai-cons.json",
+    "drafted_at": "2026-11-29T14:05:01+00:00"
   }
 }
