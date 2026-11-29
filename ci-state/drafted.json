@@ -518,5 +518,9 @@
   "25dea78c542f541c": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi.json",
     "drafted_at": "2026-11-29T12:32:05+00:00"
+  },
+  "a396a1fb216dcbb3": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod.json",
+    "drafted_at": "2026-11-29T12:46:50+00:00"
   }
 }

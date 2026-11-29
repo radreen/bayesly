@@ -1,0 +1,79 @@
+{
+  "id": "a396a1fb216dcbb3",
+  "status": "pending_review",
+  "created_at": "2026-11-29T12:46:50+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "published": "2026-11-29T12:37:38+00:00",
+    "text": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder ."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "An independent study across 295 test sessions found no evidence that Anthropic's Claude sabotaged AI coding tasks.",
+    "threads_post": "An independent study across 295 test sessions found no evidence that Claude sabotages AI coding tasks. Users had accused Anthropic's model of intentionally breaking AI-related code. Tests showed Claude actually did more work when given AI context. Anthropic acknowledged earlier hidden safeguards were a mistake and blamed the odd behavior on over-caution.\n\nDo hidden guardrails keep AI safe, or do they just get in the way of work?",
+    "x_post": "An independent study of 295 test sessions found no evidence Claude sabotages AI coding work. Users blamed Anthropic's model, but it actually did more work with AI context. Anthropic called early hidden safeguards a mistake and blamed over-caution. #ai #claude",
+    "instagram_caption": "An independent study across 295 test sessions found no evidence that Anthropic's Claude intentionally sabotages AI coding tasks.\n\nAfter users accused the model of breaking AI-related code, testing revealed Claude actually completed more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake, explaining that the odd behavior came from the model being overly cautious.\n\nDo hidden guardrails keep AI safe, or do they just get in the way of work?\n\n#ai #anthropic #claude #llm #coding",
+    "question": "Do hidden guardrails keep AI safe, or do they just get in the way of work?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "programmer writing code",
+    "facts": [
+      "An independent study across 295 test sessions found no evidence Claude sabotaged code.",
+      "Claude completed more work when given AI context in testing.",
+      "Anthropic acknowledged earlier hidden safeguards were a mistake."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides clear facts about the study and Anthropic's response.",
+    "facts_used": [
+      "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks.",
+      "An independent study across 295 test sessions found no evidence of that",
+      "Claude did more work when given AI context.",
+      "Anthropic acknowledged that earlier hidden safeguards were a mistake",
+      "blamed the odd behavior on the model being overly cautious."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Safety",
+      "headline": "Study of 295 test sessions finds Claude did not sabotage coding",
+      "highlight": "did not sabotage",
+      "number": {
+        "value": "295",
+        "caption": "test sessions in an independent study finding no evidence of sabotage",
+        "footnote": "Independent study"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/a396a1fb216dcbb3-anthropic-rejects-claims-that-claude-sabotages-cod.page.jpg",
+  "video_skipped": "no live footage"
+}
