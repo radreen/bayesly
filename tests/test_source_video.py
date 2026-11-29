@@ -65,3 +65,14 @@ def test_vision_judge_needs_both_frames_of_a_cut(tmp_path, monkeypatch):
     assert verdict == {"x.live.10.mp4": True, "x.live.20.mp4": False}        # 2nd cut turned into an ad
     assert sum(1 for p in seen[0] if p.get("type") == "image") == 4 and "GTA 6" in seen[0][0]["text"]
     assert sv.judge_cuts(cuts, "GTA 6", lambda parts: (_ for _ in ()).throw(RuntimeError("429"))) is None
+
+
+def test_pick_footage_lets_gemini_reject_lookalikes():
+    from bayesly.source_video import pick_footage
+    hits = [{"title": "How To Move Photos To SD Card On Samsung", "channel": "a", "views": 300},
+            {"title": "Samsung Photo Editor Move tool hands-on", "channel": "b", "views": 90}]
+    prompts = []
+    got = pick_footage(hits, "Samsung Photo Editor Move tool", "Samsung adds Move", lambda p: (prompts.append(p), '{"best": [1]}')[1])
+    assert [h["channel"] for h in got] == ["b"] and "SD Card" in prompts[0]
+    assert pick_footage(hits, "q", "h", lambda p: '{"best": []}') == []                       # none fits: carousel
+    assert len(pick_footage(hits, "Samsung Photo Editor Move", "h", None)) == 2   # no Gemini: keeps all, by matches+views

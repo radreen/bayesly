@@ -152,7 +152,8 @@ def serve_once(public_repo: str, media: MediaRepo, judge, work: Path, done: set[
             done.add(draft_id)
             continue
         query = req["query"]
-        found = find_footage(query, footage_terms(query), work / f"{draft_id}.src.mp4", judge=judge)
+        found = find_footage(query, footage_terms(query), work / f"{draft_id}.src.mp4", judge=judge,
+                             headline=req.get("subject") or "")
         manifest: dict[str, Any] = {"query": query, "at": _now().isoformat(timespec="seconds"), "clips": []}
         if found:
             for i, clip in enumerate(found.clips):

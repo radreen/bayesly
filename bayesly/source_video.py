@@ -292,14 +292,15 @@ def liveliness(path: Path) -> tuple[float, float]:
     return mean(ydif[1:]), mean(yavg) if yavg else 255.0
 
 
-def footage_search(query: str, terms: list[str], *, limit: int = 12) -> list[dict]:
-    """YouTube uploads of this week for `query`, best first. Each: {url, title, channel, duration, views}."""
+def footage_search(query: str, terms: list[str], *, limit: int = 12, period: str = "week") -> list[dict]:
+    """YouTube uploads of this week (or month) for `query`, best first. Each: {url, title, channel, duration, views}."""
     try:
         import yt_dlp
         from urllib.parse import quote
     except ImportError:
         return []
-    url = f"https://www.youtube.com/results?search_query={quote(query)}&sp=EgIIAw%253D%253D"   # this week
+    sp = "EgIIBA%253D%253D" if period == "month" else "EgIIAw%253D%253D"      # upload date: this month / week
+    url = f"https://www.youtube.com/results?search_query={quote(query)}&sp={sp}"
     try:
         with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "extract_flat": "in_playlist",
                                "playlistend": limit, "socket_timeout": 20}) as ydl:
@@ -314,8 +315,8 @@ def footage_search(query: str, terms: list[str], *, limit: int = 12) -> list[dic
         if not e.get("id") or not 45 <= dur <= 4 * 3600 or _TALKY.search(title):
             continue
         low = title.lower()
-        if keys and (keys[0] not in low or (len(keys) > 2 and not any(k in low for k in keys[1:]))):
-            continue                     # the subject's name must be in the title
+        if keys and (keys[0] not in low or (len(keys) >= 2 and not any(k in low for k in keys[1:]))):
+            continue                     # the subject's name (and one more of its words) must be in the title
         hits.append({"url": f"https://www.youtube.com/watch?v={e['id']}", "title": title, "duration": dur,
                      "channel": (e.get("channel") or e.get("uploader") or "YouTube")[:40], "views": e.get("view_count") or 0})
     return sorted(hits, key=lambda h: h["views"], reverse=True)
@@ -392,24 +393,76 @@ def judge_cuts(cuts: list[Path], subject: str, judge) -> dict[str, bool] | None:
     return {name: all(bool(raw.get(i)) for i in nums) for name, nums in frames.items()}
 
 
-def find_footage(query: str, terms: list[str], out: Path, judge=None) -> SourceVideo | None:
+def pick_footage(hits: list[dict], query: str, headline: str, judge=None) -> list[dict]:
+    """Order candidates: a lite Gemini call picks the videos that really show this story's subject
+    (titles like "How to move photos to an SD card" match words but not the story). Without Gemini:
+    most term matches, then most views."""
+    if not hits:
+        return []
+    if judge:
+        from bayesly.gemini import parse_draft_json
+        listed = "\n".join(f"{i}. {h['title']} ({h['channel']}, {h['views']:,} views)" for i, h in enumerate(hits))
+        prompt = (f"News story: {headline}\nWe need footage showing: {query}\n\nYouTube videos:\n{listed}\n\n"
+                  "Which videos most likely SHOW that exact subject on screen (the game being played, the product or "
+                  "robot working)? Exclude tutorials about something else, other products, news talk, predictions, "
+                  "comparisons dominated by another product. Between equally fitting videos prefer the one with far more "
+                  "views (better picture, real footage). Return ONLY JSON: {\"best\": [indices, best first, max 2]} "
+                  "or {\"best\": []} if none fits.")
+        try:
+            data = parse_draft_json(judge(prompt)) or {}
+            order = [i for i in data.get("best", []) if isinstance(i, int) and 0 <= i < len(hits)]
+            return [hits[i] for i in order]
+        except Exception as exc:  # noqa: BLE001 - quota: fall back to the simple order
+            log.info("footage pick failed", extra={"error": str(exc)[:160]})
+    keys = [k.lower() for k in footage_terms(query)]
+    return sorted(hits, key=lambda h: (sum(k in h["title"].lower() for k in keys), h["views"]), reverse=True)
+
+
+def find_footage(query: str, terms: list[str], out: Path, judge=None, headline: str = "") -> SourceVideo | None:
     """judge(parts) -> text: a (lite) Gemini call with images, used to keep only real action shots."""
-    if not query.strip():
+    if not query.strip() or too_generic(terms):
         return None
-    for hit in footage_search(query, terms)[:2]:
+    pool: dict[str, dict] = {}
+    for q, period in footage_ladder(query, terms):
+        for hit in footage_search(q, terms, period=period)[:6]:
+            pool.setdefault(hit["url"], {**hit, "period": period})
+    ranked = pick_footage(list(pool.values()), query, headline, judge)
+    for hit in ranked[:2]:
         clips = cut_footage(hit, out.parent / f"{out.name.split('.')[0]}.live", judge, subject=query)
         if clips:
-            log.info("live footage", extra={"title": hit["title"][:80], "channel": hit["channel"], "cuts": len(clips)})
+            log.info("live footage", extra={"title": hit["title"][:80], "channel": hit["channel"],
+                                            "cuts": len(clips), "period": hit["period"]})
             return SourceVideo(clips)
     log.info("live footage: none", extra={"query": query})
     return None
 
 
 _GENERIC = {"gameplay", "demo", "footage", "live", "video", "official", "trailer", "pc", "launch", "test",
-            "hands-on", "hands", "on", "first", "look", "new", "the", "of", "in", "and", "with", "robot", "4k"}
+            "hands-on", "hands", "on", "first", "look", "new", "the", "of", "in", "and", "with", "robot", "4k",
+            "ai", "model", "models", "tool", "tools", "prototype", "simulation", "research", "computer", "visual",
+            "perception", "writing", "code", "coding", "generating", "graphics", "testing", "safety", "proceedings",
+            "chamber", "editor", "app", "agent", "agents", "humanoid", "showcase", "review", "features", "update"}
+
+
+def too_generic(terms: list[str]) -> bool:
+    """One brand word left ("Gemini", "Samsung") finds any video of that brand: not this story."""
+    from bayesly.engage import COMPANIES
+    named = [t for t in terms if not t.isdigit()]
+    return not terms or (len(terms) == 1 and named and named[0].lower() in {*COMPANIES, "samsung", "uk", "us"})
+
+
+def footage_ladder(query: str, terms: list[str]) -> list[tuple[str, str]]:
+    """Exact query this week -> the name only this week -> the name only this month."""
+    short = " ".join(terms[:3])
+    steps = [(query, "week"), (short, "week"), (short, "month")]
+    out: list[tuple[str, str]] = []
+    for q, p in steps:
+        if q.strip() and (q, p) not in out:
+            out.append((q, p))
+    return out
 
 
 def footage_terms(query: str) -> list[str]:
     """Words of a footage query that must appear in a video title (the subject's name, not 'gameplay')."""
-    return [w for w in query.replace(",", " ").split() if w.lower() not in _GENERIC and (len(w) > 2 or w.isdigit())][:3]         or query.split()[:1]
+    return [w for w in query.replace(",", " ").split() if w.lower() not in _GENERIC and (len(w) > 2 or w.isdigit())][:3]
 

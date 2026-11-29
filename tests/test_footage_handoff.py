@@ -46,7 +46,7 @@ def test_phone_pass_uploads_clips_and_manifest_once(tmp_path, monkeypatch):
     clip = tmp_path / "c.mp4"
     clip.write_bytes(b"v")
     monkeypatch.setattr("bayesly.source_video.find_footage",
-                        lambda q, t, out, judge=None: SourceVideo([Clip(clip, "Nerpah", 9.0)]))
+                        lambda q, t, out, judge=None, headline="": SourceVideo([Clip(clip, "Nerpah", 9.0)]))
     monkeypatch.setattr("bayesly.video.normalise_clip", lambda src, out, s, d, fps=30: Path(out).write_bytes(b"small") or out)
     done = set()
     lines = fh.serve_once("r/b", media, None, tmp_path, done)
