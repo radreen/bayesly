@@ -7,6 +7,12 @@
 - Score: 1.0 {}
 - Model: gemini-3.5-flash
 
+## Images (carousel, in order)
+![slide 1](weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-01.png)
+![slide 2](weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-02.png)
+![slide 3](weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-03.png)
+- Image warning: Some text was too long to fit a slide even after shrinking. Shorten it.
+
 ## Confidence: high — recap of already published, sourced posts
 
 ## Threads

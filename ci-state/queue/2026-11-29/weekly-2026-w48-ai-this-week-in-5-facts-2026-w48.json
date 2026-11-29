@@ -1,6 +1,6 @@
 {
   "id": "weekly-2026-w48",
-  "status": "pending_review",
+  "status": "held",
   "created_at": "2026-11-29T14:04:03+00:00",
   "model": "gemini-3.5-flash",
   "source": {
@@ -49,5 +49,21 @@
     }
   },
   "raw_model_output": null,
-  "lint_warnings": []
+  "lint_warnings": [],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/weekly-2026-w48-ai-this-week-in-5-facts-2026-w48-03.jpg"
+  ],
+  "image_warnings": [
+    "Some text was too long to fit a slide even after shrinking. Shorten it."
+  ],
+  "palette": "lime",
+  "layout": "text"
 }

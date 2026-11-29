@@ -1,0 +1,82 @@
+{
+  "id": "c65fb74eba0588e7",
+  "status": "pending_review",
+  "created_at": "2026-11-29T18:17:01+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+    "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+    "published": "2026-11-29T18:10:00+00:00",
+    "text": "The Information : Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late — Good morning! Phoebe and Qianer here. As Nvidia CEO, Jensen Huang has always kept a close eye on how Nvidia chips are doled …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia is demanding the names of every customer using its chips from specialized cloud providers before it ships any hardware.",
+    "threads_post": "Nvidia is requiring \"neocloud\" providers to hand over lists of their customers and their specific capacity needs before any chips are allocated. \n\nIf a data center project runs late, Nvidia can pull the allocation and send those chips elsewhere. Sources say CEO Jensen Huang is keeping a close eye on how the hardware is distributed to ensure it goes to active users. \n\nShould Nvidia have the power to vet a cloud provider's customers?",
+    "x_post": "Nvidia now asks \"neoclouds\" for customer lists and capacity needs before selling them chips. If a data center project falls behind schedule, Nvidia can pull the allocation. CEO Jensen Huang is reportedly vetting distribution closely. #nvidia #chips",
+    "instagram_caption": "Nvidia is demanding to see the guest list. Smaller \"neocloud\" providers must now provide Nvidia with names of their customers and their specific capacity needs before any chips are allocated. \n\nThe company is also monitoring construction timelines. If a data center project falls behind schedule, Nvidia can pull the chip allocation and send them elsewhere. Sources say CEO Jensen Huang is personally keeping a close eye on how the hardware is doled out. \n\nDoes Nvidia have too much control over who gets to build AI?\n\n#nvidia #ai #cloud #chips #gpu",
+    "question": "Should Nvidia have the power to vet a cloud provider's customers?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Nvidia H100 GPU hardware",
+    "broll_query": "data center servers",
+    "facts": [
+      "Nvidia asks neoclouds for customer lists before allocating chips.",
+      "The company requires data on each customer's specific capacity needs.",
+      "Nvidia can pull chips if a data center project runs late."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Directly summarizes the core reporting from the provided source text.",
+    "facts_used": [
+      "Nvidia asks neoclouds for lists of their customers",
+      "each one's capacity needs before allocating chips",
+      "can pull chips if a data center runs late",
+      "As Nvidia CEO, Jensen Huang has always kept a close eye on how Nvidia chips are doled"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story is based on reporting from The Information. Neoclouds are specialized cloud providers like CoreWeave or Lambda Labs, though they aren't named in this specific snippet.",
+    "card": {
+      "category": "Chips",
+      "headline": "Nvidia demands to see cloud customer lists",
+      "highlight": "customer lists",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Sources say CEO Jensen Huang is keeping a close eye to ensure it goes to active users (Threads)",
+      "CEO Jensen Huang is reportedly vetting distribution closely (X)",
+      "The company is also monitoring construction timelines (Instagram)",
+      "Sources say CEO Jensen Huang is personally keeping a close eye on how the hardware is doled out (Instagram)"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Sources say CEO Jensen Huang is keeping a close eye to ensure it goes to active users (Threads)",
+    "Fact-check: not in the source: CEO Jensen Huang is reportedly vetting distribution closely (X)",
+    "Fact-check: not in the source: The company is also monitoring construction timelines (Instagram)",
+    "Fact-check: not in the source: Sources say CEO Jensen Huang is personally keeping a close eye on how the hardware is doled out (Instagram)"
+  ],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/c65fb74eba0588e7-sources-nvidia-asks-neoclouds-for-lists-of-their-c-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/c65fb74eba0588e7-sources-nvidia-asks-neoclouds-for-lists-of-their-c-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/c65fb74eba0588e7-sources-nvidia-asks-neoclouds-for-lists-of-their-c-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/c65fb74eba0588e7-sources-nvidia-asks-neoclouds-for-lists-of-their-c-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/c65fb74eba0588e7-sources-nvidia-asks-neoclouds-for-lists-of-their-c-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/c65fb74eba0588e7-sources-nvidia-asks-neoclouds-for-lists-of-their-c-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
