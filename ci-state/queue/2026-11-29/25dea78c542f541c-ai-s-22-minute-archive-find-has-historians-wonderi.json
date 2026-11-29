@@ -1,0 +1,81 @@
+{
+  "id": "25dea78c542f541c",
+  "status": "held",
+  "created_at": "2026-11-29T12:32:05+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+    "published": "2026-11-29T10:14:12+00:00",
+    "text": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder ."
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "GPT-6.2 Astra solved a historical puzzle in 22 minutes that had stumped a historian for years.",
+    "threads_post": "GPT-6.2 Astra solved a historical puzzle in 22 minutes that had stumped a Canadian historian for years.\n\nThe AI model identified the artist behind an anonymous 1808 sketchbook. While solving the puzzle, it also uncovered a previously unknown travel diary.\n\nHistorians are now debating whether AI will reshape their field the way it did mathematics.\n\nWill AI speed up historical discovery or miss crucial human context?",
+    "x_post": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that stumped a Canadian historian for years.\n\nIt identified the artist behind an anonymous 1808 sketchbook and uncovered a secret travel diary.\n\nWill AI reshape archival research like it did math?",
+    "instagram_caption": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years.\n\nThe AI model successfully identified the artist behind an anonymous 1808 sketchbook. In the process, it even uncovered a previously unknown travel diary.\n\nThe find has historians debating whether AI is about to reshape archival research in the same way it transformed mathematics.\n\nWill AI accelerate historical discovery or miss crucial human context?\n\n#ai #gpt6 #history #research #tech",
+    "question": "Will AI accelerate historical discovery or miss crucial human context?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "old historical archives",
+    "facts": [
+      "GPT-6.2 Astra solved a historical puzzle in 22 minutes that took a historian years.",
+      "The AI identified the artist behind an anonymous sketchbook from 1808.",
+      "It also uncovered a previously unknown historical travel diary."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly states the model name, timeframe, puzzle details, and diary discovery.",
+    "facts_used": [
+      "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years.",
+      "The AI model identified the artist behind an anonymous 1808 sketchbook",
+      "turned up a previously unknown travel diary along the way.",
+      "Historians are now debating whether AI could reshape their field the way it has math."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims directly backed by source snippet.",
+    "card": {
+      "category": "Models",
+      "headline": "GPT-6.2 Astra solves years-old historical mystery in 22 minutes",
+      "highlight": "in 22 minutes",
+      "number": {
+        "value": "22 min",
+        "caption": "Time taken by GPT-6.2 Astra to solve a historical puzzle",
+        "footnote": "Reported by The Decoder"
+      }
+    },
+    "fact_check_issues": [
+      "x_post: Claim that the travel diary was 'secret'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: x_post: Claim that the travel diary was 'secret'"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi-03.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 85 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

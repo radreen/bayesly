@@ -452,5 +452,23 @@
     ],
     "held_at": "2026-11-29T07:03:01+00:00",
     "message_id": 177
+  },
+  "25dea78c542f541c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/25dea78c542f541c-ai-s-22-minute-archive-find-has-historians-wonderi.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: x_post: Claim that the travel diary was 'secret'"
+    ],
+    "held_at": "2026-11-29T12:32:35+00:00",
+    "message_id": 181
+  },
+  "9c2950516e79173b": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/9c2950516e79173b-some-shoppers-let-ai-agents-spend-more-than-10-000.json",
+    "reasons": [
+      "image: card.number '36%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-11-29T12:32:39+00:00",
+    "message_id": 182
   }
 }
