@@ -498,5 +498,9 @@
   "51222a26b785a90c": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi.json",
     "drafted_at": "2026-11-29T06:03:09+00:00"
+  },
+  "be14b1acf90b5698": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s.json",
+    "drafted_at": "2026-11-29T06:32:10+00:00"
   }
 }

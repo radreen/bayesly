@@ -1,0 +1,79 @@
+{
+  "id": "be14b1acf90b5698",
+  "status": "pending_review",
+  "created_at": "2026-11-29T06:32:10+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+    "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+    "published": "2026-11-29T06:30:00+00:00",
+    "text": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replicate or deceive its creators — Chinese artificial intelligence start-up DeepSeek has commissioned a third-party evaluation to assess whether its flagship model …"
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A third-party evaluation by Concordia AI found DeepSeek V4 Pro showed limited ability to self-replicate or deceive its creators.",
+    "threads_post": "DeepSeek's flagship V4 Pro model showed \"limited ability\" to self-replicate or deceive its creators, according to a third-party evaluation.\n\nChinese AI startup DeepSeek commissioned AI safety consultancy Concordia AI to assess whether the model could escape control or act deceptively.\n\nShould AI labs test their own models for self-replication, or leave it to regulators?",
+    "x_post": "DeepSeek flagship model V4 Pro showed limited ability to self-replicate or deceive its creators, according to safety firm Concordia AI.\n\nThe Chinese startup commissioned the third-party evaluation.\n\nShould labs manage their own safety testing? #ai",
+    "instagram_caption": "DeepSeek's V4 Pro model showed \"limited ability\" to self-replicate or deceive its creators, according to a third-party evaluation by Concordia AI.\n\nChinese AI startup DeepSeek commissioned the safety consultancy to test if its flagship model could act deceptively or operate beyond developer control.\n\nShould AI labs test their own models for self-replication, or leave it to regulators?\n\n#ai #deepseek #aisafety #tech",
+    "question": "Should AI labs test their own models for self-replication, or leave it to regulators?",
+    "topic_tag": "AI Safety",
+    "footage_query": "",
+    "broll_query": "ai safety computer code",
+    "facts": [
+      "DeepSeek hired safety consultancy Concordia AI for a third-party evaluation of V4 Pro.",
+      "Concordia AI says V4 Pro showed limited ability to self-replicate.",
+      "The evaluation checked if flagship model V4 Pro could deceive its creators."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly states all entities, model name, and evaluation outcome.",
+    "facts_used": [
+      "DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI",
+      "says V4 Pro showed 'limited ability' to self-replicate or deceive its creators",
+      "Chinese artificial intelligence start-up DeepSeek has commissioned a third-party evaluation to assess whether its flagship model"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief (one sentence excerpt), but contains complete facts regarding the evaluation findings and entities involved.",
+    "card": {
+      "category": "Safety",
+      "headline": "DeepSeek V4 Pro shows limited ability to self-replicate",
+      "highlight": "limited ability to self-replicate",
+      "number": null
+    },
+    "fact_check_issues": [
+      "assess whether the model could escape control or act deceptively (in threads_post)",
+      "test if its flagship model could... operate beyond developer control (in instagram_caption)"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: assess whether the model could escape control or act deceptively (in threads_post)",
+    "Fact-check: not in the source: test if its flagship model could... operate beyond developer control (in instagram_caption)"
+  ],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/be14b1acf90b5698-a-deepseek-commissioned-evaluation-by-chinese-ai-s-03.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
