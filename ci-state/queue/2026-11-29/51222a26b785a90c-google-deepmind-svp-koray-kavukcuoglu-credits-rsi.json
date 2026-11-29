@@ -1,0 +1,74 @@
+{
+  "id": "51222a26b785a90c",
+  "status": "pending_review",
+  "created_at": "2026-11-29T06:03:09+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+    "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+    "published": "2026-11-29T05:55:15+00:00",
+    "text": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months — Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI"
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google DeepMind released four Gemini models in recent months, crediting RSI advancements.",
+    "threads_post": "Google DeepMind released four Gemini models in recent months.\n\nSVP Koray Kavukcuoglu credits RSI advancements for the lab's recent capability leap. He told the Financial Times that the success of these latest models has put Google DeepMind back on the map as a leader in frontier AI.\n\nDo recent Gemini releases put Google DeepMind back in the lead for frontier AI?",
+    "x_post": "Google DeepMind released four Gemini models in recent months.\n\nSVP Koray Kavukcuoglu credits RSI advancements for the progress, telling the FT that the latest releases put the lab back on the map in frontier AI.\n\nIs DeepMind back ahead in AI? #ai #tech",
+    "instagram_caption": "Google DeepMind released four Gemini models in recent months.\n\nSVP Koray Kavukcuoglu credited RSI advancements for what he called a capability leap at the AI lab. Speaking to the Financial Times, Kavukcuoglu said the success of the recent Gemini models has put the group back on the map as a leader in frontier AI.\n\nDo recent Gemini releases put Google DeepMind back in the lead for frontier AI?\n\n#ai #google #gemini #deepmind #tech",
+    "question": "Do recent Gemini releases put Google DeepMind back in the lead for frontier AI?",
+    "topic_tag": "Google DeepMind",
+    "footage_query": "Gemini AI demo",
+    "broll_query": "artificial intelligence neural network",
+    "facts": [
+      "Google DeepMind released four Gemini models in recent months.",
+      "SVP Koray Kavukcuoglu credits RSI advancements for the capability leap.",
+      "DeepMind says the releases put the lab back on the map in frontier AI."
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly stated in the FT report with DeepMind SVP.",
+    "facts_used": [
+      "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap",
+      "released four Gemini models in recent months",
+      "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Story relies on Koray Kavukcuoglu's statement to the FT.",
+    "card": {
+      "category": "Models",
+      "headline": "Google DeepMind releases four Gemini models",
+      "highlight": "four Gemini models",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/51222a26b785a90c-google-deepmind-svp-koray-kavukcuoglu-credits-rsi-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "page_shot": null,
+  "video_skipped": "no live footage"
+}
