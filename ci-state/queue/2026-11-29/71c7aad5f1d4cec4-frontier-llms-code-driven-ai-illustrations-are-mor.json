@@ -1,0 +1,75 @@
+{
+  "id": "71c7aad5f1d4cec4",
+  "status": "pending_review",
+  "created_at": "2026-11-29T02:46:55+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+    "published": "2026-11-29T02:40:09+00:00",
+    "text": "Simon Willison / Simon Willison's Weblog : Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive — An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Code-driven AI illustrations from frontier LLMs are proving more useful than standard image generation models.",
+    "threads_post": "Code-driven AI illustrations are turning out more useful than direct output from models like ChatGPT Images.\n\nAccording to developer Simon Willison, frontier LLMs released in the second half of 2026 show major improvements in visual reasoning and creative design over earlier models. The resulting code-based graphics are both practical and aesthetically impressive.\n\nDo you prefer code-generated visuals or direct AI image generation?",
+    "x_post": "Code-driven AI illustrations from frontier LLMs are proving more useful than models like ChatGPT Images.\n\nSimon Willison notes late-2026 LLMs show a clear jump in visual reasoning and creative design. #ai",
+    "instagram_caption": "Code-driven AI illustrations are outperforming standard image generators in practical usefulness.\n\nDeveloper Simon Willison points out a trend in frontier LLMs released in the second half of 2026: they are significantly better at visual reasoning and creative design than older versions.\n\nInstead of just rendering pixels like ChatGPT Images, code-driven outputs offer higher utility and can still be aesthetically impressive.\n\nDo you prefer code-generated visuals or direct AI image generation?\n\n#ai #llm #tech #coding",
+    "question": "Do you prefer code-generated visuals or direct AI image generation?",
+    "topic_tag": "AI",
+    "footage_query": "AI writing code generating graphics demo",
+    "broll_query": "code editing screen",
+    "facts": [
+      "Code-driven AI illustrations are more useful than output from ChatGPT Images.",
+      "Late-2026 frontier LLMs show major gains in visual reasoning and creative design.",
+      "Code-driven visual outputs from frontier models can be aesthetically impressive."
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is brief but provides clear claims from Simon Willison.",
+    "facts_used": [
+      "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images",
+      "can be aesthetically impressive",
+      "trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a brief excerpt of a post by Simon Willison regarding code-driven visuals vs direct image generation.",
+    "card": {
+      "category": "Models",
+      "headline": "Code-driven AI illustrations beat direct image models on utility",
+      "highlight": "beat direct image models",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Instagram caption claim that code-driven outputs 'Instead of just rendering pixels like ChatGPT Images, code-driven outputs offer higher utility' goes beyond the source text."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption claim that code-driven outputs 'Instead of just rendering pixels like ChatGPT Images, code-driven outputs offer higher utility' goes beyond the source text."
+  ],
+  "cover_image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/71c7aad5f1d4cec4-frontier-llms-code-driven-ai-illustrations-are-mor-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
