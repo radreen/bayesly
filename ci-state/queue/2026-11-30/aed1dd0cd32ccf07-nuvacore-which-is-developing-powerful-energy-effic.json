@@ -1,0 +1,86 @@
+{
+  "id": "aed1dd0cd32ccf07",
+  "status": "pending_review",
+  "created_at": "2026-11-30T13:32:34+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm",
+    "title": "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation (Ina Fried/Axios)",
+    "published": "2026-11-30T13:20:42+00:00",
+    "text": "Ina Fried / Axios : Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation — A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup."
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The ex-Apple team behind Nuvia is back with a new chip startup valued at over $2.2 billion.",
+    "threads_post": "The engineers who left Apple to build Nuvia are back with a new venture called Nuvacore. The startup is finalizing a $200 million Series A round at a $2.2 billion valuation. They are developing general-purpose CPUs designed to be powerful and energy-efficient while working alongside AI chips. The team previously sold their last startup, Nuvia, to Qualcomm.\n\nCan a new CPU startup compete with the industry giants?",
+    "x_post": "Ex-Apple veterans behind Nuvia are back. Nuvacore is raising $200M+ at a $2.2B+ valuation. They are building energy-efficient CPUs to work alongside AI chips. Can this team repeat their success against established chip makers? #chips #ai",
+    "instagram_caption": "The engineers who left Apple to build Nuvia are back with a new venture called Nuvacore. \n\nThe company is finalizing a $200 million Series A round at a valuation over $2.2 billion. Nuvacore is developing general-purpose CPUs specifically designed to work alongside AI chips. \n\nThe team focuses on making these processors both powerful and energy-efficient. Since this group already successfully sold their last startup to Qualcomm, investors are betting big on their return to the chip market.\n\nWill Nuvacore's chips become the new standard for AI infrastructure?\n\n#ai #chips #nuvacore #semiconductors #tech",
+    "question": "Can Nuvacore's team repeat their success, or is a $2.2B valuation too high this early?",
+    "topic_tag": "Chips",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "Nuvacore is finalizing a $200M+ Series A at a $2.2B+ valuation.",
+      "Founded by ex-Apple veterans who previously started Nuvia.",
+      "Building energy-efficient CPUs to work alongside AI chips."
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly pulled from the provided Axios source via Techmeme.",
+    "facts_used": [
+      "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips",
+      "finalizing a $200M+ Series A at a $2.2B+ valuation",
+      "group of chip industry veterans who left Apple to form Nuvia",
+      "which they sold to Qualcomm"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions the team sold Nuvia to Qualcomm; I've included this for context as allowed by the guide. No product name for the chips yet, just the company name Nuvacore.",
+    "card": {
+      "category": "Chips",
+      "headline": "Ex-Apple Nuvia team returns with $2.2B startup Nuvacore",
+      "highlight": "$2.2B startup Nuvacore",
+      "number": {
+        "value": "$2.2B+",
+        "caption": "Valuation for Nuvacore's Series A round",
+        "footnote": "Axios-reported"
+      }
+    },
+    "fact_check_issues": [
+      "The threads_post states the Series A round is $200 million instead of $200 million plus.",
+      "The instagram_caption states the valuation is over $2.2 billion instead of $2.2 billion plus.",
+      "The instagram_caption states that investors are betting big on their return to the chip market."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The threads_post states the Series A round is $200 million instead of $200 million plus.",
+    "Fact-check: not in the source: The instagram_caption states the valuation is over $2.2 billion instead of $2.2 billion plus.",
+    "Fact-check: not in the source: The instagram_caption states that investors are betting big on their return to the chip market."
+  ],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic-03.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
