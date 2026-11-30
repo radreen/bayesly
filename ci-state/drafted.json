@@ -602,5 +602,9 @@
   "67f92cf63d2479d3": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift.json",
     "drafted_at": "2026-11-30T15:04:06+00:00"
+  },
+  "220a84b332651504": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware.json",
+    "drafted_at": "2026-11-30T15:19:33+00:00"
   }
 }

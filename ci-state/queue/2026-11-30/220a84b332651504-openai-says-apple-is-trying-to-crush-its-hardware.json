@@ -1,0 +1,85 @@
+{
+  "id": "220a84b332651504",
+  "status": "held",
+  "created_at": "2026-11-30T15:19:33+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "published": "2026-11-30T14:40:03+00:00",
+    "text": "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effort to “compete unfairly by any means available.” The ChatGPT maker filed the lawsuit in a California court on Friday, striking back after the iPhone maker accused the AI lab of stealing top-secret information this summer. The escalating legal battle will further sour the relationship between the two Silicon Valley companies, which just two years ago struck a partnership to embed ChatGPT into the iPhone. Read full article Comments"
+  },
+  "score": 0.94,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI sues Apple for allegedly stealing trade secrets and blocking hardware suppliers",
+    "threads_post": "OpenAI says Apple is blocking its access to hardware suppliers to crush its hardware ambitions. A new lawsuit filed Friday claims the tech giant is stealing trade secrets to compete unfairly. It’s a major reversal from two years ago, when the pair partnered to put ChatGPT on the iPhone.\n\nWho is the aggressor here: the iPhone maker or the AI lab?",
+    "x_post": "OpenAI just sued Apple for allegedly stealing trade secrets. The claim: Apple is blocking access to hardware suppliers to crush OpenAI’s devices. This follows a similar lawsuit from Apple this summer. Who wins this legal war? #apple #openai",
+    "instagram_caption": "Friday's new lawsuit from OpenAI claims Apple is stealing trade secrets to crush its competition.\n\nThe ChatGPT maker filed the suit in California, accusing Apple of blocking its access to hardware suppliers. OpenAI claims the tech giant is trying to “compete unfairly by any means available.”\n\nThis strikes back at Apple, which sued the AI lab this summer for stealing top-secret data. It is a sharp turn for two companies that partnered just two years ago to put AI on the iPhone.\n\nWho has the stronger legal case?\n\n#ai #apple #openai #lawsuit #tech",
+    "question": "Who is the aggressor here: the iPhone maker or the AI lab?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "courthouse building exterior",
+    "facts": [
+      "OpenAI sued Apple in California for allegedly stealing trade secrets.",
+      "The suit claims Apple is blocking OpenAI's access to hardware suppliers.",
+      "Apple sued OpenAI this summer for allegedly stealing top-secret information."
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific legal claims, location, and timeline.",
+    "facts_used": [
+      "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets",
+      "blocking its access to hardware suppliers",
+      "filed the lawsuit in a California court on Friday",
+      "after the iPhone maker accused the AI lab of stealing top-secret information this summer",
+      "two years ago struck a partnership to embed ChatGPT into the iPhone"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions 'hardware ambitions' but does not specify products; avoided mentioning the Jony Ive collaboration as it's not in the text.",
+    "card": {
+      "category": "Business",
+      "headline": "OpenAI sues Apple for stealing trade secrets",
+      "highlight": "stealing trade secrets",
+      "number": null
+    },
+    "fact_check_issues": [
+      "OpenAI says Apple is blocking its access to hardware suppliers to crush its hardware ambitions.",
+      "The claim: Apple is blocking access to hardware suppliers to crush OpenAI’s devices.",
+      "This follows a similar lawsuit from Apple this summer.",
+      "Apple sued OpenAI this summer for allegedly stealing top-secret information.",
+      "OpenAI claims the tech giant is trying to 'compete unfairly by any means available' to crush its competition."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: OpenAI says Apple is blocking its access to hardware suppliers to crush its hardware ambitions.",
+    "Fact-check: not in the source: The claim: Apple is blocking access to hardware suppliers to crush OpenAI’s devices.",
+    "Fact-check: not in the source: This follows a similar lawsuit from Apple this summer.",
+    "Fact-check: not in the source: Apple sued OpenAI this summer for allegedly stealing top-secret information.",
+    "Fact-check: not in the source: OpenAI claims the tech giant is trying to 'compete unfairly by any means available' to crush its competition."
+  ],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

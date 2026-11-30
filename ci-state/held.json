@@ -619,5 +619,18 @@
     ],
     "held_at": "2026-11-30T15:04:22+00:00",
     "message_id": 213
+  },
+  "220a84b332651504": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/220a84b332651504-openai-says-apple-is-trying-to-crush-its-hardware.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: OpenAI says Apple is blocking its access to hardware suppliers to crush its hardware ambitions.",
+      "lint: Fact-check: not in the source: The claim: Apple is blocking access to hardware suppliers to crush OpenAI’s devices.",
+      "lint: Fact-check: not in the source: This follows a similar lawsuit from Apple this summer.",
+      "lint: Fact-check: not in the source: Apple sued OpenAI this summer for allegedly stealing top-secret information.",
+      "lint: Fact-check: not in the source: OpenAI claims the tech giant is trying to 'compete unfairly by any means available' to crush its competition."
+    ],
+    "held_at": "2026-11-30T15:20:03+00:00",
+    "message_id": 214
   }
 }
