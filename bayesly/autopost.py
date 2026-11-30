@@ -397,10 +397,23 @@ class Autoposter:
         except Exception as exc:  # noqa: BLE001 - hosting failure: nothing was posted, retry next run
             return [PublishResult("media", ok=False, error=str(exc)[:300])]
         deferred = self._defer_for_footage(rec)      # Instagram/X wait for the phone's live footage
-        video_url, video_path = self._video_for(path, rec, draft_id, day, skip=deferred)
+        # Format (owner 2026-11-30): competitors post carousels whose slides are videos. That is the main
+        # format; a voiced Reel goes out for about every third story that has footage.
+        import zlib
+        has_clips = bool(rec.get("slide_videos"))
+        use_reel = has_clips and zlib.crc32(draft_id.encode()) % 3 == 0
+        video_url, video_path = (self._video_for(path, rec, draft_id, day, skip=deferred) if use_reel or not has_clips
+                                 and os.getenv("REELS_WITHOUT_SLIDE_VIDEOS", "1") == "1" else ("", ""))
+        slide_videos = {}
+        if has_clips and self.video_upload:
+            for k, local in (rec.get("slide_videos") or {}).items():
+                try:
+                    slide_videos[int(k)] = self.video_upload(Path(local), f"{day}/{draft_id}/slide{k}.mp4")
+                except Exception as exc:  # noqa: BLE001 - that slide stays a still image
+                    log.warning("slide video upload failed", extra={"draft": draft_id, "slide": k, "error": str(exc)[:200]})
         post = PublishPost(draft_id=draft_id, image_urls=urls, source_url=(rec.get("source") or {}).get("url", ""),
                            texts={p: draft.get(k, "") or "" for p, k in TEXT_KEYS.items()},
-                           video_url=video_url, video_path=video_path,
+                           video_url=video_url, video_path=video_path, slide_videos=slide_videos,
                            topic=draft.get("topic_tag") or (draft.get("card") or {}).get("category", "") or "AI")
         from bayesly.schedule import is_breaking, platform_cap, posted_today
         now = datetime.now(timezone.utc)

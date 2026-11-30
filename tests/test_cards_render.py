@@ -18,15 +18,29 @@ def record():
     return json.loads(FIXTURE.read_text(encoding="utf-8"))
 
 
-def test_full_card_gives_cover_facts_ask(record):
+def test_story_carousel_cover_beats_ask_no_key_facts(record):
+    from bayesly.slide_media import SlideMedia
+    record["draft"]["slides"] = [{"title": "It runs on one GPU", "text": "The 7B model fits a single card."},
+                                 {"title": "Open weights", "text": "Anyone can download it."},
+                                 {"title": "", "text": "A text-only beat."}]
     card = build_card(record)
-    assert card.warnings == []
-    assert plan_slides(card, record) == ["cover", "facts", "ask"]
-    slides = build_slides(card, record)
-    assert len(slides) == 3
+    assert plan_slides(card, record) == ["cover", "story", "story", "story", "ask"]
+    plan = [SlideMedia("video", "C:/clip.mp4", "Video: @lab"), SlideMedia("image", "https://ex.com/p.jpg"), None]
+    slides = build_slides(card, record, plan)
+    html = "".join(slides)
+    assert len(slides) == 5 and "Key facts" not in html
     assert '<span class="key">7B open-weights</span>' in slides[0]
-    assert "Key facts" in slides[1]
-    assert "Your call" in slides[2] and "3 / 3" in slides[2]
+    assert "It runs on one GPU" in slides[1] and "2/5" in slides[1] and 'class="st-media"' in slides[1]
+    assert "Image: ex.com" in slides[2] and "st-textonly" in slides[3]
+    assert "Your call" in slides[4] and "5 / 5" in slides[4]
+    hole = build_slides(card, record, plan, hole_at=2)
+    assert len(hole) == 1 and "st-media hole" in hole[0] and "Video: @lab" in hole[0]
+
+
+def test_old_drafts_turn_facts_into_beats(record):
+    record["draft"]["facts"] = ["Fact one", "Fact two"]
+    record["draft"].pop("slides", None)
+    assert plan_slides(build_card(record), record) == ["cover", "story", "story", "ask"]
 
 
 def test_no_source_confidence_or_take_on_slides(record):

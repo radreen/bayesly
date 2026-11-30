@@ -509,31 +509,9 @@ def render_video(json_path: Path, settings: Settings, *, voice: bool = True, for
     record["page_shot"] = str(shot) if shot else None
     broll = None
     starts: list[float] = []
-    # 1) The news' own footage (embedded demo/promo/keynote clips): what competitors show. Owner 2026-11-24.
-    from bayesly.source_video import find_source_video
-    from bayesly.engage import company_of
-    from bayesly.source_video import story_terms
-    d = record.get("draft") or {}
-    head = d.get("headline") or record["source"].get("title", "")
-    company = company_of(f"{head} {d.get('topic_tag', '')}")
-    real = find_source_video(record["source"]["url"], json_path.with_suffix(".src.mp4"),
-                             company=company, terms=story_terms(head, company))
-    if not real:
-        # clips the home phone found for this story (see footage_handoff.py)
-        from bayesly.footage_handoff import MediaRepo, fetch_clips
-        repo = os.getenv("MEDIA_GITHUB_REPO", "").strip()
-        if repo:
-            real = fetch_clips(MediaRepo(repo, os.getenv("MEDIA_GITHUB_TOKEN", "")), record["id"], json_path.parent)
-    in_ci = os.getenv("GITHUB_ACTIONS") == "true"          # YouTube refuses GitHub's servers: the phone does it
-    if not real and not in_ci and (d.get("footage_query") or "").strip():
-        # the subject in action (gameplay, robot, product demo) from this week's YouTube uploads
-        from bayesly.source_video import find_footage, footage_terms
-        fq = d["footage_query"].strip()
-        judge = None
-        if settings.gemini_api_key:
-            from bayesly.cli import make_generator
-            judge = make_generator(settings).utility().generate     # 1 lite vision call per Reel
-        real = find_footage(fq, footage_terms(fq), json_path.with_suffix(".src.mp4"), judge=judge, headline=head)
+    # 1) The news' own footage: article embeds, company pages, the home phone (see footage.py).
+    from bayesly.footage import gather_footage
+    real = gather_footage(json_path, record, settings)
     if not real and os.getenv("REELS_ONLY_WITH_FOOTAGE", "1").lower() not in {"0", "false", "no"}:
         # No live footage = no Reel: the post goes out as a photo carousel instead (owner 2026-11-28:
         # a Reel of a still photo or a page scroll is boring; mix formats instead).

@@ -85,6 +85,7 @@ class _MetaPublisher:
             return PublishResult(self.name, ok=True, post_id=existing.get("id"), url=existing.get("permalink"),
                                  detail="already published, not posted again")
         self._topic = clean_topic(post.topic) if self.name == "threads" else ""
+        self._slide_videos = {int(k): v for k, v in (post.slide_videos or {}).items()}
         note = None
         if video:
             try:
@@ -150,6 +151,19 @@ class _MetaPublisher:
     def _build(self, text: str, urls: list[str]) -> str:
         raise NotImplementedError
 
+    def _children(self, urls: list[str], image_kw: dict) -> list[str]:
+        """Carousel items: a slide with a clip becomes a VIDEO item (Instagram and Threads both allow it)."""
+        vids = getattr(self, "_slide_videos", {}) or {}
+        kids = []
+        for i, u in enumerate(urls, start=1):
+            if i in vids:
+                kids.append(("v", self._container(media_type="VIDEO", video_url=vids[i], is_carousel_item="true")))
+            else:
+                kids.append(("i", self._container(image_url=u, is_carousel_item="true", **image_kw)))
+        for kind, c in kids:
+            self._wait(c, rounds=self.poll_max * 3 if kind == "v" else None)
+        return [c for _, c in kids]
+
 
 class ThreadsPublisher(_MetaPublisher):
     name = "threads"
@@ -169,9 +183,7 @@ class ThreadsPublisher(_MetaPublisher):
 
     def _build(self, text: str, urls: list[str]) -> str:
         if len(urls) >= 2:
-            children = [self._container(media_type="IMAGE", image_url=u, is_carousel_item="true") for u in urls]
-            for c in children:
-                self._wait(c)
+            children = self._children(urls, {"media_type": "IMAGE"})
             return self._container(media_type="CAROUSEL", children=",".join(children), text=text)
         if urls:
             return self._container(media_type="IMAGE", image_url=urls[0], text=text)
@@ -218,9 +230,7 @@ class InstagramPublisher(_MetaPublisher):
         if not urls:
             raise PublishError("Instagram needs at least one image")
         if len(urls) >= 2:
-            children = [self._container(image_url=u, is_carousel_item="true") for u in urls]
-            for c in children:
-                self._wait(c)
+            children = self._children(urls, {})
             return self._container(media_type="CAROUSEL", children=",".join(children), caption=text)
         return self._container(image_url=urls[0], caption=text)
 

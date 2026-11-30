@@ -207,6 +207,7 @@ def fact_check(draft: dict, source_text: str, generator) -> list[str]:
     (empty list = clean). A failed check returns [] and is logged: it never blocks on its own."""
     posts = {k: draft.get(k, "") for k in ("threads_post", "x_post", "instagram_caption")}
     posts["facts"] = draft.get("facts") or []
+    posts["slides"] = draft.get("slides") or []
     prompt = (
         "You are a strict fact-checker. Compare the POSTS with the SOURCE TEXT. List every factual claim in "
         "the posts (numbers, names, dates, prices, quotes, capabilities, who said what) that the source text "

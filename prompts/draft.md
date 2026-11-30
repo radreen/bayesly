@@ -26,6 +26,7 @@ Each platform gets its own wording (not the same text three times), with the sam
 - Instagram caption ≤ 900 characters, no link. Hook line first, facts, then the question, then 3 to 5 lowercase topic hashtags (e.g. #ai #openai #llm).
 - "question": ONE short question (max 90 characters) people can answer from their own view, with two sides (would you use it, is it worth the price, who wins, will it last). Not a yes-man question ("Isn't this amazing?"), no "let us know in the comments".
 - "facts": the 3 or 4 most interesting facts of the story for the image slides and the video, each a standalone line of max 90 characters, concrete (numbers, names, what it does). Same grounding rules.
+- "slides": the story told across 3 to 5 carousel slides, the way top AI news pages do it. Each slide is ONE beat a reader swipes for: the surprising thing, how it works or what it looks like, the key number, who is behind it / what they said, what happens next. "title": max 42 characters, punchy, no clickbait; "text": 1-2 short sentences, max 150 characters, conversational, concrete. Do not repeat the cover headline. Same grounding rules: only what the source says.
 
 ## SOURCE ITEM
 Source name: {source_name}
@@ -50,6 +51,7 @@ Return ONLY a JSON object, no markdown fences, with exactly these keys:
   "footage_query": "2-5 words: the NAME of the thing + what it does on screen, as people title YouTube videos (e.g. GTA 6 PC gameplay, Figure 03 folding laundry, Gemini 4 live demo, Kyutai Pocket TTS demo, Unitree G1 robot). Always include the product/game/robot name. Empty string if there is no named thing to watch (funding, lawsuits, policy, earnings, abstract research)",
   "broll_query": "2-4 word stock-footage search a viewer would instantly connect to THIS story's subject, no brand or person names (e.g. maths proof -> chalkboard equations; chip export rules -> semiconductor wafer; data center deal -> data center servers). Empty string if nothing fits: off-topic footage is worse than none",
   "facts": ["max 90 characters", "max 90 characters", "max 90 characters"],
+  "slides": [{{"title": "max 42 characters", "text": "max 150 characters"}}, {{"title": "...", "text": "..."}}, {{"title": "...", "text": "..."}}],
   "confidence": "low | medium | high (internal only: how well the source supports the post)",
   "confidence_reason": "one short line, max 70 characters (internal only)",
   "facts_used": ["...", "..."],

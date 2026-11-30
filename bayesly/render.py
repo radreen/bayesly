@@ -150,19 +150,61 @@ def slide_ask(card: Card, record: dict[str, Any], idx: int, total: int) -> str:
 </article>"""
 
 
+def story_slides(record: dict[str, Any]) -> list[dict[str, str]]:
+    """The draft's 3-5 story beats (title + 1-2 sentences). Older drafts: their facts become beats."""
+    d = record.get("draft") or {}
+    beats = [{"title": str(b.get("title") or "").strip()[:60], "text": str(b.get("text") or "").strip()[:220]}
+             for b in (d.get("slides") or []) if isinstance(b, dict) and (b.get("title") or b.get("text"))]
+    if not beats:
+        beats = [{"title": "", "text": str(f)} for f in (d.get("facts") or [])[:4]]
+    return beats[:5]
+
+
+def slide_story(beat: dict[str, str], media, idx: int, total: int, *, hole: bool = False) -> str:
+    """One story beat: short title, 1-2 sentences, and a big media box (video, photo or page crop).
+    hole=True leaves the box see-through: the video slide is composited under it by ffmpeg."""
+    if media is None:
+        box = ""
+    elif hole:
+        box = f'<div class="st-media hole"><div class="credit">{e(media.credit)}</div></div>'
+    elif media.kind == "shot":
+        offset = 18 + 22 * (idx % 3)                          # each slide shows another part of the page
+        box = (f'<div class="st-media"><img src="{Path(media.src).as_uri()}" alt="" '
+               f'style="object-position: 50% {offset}%"></div>')
+    else:
+        credit = f'<div class="credit">{e(media.credit or ("Image: " + domain(media.src)))}</div>' if media.kind == "image" else ""
+        src = media.src if media.kind == "image" else Path(media.src).as_uri()
+        box = (f'<div class="st-media"><img src="{e(src)}" alt="" '
+               f'onerror="this.parentNode.classList.add(&quot;none&quot;)">{credit}</div>')
+    title = f'<h3 class="st-title">{e(beat["title"])}</h3>' if beat.get("title") else ""
+    cls = "post st" + (" st-hole" if hole else "") + ("" if media else " st-textonly")
+    return f"""
+<article class="{cls}" data-kind="story">
+  {_brand_row()}<span class="st-count">{idx}/{total}</span>
+  <div class="st-head" data-fit="{'330' if media else '900'}">{title}<p class="st-text">{e(beat["text"])}</p></div>
+  {box}
+</article>"""
+
+
 def plan_slides(card: Card, record: dict[str, Any] | None = None) -> list[str]:
-    kinds = ["cover"]
-    if len(key_facts(card, record)) >= 2:
-        kinds.append("facts")
+    kinds = ["cover"] + ["story"] * len(story_slides(record or {}))
     kinds.append("ask")
     return kinds
 
 
-def build_slides(card: Card, record: dict[str, Any]) -> list[str]:
-    kinds = plan_slides(card, record)
-    total = len(kinds)
-    build = {"cover": slide_cover, "facts": slide_facts, "ask": slide_ask}
-    return [build[k](card, record, i, total) for i, k in enumerate(kinds, start=1)]
+def build_slides(card: Card, record: dict[str, Any], media_plan=None, hole_at: int | None = None) -> list[str]:
+    """All slides as HTML. media_plan: one SlideMedia (or None) per story beat. hole_at: render only
+    story slide #hole_at (1-based within the post) with a see-through media box, for its video."""
+    beats = story_slides(record)
+    media_plan = media_plan or [None] * len(beats)
+    total = 2 + len(beats)
+    out = [slide_cover(card, record, 1, total)]
+    for i, beat in enumerate(beats):
+        out.append(slide_story(beat, media_plan[i], i + 2, total, hole=(hole_at == i + 2)))
+    out.append(slide_ask(card, record, total, total))
+    if hole_at:
+        return [out[hole_at - 1]]
+    return out
 
 
 # ---- cover photo: the source's own og:image ------------------------------------------------
@@ -269,6 +311,80 @@ def screenshot(page_path: Path, out_base: Path, timeout_ms: int = 30000) -> tupl
     return paths, warnings, jpegs
 
 
+# ---- story slide media -------------------------------------------------------------------------
+ST_BOX = (60, 500, 960, 720)        # x, y, w, h of the media box on a 1080x1350 story slide (see .st-media)
+
+
+def media_for_slides(json_path: Path, record: dict[str, Any]):
+    """Clips (story footage), article pictures and the page screenshot, one per story beat."""
+    from bayesly.slide_media import SlideMedia, article_images, plan_media, usable_images
+    clips, credit = [], ""
+    try:
+        from bayesly.config import load_settings
+        from bayesly.footage import gather_footage
+        found = gather_footage(json_path, record, load_settings())
+        if found:
+            clips, credit = [c.path for c in found.clips], found.credit
+    except Exception as exc:  # noqa: BLE001 - footage is a bonus; pictures still work
+        log.info("slide footage skipped", extra={"error": str(exc)[:160]})
+    images = record.get("article_images")
+    if images is None:
+        from bayesly.source_video import _page
+        url = record["source"]["url"]
+        images = usable_images(article_images(_page(url), url)) if url else []
+        record["article_images"] = images
+    if len(clips) + len([i for i in images if i != record.get("cover_image")]) < len(story_slides(record))             and not (record.get("page_shot") and Path(record["page_shot"]).exists()):
+        from bayesly.video import capture_article
+        shot_path = json_path.with_suffix(".page.jpg")
+        got = capture_article(record["source"]["url"], shot_path)
+        record["page_shot"] = str(got) if got else None
+    shot = record.get("page_shot") if record.get("page_shot") and Path(record["page_shot"]).exists() else None
+    plan = plan_media(len(story_slides(record)), clips, images, shot, record.get("cover_image"), credit)
+    record["slide_media"] = [m.__dict__ if m else None for m in plan]
+    return plan
+
+
+def video_slide(card: Card, record: dict[str, Any], plan, idx: int, clip: Path, base: Path, palette: str) -> Path:
+    """Story slide #idx as an MP4: the clip plays inside the media box, the slide is drawn on top."""
+    import subprocess
+    from bayesly.video import _ffmpeg, _run_ffmpeg, black_bars
+    page = base.with_name(f"{base.name}.slide{idx}.html")
+    page.write_text(build_page(build_slides(card, record, plan, hole_at=idx), palette).replace(
+        "<body ", '<body class="transparent" '), encoding="utf-8")
+    overlay = base.with_name(f"{base.name}.slide{idx}.png")
+    _screenshot_transparent(page, overlay)
+    x, y, w, h = ST_BOX
+    out = base.with_name(f"{base.name}-{idx:02d}.mp4")
+    bars = black_bars(clip)
+    secs = 8.0
+    cmd = [_ffmpeg(), "-nostdin", "-y", "-loglevel", "error",
+           "-f", "lavfi", "-i", "color=c=0x0d0d0e:s=1080x1350:r=30",
+           "-stream_loop", "-1", "-i", str(clip), "-i", str(overlay),
+           "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+           "-filter_complex",
+           f"[1:v]{bars}scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps=30[c];"
+           f"[0:v][c]overlay={x}:{y}[b];[b][2:v]overlay=0:0[v]",
+           "-map", "[v]", "-map", "3:a", "-t", f"{secs:.1f}", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+           "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(out)]
+    done = _run_ffmpeg(cmd, timeout=180)
+    if done.returncode != 0 or not out.exists():
+        raise RenderError(f"ffmpeg (video slide) failed: {done.stderr.strip()[:200]}")
+    return out
+
+
+def _screenshot_transparent(page_path: Path, out: Path, timeout_ms: int = 30000) -> None:
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = _launch(p)
+        try:
+            page = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
+            page.goto(page_path.as_uri(), timeout=timeout_ms)
+            page.wait_for_selector('body[data-ready="1"]', timeout=timeout_ms)
+            page.locator(".post").first.screenshot(path=str(out), omit_background=True, timeout=timeout_ms)
+        finally:
+            browser.close()
+
+
 def render_record(json_path: Path, palette: str = "lime", force: bool = False) -> list[Path]:
     """Render one draft JSON into PNGs next to it. Updates the JSON and .md review files."""
     record = json.loads(json_path.read_text(encoding="utf-8"))
@@ -283,10 +399,19 @@ def render_record(json_path: Path, palette: str = "lime", force: bool = False) -
     if "cover_image" not in record:          # looked up once, then kept in the record
         src = record["source"]
         record["cover_image"] = find_cover_image(src["url"]) if photo_allowed(src.get("id", "")) else None
+    plan = media_for_slides(json_path, record)
     base = json_path.with_suffix("")
     page_path = base.with_name(base.name + ".slides.html")
-    page_path.write_text(build_page(build_slides(card, record), palette), encoding="utf-8")
+    page_path.write_text(build_page(build_slides(card, record, plan), palette), encoding="utf-8")
     images, warnings, jpegs = screenshot(page_path, base)
+    record["slide_videos"] = {}
+    for i, m in enumerate(plan):
+        if m is not None and m.kind == "video":
+            idx = i + 2                                       # slide number within the post
+            try:
+                record["slide_videos"][str(idx)] = str(video_slide(card, record, plan, idx, Path(m.src), base, palette))
+            except RenderError as exc:                       # the still image of this slide stays
+                warnings.append(f"video slide {idx}: {str(exc)[:120]}")
 
     record["images"] = [str(p) for p in images]
     record["images_jpg"] = [str(p) for p in jpegs]

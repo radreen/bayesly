@@ -322,3 +322,30 @@ body[data-palette="blue"] .unknown .take-block .kicker { color: #8c8fff; }
 .s-quiz-opts li.ok .n { background: var(--ink); color: var(--accent); }
 .s-quiz-opts li.no { opacity: .35; }
 .s-quiz-why { position: absolute; left: var(--pad); right: var(--pad); top: 1340px; font-weight: 600; font-size: 40px; line-height: 1.2; opacity: .85; }
+
+/* story slide (owner 2026-11-30: competitors tell the story over several slides, each with real media) */
+.post.st { background: var(--ink); color: var(--white); }
+.st .s-brand { top: 56px; }
+.st-count { position: absolute; right: var(--pad); top: 62px; font: 700 22px var(--mono); opacity: .55; }
+.st-title { position: absolute; left: var(--pad); right: var(--pad); top: 150px; font-weight: 800; font-size: 64px; line-height: 1.02; letter-spacing: -0.035em; color: var(--accent); }
+.st-text { position: absolute; left: var(--pad); right: var(--pad); top: 300px; font-weight: 600; font-size: 42px; line-height: 1.18; letter-spacing: -0.015em; }
+.st:not(:has(.st-title)) .st-text { top: 160px; font-size: 52px; }
+.st-media { position: absolute; left: 60px; top: 500px; width: 960px; height: 720px; border-radius: 28px; overflow: hidden; background: #1b1b1d; }
+.st-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.st-media.none img { display: none; }
+.st-media .credit { position: absolute; right: 14px; bottom: 12px; font: 500 15px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: #fff; background: rgba(0,0,0,.55); padding: 4px 8px; border-radius: 6px; }
+.st-textonly .st-text { font-size: 60px; line-height: 1.1; }
+/* video version: everything opaque except the rounded media box, where ffmpeg puts the clip */
+body.transparent { background: transparent !important; }
+body.transparent .post.st-hole { background: transparent; }
+body.transparent .post.st-hole::after { display: none; }
+.st-hole .st-media.hole { background: transparent; box-shadow: 0 0 0 1400px var(--ink); }
+/* text always above the media box (its 1400px shadow paints the slide around the video hole) */
+.st .s-brand, .st .st-count, .st .st-title, .st .st-text { z-index: 5; }
+.st .st-media { z-index: 1; }
+/* title + text flow as one block, so a 2-line title pushes the text down instead of overlapping it */
+.st-head { position: absolute; left: var(--pad); right: var(--pad); top: 140px; display: flex; flex-direction: column; gap: 18px; z-index: 5; }
+.st-head .st-title, .st-head .st-text { position: static; }
+.st-head .st-text { top: auto; }
+.st:not(:has(.st-title)) .st-head .st-text { font-size: 52px; }
+.st-textonly .st-head .st-text { font-size: 60px; line-height: 1.1; }

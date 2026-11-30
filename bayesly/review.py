@@ -153,16 +153,16 @@ def render_markdown(record: dict[str, Any]) -> str:
     lines = [
         f"# REVIEW: {src['title']}",
         "",
-        f"- Status: **{record['status']}** (nothing is published automatically)",
+        f"- Status: **{record.get('status', 'draft')}** (nothing is published automatically)",
         f"- Source: {src['name']} ({src['kind']}, reliability {src['reliability']})",
         f"- Link: {src['url']}",
         f"- Published: {src['published'] or 'unknown'}",
-        f"- Score: {record['score']} {record['score_breakdown']}",
-        f"- Model: {record['model']}",
+        f"- Score: {record.get('score')} {record.get('score_breakdown', {})}",
+        f"- Model: {record.get('model', '')}",
         "",
     ]
-    if record["lint_warnings"]:
-        lines += ["## Warnings", *[f"- {w}" for w in record["lint_warnings"]], ""]
+    if record.get("lint_warnings", []):
+        lines += ["## Warnings", *[f"- {w}" for w in record.get("lint_warnings", [])], ""]
     if record.get("images"):
         lines += ["## Images (carousel, in order)"]
         lines += [f"![slide {i}]({Path(p).name})" for i, p in enumerate(record["images"], start=1)]
@@ -195,6 +195,6 @@ def render_markdown(record: dict[str, Any]) -> str:
             "",
         ]
     elif record.get("raw_model_output"):
-        lines += ["## Raw model output (not valid JSON)", "```", record["raw_model_output"], "```", ""]
+        lines += ["## Raw model output (not valid JSON)", "```", record.get("raw_model_output"), "```", ""]
     lines += ["## Source text (as collected from the feed)", "", src["text"] or "_(empty)_", ""]
     return "\n".join(lines)

@@ -19,6 +19,7 @@ class PublishPost:
     video_url: str = ""      # public MP4 URL (Instagram Reels, Threads)
     video_path: str = ""     # local MP4 for platforms that take an upload (X)
     topic: str = ""          # Threads topic tag (1-50 chars, no "." or "&")
+    slide_videos: dict = field(default_factory=dict)   # carousel slide number (1-based) -> public MP4 URL
 
 
 @dataclass
