@@ -632,5 +632,16 @@
     ],
     "held_at": "2026-11-30T15:20:03+00:00",
     "message_id": 214
+  },
+  "3cb60be8ec203042": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The posts state that the proposed 60 to 90-day 'speed limit' or wait period is 'mandatory'.",
+      "lint: Fact-check: not in the source: The x_post states the speed limit is on 'training' AI models rather than using AI to develop them.",
+      "lint: Fact-check: not in the source: The threads_post states that Amodei wants the 'law should stop companies' and calls it a 'rule' and 'law now', and the x_post calls it a 'law now'."
+    ],
+    "held_at": "2026-11-30T15:35:14+00:00",
+    "message_id": 215
   }
 }

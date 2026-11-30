@@ -1,0 +1,86 @@
+{
+  "id": "3cb60be8ec203042",
+  "status": "held",
+  "created_at": "2026-11-30T15:34:53+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "published": "2026-11-30T15:10:04+00:00",
+    "text": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace . In a lengthy post on Monday , Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all without any human intervention and understanding.\" Though Amodei says AI isn't capable of this yet, he proposes forcing AI companies to wait 60 to 90 days … Read the full story at The Verge."
+  },
+  "score": 1.13,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic’s CEO is calling for a mandatory 60 to 90-day 'speed limit' on training next-gen AI models.",
+    "threads_post": "Anthropic CEO Dario Amodei wants a mandatory 60 to 90-day \"speed limit\" on building new AI models.\n\nHe says the law should stop companies from using AI to develop the next generation of models without human intervention. This would prevent \"recursive self-improvement,\" a process where AI builds itself autonomously. Amodei says AI isn't capable of this yet, but wants the rule in place now.\n\nShould laws slow down AI development, or is it too early to regulate?",
+    "x_post": "Anthropic’s CEO wants a mandatory 60 to 90-day \"speed limit\" on training AI models. Dario Amodei says this would prevent AI from autonomously building new models without human help. He says AI isn't there yet, but wants the law now. \n\nIs a 90-day wait too long? #ai",
+    "instagram_caption": "Anthropic CEO Dario Amodei is calling for a mandatory 60 to 90-day \"speed limit\" on using AI to build even better AI.\n\nHe wants to prevent \"recursive self-improvement.\" That is when an AI model creates another generation of models entirely without human intervention or understanding. \n\nAmodei says AI isn't capable of doing this yet, but his proposed legislation would force frontier AI companies to wait during the development process. \n\nWould a mandatory pause keep AI safe, or does it just slow down progress?\n\n#ai #anthropic #aisafety #tech #regulation",
+    "question": "Would a mandatory 90-day wait period make AI safer, or just slow down progress?",
+    "topic_tag": "AI Safety",
+    "footage_query": "",
+    "broll_query": "highway speed limit sign",
+    "facts": [
+      "Anthropic CEO Dario Amodei proposes a 60 to 90-day wait period for frontier AI models.",
+      "The 'speed limit' aims to prevent AI from building next-gen models without human help.",
+      "Amodei says AI is not yet capable of autonomous recursive self-improvement."
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source is a direct report on the CEO's public post and specific proposals.",
+    "facts_used": [
+      "Amodei lays out possible legislation for regulating frontier AI, which includes a 'speed limit' on using AI to develop next-gen models.",
+      "proposes forcing AI companies to wait 60 to 90 days",
+      "prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models 'all without any human intervention and understanding.'",
+      "Amodei says AI isn't capable of this yet"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source explicitly states this is a proposal for legislation regarding recursive self-improvement. The 60-90 day figure is the most concrete detail.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic CEO proposes a 90-day AI speed limit",
+      "highlight": "90-day AI speed limit",
+      "number": {
+        "value": "90",
+        "caption": "Maximum days companies would wait to prevent autonomous AI development",
+        "footnote": "Proposed by Anthropic CEO Dario Amodei"
+      }
+    },
+    "fact_check_issues": [
+      "The posts state that the proposed 60 to 90-day 'speed limit' or wait period is 'mandatory'.",
+      "The x_post states the speed limit is on 'training' AI models rather than using AI to develop them.",
+      "The threads_post states that Amodei wants the 'law should stop companies' and calls it a 'rule' and 'law now', and the x_post calls it a 'law now'."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The posts state that the proposed 60 to 90-day 'speed limit' or wait period is 'mandatory'.",
+    "Fact-check: not in the source: The x_post states the speed limit is on 'training' AI models rather than using AI to develop them.",
+    "Fact-check: not in the source: The threads_post states that Amodei wants the 'law should stop companies' and calls it a 'rule' and 'law now', and the x_post calls it a 'law now'."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3cb60be8ec203042-anthropic-s-ceo-is-still-calling-for-someone-to-pu-03.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 78 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
