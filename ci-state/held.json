@@ -643,5 +643,30 @@
     ],
     "held_at": "2026-11-30T15:35:14+00:00",
     "message_id": 215
+  },
+  "19c836bec1426902": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Users are currently being directed/highlighted to try Gemini 4 Neon (source only offers a link to try it)",
+      "lint: Fact-check: not in the source: Developers are testing Gemini 4 Neon",
+      "lint: Fact-check: not in the source: This is the first time Google has held the top spot by total spend on the platform this year (source says first time for Google models outspending Anthropic, and top maker by total spend, but not expl",
+      "lint: Fact-check: not in the source: Gemini 4 Neon is a top option"
+    ],
+    "held_at": "2026-11-30T18:18:12+00:00",
+    "message_id": 218
+  },
+  "084223bb311edb25": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/084223bb311edb25-nvidia-announces-an-ai-infrastructure-buildout-in.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: As global demand for specialized compute grows (threads_post)",
+      "lint: Fact-check: not in the source: It expands Nvidia's already deep reach in the country (x_post)",
+      "lint: Fact-check: not in the source: This project significantly expands Nvidia's already wide reach in the region (instagram_caption)",
+      "lint: Fact-check: not in the source: The company is working with Crusoe, Highrise AI, Nebius, and SDS AI to handle the high-scale deployment (slides)",
+      "lint: Fact-check: not in the source: Nvidia says this move deepens its already expansive reach within the country's tech sector (slides)"
+    ],
+    "held_at": "2026-11-30T18:18:13+00:00",
+    "message_id": 219
   }
 }

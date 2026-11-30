@@ -1,6 +1,6 @@
 {
   "id": "19c836bec1426902",
-  "status": "pending_review",
+  "status": "held",
   "created_at": "2026-11-30T17:32:46+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -69,14 +69,40 @@
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-02.png",
-    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.png"
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-05.png"
   ],
   "images_jpg": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-01.jpg",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-02.jpg",
-    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.jpg"
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-05.jpg"
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/media/HYYxFAeaoAAqqzK?format=webp&name=large",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/media/HYYxFAeaoAAqqzK?format=webp&name=large",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/media/HYYxFAeaoAAqqzK?format=webp&name=large",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {}
 }

@@ -17,6 +17,8 @@
 ![slide 1](19c836bec1426902-openrouter-says-users-spent-more-on-google-models-01.png)
 ![slide 2](19c836bec1426902-openrouter-says-users-spent-more-on-google-models-02.png)
 ![slide 3](19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.png)
+![slide 4](19c836bec1426902-openrouter-says-users-spent-more-on-google-models-04.png)
+![slide 5](19c836bec1426902-openrouter-says-users-spent-more-on-google-models-05.png)
 
 ## Confidence: high — Data comes directly from the platform provider, OpenRouter.
 

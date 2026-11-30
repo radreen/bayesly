@@ -622,5 +622,13 @@
   "19c836bec1426902": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models.json",
     "drafted_at": "2026-11-30T17:32:46+00:00"
+  },
+  "5471c1210b473094": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-11-30T18:17:08+00:00"
+  },
+  "084223bb311edb25": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/084223bb311edb25-nvidia-announces-an-ai-infrastructure-buildout-in.json",
+    "drafted_at": "2026-11-30T18:17:39+00:00"
   }
 }
