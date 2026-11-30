@@ -576,5 +576,25 @@
     ],
     "held_at": "2026-11-30T12:18:20+00:00",
     "message_id": 207
+  },
+  "41278ef24e4f8174": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The goal is for Search to act on your behalf rather than just answering questions (present in threads_post and instagram_caption, and implied in the 'facts' list)."
+    ],
+    "held_at": "2026-11-30T14:04:49+00:00",
+    "message_id": 210
+  },
+  "aed1dd0cd32ccf07": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/aed1dd0cd32ccf07-nuvacore-which-is-developing-powerful-energy-effic.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The threads_post states the Series A round is $200 million instead of $200 million plus.",
+      "lint: Fact-check: not in the source: The instagram_caption states the valuation is over $2.2 billion instead of $2.2 billion plus.",
+      "lint: Fact-check: not in the source: The instagram_caption states that investors are betting big on their return to the chip market."
+    ],
+    "held_at": "2026-11-30T14:04:52+00:00",
+    "message_id": 211
   }
 }

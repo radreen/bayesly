@@ -1,0 +1,80 @@
+{
+  "id": "41278ef24e4f8174",
+  "status": "held",
+  "created_at": "2026-11-30T14:04:32+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+    "title": "An internal Google roadmap outlines plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027, moving beyond information retrieval (Hugh Langley/Business Insider)",
+    "published": "2026-11-30T13:35:38+00:00",
+    "text": "Hugh Langley / Business Insider : An internal Google roadmap outlines plans to transform Search into a proactive “personal knowledge agent” starting in 2027, moving beyond information retrieval — - AI has already transformed Google Search. Expect even bigger changes. — An internal roadmap shows …"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google plans to transform Search into a proactive personal knowledge agent by 2027.",
+    "threads_post": "Google Search is shifting from a list of links to a proactive \"personal knowledge agent\" by 2027. An internal roadmap reveals the company wants to move beyond simple information retrieval. The goal is for Search to act on your behalf rather than just answering questions.\n\nWould you prefer a proactive AI agent or traditional search results?",
+    "x_post": "Google plans to turn Search into a proactive \"personal knowledge agent\" starting in 2027. An internal roadmap shows a move beyond simple information retrieval. \n\nWould you prefer a proactive AI agent or traditional search results? #google #ai",
+    "instagram_caption": "Google plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027. An internal roadmap shows the company moving beyond simple information retrieval to an agent that acts on your behalf. It marks a shift from reactive questions to proactive assistance.\n\nWould you prefer a proactive AI agent or traditional search results?\n\n#google #ai #search #aiagents #tech",
+    "question": "Would you prefer a proactive AI agent or traditional search results?",
+    "topic_tag": "Google AI Search",
+    "footage_query": "Google Search AI features",
+    "broll_query": "person using smartphone",
+    "facts": [
+      "Google Search aims to become a proactive personal knowledge agent by 2027.",
+      "Internal roadmaps show Google moving beyond simple information retrieval.",
+      "The transformation shifts Search from reactive answers to proactive assistance."
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly states the 2027 date and the specific agent terminology.",
+    "facts_used": [
+      "An internal Google roadmap outlines plans to transform Search into a proactive “personal knowledge agent” starting in 2027",
+      "moving beyond information retrieval"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 2027 date is the core hook; the term 'personal knowledge agent' is the specific branding from the internal roadmap.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google Search will become a proactive \"personal knowledge agent\"",
+      "highlight": "personal knowledge agent",
+      "number": {
+        "value": "2027",
+        "caption": "Year Google aims to start its proactive agent transformation",
+        "footnote": "Internal Google roadmap"
+      }
+    },
+    "fact_check_issues": [
+      "The goal is for Search to act on your behalf rather than just answering questions (present in threads_post and instagram_caption, and implied in the 'facts' list)."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The goal is for Search to act on your behalf rather than just answering questions (present in threads_post and instagram_caption, and implied in the 'facts' list)."
+  ],
+  "cover_image": "https://i.insider.com/6b08544d0b69407d788a6ece?width=1200&format=jpeg",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/41278ef24e4f8174-an-internal-google-roadmap-outlines-plans-to-trans-03.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 78 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
