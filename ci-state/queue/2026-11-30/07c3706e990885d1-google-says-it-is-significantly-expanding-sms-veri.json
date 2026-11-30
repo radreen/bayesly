@@ -1,0 +1,82 @@
+{
+  "id": "07c3706e990885d1",
+  "status": "held",
+  "created_at": "2026-11-30T11:18:53+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
+    "title": "Google says it is \"significantly expanding\" SMS verification from December 1 to let users directly resolve automated account suspensions, after a viral incident (Abner Li/9to5Google)",
+    "published": "2026-11-30T11:10:01+00:00",
+    "text": "Abner Li / 9to5Google : Google says it is “significantly expanding” SMS verification from December 1 to let users directly resolve automated account suspensions, after a viral incident — Over the weekend, there was a viral instance of someone's Google Account being suspended, and the company detailed …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Starting December 1, Google users can resolve automated account suspensions using SMS verification.",
+    "threads_post": "Google says it is \"significantly expanding\" SMS verification starting December 1 to fix account lockouts. The update allows users to directly resolve automated account suspensions. This change follows a viral incident where a user was locked out of their Google Account over the weekend.\n\nIs SMS verification secure enough for account recovery?",
+    "x_post": "Google says it is expanding SMS verification on December 1. Users can now directly resolve automated account suspensions. The move follows a viral lockout incident over the weekend.\n\nIs SMS recovery secure enough? #google #tech",
+    "instagram_caption": "Starting December 1, Google users can fix account lockouts using a text message.\n\nThe company says it is \"significantly expanding\" SMS verification for automated account suspensions. This allows users to resolve the issue directly rather than waiting for a manual review.\n\nThe update follows a viral incident where a Google Account was suspended over the weekend.\n\nIs SMS a safe way to handle account security?\n\n#google #tech #security #privacy #android",
+    "question": "Is SMS verification secure enough for account recovery?",
+    "topic_tag": "Google",
+    "footage_query": "Google Account login screen",
+    "broll_query": "text message notification",
+    "facts": [
+      "Google expands SMS verification for account lockouts on Dec 1.",
+      "Users can directly resolve automated account suspensions.",
+      "The change follows a viral Google Account suspension incident."
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a specific date, the mechanism, and the context.",
+    "facts_used": [
+      "Google says it is “significantly expanding” SMS verification from December 1",
+      "let users directly resolve automated account suspensions",
+      "after a viral incident",
+      "someone's Google Account being suspended"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions the viral incident happened over the weekend and the rollout starts Dec 1.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google lets users fix suspensions with SMS verification",
+      "highlight": "SMS verification",
+      "number": {
+        "value": "Dec 1",
+        "caption": "Date Google expands SMS recovery options",
+        "footnote": "Google"
+      }
+    },
+    "fact_check_issues": [
+      "Instagram caption claim that users can fix account lockouts using a text message rather than waiting for a manual review"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption claim that users can fix account lockouts using a text message rather than waiting for a manual review"
+  ],
+  "cover_image": "https://9to5google.com/wp-content/uploads/sites/4/2021/12/Google-Account-screen.jpg?quality=82&strip=all&resize=1200,628",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri-03.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'Dec 1' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -504,5 +504,27 @@
     ],
     "held_at": "2026-11-30T03:47:22+00:00",
     "message_id": 191
+  },
+  "f413e670cf45746d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f413e670cf45746d-aws-unveils-ai-native-document-spreadsheet-and-pre.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: AWS Quick includes data analysis apps",
+      "lint: Fact-check: not in the source: Preview versions launch in December 2026 and January 2027",
+      "lint: Fact-check: not in the source: Amazon just launched its own version of Microsoft 365 and Google Docs",
+      "lint: Fact-check: not in the source: Amazon says the preview rollout begins in December and continues into January"
+    ],
+    "held_at": "2026-11-30T11:19:26+00:00",
+    "message_id": 202
+  },
+  "07c3706e990885d1": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/07c3706e990885d1-google-says-it-is-significantly-expanding-sms-veri.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claim that users can fix account lockouts using a text message rather than waiting for a manual review",
+      "image: card.number 'Dec 1' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-11-30T11:19:27+00:00",
+    "message_id": 203
   }
 }
