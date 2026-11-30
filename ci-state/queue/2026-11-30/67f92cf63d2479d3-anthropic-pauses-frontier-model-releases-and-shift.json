@@ -1,0 +1,92 @@
+{
+  "id": "67f92cf63d2479d3",
+  "status": "held",
+  "created_at": "2026-11-30T15:04:06+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+    "published": "2026-11-30T14:55:18+00:00",
+    "text": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation appeared first on The Decoder ."
+  },
+  "score": 1.23,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic is pausing its next-generation AI models for at least six weeks to prioritize safety.",
+    "threads_post": "Anthropic is delaying its next generation of models by at least six weeks. The company is reassigning more than 100 employees to safety teams instead of development. CEO Dario Amodei is now pushing for a law that would let the government block model releases. This proposed AI law includes a mandatory 60-90 day waiting period.\n\nShould AI releases require government approval, or is that too much power for the state?",
+    "x_post": "Anthropic is pausing its next-gen AI models for at least six weeks. CEO Dario Amodei is moving 100+ staff to safety teams and pushing for a law that lets the government block AI releases.\n\nShould AI releases require government approval? #AI #Anthropic",
+    "instagram_caption": "Anthropic is pausing the pretraining of its next-gen models for at least six weeks. Instead of pushing for the next frontier, the company is moving more than 100 employees over to safety teams. CEO Dario Amodei is also calling for a binding AI law. This law would give the government power to block new models and require a 60-90 day waiting period to check for risks. Amodei says this guards against models making themselves smarter too quickly.\n\nShould AI releases require government approval, or is that too much power for the state?\n\n#ai #safety #anthropic #policy #tech",
+    "question": "Should AI releases require government approval, or is that too much power for the state?",
+    "topic_tag": "AI Safety",
+    "footage_query": "",
+    "broll_query": "ai safety research",
+    "facts": [
+      "Anthropic is delaying its next-gen models by at least six weeks.",
+      "More than 100 employees are being reassigned to safety teams.",
+      "CEO Dario Amodei wants a law that gives government power to block AI releases."
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific numbers for the delay, headcount, and legislative timelines.",
+    "facts_used": [
+      "Anthropic is delaying pretraining of its next generation of models by at least six weeks",
+      "reassigning more than 100 employees to safety teams",
+      "CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases",
+      "mandatory waiting period of 60 to 90 days to guard against recursive self-improvement"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source date is November 2026, which is in the future relative to 2024; drafting as requested for a 2026-era tech feed.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic pauses next-gen AI models for safety",
+      "highlight": "pauses next-gen AI",
+      "number": {
+        "value": "6 weeks",
+        "caption": "Minimum delay for Anthropic's next-gen models",
+        "footnote": "The Decoder"
+      }
+    },
+    "fact_check_issues": [
+      "The company is reassigning more than 100 employees to safety teams instead of development.",
+      "CEO Dario Amodei is moving 100+ staff to safety teams",
+      "Instead of pushing for the next frontier, the company is moving more than 100 employees over to safety teams.",
+      "This law would give the government power to block new models and require a 60-90 day waiting period to check for risks.",
+      "Amodei says this guards against models making themselves smarter too quickly."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The company is reassigning more than 100 employees to safety teams instead of development.",
+    "Fact-check: not in the source: CEO Dario Amodei is moving 100+ staff to safety teams",
+    "Fact-check: not in the source: Instead of pushing for the next frontier, the company is moving more than 100 employees over to safety teams.",
+    "Fact-check: not in the source: This law would give the government power to block new models and require a 60-90 day waiting period to check for risks.",
+    "Fact-check: not in the source: Amodei says this guards against models making themselves smarter too quickly."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift-03.jpg"
+  ],
+  "image_warnings": [
+    "card.number '6 weeks' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 89 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

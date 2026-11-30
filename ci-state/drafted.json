@@ -598,5 +598,9 @@
   "c8b6ae228f0fd003": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/c8b6ae228f0fd003-dario-amodei-says-anthropic-delayed-the-pretrainin.json",
     "drafted_at": "2026-11-30T14:17:30+00:00"
+  },
+  "67f92cf63d2479d3": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/67f92cf63d2479d3-anthropic-pauses-frontier-model-releases-and-shift.json",
+    "drafted_at": "2026-11-30T15:04:06+00:00"
   }
 }
