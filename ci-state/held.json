@@ -536,5 +536,18 @@
     ],
     "held_at": "2026-11-30T11:33:08+00:00",
     "message_id": 204
+  },
+  "2cb265dc8cfa5f83": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: It keeps queries end-to-end encrypted, meaning the server never deciphers what you ask.",
+      "lint: Fact-check: not in the source: It is currently in research preview with limited capabilities.",
+      "lint: Fact-check: not in the source: The catch: it runs at just two words per second.",
+      "lint: Fact-check: not in the source: This allows for end-to-end encrypted queries, so the system processes your data without ever actually decrypting it.",
+      "lint: Fact-check: not in the source: While the technology is a major step for privacy, the company admits the model is currently slow and has limited capabilities."
+    ],
+    "held_at": "2026-11-30T11:47:05+00:00",
+    "message_id": 205
   }
 }

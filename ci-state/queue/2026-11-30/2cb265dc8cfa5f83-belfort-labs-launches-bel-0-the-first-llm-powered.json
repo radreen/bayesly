@@ -1,0 +1,89 @@
+{
+  "id": "2cb265dc8cfa5f83",
+  "status": "held",
+  "created_at": "2026-11-30T11:46:46+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
+    "published": "2026-11-30T11:40:01+00:00",
+    "text": "Andy Greenberg / Wired : Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second — Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities."
+  },
+  "score": 0.95,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Bel-0 is the first AI model that can process queries without ever decrypting them.",
+    "threads_post": "You can now chat with an AI that never sees your data, but it only types two words per second.\n\nBelfort Labs launched Bel-0, the first LLM powered by fully homomorphic encryption. It keeps queries end-to-end encrypted, meaning the server never deciphers what you ask. It is currently in research preview with limited capabilities.\n\nIs total privacy worth waiting for such a slow response?",
+    "x_post": "An AI that never sees your data? Bel-0 by Belfort Labs uses fully homomorphic encryption to keep queries end-to-end encrypted. The catch: it runs at just two words per second.\n\nWould you trade speed for total privacy? #ai #privacy",
+    "instagram_caption": "You can now chat with an AI that never sees your data, but it only types two words per second.\n\nBelfort Labs just launched Bel-0 in research preview. It is the first LLM powered by fully homomorphic encryption (FHE). This allows for end-to-end encrypted queries, so the system processes your data without ever actually decrypting it. \n\nWhile the technology is a major step for privacy, the company admits the model is currently slow and has limited capabilities.\n\nIs total privacy worth waiting for such a slow response?\n\n#ai #privacy #encryption #llm #cybersecurity",
+    "question": "Is total privacy worth waiting for an AI that types only two words per second?",
+    "topic_tag": "AI privacy",
+    "footage_query": "Bel-0 LLM research preview",
+    "broll_query": "encrypted data code",
+    "facts": [
+      "Bel-0 uses fully homomorphic encryption to enable end-to-end encrypted queries.",
+      "The model currently runs at a speed of two words per second.",
+      "It is the first LLM of its kind and is currently in research preview."
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a specific name, speed, and encryption type.",
+    "facts_used": [
+      "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption",
+      "enable E2EE queries",
+      "running at two words per second",
+      "in research preview",
+      "has limited capabilities"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The speed of 'two words per second' is the defining constraint here; make sure the visual emphasizes the trade-off between privacy and performance.",
+    "card": {
+      "category": "Research",
+      "headline": "Bel-0 runs LLM queries without ever decrypting them",
+      "highlight": "without ever decrypting",
+      "number": {
+        "value": "2",
+        "caption": "words per second (current speed)",
+        "footnote": "Source: Belfort Labs via Wired"
+      }
+    },
+    "fact_check_issues": [
+      "It keeps queries end-to-end encrypted, meaning the server never deciphers what you ask.",
+      "It is currently in research preview with limited capabilities.",
+      "The catch: it runs at just two words per second.",
+      "This allows for end-to-end encrypted queries, so the system processes your data without ever actually decrypting it.",
+      "While the technology is a major step for privacy, the company admits the model is currently slow and has limited capabilities."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: It keeps queries end-to-end encrypted, meaning the server never deciphers what you ask.",
+    "Fact-check: not in the source: It is currently in research preview with limited capabilities.",
+    "Fact-check: not in the source: The catch: it runs at just two words per second.",
+    "Fact-check: not in the source: This allows for end-to-end encrypted queries, so the system processes your data without ever actually decrypting it.",
+    "Fact-check: not in the source: While the technology is a major step for privacy, the company admits the model is currently slow and has limited capabilities."
+  ],
+  "cover_image": "https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/2cb265dc8cfa5f83-belfort-labs-launches-bel-0-the-first-llm-powered-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
