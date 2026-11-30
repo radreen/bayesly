@@ -668,5 +668,18 @@
     ],
     "held_at": "2026-11-30T18:18:13+00:00",
     "message_id": 219
+  },
+  "f4035bcc72c4704d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: ML-KEM is designed to resist or protect data from quantum computers",
+      "lint: Fact-check: not in the source: Kyber is used globally for security",
+      "lint: Fact-check: not in the source: Internal concerns grow regarding AI",
+      "lint: Fact-check: not in the source: The move follows growing fears regarding AI safety risks",
+      "lint: Fact-check: not in the source: Claude’s creator is now balancing high-end research with model pauses as it navigates these security breakthroughs"
+    ],
+    "held_at": "2026-11-30T21:19:01+00:00",
+    "message_id": 221
   }
 }

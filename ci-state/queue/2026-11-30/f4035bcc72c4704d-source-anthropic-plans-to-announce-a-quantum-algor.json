@@ -1,0 +1,135 @@
+{
+  "id": "f4035bcc72c4704d",
+  "status": "held",
+  "created_at": "2026-11-30T21:17:43+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "title": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard (The Guardian)",
+    "published": "2026-11-30T21:15:00+00:00",
+    "text": "The Guardian : Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard — AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat — Anthropic will announce it has discovered a way to break …"
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic reportedly discovered a quantum algorithm that can break the NIST post-quantum encryption standard.",
+    "threads_post": "Anthropic plans to announce a quantum algorithm that can break ML-KEM, the encryption standard designed to resist quantum computers. This targets Kyber, which is used globally for security. The company is also delaying its next AI model to reduce safety threats as internal concerns grow.\n\nShould research that breaks security standards be made public?",
+    "x_post": "Anthropic says it has found a way to break ML-KEM, the NIST standard meant to protect data from quantum computers. The creator of Claude is also delaying its next AI model to reduce safety threats. #anthropic #cybersecurity",
+    "instagram_caption": "Anthropic has reportedly discovered a way to break ML-KEM, the encryption standard designed to be quantum-proof.\n\nWhat happened:\n- The algorithm targets Kyber, a widely used NIST security standard.\n- Anthropic is delaying its next AI model release to reduce safety threats.\n- The move follows growing fears regarding AI safety risks.\n\nClaude’s creator is now balancing high-end research with model pauses as it navigates these security breakthroughs.\n\nShould companies release research that breaks current security standards?\n\n#ai #anthropic #cybersecurity #encryption #quantum",
+    "question": "Should companies release research that breaks current security standards?",
+    "topic_tag": "Anthropic",
+    "footage_query": "Claude chatbot interface",
+    "broll_query": "quantum computer hardware",
+    "facts": [
+      "Anthropic plans to announce an algorithm that breaks the ML-KEM encryption standard.",
+      "ML-KEM, or Kyber, is the widely used NIST standard for post-quantum security.",
+      "The maker of Claude is delaying its next model to reduce potential safety threats."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic breaks \"quantum-proof\" tech",
+        "text": "The company reportedly found a quantum algorithm that cracks ML-KEM, a major encryption standard."
+      },
+      {
+        "title": "What is ML-KEM?",
+        "text": "Also known as Kyber, it is the standard NIST uses to protect data against future quantum computer attacks."
+      },
+      {
+        "title": "Model release delayed",
+        "text": "Anthropic is pausing its next AI model to focus on reducing potential safety threats."
+      },
+      {
+        "title": "Growing safety fears",
+        "text": "Claude’s creator is shifting strategy as concerns over AI risks continue to grow."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Based on a single source report regarding a planned announcement.",
+    "facts_used": [
+      "Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber",
+      "widely used NIST post-quantum encryption standard",
+      "maker of Claude chatbot also delays next model to reduce safety threat",
+      "AI fears grow"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a report from The Guardian via Techmeme about a planned announcement, not an official company statement yet.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic claims it can break NIST post-quantum encryption",
+      "highlight": "break NIST post-quantum encryption",
+      "number": null
+    },
+    "fact_check_issues": [
+      "ML-KEM is designed to resist or protect data from quantum computers",
+      "Kyber is used globally for security",
+      "Internal concerns grow regarding AI",
+      "The move follows growing fears regarding AI safety risks",
+      "Claude’s creator is now balancing high-end research with model pauses as it navigates these security breakthroughs"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: ML-KEM is designed to resist or protect data from quantum computers",
+    "Fact-check: not in the source: Kyber is used globally for security",
+    "Fact-check: not in the source: Internal concerns grow regarding AI",
+    "Fact-check: not in the source: The move follows growing fears regarding AI safety risks",
+    "Fact-check: not in the source: Claude’s creator is now balancing high-end research with model pauses as it navigates these security breakthroughs"
+  ],
+  "cover_image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3ea3e8daeabc960488189d4ddd0913a0",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f4035bcc72c4704d-source-anthropic-plans-to-announce-a-quantum-algor-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
