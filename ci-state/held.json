@@ -560,5 +560,21 @@
     ],
     "held_at": "2026-11-30T12:03:22+00:00",
     "message_id": 206
+  },
+  "ae8fdd5973e81958": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: Nvidia CEO",
+      "lint: Fact-check: not in the source: Tech stocks have been on a tear, but the upcoming testimony looms over the AI market.",
+      "lint: Fact-check: not in the source: tech stocks continue to rally",
+      "lint: Fact-check: not in the source: While tech stocks have been surging, the upcoming testimony looms over the AI market.",
+      "lint: Fact-check: not in the source: Tech stocks have been surging ahead of the upcoming testimony."
+    ],
+    "held_at": "2026-11-30T12:18:20+00:00",
+    "message_id": 207
   }
 }

@@ -1,0 +1,83 @@
+{
+  "id": "ae8fdd5973e81958",
+  "status": "held",
+  "created_at": "2026-11-30T12:18:05+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+    "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+    "published": "2026-11-30T11:54:51+00:00",
+    "text": "Jensen Huang prepares to face a series of congressional hearings."
+  },
+  "score": 0.84,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia CEO Jensen Huang is preparing to testify in a series of congressional hearings.",
+    "threads_post": "Nvidia CEO Jensen Huang is preparing to face a series of congressional hearings.\n\nTech stocks have been on a tear, but the upcoming testimony looms over the AI market.\n\nWill congressional scrutiny slow down AI momentum, or change nothing?",
+    "x_post": "Nvidia CEO Jensen Huang is preparing for a series of congressional hearings, even as tech stocks continue to rally.\n\nWill congressional scrutiny impact the AI market?",
+    "instagram_caption": "Nvidia CEO Jensen Huang is preparing to face a series of congressional hearings.\n\nWhile tech stocks have been surging, the upcoming testimony looms over the AI market.\n\nWill congressional scrutiny impact the AI market?\n\n#nvidia #ai #tech #congress #business",
+    "question": "Will congressional scrutiny impact the AI market or change nothing?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "capitol building hearing",
+    "facts": [
+      "Nvidia CEO Jensen Huang is preparing to face a series of congressional hearings.",
+      "Tech stocks have been surging ahead of the upcoming testimony."
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text contains only a title and one sentence.",
+    "facts_used": [
+      "Jensen Huang prepares to face a series of congressional hearings.",
+      "Tech on a tear but Nvidia CEO testimony looms over the AI trade"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source item is extremely sparse (only a title and one sentence). Set insufficient_source to true and kept posts brief.",
+    "card": {
+      "category": "Policy",
+      "headline": "Nvidia CEO Jensen Huang faces congressional hearings",
+      "highlight": "congressional hearings",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Nvidia CEO",
+      "Tech stocks have been on a tear, but the upcoming testimony looms over the AI market.",
+      "tech stocks continue to rally",
+      "While tech stocks have been surging, the upcoming testimony looms over the AI market.",
+      "Tech stocks have been surging ahead of the upcoming testimony."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: Nvidia CEO",
+    "Fact-check: not in the source: Tech stocks have been on a tear, but the upcoming testimony looms over the AI market.",
+    "Fact-check: not in the source: tech stocks continue to rally",
+    "Fact-check: not in the source: While tech stocks have been surging, the upcoming testimony looms over the AI market.",
+    "Fact-check: not in the source: Tech stocks have been surging ahead of the upcoming testimony."
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108558516-17955383482025-12-03t204438z_1611070846_rc269iamutg0_rtrmadp_0_nvidia-huang-congress.jpeg?v=1795635517&w=1920&h=1080",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/ae8fdd5973e81958-tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
