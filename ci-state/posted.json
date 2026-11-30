@@ -1719,5 +1719,40 @@
       "attempts": 1,
       "at": "2026-11-29T18:19:30+00:00"
     }
+  },
+  "3f29f39454fddf64": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "18352962922255940",
+      "url": "https://www.threads.com/@bayesly.ai/post/DgWt7Y_G5j6",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-11-30T06:04:37+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "dry_run": false,
+      "post_id": null,
+      "url": null,
+      "error": "POST https://graph.facebook.com/v27.0/17841465454805775/media_publish -> HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Щоб захистити нашу спільноту, ми обмежуємо деяку активність. Повідомте нам, якщо вважаєте, що ми зробили помилку.\",\"error_user_title\":\"Дію заблоковано\",\"fbtrace_id\":\"AXaRMfjAG32uxTYWMavFrt-\"}}",
+      "detail": null,
+      "attempts": 0,
+      "at": "2026-11-30T06:05:05+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2127282754962559339",
+      "url": "https://x.com/bayesly_ai/status/2127282754962559339",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-11-30T06:05:06+00:00"
+    }
   }
 }

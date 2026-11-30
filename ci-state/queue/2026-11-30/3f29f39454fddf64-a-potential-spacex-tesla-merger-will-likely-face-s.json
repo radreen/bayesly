@@ -1,0 +1,75 @@
+{
+  "id": "3f29f39454fddf64",
+  "status": "pending_review",
+  "created_at": "2026-11-30T06:03:16+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4",
+    "title": "A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal)",
+    "published": "2026-11-30T05:55:00+00:00",
+    "text": "Wall Street Journal : A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns — The deal, which would be the biggest ever, could come before the end of the year — SpaceX and Tesla are getting closer …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "SpaceX and Tesla are closing in on a potential merger that could be the biggest deal ever, according to the Wall Street Journal.",
+    "threads_post": "A potential merger between SpaceX and Tesla could become the biggest deal ever, according to the Wall Street Journal.\n\nThe deal could come before the end of the year. But it will likely face strict regulatory scrutiny in the EU and China. China is a key market for Tesla, where SpaceX's status as a military contractor may trigger concerns.\n\nWould global regulators actually approve a SpaceX and Tesla merger?",
+    "x_post": "SpaceX and Tesla are closing in on a potential merger that could be the biggest deal ever, reports the WSJ.\n\nThe deal could land before year-end, but faces EU and China scrutiny over SpaceX's military contracts.\n\nShould regulators approve the deal?",
+    "instagram_caption": "A potential SpaceX-Tesla merger could become the biggest deal ever, according to the Wall Street Journal.\n\nReports indicate the deal could come before the end of the year. However, it will likely face heavy scrutiny from regulators in the EU and China. China is a major market for Tesla, and SpaceX's status as a military contractor could raise regulatory concerns there.\n\nWould global regulators actually approve a merger between Tesla and SpaceX?\n\n#spacex #tesla #tech #business #merger",
+    "question": "Would global regulators actually approve a SpaceX and Tesla merger?",
+    "topic_tag": "Business",
+    "footage_query": "",
+    "broll_query": "electric vehicle rocket launch",
+    "facts": [
+      "SpaceX and Tesla are closing in on a potential merger before year-end.",
+      "The Wall Street Journal reports it would be the biggest deal ever.",
+      "The deal will likely face regulatory scrutiny in the EU and China.",
+      "SpaceX's military contractor status may raise concerns in China."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear report details from Wall Street Journal snippet provided.",
+    "facts_used": [
+      "A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China",
+      "a major Tesla market where SpaceX's military contractor status may raise concerns",
+      "The deal, which would be the biggest ever, could come before the end of the year",
+      "SpaceX and Tesla are getting closer"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Story based on Wall Street Journal report. Ensure all post text attributes claims to WSJ reporting.",
+    "card": {
+      "category": "Business",
+      "headline": "SpaceX and Tesla close in on what could be the biggest deal ever",
+      "highlight": "biggest deal ever",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3f29f39454fddf64-a-potential-spacex-tesla-merger-will-likely-face-s-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3f29f39454fddf64-a-potential-spacex-tesla-merger-will-likely-face-s-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3f29f39454fddf64-a-potential-spacex-tesla-merger-will-likely-face-s-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3f29f39454fddf64-a-potential-spacex-tesla-merger-will-likely-face-s-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3f29f39454fddf64-a-potential-spacex-tesla-merger-will-likely-face-s-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/3f29f39454fddf64-a-potential-spacex-tesla-merger-will-likely-face-s-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "page_shot": null,
+  "video_skipped": "no live footage"
+}
