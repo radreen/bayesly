@@ -65,7 +65,8 @@ META = ("threads", "instagram")
 def platform_cap(platform: str, now: datetime, breaking: bool = False) -> int:
     """Routine posts per day on `platform`. Breaking news and owner-approved posts get the hard ceiling."""
     if breaking:
-        return hard_max()
+        # Instagram blocked us for "activity" on 2026-11-30: even breaking news stays under IG_HARD_MAX there
+        return min(hard_max(), int(_env("IG_HARD_MAX", 4))) if platform == "instagram" else hard_max()
     override = os.getenv(f"MAX_POSTS_PER_DAY_{platform.upper()}", "").strip()
     if override:
         try:

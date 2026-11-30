@@ -425,6 +425,10 @@ class Autoposter:
             if platform in deferred:
                 log.info("waiting for footage", extra={"draft": draft_id, "platform": platform})
                 continue
+            if platform == "instagram" and ig_blocked(self.settings.state_dir, now):
+                if self.live:   # Instagram's anti-spam block: no attempts at all until it lifts
+                    self.ledger.record_skip(draft_id, platform, "instagram action block cooldown")
+                continue
             cap = platform_cap(platform, now, breaking)
             if posted_today(self.ledger, platform, now) >= cap:
                 log.info("daily cap", extra={"draft": draft_id, "platform": platform, "cap": cap})
@@ -432,6 +436,9 @@ class Autoposter:
                     self.ledger.record_skip(draft_id, platform, f"daily cap {cap}")
                 continue
             result = self.publishers[platform].publish(post)
+            if platform == "instagram" and is_action_block(result.error) and self.live:
+                block_instagram(self.settings.state_dir, now, result.error or "")
+                self._block_notice()
             self.ledger.record(draft_id, result)
             results.append(result)
             log.info("publish", extra={"draft": draft_id, "platform": platform, "ok": result.ok,
@@ -444,12 +451,29 @@ class Autoposter:
         return results
 
     # Stories: own daily formats (number of the day, quiz, today in AI), not feed reposts -----------
+    def _block_notice(self) -> None:
+        """One Telegram message per block: what happened and what the owner can do."""
+        p = _ig_block_path(self.settings.state_dir)
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if data.get("notified") or not self.telegram.enabled:
+                return
+            self.telegram.send(
+                "⛔ <b>Instagram blocked our posting</b> (anti-spam: \"we restrict certain activity\").\n"
+                f"Bot pauses ALL Instagram posts and stories until {data['until'][:16].replace('T', ' ')} UTC.\n"
+                "Threads and X keep going.\n\nWhat helps: open the Instagram app; if it shows a notice, tap "
+                "\"Tell us\" / \"Let us know\". Don't post to Instagram by hand meanwhile.", html=True)
+            data["notified"] = True
+            p.write_text(json.dumps(data, indent=2), encoding="utf-8")
+        except (OSError, ValueError, TelegramError) as exc:
+            log.warning("block notice failed", extra={"error": str(exc)[:200]})
+
     def stories_run(self, report: "RunReport", generate=None) -> list[str]:
         from bayesly import stories
         ig = self.publishers.get("instagram")
         now = datetime.now(timezone.utc)
         slog = stories.StoryLog(self.settings.state_dir)
-        if not (self.live and hasattr(ig, "publish_story")):
+        if not (self.live and hasattr(ig, "publish_story")) or ig_blocked(self.settings.state_dir, now):
             return []
         done: list[str] = []
         for slot in stories.due_slots(slog, now):
@@ -487,6 +511,39 @@ class Autoposter:
                 slog.note(now, slot, used=ok)
                 done.append(f"story {slot}: {ok} posted")
         return done
+
+
+# -- Instagram anti-spam block -------------------------------------------------------------------
+# 2026-11-30: media_publish answered code 4 / subcode 2207051 with "To protect our community, we
+# restrict certain activity". That is an action block on the account, not a rate limit: retrying
+# every 15 minutes only extends it. So: stop all Instagram writes for IG_BLOCK_HOURS, tell the owner once.
+IG_BLOCK_HOURS = 24
+
+
+def is_action_block(error: str | None) -> bool:
+    e = (error or "").lower()
+    return "2207051" in e or "restrict certain activity" in e
+
+
+def _ig_block_path(state_dir: Path) -> Path:
+    return state_dir / "instagram_block.json"
+
+
+def ig_blocked(state_dir: Path, now: datetime) -> bool:
+    p = _ig_block_path(state_dir)
+    if not p.exists():
+        return False
+    try:
+        return datetime.fromisoformat(json.loads(p.read_text(encoding="utf-8"))["until"]) > now
+    except (ValueError, KeyError):
+        return False
+
+
+def block_instagram(state_dir: Path, now: datetime, error: str) -> None:
+    until = now + timedelta(hours=IG_BLOCK_HOURS)
+    _ig_block_path(state_dir).write_text(json.dumps({"since": now.isoformat(timespec="seconds"),
+        "until": until.isoformat(timespec="seconds"), "error": error[:300], "notified": False}, indent=2),
+        encoding="utf-8")
 
 
 def _video_ready(rec: dict) -> bool:

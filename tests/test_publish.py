@@ -551,3 +551,15 @@ def test_meta_app_limit_does_not_use_up_an_attempt(tmp_path):
     assert led.entry("d", "instagram")["attempts"] == 0 and not led.done("d", "instagram")
     led.record("d", PublishResult("instagram", ok=False, error="real error"))
     assert led.entry("d", "instagram")["attempts"] == 1
+
+
+def test_instagram_action_block_pauses_instagram_only(tmp_path):
+    from bayesly.autopost import block_instagram, ig_blocked, is_action_block
+    err = 'HTTP 403: {"error":{"message":"Application request limit reached","code":4,"error_subcode":2207051}}'
+    assert is_action_block(err) and not is_action_block("HTTP 500")
+    now = datetime(2026, 11, 30, 20, tzinfo=timezone.utc)
+    block_instagram(tmp_path, now, err)
+    assert ig_blocked(tmp_path, now + timedelta(hours=23)) and not ig_blocked(tmp_path, now + timedelta(hours=25))
+    led = Ledger(tmp_path)
+    led.record("d", PublishResult("instagram", ok=False, error=err))
+    assert led.entry("d", "instagram")["attempts"] == 1          # not a free retry: the cooldown handles it
