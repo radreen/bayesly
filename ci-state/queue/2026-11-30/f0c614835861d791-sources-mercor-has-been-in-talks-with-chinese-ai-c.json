@@ -1,0 +1,80 @@
+{
+  "id": "f0c614835861d791",
+  "status": "held",
+  "created_at": "2026-11-30T03:46:55+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+    "title": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
+    "published": "2026-11-30T03:40:01+00:00",
+    "text": "Juro Osawa / The Information : Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 — AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region …"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI data startup Mercor is in talks with Chinese AI firms to test demand for its training data ahead of a planned Asia office in 2027.",
+    "threads_post": "AI data startup Mercor is holding talks with Chinese AI companies to gauge demand for its training data and services.\n\nThe Information reports the startup is looking to expand its client base in the region. To support the push, Mercor is planning to open an office in Asia in 2027.\n\nShould US AI data startups sell training services to Chinese tech firms?",
+    "x_post": "AI data startup Mercor is in talks with Chinese AI firms to gauge demand for its training data and services.\n\nThe Information reports Mercor aims to open an Asia office in 2027 to expand in the region.\n\nShould US data providers sell to Chinese AI teams?",
+    "instagram_caption": "AI data startup Mercor is holding talks with Chinese AI companies to gauge demand for its training data and services.\n\nAccording to sources cited by The Information, the company is looking to grow its client base across the region. As part of that effort, Mercor plans to open an office in Asia in 2027.\n\nShould Western AI data startups be expanding into the Chinese market?\n\n#ai #mercor #tech #chinatech #data",
+    "question": "Should US AI data startups sell training services to Chinese tech firms?",
+    "topic_tag": "AI data",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Mercor is in talks with Chinese AI companies",
+      "Talks aim to gauge demand for its training data",
+      "Mercor plans to open an Asia office in 2027"
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly states Mercor's talks with Chinese AI companies.",
+    "facts_used": [
+      "Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services",
+      "plans to open an Asia office in 2027",
+      "AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims are sourced directly from The Information's report via Techmeme.",
+    "card": {
+      "category": "Business",
+      "headline": "Mercor talks with Chinese AI firms ahead of 2027 Asia expansion",
+      "highlight": "Chinese AI firms",
+      "number": {
+        "value": "2027",
+        "caption": "Target year for Mercor to open an office in Asia",
+        "footnote": "Reported by The Information"
+      }
+    },
+    "fact_check_issues": [
+      "US startup/provider/Western startup designation for Mercor",
+      "Client base growth/expansion motivation as reported specifically by The Information"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: US startup/provider/Western startup designation for Mercor",
+    "Fact-check: not in the source: Client base growth/expansion motivation as reported specifically by The Information"
+  ],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

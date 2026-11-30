@@ -480,5 +480,29 @@
     ],
     "held_at": "2026-11-29T18:17:29+00:00",
     "message_id": 187
+  },
+  "47425773a0281e33": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-29/47425773a0281e33-china-u-s-ai-gap-could-widen-as-washington-cracks.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: Washington is continuing to restrict access to advanced hardware and training techniques.",
+      "lint: Fact-check: not in the source: Washington is continuing its crackdown on chip access.",
+      "lint: Fact-check: not in the source: Washington is continuing to crack down on chip access to slow foreign development."
+    ],
+    "held_at": "2026-11-30T03:47:21+00:00",
+    "message_id": 190
+  },
+  "f0c614835861d791": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/f0c614835861d791-sources-mercor-has-been-in-talks-with-chinese-ai-c.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: US startup/provider/Western startup designation for Mercor",
+      "lint: Fact-check: not in the source: Client base growth/expansion motivation as reported specifically by The Information"
+    ],
+    "held_at": "2026-11-30T03:47:22+00:00",
+    "message_id": 191
   }
 }
