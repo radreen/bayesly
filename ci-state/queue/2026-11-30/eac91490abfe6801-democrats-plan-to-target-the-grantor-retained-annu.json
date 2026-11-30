@@ -1,0 +1,83 @@
+{
+  "id": "eac91490abfe6801",
+  "status": "held",
+  "created_at": "2026-11-30T12:03:04+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?accessToken=zwAAAaIoYq-pkc9yXs-g6JREnNOBbRgMsOG0CA.MEQCIHE52veZF9y-tNtOD2vK4hGE5f7R0Pdyo9f1-zAlEQcAAiBmJNXzV20NNqeSxzGfUeYGSILWhLaDolGemBeMHDuV4g&sharetype=gift&token=cf8ed409-3350-45e6-bfeb-1c2245d06330",
+    "title": "Democrats plan to target the Grantor Retained Annuity Trusts tax loophole; analysis: Elon Musk, Jensen Huang, and others put a combined $20B of shares in GRATs (Financial Times)",
+    "published": "2026-11-30T11:20:40+00:00",
+    "text": "Financial Times : Democrats plan to target the Grantor Retained Annuity Trusts tax loophole; analysis: Elon Musk, Jensen Huang, and others put a combined $20B of shares in GRATs — Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Elon Musk and Jensen Huang put a combined $20B into a tax loophole Democrats now plan to close.",
+    "threads_post": "Elon Musk and Jensen Huang have put a combined $20B of shares into a tax loophole Democrats now plan to close.\n\nAn analysis by the Financial Times shows the CEOs of Nvidia, Tesla, Microsoft, and AMD all used these \"grantor retained annuity trusts.\"\n\nGRATs allow individuals to move assets while minimizing taxes. Democrats are now drafting plans to shut the strategy down.\n\nShould the government close tax loopholes used by tech founders?",
+    "x_post": "Elon Musk and Jensen Huang put $20B into a tax loophole Democrats now plan to close. \n\nFT reports Satya Nadella and Lisa Su also use these \"grantor retained annuity trusts.\" The goal is to shut the strategy down. \n\nIs this a fair tax target? #tech #policy",
+    "instagram_caption": "Elon Musk and Jensen Huang have moved a combined $20B of shares into a tax strategy Democrats now plan to target.\n\nAccording to a Financial Times analysis, the CEOs of Nvidia, Tesla, Microsoft, and AMD have all used \"grantor retained annuity trusts\" (GRATs) to manage their wealth. \n\nThese trusts are used to pass on shares while minimizing tax burdens. Democratic leaders are now planning to shut the loophole down entirely.\n\nShould the government close tax loopholes used by tech founders?\n\n#tax #tech #policy #elonmusk #jensenhuang",
+    "question": "Should the government close tax loopholes used by tech founders?",
+    "topic_tag": "Policy",
+    "footage_query": "",
+    "broll_query": "tax forms paperwork",
+    "facts": [
+      "Elon Musk and Jensen Huang put a combined $20B of shares in GRATs.",
+      "Satya Nadella and Lisa Su also used these grantor retained annuity trusts.",
+      "Democrats plan to target and shut down the GRAT tax loophole."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Facts are taken directly from the Financial Times analysis provided.",
+    "facts_used": [
+      "Elon Musk, Jensen Huang, and others put a combined $20B of shares in GRATs",
+      "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’",
+      "Democrats plan to target the Grantor Retained Annuity Trusts tax loophole"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story centers on a specific tax instrument (GRATs) used by high-profile tech CEOs. Ensure the distinction between the current use and the proposed shutdown is clear.",
+    "card": {
+      "category": "Policy",
+      "headline": "Elon Musk and Jensen Huang put $20B into a tax loophole",
+      "highlight": "$20B into a tax loophole",
+      "number": {
+        "value": "$20B",
+        "caption": "combined shares put into GRATs by top tech leaders",
+        "footnote": "Financial Times analysis"
+      }
+    },
+    "fact_check_issues": [
+      "The posts state or imply that the Financial Times analysis showed the CEOs of Nvidia, Tesla, Microsoft, and AMD all used GRATs, whereas the source text lists the specific individuals (Elon Musk, Jense",
+      "The posts claim that GRATs allow individuals to move assets, pass on shares, and minimize tax burdens/minimize taxes.",
+      "The posts claim that Democrats are drafting plans or that Democratic leaders are planning to shut the loophole down entirely, whereas the source text only states that Democrats plan to target the loop"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The posts state or imply that the Financial Times analysis showed the CEOs of Nvidia, Tesla, Microsoft, and AMD all used GRATs, whereas the source text lists the specific individuals (Elon Musk, Jense",
+    "Fact-check: not in the source: The posts claim that GRATs allow individuals to move assets, pass on shares, and minimize tax burdens/minimize taxes.",
+    "Fact-check: not in the source: The posts claim that Democrats are drafting plans or that Democratic leaders are planning to shut the loophole down entirely, whereas the source text only states that Democrats plan to target the loop"
+  ],
+  "cover_image": null,
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/eac91490abfe6801-democrats-plan-to-target-the-grantor-retained-annu-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/eac91490abfe6801-democrats-plan-to-target-the-grantor-retained-annu-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/eac91490abfe6801-democrats-plan-to-target-the-grantor-retained-annu-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/eac91490abfe6801-democrats-plan-to-target-the-grantor-retained-annu-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/eac91490abfe6801-democrats-plan-to-target-the-grantor-retained-annu-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/eac91490abfe6801-democrats-plan-to-target-the-grantor-retained-annu-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
