@@ -1,0 +1,82 @@
+{
+  "id": "19c836bec1426902",
+  "status": "pending_review",
+  "created_at": "2026-11-30T17:32:46+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/openrouter/status/2127441848339988867",
+    "title": "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend (@openrouter)",
+    "published": "2026-11-30T17:15:01+00:00",
+    "text": "@openrouter : OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend — Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/..."
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google models beat Anthropic in daily spend on OpenRouter for the first time in 2026.",
+    "threads_post": "Google models just beat Anthropic in daily spend on OpenRouter for the first time in 2026. OpenRouter says Google was the platform's top model maker by total spend on November 29. Users are currently being directed to try the new Gemini 4 Neon model.\n\nIs Google finally catching up to Anthropic for developer use?",
+    "x_post": "Google models just beat Anthropic in daily spend on OpenRouter for the first time in 2026. OpenRouter says Google was the top model maker by total spend on Nov 29. Developers are testing Gemini 4 Neon.\n\nIs Google now the dev favorite? #ai #google",
+    "instagram_caption": "Google models just beat Anthropic in daily spend on OpenRouter for the first time in 2026. OpenRouter says users spent more on Google models than on Anthropic’s on November 29. This is the first time Google has held the top spot by total spend on the platform this year. The platform is now highlighting Gemini 4 Neon as a top option for users.\n\nWould you switch your app from Claude to Gemini?\n\n#ai #google #gemini #anthropic #developers",
+    "question": "Is Google finally catching up to Anthropic for developer use?",
+    "topic_tag": "Google Gemini",
+    "footage_query": "Gemini 4 Neon demo",
+    "broll_query": "cloud infrastructure servers",
+    "facts": [
+      "Google models beat Anthropic in daily spend on OpenRouter on Nov 29.",
+      "This is the first time Google led daily spend on the platform in 2026.",
+      "Google was the top model maker by total spend across OpenRouter on that day."
+    ],
+    "confidence": "high",
+    "confidence_reason": "Data comes directly from the platform provider, OpenRouter.",
+    "facts_used": [
+      "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29",
+      "for the first time in 2026",
+      "Google was the top model maker by total spend",
+      "Gemini 4 Neon"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a direct report from OpenRouter via X. No specific dollar amounts were shared, only rankings.",
+    "card": {
+      "category": "Business",
+      "headline": "Google models beat Anthropic in spend for the first time in 2026",
+      "highlight": "first time in 2026",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Users are currently being directed/highlighted to try Gemini 4 Neon (source only offers a link to try it)",
+      "Developers are testing Gemini 4 Neon",
+      "This is the first time Google has held the top spot by total spend on the platform this year (source says first time for Google models outspending Anthropic, and top maker by total spend, but not expl",
+      "Gemini 4 Neon is a top option"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Users are currently being directed/highlighted to try Gemini 4 Neon (source only offers a link to try it)",
+    "Fact-check: not in the source: Developers are testing Gemini 4 Neon",
+    "Fact-check: not in the source: This is the first time Google has held the top spot by total spend on the platform this year (source says first time for Google models outspending Anthropic, and top maker by total spend, but not expl",
+    "Fact-check: not in the source: Gemini 4 Neon is a top option"
+  ],
+  "cover_image": "https://pbs.twimg.com/media/HYYxFAeaoAAqqzK?format=webp&name=large",
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-11-30/19c836bec1426902-openrouter-says-users-spent-more-on-google-models-03.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
