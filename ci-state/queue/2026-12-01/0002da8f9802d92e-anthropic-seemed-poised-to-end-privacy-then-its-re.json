@@ -1,0 +1,131 @@
+{
+  "id": "0002da8f9802d92e",
+  "status": "held",
+  "created_at": "2026-12-01T21:45:07+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "published": "2026-12-01T21:07:43+00:00",
+    "text": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms , financial infrastructure, and cryptocurrency. With the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result … Read the full story at The Verge."
+  },
+  "score": 1.13,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic’s AI models just found a vulnerability in post-quantum computing, a system scientists thought was ultra-durable.",
+    "threads_post": "Anthropic’s internal AI models just found a gap in the armor of post-quantum computing. For days, rumors spread that the company had cracked 2048-bit RSA, the standard that secures bank transfers and cryptocurrency. Anthropic says that current standard is safe for now, but its research found flaws in the next-generation systems meant to replace it. Which is scarier: AI cracking today’s encryption or tomorrow’s quantum defenses?",
+    "x_post": "Anthropic’s AI models found a flaw in post-quantum computing, a system thought to be ultra-durable. Rumors claimed AI had cracked the 2048-bit RSA standard used by banks, but Anthropic says that standard is safe for now. #AI #cybersecurity",
+    "instagram_caption": "Anthropic’s internal AI models just found a vulnerability in post-quantum computing, a system scientists thought was ultra-durable.\n\nBefore this research dropped, rumors suggested Anthropic had cracked 2048-bit RSA. That is the encryption standard used by financial infrastructure and cryptocurrency to keep data safe. \n\nAnthropic says that current standard is safe for now. However, its models discovered a flaw in the \"post-quantum\" systems meant to protect internet privacy in the future.\n\nWhich is scarier: AI cracking today’s encryption or tomorrow’s quantum defenses?\n\n#ai #anthropic #cybersecurity #quantumcomputing",
+    "question": "Which is scarier: AI cracking today’s encryption or tomorrow’s quantum defenses?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "encrypted data stream",
+    "facts": [
+      "Anthropic models found a gap in post-quantum computing security.",
+      "The internal models flagged flaws in systems previously thought ultra-durable.",
+      "Anthropic says the 2048-bit RSA standard used by banks is safe for now."
+    ],
+    "slides": [
+      {
+        "title": "The end of encryption rumors",
+        "text": "Rumors claimed an internal Anthropic AI model cracked the 2048-bit RSA standard that secures the internet."
+      },
+      {
+        "title": "Current security is safe",
+        "text": "Anthropic research says the 2048-bit RSA standard used by banks and crypto is safe for now."
+      },
+      {
+        "title": "A new vulnerability found",
+        "text": "Internal AI models flagged a \"gap in the armor\" of post-quantum computing instead."
+      },
+      {
+        "title": "Why this matters",
+        "text": "Scientists thought post-quantum systems were ultra-durable, but the AI research shows they are at risk."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The post is strictly grounded in the provided Verge source text.",
+    "facts_used": [
+      "internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency",
+      "Anthropic says the standard underpinning the internet as we know it is safe for now",
+      "internal AI models have flagged a gap in the armor of post-quantum computing",
+      "a system scientists had thought was ultra-durable"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions post-quantum computing as the area where the vulnerability was found, contrasting it with the 2048-bit RSA rumors.",
+    "card": {
+      "category": "Research",
+      "headline": "Anthropic AI finds flaw in post-quantum computing",
+      "highlight": "post-quantum computing",
+      "number": {
+        "value": "2048",
+        "caption": "The bit standard for RSA encryption Anthropic says is safe for now",
+        "footnote": "As cited by The Verge"
+      }
+    },
+    "fact_check_issues": [
+      "the posts specify that 2048-bit RSA secures 'bank transfers' / 'used by banks', whereas the source text states it is vital to 'internet platforms, financial infrastructure, and cryptocurrency'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: the posts specify that 2048-bit RSA secures 'bank transfers' / 'used by banks', whereas the source text states it is vital to 'internet platforms, financial infrastructure, and cryptocurrency'"
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

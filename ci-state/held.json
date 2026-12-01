@@ -944,5 +944,14 @@
     ],
     "held_at": "2026-12-01T21:36:29+00:00",
     "message_id": 259
+  },
+  "0002da8f9802d92e": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: the posts specify that 2048-bit RSA secures 'bank transfers' / 'used by banks', whereas the source text states it is vital to 'internet platforms, financial infrastructure, and cryptocurrency'"
+    ],
+    "held_at": "2026-12-01T21:45:48+00:00",
+    "message_id": 260
   }
 }
