@@ -714,5 +714,13 @@
   "8b5c671d2ff05c64": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.json",
     "drafted_at": "2026-12-01T18:33:44+00:00"
+  },
+  "f75c45bc30827528": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-01T18:47:09+00:00"
+  },
+  "c33278bf933705cf": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with.json",
+    "drafted_at": "2026-12-01T18:47:21+00:00"
   }
 }

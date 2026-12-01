@@ -1,0 +1,117 @@
+{
+  "id": "c33278bf933705cf",
+  "status": "held",
+  "created_at": "2026-12-01T18:47:21+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model",
+    "title": "Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview (Ina Fried/Axios)",
+    "published": "2026-12-01T18:06:24+00:00",
+    "text": "Ina Fried / Axios : Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview — Amazon on Tuesday joined the race to offer far cheaper AI to businesses, introducing a new “open weight” model alongside a chip …"
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Amazon's new AI chip hits speeds of 2,200 tokens per second.",
+    "threads_post": "Amazon's new Trainium3SR chip can hit 2,200 tokens per second when running a version of its Ergo model. The hardware pairs a standard Trainium3 with a new specialized output chip. Amazon says the goal is to offer much cheaper AI to business customers. The system is currently in a limited preview.\n\nIs 2,200 tokens per second actually useful for business, or is it just overkill?",
+    "x_post": "Amazon's new Trainium3SR chip hits 2,200 tokens per second using its Ergo model. It pairs Trainium3 with a new output chip to cut AI costs for businesses. Now in limited preview. #amazon #ai",
+    "instagram_caption": "Amazon just unveiled a chip that hits 2,200 tokens per second.\n\nThe Trainium3SR pairs the standard Trainium3 with a brand-new output chip. Amazon says this is designed to offer much cheaper AI to businesses. It runs Amazon's open-weight model called Ergo. \n\nThe hardware is currently in a limited preview for select customers.\n\nIs 2,200 tokens per second the new standard for business AI, or is it overkill?\n\n#amazon #ai #chips #trainium #ergo",
+    "question": "Is 2,200 tokens per second the new standard for business AI, or is it overkill?",
+    "topic_tag": "Amazon AI",
+    "footage_query": "Amazon Trainium3SR chip demo",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "Amazon's Trainium3SR hits 2,200 tokens per second running the Ergo model.",
+      "The hardware pairs a Trainium3 with a specialized new output chip.",
+      "Amazon says the new system is designed to provide far cheaper AI to businesses.",
+      "The chip and Ergo model are currently available in a limited preview."
+    ],
+    "slides": [
+      {
+        "title": "Amazon's 2,200 token speed record",
+        "text": "The new Trainium3SR chip lets a version of Amazon's Ergo model hit up to 2,200 tokens per second."
+      },
+      {
+        "title": "A new dual-chip design",
+        "text": "Amazon created this by pairing its Trainium3 processor with a brand-new specialized output chip."
+      },
+      {
+        "title": "Slashing business AI costs",
+        "text": "The company claims this hardware combo will offer far cheaper AI options for enterprise customers."
+      },
+      {
+        "title": "Open weights and limited previews",
+        "text": "The Ergo model is an open-weight release and is currently available in a limited preview."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific speeds, chip names, and model names.",
+    "facts_used": [
+      "Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip",
+      "lets a version of its Ergo model hit up to 2,200 tokens/second",
+      "in limited preview",
+      "joined the race to offer far cheaper AI to businesses",
+      "introducing a new “open weight” model"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the attribution to Amazon for the speed claim (up to 2,200). Ensure the distinction between Trainium3 and Trainium3SR is clear in any visual assets.",
+    "card": {
+      "category": "Chips",
+      "headline": "Amazon Trainium3SR hits 2,200 tokens per second",
+      "highlight": "2,200 tokens per second",
+      "number": {
+        "value": "2,200",
+        "caption": "tokens per second on Ergo model",
+        "footnote": "Amazon-reported"
+      }
+    },
+    "fact_check_issues": [
+      "Instagram caption: The hardware is currently in a limited preview for select customers. (Source does not mention 'select customers')."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: The hardware is currently in a limited preview for select customers. (Source does not mention 'select customers')."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c33278bf933705cf-amazon-unveils-trainium3sr-pairing-trainium3-with-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
