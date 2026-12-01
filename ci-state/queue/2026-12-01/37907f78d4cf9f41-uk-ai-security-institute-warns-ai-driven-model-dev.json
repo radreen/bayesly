@@ -1,0 +1,128 @@
+{
+  "id": "37907f78d4cf9f41",
+  "status": "held",
+  "created_at": "2026-12-01T20:02:50+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+    "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+    "published": "2026-12-01T19:57:20+00:00",
+    "text": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpacing safeguards appeared first on The Decoder ."
+  },
+  "score": 0.94,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI's spending on research agents now exceeds its staff costs.",
+    "threads_post": "OpenAI spends more on AI research agents than its own staff. The UK AI Security Institute says development is moving faster than safeguards as AI begins building other AI. Prime Minister Burnham is calling for an international \"line in the sand\" to keep humans in control. Should there be a \"line in the sand\" for how much AI can develop itself?",
+    "x_post": "OpenAI now spends more on research agents than its own staff. The UK AI Security Institute warns AI-driven development is outrunning safeguards. PM Burnham wants an international \"line in the sand\" for human control. Who should have the final word? #ai #policy",
+    "instagram_caption": "OpenAI is now spending more on research agents than its own staff. The UK AI Security Institute warns that AI-driven development is outpacing safeguards. \n\nUK Prime Minister Burnham is calling for an international agreement to keep humans in control of these systems. Burnham plans to use the UK's G20 presidency to push for a \"line in the sand\" on autonomous AI growth. \n\nShould there be a \"line in the sand\" for how much AI can develop itself?\n\n#ai #openai #aisafety #uk #techpolicy",
+    "question": "Should there be a 'line in the sand' for how much AI can develop itself?",
+    "topic_tag": "AI Safety",
+    "footage_query": "",
+    "broll_query": "artificial intelligence server farm",
+    "facts": [
+      "OpenAI spends more on research agents than its own staff.",
+      "UK AISI warns AI-driven development is outrunning safeguards.",
+      "PM Burnham calls for a G20 agreement on human control."
+    ],
+    "slides": [
+      {
+        "title": "AI agents vs. Staff",
+        "text": "OpenAI's spending on research agents now exceeds its staff costs."
+      },
+      {
+        "title": "Safety falling behind",
+        "text": "The UK AI Security Institute warns that AI-driven development is outpacing current safety measures."
+      },
+      {
+        "title": "A 'line in the sand'",
+        "text": "PM Burnham is calling for an international agreement to ensure humans stay in control of AI."
+      },
+      {
+        "title": "Global G20 push",
+        "text": "The UK plans to use its G20 presidency to push for global rules on autonomous AI development."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific claims about OpenAI spending and the UK government's stance.",
+    "facts_used": [
+      "At OpenAI, spending on research agents already exceeds staff costs.",
+      "AI is increasingly being used to build new AI systems.",
+      "UK AI Security Institute warns AI-driven model development is outpacing safeguards.",
+      "Prime Minister Burnham is calling for an international 'line in the sand' and wants to use the UK's G20 presidency to push for an agreement on human control."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The PM is named as Burnham; this is likely a future-dated scenario (2026) as per the instruction prompt.",
+    "card": {
+      "category": "Safety",
+      "headline": "OpenAI research agent costs exceed staff spending",
+      "highlight": "exceed staff spending",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Instagram caption: Burnham plans to use the UK's G20 presidency to push for a 'line in the sand' on autonomous AI growth (Source states Burnham wants to use the presidency to push for an agreement on "
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: Burnham plans to use the UK's G20 presidency to push for a 'line in the sand' on autonomous AI growth (Source states Burnham wants to use the presidency to push for an agreement on "
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37907f78d4cf9f41-uk-ai-security-institute-warns-ai-driven-model-dev-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 89 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
