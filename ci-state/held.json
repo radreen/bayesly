@@ -797,5 +797,15 @@
     ],
     "held_at": "2026-12-01T18:03:39+00:00",
     "message_id": 241
+  },
+  "64930e995c457e41": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/64930e995c457e41-release-v5-25-0.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Amazon released Ergo",
+      "lint: Fact-check: not in the source: BharatGen's Param2Moe supports Hindi and 21 other Indian languages (source states English, Hindi, and 21 Indian languages)"
+    ],
+    "held_at": "2026-12-01T18:19:46+00:00",
+    "message_id": 242
   }
 }

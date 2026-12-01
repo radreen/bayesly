@@ -706,5 +706,9 @@
   "9a9f3f315ac37cb4": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat.json",
     "drafted_at": "2026-12-01T18:03:07+00:00"
+  },
+  "64930e995c457e41": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/64930e995c457e41-release-v5-25-0.json",
+    "drafted_at": "2026-12-01T18:18:36+00:00"
   }
 }
