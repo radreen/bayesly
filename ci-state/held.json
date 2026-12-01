@@ -739,5 +739,20 @@
     ],
     "held_at": "2026-12-01T10:34:46+00:00",
     "message_id": 235
+  },
+  "58aaff5f871c29eb": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: The company just announced Nemotron 4",
+      "lint: Fact-check: not in the source: Jensen Huang personally leading/back at the helm/leading the push/describing him as a champion for the project",
+      "lint: Fact-check: not in the source: Nvidia claims the spot as the largest corporate supporter (source states Nvidia is the biggest backer, but not that Nvidia 'claims' it as a claim/statement by them)",
+      "lint: Fact-check: not in the source: Nvidia is the world's leading chipmaker"
+    ],
+    "held_at": "2026-12-01T10:47:43+00:00",
+    "message_id": 236
   }
 }

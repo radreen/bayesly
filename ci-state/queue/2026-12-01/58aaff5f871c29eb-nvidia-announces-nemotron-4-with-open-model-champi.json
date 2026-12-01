@@ -1,0 +1,126 @@
+{
+  "id": "58aaff5f871c29eb",
+  "status": "held",
+  "created_at": "2026-12-01T10:47:12+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+    "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+    "published": "2026-12-01T10:00:01+00:00",
+    "text": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models."
+  },
+  "score": 1.01,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia is now the biggest corporate backer of open-weight AI models with the launch of Nemotron 4.",
+    "threads_post": "Nvidia is now the biggest corporate backer of open-weight AI models. \n\nThe company just announced Nemotron 4, with Jensen Huang personally leading the project. The move reinforces Nvidia’s shift toward making high-end AI weights more accessible to the industry.\n\nShould AI weights stay open or be kept behind closed doors?",
+    "x_post": "Nvidia is now the biggest corporate backer of open-weight AI models. The company just announced Nemotron 4, with Jensen Huang leading the push. \n\nShould AI weights stay open or stay closed? #nvidia #ai",
+    "instagram_caption": "Nvidia is now the biggest corporate backer of open-weight AI models. \n\nThe company just announced Nemotron 4, with Jensen Huang back at the helm of the project. The launch signals a major commitment to the open AI ecosystem from the world’s leading chipmaker.\n\nWhich do you prefer: open-weight models or closed ones?\n\n#nvidia #ai #nemotron #tech #opensource",
+    "question": "Should AI weights stay open or be kept behind closed doors?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Nvidia Nemotron 4 Jensen Huang",
+    "broll_query": "ai model weights",
+    "facts": [
+      "Nvidia announced the new Nemotron 4 model.",
+      "Jensen Huang is back at the helm for this open model release.",
+      "Nvidia is now the largest corporate backer of open-weight models."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia launches Nemotron 4",
+        "text": "The company just announced a new model as it doubles down on open-weight AI."
+      },
+      {
+        "title": "Huang back at the helm",
+        "text": "CEO Jensen Huang is leading the project, being described as a champion for open models."
+      },
+      {
+        "title": "The biggest open backer",
+        "text": "Nvidia now claims the spot as the largest corporate supporter of open AI weights."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "The source text is extremely brief, containing only one sentence.",
+    "facts_used": [
+      "Nvidia announces Nemotron 4",
+      "open model champion Huang back at the helm",
+      "Nvidia's role as the biggest corporate backer of open-weight models"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "The source text was only one sentence long plus the headline. I have extracted all possible details, but more technical specs for Nemotron 4 are missing from the source.",
+    "card": {
+      "category": "Models",
+      "headline": "Nvidia launches Nemotron 4 open weights",
+      "highlight": "Nemotron 4 open weights",
+      "number": null
+    },
+    "fact_check_issues": [
+      "The company just announced Nemotron 4",
+      "Jensen Huang personally leading/back at the helm/leading the push/describing him as a champion for the project",
+      "Nvidia claims the spot as the largest corporate supporter (source states Nvidia is the biggest backer, but not that Nvidia 'claims' it as a claim/statement by them)",
+      "Nvidia is the world's leading chipmaker"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: The company just announced Nemotron 4",
+    "Fact-check: not in the source: Jensen Huang personally leading/back at the helm/leading the push/describing him as a champion for the project",
+    "Fact-check: not in the source: Nvidia claims the spot as the largest corporate supporter (source states Nvidia is the biggest backer, but not that Nvidia 'claims' it as a claim/statement by them)",
+    "Fact-check: not in the source: Nvidia is the world's leading chipmaker"
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108560985-1796067850648-gettyimages-2249114561-HUANG_SENATE.jpeg?v=1796067867&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108560943-17960644391796064437-49956364186-1080pnbcnews.jpg?v=1796064438&amp;w=750&amp;h=422&amp;vtcrop=y"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108560943-17960644391796064437-49956364186-1080pnbcnews.jpg?v=1796064438&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/58aaff5f871c29eb-nvidia-announces-nemotron-4-with-open-model-champi-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
