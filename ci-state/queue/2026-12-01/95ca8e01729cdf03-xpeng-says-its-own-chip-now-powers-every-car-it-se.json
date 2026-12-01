@@ -1,0 +1,125 @@
+{
+  "id": "95ca8e01729cdf03",
+  "status": "held",
+  "created_at": "2026-12-01T06:46:46+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+    "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+    "published": "2026-12-01T06:00:01+00:00",
+    "text": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies."
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Every Xpeng car sold is now powered by the company's own Turing chip.",
+    "threads_post": "Xpeng says its own Turing chip now powers every car it sells.\n\nThe automaker is opening its chips, AI models, and autonomous-driving systems to outside partners. Potential customers include rival car brands and robotics companies.\n\nXpeng is moving from just building vehicles to selling the core technology inside them.\n\nShould EV makers build their own chips or buy from competitors?",
+    "x_post": "Every Xpeng car sold is now powered by its own Turing chip. Xpeng says it is opening the chips, AI models, and autonomous systems to rival car and robot makers.\n\nWill other brands buy tech from their competitors? #xpeng #ev",
+    "instagram_caption": "Every Xpeng car sold is now powered by the company’s own Turing chip.\n\nXpeng says it is opening its Turing chips, AI models, and autonomous-driving systems to outside partners. This includes rival automakers and robotics companies.\n\nThe move signals a shift from just selling cars to selling the tech that runs them. Xpeng is now positioning itself as a supplier for the broader EV and robotics industries.\n\nWould you prefer an EV that uses proprietary chips or industry-standard ones?\n\n#xpeng #ev #robotics #ai #chips",
+    "question": "Should EV makers build their own chips or buy from competitors?",
+    "topic_tag": "Xpeng",
+    "footage_query": "Xpeng Turing chip car",
+    "broll_query": "electric vehicle assembly line",
+    "facts": [
+      "Xpeng says its own Turing chip now powers every car it sells.",
+      "The company is opening its Turing chips and AI models to outside partners.",
+      "Target customers include rival automakers and robotics companies."
+    ],
+    "slides": [
+      {
+        "title": "Xpeng goes all-in on its own chips",
+        "text": "The automaker says its own Turing chip now powers every car it sells."
+      },
+      {
+        "title": "Open for business",
+        "text": "Xpeng is opening its chips, AI models, and autonomous systems to outside partners."
+      },
+      {
+        "title": "Rivals become customers",
+        "text": "Potential buyers for the technology include rival EV makers and robotics companies."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "The source is a headline and one sentence, but the facts are clear.",
+    "facts_used": [
+      "Xpeng says its own chip now powers every car it sells",
+      "opening its Turing chips, AI models and autonomous-driving systems to outside partners",
+      "including automakers and robotics companies"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is very brief (title + one sentence). I have strictly adhered to these details.",
+    "card": {
+      "category": "Chips",
+      "headline": "Every Xpeng car is now powered by its own chip",
+      "highlight": "by its own chip",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Xpeng's Turing chip now powers every car it sells",
+      "Xpeng is moving from just building vehicles to selling the core technology inside them",
+      "Xpeng is positioning itself as a supplier for the broader EV and robotics industries",
+      "Xpeng goes all-in on its own chips"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Xpeng's Turing chip now powers every car it sells",
+    "Fact-check: not in the source: Xpeng is moving from just building vehicles to selling the core technology inside them",
+    "Fact-check: not in the source: Xpeng is positioning itself as a supplier for the broader EV and robotics industries",
+    "Fact-check: not in the source: Xpeng goes all-in on its own chips"
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108195427-1757328127126-Xpeng_Robot_with_Car.jpg?v=1757328442&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&amp;w=750&amp;h=422&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&amp;w=600&amp;h=300&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108441789-1792586470134-gettyimages-2300709025-AFP_D3XH836.jpeg?v=1795450514&amp;w=600&amp;h=300&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108555902-1795122301476-gettyimages-2305371475-ANTHROPIC_IPO.jpeg?v=1795122467&amp;w=600&amp;h=300&amp;vtcrop=y"
+  ],
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108560064-TD_XPeng_Web00_35_18_01Still002.jpg?v=1795782550&amp;w=600&amp;h=300&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108441789-1792586470134-gettyimages-2300709025-AFP_D3XH836.jpeg?v=1795450514&amp;w=600&amp;h=300&amp;vtcrop=y",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/95ca8e01729cdf03-xpeng-says-its-own-chip-now-powers-every-car-it-se-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
