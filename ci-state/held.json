@@ -713,5 +713,18 @@
     ],
     "held_at": "2026-12-01T07:02:59+00:00",
     "message_id": 232
+  },
+  "22383b6ebf4ce359": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/22383b6ebf4ce359-nvidia-local-ai-systems-give-america-private-secur.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: NVIDIA says/claims the hardware or local processing makes AI more private (the source mentions 'secure' and 'accessible, affordable and secure', but does not mention 'private')",
+      "lint: Fact-check: not in the source: NVIDIA just launched hardware (the source mentions 'The latest local AI hardware', but does not state that NVIDIA 'just launched' it)",
+      "lint: Fact-check: not in the source: NVIDIA says its new RTX Spark system gives users total control over their operating systems",
+      "lint: Fact-check: not in the source: It means you can run complex agents without sending your data to the cloud (the source mentions running on local hardware, but does not use the phrase 'complex agents' or mention 'sending your data to",
+      "lint: Fact-check: not in the source: The company claims this makes AI more private and secure by keeping your data on your own device (the source does not mention 'keeping your data on your own device')"
+    ],
+    "held_at": "2026-12-01T10:17:34+00:00",
+    "message_id": 234
   }
 }
