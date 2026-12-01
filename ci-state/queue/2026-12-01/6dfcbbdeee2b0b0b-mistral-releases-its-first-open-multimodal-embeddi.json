@@ -79,20 +79,33 @@
     "Fact-check: not in the source: for better search and organization"
   ],
   "cover_image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b.phone0.mp4",
+      "credit": "Fahd Mirza",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b.phone1.mp4",
+      "credit": "Fahd Mirza",
+      "duration": 9.0,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: Fahd Mirza",
   "article_images": [],
   "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
   "slide_media": [
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b.phone0.mp4",
+      "credit": "Video: Fahd Mirza"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b.phone1.mp4",
+      "credit": "Video: Fahd Mirza"
     },
     {
       "kind": "shot",
@@ -100,7 +113,10 @@
       "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-03.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-02.png",

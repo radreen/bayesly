@@ -1,0 +1,122 @@
+{
+  "id": "24416d2f30db07be",
+  "status": "pending_review",
+  "created_at": "2026-12-01T23:16:50+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "published": "2026-12-01T22:23:50+00:00",
+    "text": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]"
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "NVIDIA says AI agents are the new applications.",
+    "threads_post": "AI agents are the new applications putting tokens to work. NVIDIA VP Justin Boitano says trust requires infrastructure controls built specifically for these systems. The company and its partners are building these platforms for every industry to ensure they are safe and secure.\n\nShould AI agents have the same permissions as regular apps?",
+    "x_post": "NVIDIA says AI agents are the new applications. VP Justin Boitano says these agents \"put tokens to work\" and require specific security controls to be trusted. The company is building this foundation for every industry. #nvidia #aiagents",
+    "instagram_caption": "NVIDIA says AI agents are the new applications. \n\nJustin Boitano, the company’s VP of enterprise, claims that agents are the tools putting tokens to work. NVIDIA and its partners are currently building secure infrastructure meant specifically for these systems.\n\nThe goal is to create a trusted foundation for agents across every industry, using controls built for their unique needs.\n\nWould you trust an AI agent to manage your sensitive files?\n\n#ai #nvidia #aiagents #security #tech",
+    "question": "Would you trust an AI agent to manage your sensitive files?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Justin Boitano NVIDIA GTC",
+    "broll_query": "ai agents server room",
+    "facts": [
+      "NVIDIA says agents are the new applications putting tokens to work.",
+      "Justin Boitano claims trust requires infrastructure controls built specifically for agents.",
+      "NVIDIA is collaborating with partners to build secure systems for every industry."
+    ],
+    "slides": [
+      {
+        "title": "The new applications",
+        "text": "NVIDIA VP Justin Boitano says AI agents are the new apps putting tokens to work across every industry."
+      },
+      {
+        "title": "Building a trusted foundation",
+        "text": "NVIDIA and its partners are building secure, trusted infrastructure specifically for agent-based systems."
+      },
+      {
+        "title": "New security controls",
+        "text": "The company claims that trust in AI requires infrastructure controls built for the way agents function."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "The source text is a very short excerpt from a blog post.",
+    "facts_used": [
+      "Agents are the new applications putting tokens to work.",
+      "Trust requires infrastructure controls built specifically for agents.",
+      "NVIDIA and its partners are collaborating to build these systems for every industry.",
+      "shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C."
+    ],
+    "insufficient_source": true,
+    "editor_notes": "The source text is a short fragment. Claims are attributed to NVIDIA/Justin Boitano.",
+    "card": {
+      "category": "Infra",
+      "headline": "NVIDIA says agents are the new applications",
+      "highlight": "agents are the new",
+      "number": null
+    },
+    "fact_check_issues": [
+      "The company and its partners are building these platforms for every industry to ensure they are safe and secure (Threads post - 'safe and secure' phrasing and 'platforms' is slightly extrapolated, tho",
+      "The company is currently building secure infrastructure meant specifically for these systems (Instagram caption - 'currently building' uses present continuous which is not explicitly stated as happeni",
+      "The goal is to create a trusted foundation for agents across every industry, using controls built for their unique needs (Instagram caption - 'using controls built for their unique needs' and 'The goa",
+      "NVIDIA VP Justin Boitano says AI agents are the new apps putting tokens to work across every industry (Slides - adds 'across every industry' to Boitano's quote about new apps, whereas source attribute"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: The company and its partners are building these platforms for every industry to ensure they are safe and secure (Threads post - 'safe and secure' phrasing and 'platforms' is slightly extrapolated, tho",
+    "Fact-check: not in the source: The company is currently building secure infrastructure meant specifically for these systems (Instagram caption - 'currently building' uses present continuous which is not explicitly stated as happeni",
+    "Fact-check: not in the source: The goal is to create a trusted foundation for agents across every industry, using controls built for their unique needs (Instagram caption - 'using controls built for their unique needs' and 'The goa",
+    "Fact-check: not in the source: NVIDIA VP Justin Boitano says AI agents are the new apps putting tokens to work across every industry (Slides - adds 'across every industry' to Boitano's quote about new apps, whereas source attribute"
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/24416d2f30db07be-nvidia-s-justin-boitano-building-the-technology-fo-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
