@@ -1,0 +1,119 @@
+{
+  "id": "e47159510ef9d477",
+  "status": "held",
+  "created_at": "2026-12-01T21:47:24+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem",
+    "title": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)",
+    "published": "2026-12-01T21:10:00+00:00",
+    "text": "Mark Sullivan / Fast Company : AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview — With AWS Greenlight, Amazon is betting that mathematical proofs can give businesses the confidence to entrust AI agents with critical tasks."
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Amazon is using mathematical proofs to stop AI agents from breaking company rules.",
+    "threads_post": "Amazon is using mathematical proofs to stop AI agents from breaking company rules. The new AWS Greenlight service turns business policies into formal logic. If an agent tries to take a forbidden action, the system blocks it automatically. It’s currently in preview for businesses to test.\n\nWould you trust an AI agent more if its limits were backed by math?",
+    "x_post": "Amazon is using math to keep AI agents in check. The new AWS Greenlight service turns business rules into formal logic to block forbidden actions. It's now in preview to help companies trust AI with critical tasks. #AWS #AI",
+    "instagram_caption": "AWS Greenlight is using mathematical proofs to stop AI agents from going rogue. \n\nThe new service translates a company's business rules into formal logic—essentially math-based rule checking. If an AI agent tries to take an action that violates those rules, Greenlight blocks it instantly. \n\nAmazon claims this approach will give businesses the confidence to let AI handle critical tasks. The service is currently available in preview.\n\nWould you trust an AI agent more if its limits were backed by mathematical proofs?\n\n#aws #aiagents #cloudcomputing #tech #artificialintelligence",
+    "question": "Would you trust an AI agent more if its limits were backed by mathematical proofs?",
+    "topic_tag": "AWS",
+    "footage_query": "AWS Greenlight software interface",
+    "broll_query": "mathematical logic equations",
+    "facts": [
+      "AWS Greenlight turns business rules into formal logic to govern AI.",
+      "The service blocks AI agent actions that break specific company rules.",
+      "Amazon uses mathematical proofs to increase confidence in AI agents.",
+      "The service is currently available in preview for AWS users."
+    ],
+    "slides": [
+      {
+        "title": "Amazon’s new math-based guardrails",
+        "text": "AWS launched Greenlight, a service that uses mathematical proofs to stop AI agents from breaking business rules."
+      },
+      {
+        "title": "Turning rules into logic",
+        "text": "The system takes standard business rules and converts them into formal logic to create unbreakable boundaries."
+      },
+      {
+        "title": "Real-time blocking",
+        "text": "If an AI agent tries to perform an action that violates a rule, Greenlight blocks the move before it happens."
+      },
+      {
+        "title": "Now in preview",
+        "text": "Amazon is betting this automated reasoning will let companies finally trust AI with critical business tasks."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source is a clear announcement of a new AWS service with specific functionality.",
+    "facts_used": [
+      "AWS launches Greenlight",
+      "automated reasoning service that turns business rules into formal logic",
+      "blocks AI agents' actions that break them",
+      "in preview",
+      "Amazon is betting that mathematical proofs can give businesses the confidence to entrust AI agents with critical tasks"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a brief summary of a Fast Company article; functionality is clearly described but no pricing or specific customer names were included.",
+    "card": {
+      "category": "Tools",
+      "headline": "AWS Greenlight uses math to block AI agents from breaking rules",
+      "highlight": "block AI agents",
+      "number": null
+    },
+    "fact_check_issues": [
+      "The system creates 'unbreakable boundaries.'",
+      "Greenlight blocks the move 'before it happens.'",
+      "The service is currently available in preview 'for AWS users.'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The system creates 'unbreakable boundaries.'",
+    "Fact-check: not in the source: Greenlight blocks the move 'before it happens.'",
+    "Fact-check: not in the source: The service is currently available in preview 'for AWS users.'"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 84 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

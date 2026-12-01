@@ -953,5 +953,16 @@
     ],
     "held_at": "2026-12-01T21:45:48+00:00",
     "message_id": 260
+  },
+  "e47159510ef9d477": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The system creates 'unbreakable boundaries.'",
+      "lint: Fact-check: not in the source: Greenlight blocks the move 'before it happens.'",
+      "lint: Fact-check: not in the source: The service is currently available in preview 'for AWS users.'"
+    ],
+    "held_at": "2026-12-01T21:48:11+00:00",
+    "message_id": 261
   }
 }
