@@ -964,5 +964,14 @@
     ],
     "held_at": "2026-12-01T21:48:11+00:00",
     "message_id": 261
+  },
+  "34a3a49e940f5288": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Google says the update is designed to give users more specific options for how their data is used."
+    ],
+    "held_at": "2026-12-01T22:32:42+00:00",
+    "message_id": 262
   }
 }

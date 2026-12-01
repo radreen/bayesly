@@ -1,0 +1,129 @@
+{
+  "id": "34a3a49e940f5288",
+  "status": "held",
+  "created_at": "2026-12-01T22:32:05+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "published": "2026-12-01T22:15:33+00:00",
+    "text": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch . It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate. Here's how Google explained the change: We're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google is letting users opt out of AI training without deleting their search history.",
+    "threads_post": "You can now block Google from training AI on your data without losing your search history. The update covers services like Maps, Shopping, News, and Translate. Google says the setting gives users more granular control over their information. Previously, you had to turn off your entire search history to stop AI training. \n\nDo you want a personalized AI, or do you prefer total data privacy?",
+    "x_post": "Google will now let you opt out of AI training without losing your search history. The setting covers Maps, Shopping, and Search. Google claims this offers more granular control over user data. \n\nIs this enough to make you trust Google with your data? #google #ai",
+    "instagram_caption": "You no longer have to delete your search history to keep Google from training AI on your activity. \n\nGoogle is rolling out a toggle to block its AI models from using your data across Search, Maps, Shopping, and News. This reverses a policy that required users to turn off search history entirely to opt out. Google says the goal is to give people \"more granular control\" over their information. \n\nWill you opt out of AI training, or do you prefer an AI that learns from your habits?\n\n#google #ai #privacy #search #tech",
+    "question": "Will you opt out of AI training, or do you prefer an AI that learns from your habits?",
+    "topic_tag": "AI privacy",
+    "footage_query": "Google Search settings interface",
+    "broll_query": "person scrolling phone settings",
+    "facts": [
+      "Google is letting users block AI training without turning off search history.",
+      "The new setting covers Search, Maps, Shopping, Flights, News, Hotels, and Translate.",
+      "Google says the update gives users more granular control over their data."
+    ],
+    "slides": [
+      {
+        "title": "Google splits history from AI",
+        "text": "You can now block Google from training its AI models on your activity without losing your search history."
+      },
+      {
+        "title": "Covers Maps, Shopping, and more",
+        "text": "The new setting works across Search, Maps, Shopping, Flights, News, Hotels, and Translate."
+      },
+      {
+        "title": "A major policy reversal",
+        "text": "Previously, you had to turn off your \"Search Services History\" entirely to block AI training."
+      },
+      {
+        "title": "More granular control",
+        "text": "Google says the update is designed to give users more specific options for how their data is used."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source clearly details the new setting, the reversal, and the apps affected.",
+    "facts_used": [
+      "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history",
+      "It's a reversal of a policy change from earlier this year, which required you to switch off the 'Search Services History' option to block AI training",
+      "across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate",
+      "Google explained... gives you more granular control over your data"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions this was reported earlier by TechCrunch, but the Verge text provides the direct Google quote used for the facts.",
+    "card": {
+      "category": "Policy",
+      "headline": "Opt out of AI training without losing your search history",
+      "highlight": "without losing your search",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Google says the update is designed to give users more specific options for how their data is used."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Google says the update is designed to give users more specific options for how their data is used."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 80 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
