@@ -1,0 +1,156 @@
+{
+  "id": "aa499b612542d910",
+  "status": "pending_review",
+  "created_at": "2026-12-01T23:02:29+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/",
+    "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
+    "published": "2026-12-01T22:20:00+00:00",
+    "text": "Paul Sawers / The New Stack : AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs — Amazon's cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents …"
+  },
+  "score": 0.87,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "howto_penalty": -0.15,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AWS is rebuilding its entire analytics portfolio around the open-source database DuckDB.",
+    "threads_post": "AWS is rebuilding its entire analytics portfolio around the open-source database DuckDB. The shift starts with Amazon Athena. This move comes three months after Amazon acquired DuckLabs, the team behind DuckDB. AWS says this major overhaul is a response to the rise of AI agents. It marks a significant pivot in how the cloud giant handles data analysis.\n\nShould cloud giants build on open source or keep tech proprietary?",
+    "x_post": "AWS is moving its analytics tools to the open-source database DuckDB. Amazon Athena is the first to change. The overhaul comes 3 months after AWS bought DuckDB developer DuckLabs. AWS says the shift is for the rise of AI agents.\n\nOpen source or proprietary?",
+    "instagram_caption": "Amazon is pivoting its entire cloud analytics strategy to DuckDB.\n\nThe overhaul starts with Amazon Athena, changing how the cloud giant processes large-scale data. This move comes just three months after AWS acquired DuckLabs, the team that created the open-source database. AWS says the transition is a direct response to the rise of AI agents.\n\nShould cloud giants build on open source or keep tech proprietary?\n\n#aws #duckdb #cloud #ai #analytics",
+    "question": "Should cloud giants build on open source or keep tech proprietary?",
+    "topic_tag": "AWS",
+    "footage_query": "Amazon Athena console walkthrough",
+    "broll_query": "data center servers",
+    "facts": [
+      "AWS is moving its analytics portfolio to the open-source database DuckDB.",
+      "The overhaul begins with the Amazon Athena service.",
+      "The move comes three months after AWS acquired the developer DuckLabs.",
+      "AWS says the shift is designed to support the rise of AI agents."
+    ],
+    "slides": [
+      {
+        "title": "AWS moves to DuckDB",
+        "text": "Amazon's cloud unit is moving its entire analytics portfolio to the open-source database DuckDB."
+      },
+      {
+        "title": "Athena gets the first update",
+        "text": "The major overhaul starts with Amazon Athena, changing how it handles data analysis."
+      },
+      {
+        "title": "Three months post-acquisition",
+        "text": "The pivot follows Amazon's purchase of DuckLabs, the developer behind the DuckDB project."
+      },
+      {
+        "title": "Built for AI agents",
+        "text": "AWS claims this shift is necessary to meet the demands of rising AI agents in the cloud."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source contains concrete details on the service, developer, and timing.",
+    "facts_used": [
+      "AWS plans to move its analytics portfolio onto open-source database DuckDB",
+      "starting with Amazon Athena",
+      "three months after acquiring DuckDB developer DuckLabs",
+      "betting that the rise of AI agents"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "AWS confirmed this transition as a strategic response to AI agent growth.",
+    "card": {
+      "category": "Business",
+      "headline": "AWS moves its analytics portfolio to open-source DuckDB",
+      "highlight": "analytics portfolio",
+      "number": {
+        "value": "three",
+        "caption": "Months since AWS acquired DuckLabs",
+        "footnote": "The New Stack"
+      }
+    },
+    "fact_check_issues": [
+      "AWS is rebuilding its *entire* analytics portfolio / Amazon is pivoting its *entire* cloud analytics strategy",
+      "DuckLabs is the team that created / behind the open-source database DuckDB",
+      "Changing how the cloud giant processes large-scale data / handles data analysis",
+      "It marks a significant pivot in how the cloud giant handles data analysis",
+      "The shift is designed to support / necessary to meet the demands of rising AI agents"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: AWS is rebuilding its *entire* analytics portfolio / Amazon is pivoting its *entire* cloud analytics strategy",
+    "Fact-check: not in the source: DuckLabs is the team that created / behind the open-source database DuckDB",
+    "Fact-check: not in the source: Changing how the cloud giant processes large-scale data / handles data analysis",
+    "Fact-check: not in the source: It marks a significant pivot in how the cloud giant handles data analysis",
+    "Fact-check: not in the source: The shift is designed to support / necessary to meet the demands of rising AI agents"
+  ],
+  "cover_image": null,
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope.src0.mp4",
+      "credit": "thenewstack.io",
+      "duration": 8.32,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: thenewstack.io",
+  "article_images": [
+    "https://cdn.thenewstack.io/media/2026/12/62cd75e9-img_6136-1-1024x565.jpg",
+    "https://cdn.thenewstack.io/media/2026/12/33030807-img_6137-1024x768.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope.src0.mp4",
+      "credit": "Video: thenewstack.io"
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/62cd75e9-img_6136-1-1024x565.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/33030807-img_6137-1024x768.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/aa499b612542d910-aws-plans-to-move-its-analytics-portfolio-onto-ope-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'three' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

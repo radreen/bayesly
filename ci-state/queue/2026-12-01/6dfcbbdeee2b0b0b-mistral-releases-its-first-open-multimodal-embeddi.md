@@ -1,6 +1,6 @@
 # REVIEW: Mistral releases its first open multimodal embedding model and it rivals systems six times its size
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Decoder (press, reliability 0.75)
 - Link: https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/
 - Published: 2026-12-01T21:12:55+00:00

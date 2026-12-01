@@ -910,17 +910,18 @@
     "decided_at": "2026-12-01T20:45:51+00:00"
   },
   "6dfcbbdeee2b0b0b": {
-    "status": "pending",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.json",
     "reasons": [
       "lint: Fact-check: not in the source: for better search and organization",
       "image: card.number '6x' not found in the source text; number slide dropped."
     ],
     "held_at": "2026-12-01T21:36:09+00:00",
-    "message_id": 257
+    "message_id": 257,
+    "decided_at": "2026-12-01T23:01:24+00:00"
   },
   "c6155b2c0e2141dd": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c6155b2c0e2141dd-there-s-a-lot-of-open-source-robotics-data-all-of.json",
     "reasons": [
       "lint: Fact-check: not in the source: Robotics developers are sharing data at a record pace",
@@ -930,10 +931,11 @@
       "lint: Fact-check: not in the source: This was the standout finding in the latest report on the open-source landscape"
     ],
     "held_at": "2026-12-01T21:36:17+00:00",
-    "message_id": 258
+    "message_id": 258,
+    "decided_at": "2026-12-01T23:01:25+00:00"
   },
   "f800ce5db16a61aa": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.json",
     "reasons": [
       "lint: Fact-check: not in the source: AI agents need a way to browse the web like humans do",
@@ -943,19 +945,21 @@
       "lint: Fact-check: not in the source: browse the web much like a person would"
     ],
     "held_at": "2026-12-01T21:36:29+00:00",
-    "message_id": 259
+    "message_id": 259,
+    "decided_at": "2026-12-01T23:01:25+00:00"
   },
   "0002da8f9802d92e": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/0002da8f9802d92e-anthropic-seemed-poised-to-end-privacy-then-its-re.json",
     "reasons": [
       "lint: Fact-check: not in the source: the posts specify that 2048-bit RSA secures 'bank transfers' / 'used by banks', whereas the source text states it is vital to 'internet platforms, financial infrastructure, and cryptocurrency'"
     ],
     "held_at": "2026-12-01T21:45:48+00:00",
-    "message_id": 260
+    "message_id": 260,
+    "decided_at": "2026-12-01T23:01:26+00:00"
   },
   "e47159510ef9d477": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/e47159510ef9d477-aws-launches-greenlight-an-automated-reasoning-ser.json",
     "reasons": [
       "lint: Fact-check: not in the source: The system creates 'unbreakable boundaries.'",
@@ -963,15 +967,17 @@
       "lint: Fact-check: not in the source: The service is currently available in preview 'for AWS users.'"
     ],
     "held_at": "2026-12-01T21:48:11+00:00",
-    "message_id": 261
+    "message_id": 261,
+    "decided_at": "2026-12-01T23:01:27+00:00"
   },
   "34a3a49e940f5288": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi.json",
     "reasons": [
       "lint: Fact-check: not in the source: Google says the update is designed to give users more specific options for how their data is used."
     ],
     "held_at": "2026-12-01T22:32:42+00:00",
-    "message_id": 262
+    "message_id": 262,
+    "decided_at": "2026-12-01T23:01:27+00:00"
   }
 }
