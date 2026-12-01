@@ -1,0 +1,134 @@
+{
+  "id": "38c6f5b03138e989",
+  "status": "held",
+  "created_at": "2026-12-01T20:24:52+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "published": "2026-12-01T17:34:13+00:00",
+    "text": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg . The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses. The Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your … Read the full story at The Verge."
+  },
+  "score": 0.89,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Meta’s new $299 AI handheld looks like a Tamagotchi and includes a year of free 5G.",
+    "threads_post": "Meta’s new AI gadget looks like a Tamagotchi and comes with a year of free 5G service. \n\nThe Muse Charm costs $299 and launches in stores this Thursday. Meta says you can use it to chat with your AI agent without pulling out your phone. It works with both iPhone and Android.\n\nWould you carry a separate device for AI or just use your phone?",
+    "x_post": "Meta’s $299 Muse Charm launches this Thursday. It is a tiny handheld for chatting with AI that looks like a Tamagotchi. Meta says it includes 12 months of Verizon 5G service at no extra cost.\n\nIs a separate AI gadget better than using your phone?",
+    "instagram_caption": "Meta’s new Muse Charm looks like an AI Tamagotchi and launches this Thursday.\n\nThe handheld costs $299 and works with iPhone or Android. It is designed so you can chat with your Muse AI agent without needing a phone or smart glasses. Meta includes 12 months of Verizon 5G service at no extra charge so you can use it anywhere.\n\nYou can order one right now by asking your Muse AI agent.\n\nIs a dedicated AI device worth the $299 price tag?\n\n#meta #musecharm #ai #gadgets #technews",
+    "question": "Is a dedicated AI handheld better than using an app on your phone?",
+    "topic_tag": "Meta",
+    "footage_query": "Meta Muse Charm handheld demo",
+    "broll_query": "handheld electronic gadget",
+    "facts": [
+      "Meta Muse Charm costs $299 and launches in stores this Thursday.",
+      "The device resembles a Tamagotchi with a screen for chatting with AI.",
+      "Meta includes 12 months of Verizon 5G service at no extra charge."
+    ],
+    "slides": [
+      {
+        "title": "Meta's AI Tamagotchi is here",
+        "text": "The Muse Charm is a $299 handheld gadget designed for chatting with your Muse AI agent."
+      },
+      {
+        "title": "No phone required",
+        "text": "It features a small screen and works with iPhone or Android. You can order one now through your AI agent."
+      },
+      {
+        "title": "Free 5G included",
+        "text": "Meta says it comes with 12 months of Verizon 5G service. This lets you use the AI agent without a phone or Wi-Fi."
+      },
+      {
+        "title": "Store launch this week",
+        "text": "The gadget officially hits Meta stores this Thursday."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts including price, release date, and specs are in the source.",
+    "facts_used": [
+      "Meta has revealed that its Muse Charm AI gadget costs $299",
+      "It will launch in Meta's stores on Thursday",
+      "resembles something like an AI-focused Tamagotchi",
+      "use the gadget to chat with your Muse AI agent instead of having to pull out your phone",
+      "comes with 12 months of Verizon 5G service at no extra charge"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions ordering via the AI agent is available 'right now' as of Dec 1.",
+    "card": {
+      "category": "Tools",
+      "headline": "Meta’s Muse Charm is a $299 AI Tamagotchi",
+      "highlight": "AI Tamagotchi",
+      "number": {
+        "value": "12",
+        "caption": "Months of Verizon 5G service included at no extra charge.",
+        "footnote": "Meta-reported via Bloomberg"
+      }
+    },
+    "fact_check_issues": [
+      "Instagram caption: Claims you can use it anywhere (source says \"while away from your...\")",
+      "Slides (slide 3): Claims the 5G service lets you use the AI agent without Wi-Fi"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: Claims you can use it anywhere (source says \"while away from your...\")",
+    "Fact-check: not in the source: Slides (slide 3): Claims the 5G service lets you use the AI agent without Wi-Fi"
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

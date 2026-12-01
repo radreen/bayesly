@@ -887,5 +887,15 @@
     ],
     "held_at": "2026-12-01T20:03:14+00:00",
     "message_id": 250
+  },
+  "38c6f5b03138e989": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/38c6f5b03138e989-muse-charm-launches-this-week-and-it-s-going-on-sa.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption: Claims you can use it anywhere (source says \"while away from your...\")",
+      "lint: Fact-check: not in the source: Slides (slide 3): Claims the 5G service lets you use the AI agent without Wi-Fi"
+    ],
+    "held_at": "2026-12-01T20:25:30+00:00",
+    "message_id": 251
   }
 }
