@@ -754,5 +754,16 @@
     ],
     "held_at": "2026-12-01T10:47:43+00:00",
     "message_id": 236
+  },
+  "37528cf87bf20fa9": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/37528cf87bf20fa9-securing-the-enterprise-with-ai-detection-and-resp.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption: 'email customers'",
+      "lint: Fact-check: not in the source: Instagram caption: 'Would you trust an AI agent with your work email password?'",
+      "lint: Fact-check: not in the source: Slides (Slide 2): 'send emails to summarize customer briefings'"
+    ],
+    "held_at": "2026-12-01T13:19:25+00:00",
+    "message_id": 238
   }
 }
