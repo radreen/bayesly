@@ -1,0 +1,140 @@
+{
+  "id": "438f207c19c2f9aa",
+  "status": "held",
+  "created_at": "2026-12-01T19:17:03+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+    "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+    "published": "2026-12-01T18:23:26+00:00",
+    "text": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Cerebras stock jumped 19% on a new AI inference partnership with Nvidia.",
+    "threads_post": "Cerebras stock jumped 19% after the company announced a partnership with Nvidia. The deal aims to combine hardware from both companies through Nvidia’s Dynamo software system. The partnership focuses on AI inference. Is this partnership more of a win for Nvidia or for Cerebras?",
+    "x_post": "Cerebras stock soared 19% on a new partnership with Nvidia. The companies will link their hardware using Nvidia’s Dynamo software system for AI inference. #chips #nvidia",
+    "instagram_caption": "Cerebras stock soared 19% after announcing a partnership with Nvidia. They plan to combine their hardware through Nvidia’s Dynamo software system. The collaboration targets AI inference. Is this partnership more of a win for Nvidia or for Cerebras? \n\n#chips #nvidia #ai #cerebras #fintech",
+    "question": "Is this partnership more of a win for Nvidia or for Cerebras?",
+    "topic_tag": "Chips",
+    "footage_query": "Cerebras WSE-3 chip",
+    "broll_query": "semiconductor chips wafer",
+    "facts": [
+      "Cerebras stock rose 19% after the partnership was announced.",
+      "Hardware from both companies will be combined via Nvidia’s Dynamo.",
+      "The partnership focuses on AI inference."
+    ],
+    "slides": [
+      {
+        "title": "Stock jumps 19%",
+        "text": "Cerebras shares surged following the news of a partnership with Nvidia."
+      },
+      {
+        "title": "Combining hardware",
+        "text": "The companies will integrate their hardware systems to work together."
+      },
+      {
+        "title": "Dynamo software",
+        "text": "Nvidia’s Dynamo system will be used to link the two hardware platforms."
+      },
+      {
+        "title": "Inference focus",
+        "text": "The deal specifically targets AI inference, where models process new data."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is very brief but provides the core factual points.",
+    "facts_used": [
+      "Cerebras stock soars 19%",
+      "Nvidia AI inference partnership",
+      "combine both companies' hardware through Nvidia's Dynamo software system"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is extremely short (one sentence + title). The partnership details on 'Dynamo' are specific, but broader implications are not in the text.",
+    "card": {
+      "category": "Chips",
+      "headline": "Cerebras stock jumps 19% on Nvidia partnership",
+      "highlight": "stock jumps 19%",
+      "number": {
+        "value": "19%",
+        "caption": "Increase in Cerebras stock price",
+        "footnote": "Market data reported by CNBC"
+      }
+    },
+    "fact_check_issues": [
+      "Cerebras stock jumped/soared/surged 19% after the partnership was announced",
+      "The partnership focuses/targets AI inference",
+      "Where models process new data"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Cerebras stock jumped/soared/surged 19% after the partnership was announced",
+    "Fact-check: not in the source: The partnership focuses/targets AI inference",
+    "Fact-check: not in the source: Where models process new data"
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108561580-17961414161796141414-49974352785-1080pnbcnews.jpg?v=1796141415&amp;w=750&amp;h=422&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108551140-17945870321794587030-49615438481-1080pnbcnews.jpg?v=1794587031&amp;w=750&amp;h=422&amp;vtcrop=y"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108561580-17961414161796141414-49974352785-1080pnbcnews.jpg?v=1796141415&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108551140-17945870321794587030-49615438481-1080pnbcnews.jpg?v=1794587031&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '19%' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

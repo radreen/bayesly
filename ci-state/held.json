@@ -842,5 +842,17 @@
     ],
     "held_at": "2026-12-01T19:03:07+00:00",
     "message_id": 246
+  },
+  "438f207c19c2f9aa": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/438f207c19c2f9aa-cerebras-stock-soars-19-on-nvidia-ai-inference-par.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Cerebras stock jumped/soared/surged 19% after the partnership was announced",
+      "lint: Fact-check: not in the source: The partnership focuses/targets AI inference",
+      "lint: Fact-check: not in the source: Where models process new data",
+      "image: card.number '19%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-01T19:17:42+00:00",
+    "message_id": 247
   }
 }
