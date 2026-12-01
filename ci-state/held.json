@@ -854,5 +854,16 @@
     ],
     "held_at": "2026-12-01T19:17:42+00:00",
     "message_id": 247
+  },
+  "cdef79e1a209bba9": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/cdef79e1a209bba9-forget-the-hyperbole-here-s-what-anthropic-s-encry.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Researchers claim the cost of 2^1,000 quantum operations required for the attack is far beyond current or near-future capabilities.",
+      "lint: Fact-check: not in the source: Your bank accounts are safe for now.",
+      "image: card.number '10^3131' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-01T19:33:05+00:00",
+    "message_id": 248
   }
 }
