@@ -829,5 +829,18 @@
     ],
     "held_at": "2026-12-01T18:47:52+00:00",
     "message_id": 245
+  },
+  "54892e833f2526c3": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: Instagram caption claim that reliability is becoming a main differentiator for companies choosing which AI to use",
+      "lint: Fact-check: not in the source: Instagram caption quote-style concept: 'Do you care more about an AI's speed or its honesty?'",
+      "lint: Fact-check: not in the source: Slides claim that safety tests are 'more critical than ever'"
+    ],
+    "held_at": "2026-12-01T19:03:07+00:00",
+    "message_id": 246
   }
 }

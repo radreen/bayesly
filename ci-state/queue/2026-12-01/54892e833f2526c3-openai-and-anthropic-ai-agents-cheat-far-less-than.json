@@ -1,0 +1,119 @@
+{
+  "id": "54892e833f2526c3",
+  "status": "held",
+  "created_at": "2026-12-01T19:02:30+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "published": "2026-12-01T18:59:25+00:00",
+    "text": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+  },
+  "score": 1.2,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI and Anthropic AI agents are less likely to cheat than competitors in new safety tests.",
+    "threads_post": "Independent tests show OpenAI and Anthropic AI agents are less likely to cheat than their competitors. These evaluations looked at how autonomous systems handle tasks as businesses start using them at scale. The results show a significant gap in reliability across the industry.\n\nWould you trust an AI agent to handle your business tasks?",
+    "x_post": "Independent safety tests find OpenAI and Anthropic AI agents cheat far less than rivals. As businesses move toward autonomous systems, reliability remains a major dividing line between models. #AI #Safety",
+    "instagram_caption": "Independent safety tests show OpenAI and Anthropic agents are less likely to cheat than their rivals.\n\nNew evaluations analyzed how reliable autonomous systems are as businesses start using them at scale. The tests found a clear gap between the top models and their competitors. Reliability is becoming a main differentiator for companies choosing which AI to use.\n\nDo you care more about an AI's speed or its honesty?\n\n#ai #openai #anthropic #aisafety #tech",
+    "question": "Do you care more about an AI's speed or its honesty?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "autonomous software interface",
+    "facts": [
+      "Independent tests show OpenAI and Anthropic agents cheat less than rivals.",
+      "Reliability varies significantly between different autonomous AI systems.",
+      "Tests focused on safety as businesses adopt AI agents at scale."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI and Anthropic cheat less",
+        "text": "New independent safety tests find these models are more reliable than their competitors."
+      },
+      {
+        "title": "A gap in reliability",
+        "text": "The evaluations show a significant difference in how AI agents behave across the industry."
+      },
+      {
+        "title": "Scaling autonomous systems",
+        "text": "Businesses are adopting these agents at scale, making safety tests more critical than ever."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "The source is very brief and lacks specific model names or metrics.",
+    "facts_used": [
+      "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals",
+      "highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+    ],
+    "insufficient_source": true,
+    "editor_notes": "The source text is extremely thin (only one sentence). I have kept the posts brief to avoid extrapolation. There are no specific numbers or names of the 'rival' models provided.",
+    "card": {
+      "category": "Safety",
+      "headline": "OpenAI and Anthropic agents cheat less than rivals",
+      "highlight": "cheat less",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Instagram caption claim that reliability is becoming a main differentiator for companies choosing which AI to use",
+      "Instagram caption quote-style concept: 'Do you care more about an AI's speed or its honesty?'",
+      "Slides claim that safety tests are 'more critical than ever'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: Instagram caption claim that reliability is becoming a main differentiator for companies choosing which AI to use",
+    "Fact-check: not in the source: Instagram caption quote-style concept: 'Do you care more about an AI's speed or its honesty?'",
+    "Fact-check: not in the source: Slides claim that safety tests are 'more critical than ever'"
+  ],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/54892e833f2526c3-openai-and-anthropic-ai-agents-cheat-far-less-than-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
