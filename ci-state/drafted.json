@@ -758,5 +758,9 @@
   "f800ce5db16a61aa": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.json",
     "drafted_at": "2026-12-01T21:02:33+00:00"
+  },
+  "6dfcbbdeee2b0b0b": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.json",
+    "drafted_at": "2026-12-01T21:35:12+00:00"
   }
 }

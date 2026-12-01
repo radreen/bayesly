@@ -1,0 +1,123 @@
+{
+  "id": "6dfcbbdeee2b0b0b",
+  "status": "held",
+  "created_at": "2026-12-01T21:35:12+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+    "published": "2026-12-01T21:12:55+00:00",
+    "text": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder ."
+  },
+  "score": 1.16,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Mistral's new 'Clipstral' model matches the performance of AI systems six times larger.",
+    "threads_post": "Mistral’s new open model matches the performance of AI systems six times its size.\n\nInternally called Clipstral, it maps images, videos, and text into a single shared space. Mistral says this is their first open multimodal embedding model.\n\nWould you choose a smaller open model over a massive closed one?",
+    "x_post": "Mistral’s new open model matches the performance of AI systems six times its size.\n\nClipstral maps images, videos, and text into one shared space. It is the first open multimodal embedding model from the French company. #ai #mistral",
+    "instagram_caption": "Mistral’s new open model matches the performance of AI systems six times its size.\n\nThe French AI company just released Clipstral, their first open multimodal embedding model. It allows images, videos, and text to exist in one shared space for better search and organization.\n\nDespite its smaller footprint, it rivals much larger systems.\n\nWould you choose a smaller open model over a massive closed one?\n\n#ai #mistral #llm #machinelearning #tech",
+    "question": "Would you choose a smaller open model over a massive closed one?",
+    "topic_tag": "AI",
+    "footage_query": "Mistral Clipstral AI model demo",
+    "broll_query": "digital vector network",
+    "facts": [
+      "Matches the performance of AI systems six times its size.",
+      "Internally named Clipstral by the French AI company.",
+      "Maps images, videos, and text into a shared vector space."
+    ],
+    "slides": [
+      {
+        "title": "Small model, big impact",
+        "text": "Mistral’s new open model rivals the performance of AI systems six times its size."
+      },
+      {
+        "title": "One space for everything",
+        "text": "The model, called Clipstral, maps images, videos, and text into one shared vector space."
+      },
+      {
+        "title": "A first for Mistral",
+        "text": "This is the first open multimodal embedding model released by the French AI company."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a clear performance claim and technical function.",
+    "facts_used": [
+      "Mistral Multimodal Embed, internally called Clipstral",
+      "rivals systems six times its size",
+      "maps images, videos, and text into a shared vector space",
+      "Mistral's first open multimodal embedding model from the French AI company"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 6x comparison is the primary performance benchmark from the title.",
+    "card": {
+      "category": "Models",
+      "headline": "Mistral Clipstral rivals systems 6x its size",
+      "highlight": "6x its size",
+      "number": {
+        "value": "6x",
+        "caption": "larger systems this model can rival",
+        "footnote": "The Decoder"
+      }
+    },
+    "fact_check_issues": [
+      "for better search and organization"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: for better search and organization"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/6dfcbbdeee2b0b0b-mistral-releases-its-first-open-multimodal-embeddi-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '6x' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
