@@ -1,6 +1,6 @@
 # REVIEW: Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million
 
-- Status: **held** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: The Decoder (press, reliability 0.75)
 - Link: https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/
 - Published: 2026-12-01T20:34:41+00:00

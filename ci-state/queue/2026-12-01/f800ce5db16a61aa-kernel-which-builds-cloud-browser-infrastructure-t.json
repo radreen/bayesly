@@ -1,0 +1,131 @@
+{
+  "id": "f800ce5db16a61aa",
+  "status": "pending_review",
+  "created_at": "2026-12-01T21:02:33+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m",
+    "title": "Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)",
+    "published": "2026-12-01T20:55:01+00:00",
+    "text": "J.D. Capelouto / Semafor : Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation — AI startup Kernel, which makes cloud-based browsers for AI agents to navigate websites and complete tasks, has secured $60 million …"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Kernel raised $60M to build cloud browsers that let AI agents navigate websites and manage logins.",
+    "threads_post": "AI agents need a way to browse the web like humans do. Kernel just raised $60M to build the cloud browser infrastructure that lets them navigate websites, maintain logins, and finish tasks autonomously. The Series B funding values the company at $600M.\n\nShould agents have their own logins, or should they use ours?",
+    "x_post": "Kernel raised $60M to build cloud browsers for AI agents. The infrastructure lets agents log into sites and complete tasks just like a human would. The startup is now valued at $600M. #ai #startups",
+    "instagram_caption": "AI agents are getting their own cloud-based browsers. Kernel has raised $60M to build infrastructure that helps agents navigate websites and complete tasks. \n\nThe system allows AI to maintain its own logins and browse the web much like a person would. This Series B round brings Kernel's valuation to $600M.\n\nShould agents have their own logins, or should they use ours?\n\n#ai #startups #automation #tech",
+    "question": "Should agents have their own logins, or should they use ours?",
+    "topic_tag": "AI agents",
+    "footage_query": "Kernel AI agent browser",
+    "broll_query": "cloud browser code",
+    "facts": [
+      "Kernel raised $60M in a Series B funding round.",
+      "The startup is now valued at $600M.",
+      "Kernel builds cloud browser infrastructure for AI agents.",
+      "The tools allow AI to navigate websites and maintain logins."
+    ],
+    "slides": [
+      {
+        "title": "AI agents are getting browsers",
+        "text": "Kernel raised $60M to build cloud infrastructure that helps AI navigate the web."
+      },
+      {
+        "title": "How it works",
+        "text": "The company builds cloud-based browsers where agents can maintain logins and complete tasks autonomously."
+      },
+      {
+        "title": "A $600M valuation",
+        "text": "This Series B funding shows the growing demand for infrastructure that lets agents act like humans online."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, including valuation and funding, are explicitly in the source.",
+    "facts_used": [
+      "Kernel... raised a $60M Series B",
+      "at a $600M valuation",
+      "builds cloud browser infrastructure to let AI agents navigate websites, maintain logins",
+      "makes cloud-based browsers for AI agents to navigate websites and complete tasks"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a Semafor report via Techmeme; funding and valuation are the core facts.",
+    "card": {
+      "category": "Infra",
+      "headline": "Kernel raises $60M for AI agent browser infrastructure",
+      "highlight": "AI agent browser",
+      "number": {
+        "value": "$60M",
+        "caption": "Series B funding round",
+        "footnote": "As reported by Semafor"
+      }
+    },
+    "fact_check_issues": [
+      "AI agents need a way to browse the web like humans do",
+      "finish tasks autonomously",
+      "Should agents have their own logins, or should they use ours?",
+      "just like a human would",
+      "browse the web much like a person would"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: AI agents need a way to browse the web like humans do",
+    "Fact-check: not in the source: finish tasks autonomously",
+    "Fact-check: not in the source: Should agents have their own logins, or should they use ours?",
+    "Fact-check: not in the source: just like a human would",
+    "Fact-check: not in the source: browse the web much like a person would"
+  ],
+  "cover_image": "https://img.semafor.com/889efc23fe94a34be44bdd761166222c2f6d28ec-2810x2037.jpg?rect=0,282,2810,1475&w=1200&h=630&q=75&auto=format",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

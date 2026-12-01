@@ -77,20 +77,33 @@
     "Fact-check: not in the source: Amazon just released Ergo"
   ],
   "cover_image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1.phone0.mp4",
+      "credit": "AWS Developers",
+      "duration": 9.033333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1.phone1.mp4",
+      "credit": "AWS Developers",
+      "duration": 9.033333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: AWS Developers",
   "article_images": [],
   "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin.page.jpg",
   "slide_media": [
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1.phone0.mp4",
+      "credit": "Video: AWS Developers"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1.phone1.mp4",
+      "credit": "Video: AWS Developers"
     },
     {
       "kind": "shot",
@@ -98,7 +111,10 @@
       "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin-03.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin-02.png",
