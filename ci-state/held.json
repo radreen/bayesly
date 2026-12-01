@@ -726,5 +726,18 @@
     ],
     "held_at": "2026-12-01T10:17:34+00:00",
     "message_id": 234
+  },
+  "63c1a6bc34181006": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Model Risk Bench is used for 'stress-testing AI safety'",
+      "lint: Fact-check: not in the source: The suite is for 'stress-testing'",
+      "lint: Fact-check: not in the source: Model Risk Bench is a 'new' suite",
+      "lint: Fact-check: not in the source: The tool helps identify 'safety' risks specifically (rather than general model risks)",
+      "lint: Fact-check: not in the source: The tool helps see if safety fixes 'actually work'"
+    ],
+    "held_at": "2026-12-01T10:34:46+00:00",
+    "message_id": 235
   }
 }

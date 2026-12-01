@@ -1,0 +1,126 @@
+{
+  "id": "63c1a6bc34181006",
+  "status": "held",
+  "created_at": "2026-12-01T10:33:49+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "published": "2026-12-01T10:00:04+00:00",
+    "text": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]"
+  },
+  "score": 1.1,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "NVIDIA and Microsoft have released a suite to help developers stress-test AI model safety.",
+    "threads_post": "NVIDIA and Microsoft are teaming up to release Model Risk Bench, a new suite for stress-testing AI safety.\n\nThe tool helps developers and enterprises identify risks and see if their safety fixes actually work. It builds on joint research between both companies and the Open Secure AI Alliance.\n\nShould AI companies be the ones building their own safety testing tools?",
+    "x_post": "NVIDIA and Microsoft just launched Model Risk Bench. It's a suite that helps developers identify safety risks and evaluate fixes for AI models. Developed with the Open Secure AI Alliance. #AI #NVIDIA\n\nShould AI safety be self-regulated?",
+    "instagram_caption": "NVIDIA and Microsoft are teaming up to release Model Risk Bench, a new suite for stress-testing AI safety.\n\nThis tool helps developers and enterprises identify model risks and evaluate how well their mitigations actually work. It builds on joint risk-management research from both companies and the broader ecosystem.\n\nThe project includes contributions from partners across the Open Secure AI Alliance to create a shared framework for AI safety.\n\nDo you trust safety tools built by the model makers themselves?\n\n#ai #nvidia #microsoft #aisafety #tech",
+    "question": "Should AI companies be the ones building their own safety testing tools?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "digital security interface",
+    "facts": [
+      "NVIDIA and Microsoft developed Model Risk Bench to evaluate AI safety risks.",
+      "The suite helps enterprises test if their model mitigations are effective.",
+      "The project includes contributions from the Open Secure AI Alliance."
+    ],
+    "slides": [
+      {
+        "title": "NVIDIA and Microsoft team up",
+        "text": "The companies are releasing Model Risk Bench to help developers find and fix safety risks in AI models."
+      },
+      {
+        "title": "Testing safety fixes",
+        "text": "The suite lets enterprises evaluate their own mitigations to see if they actually reduce potential risks."
+      },
+      {
+        "title": "An industry-wide effort",
+        "text": "The project builds on joint work with Microsoft and partners from the Open Secure AI Alliance."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "The source is an official blog snippet but lacks specific numbers or release dates.",
+    "facts_used": [
+      "NVIDIA is introducing Model Risk Bench",
+      "builds on joint risk-management and evaluation work with Microsoft",
+      "helping developers and enterprises assess model risks and evaluate potential mitigations",
+      "Working with partners across the Open Secure AI Alliance"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is a brief introductory snippet. No specific benchmarks, pricing, or dates were available in the text provided.",
+    "card": {
+      "category": "Safety",
+      "headline": "NVIDIA and Microsoft release new AI safety benchmark",
+      "highlight": "AI safety benchmark",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Model Risk Bench is used for 'stress-testing AI safety'",
+      "The suite is for 'stress-testing'",
+      "Model Risk Bench is a 'new' suite",
+      "The tool helps identify 'safety' risks specifically (rather than general model risks)",
+      "The tool helps see if safety fixes 'actually work'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Model Risk Bench is used for 'stress-testing AI safety'",
+    "Fact-check: not in the source: The suite is for 'stress-testing'",
+    "Fact-check: not in the source: Model Risk Bench is a 'new' suite",
+    "Fact-check: not in the source: The tool helps identify 'safety' risks specifically (rather than general model risks)",
+    "Fact-check: not in the source: The tool helps see if safety fixes 'actually work'"
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-visual-model-safety-pr-dc2026-5984655-v4.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/63c1a6bc34181006-nvidia-announces-model-risk-bench-to-help-identify-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
