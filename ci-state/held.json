@@ -897,5 +897,15 @@
     ],
     "held_at": "2026-12-01T20:25:30+00:00",
     "message_id": 251
+  },
+  "b308af417c2634f1": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/b308af417c2634f1-amazon-pitches-open-weight-model-ergo-against-chin.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Amazon just released Ergo",
+      "image: card.number '74.2%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-01T20:39:14+00:00",
+    "message_id": 252
   }
 }
