@@ -1,0 +1,128 @@
+{
+  "id": "9a9f3f315ac37cb4",
+  "status": "held",
+  "created_at": "2026-12-01T18:03:07+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research",
+    "title": "Google DeepMind releases CellGemma, an open foundation model for predicting cellular responses to therapeutic candidates, built on the Gemma 4 E4B architecture (Sabrina Ortiz/The Deep View)",
+    "published": "2026-12-01T17:10:01+00:00",
+    "text": "Sabrina Ortiz / The Deep View : Google DeepMind releases CellGemma, an open foundation model for predicting cellular responses to therapeutic candidates, built on the Gemma 4 E4B architecture — Every drug that reaches a patient begins with a question no one can fully answer: how will the cells respond?"
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google DeepMind’s new open model predicts how human cells react to drug candidates.",
+    "threads_post": "Google DeepMind's new open model can predict how human cells will react to new drugs before they ever reach a patient.\n\nCalled CellGemma, it is built on the Gemma 4 E4B architecture to help identify therapeutic candidates. Researchers can use it to model cellular responses that the company says were previously difficult to fully answer.\n\nIs open-sourcing medical AI a safety risk or a research necessity?",
+    "x_post": "Google DeepMind just released CellGemma. It is an open model that predicts how human cells respond to new drugs.\n\nIt uses the Gemma 4 E4B architecture to help find new therapeutic candidates. \n\nShould medical AI like this always be open source? #AI #DeepMind",
+    "instagram_caption": "Google DeepMind's new open model predicts how human cells will react to drug candidates.\n\nCalled CellGemma, the model is built on the Gemma 4 E4B architecture. It is designed to help researchers understand cellular responses early in the drug discovery process. DeepMind says it addresses the question of how cells respond to therapy—a key hurdle for every new medicine.\n\nIs open-sourcing medical AI a safety risk or a research necessity?\n\n#ai #google #deepmind #biotech #research",
+    "question": "Is open-sourcing medical AI a safety risk or a research necessity?",
+    "topic_tag": "Google DeepMind",
+    "footage_query": "Google DeepMind CellGemma lab visualization",
+    "broll_query": "microscope cell research",
+    "facts": [
+      "Built on the Gemma 4 E4B architecture",
+      "Predicts cellular responses to therapeutic candidates",
+      "Released as an open foundation model by Google DeepMind"
+    ],
+    "slides": [
+      {
+        "title": "Predicting how cells react to drugs",
+        "text": "Google DeepMind released CellGemma, an open model that predicts cellular responses to new therapeutic candidates."
+      },
+      {
+        "title": "Built on Gemma 4",
+        "text": "The new foundation model is built using the Gemma 4 E4B architecture to help speed up drug research."
+      },
+      {
+        "title": "Open for research",
+        "text": "DeepMind made CellGemma open to help scientists answer how human cells will respond to a medicine before it reaches a patient."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source is a specific announcement with clear technical details.",
+    "facts_used": [
+      "Google DeepMind releases CellGemma",
+      "open foundation model for predicting cellular responses to therapeutic candidates",
+      "built on the Gemma 4 E4B architecture",
+      "Every drug that reaches a patient begins with a question no one can fully answer: how will the cells respond?"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is brief but contains all necessary technical identifiers for the model and its purpose.",
+    "card": {
+      "category": "Models",
+      "headline": "DeepMind's CellGemma predicts cell drug responses",
+      "highlight": "CellGemma predicts cell",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Threads post: claims the model predicts how 'human' cells will react (source only states 'cellular responses')",
+      "Threads post: claims 'Researchers can use it to model cellular responses that the company says were previously difficult to fully answer' (source states no one can fully answer how cells will respond,",
+      "X post: claims the model predicts how 'human' cells respond (source only states 'cellular responses')",
+      "Instagram caption: claims the model predicts how 'human' cells will react (source only states 'cellular responses')",
+      "Instagram caption: claims it is designed to help researchers understand cellular responses 'early in the drug discovery process'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Threads post: claims the model predicts how 'human' cells will react (source only states 'cellular responses')",
+    "Fact-check: not in the source: Threads post: claims 'Researchers can use it to model cellular responses that the company says were previously difficult to fully answer' (source states no one can fully answer how cells will respond,",
+    "Fact-check: not in the source: X post: claims the model predicts how 'human' cells respond (source only states 'cellular responses')",
+    "Fact-check: not in the source: Instagram caption: claims the model predicts how 'human' cells will react (source only states 'cellular responses')",
+    "Fact-check: not in the source: Instagram caption: claims it is designed to help researchers understand cellular responses 'early in the drug discovery process'"
+  ],
+  "cover_image": "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=0,25,1690,883&w=1200&h=627&fm=jpg&q=85&fit=crop",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=18%2C0%2C1654%2C931&amp;w=3840&amp;h=2161&amp;fit=max&amp;auto=format",
+    "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=158%2C0%2C1374%2C931&amp;w=3840&amp;h=2602&amp;fit=max&amp;auto=format"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=18%2C0%2C1654%2C931&amp;w=3840&amp;h=2161&amp;fit=max&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=158%2C0%2C1374%2C931&amp;w=3840&amp;h=2602&amp;fit=max&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/9a9f3f315ac37cb4-google-deepmind-releases-cellgemma-an-open-foundat-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
