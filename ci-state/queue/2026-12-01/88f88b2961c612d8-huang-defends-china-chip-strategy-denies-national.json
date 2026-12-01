@@ -1,0 +1,121 @@
+{
+  "id": "88f88b2961c612d8",
+  "status": "held",
+  "created_at": "2026-12-01T15:25:49+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "published": "2026-12-01T15:10:22+00:00",
+    "text": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia CEO Jensen Huang defended selling AI chips to China during congressional testimony.",
+    "threads_post": "Jensen Huang just defended Nvidia’s China strategy in front of Congress. The CEO denied violating export controls and addressed questions about a suspected Chinese intelligence asset. This comes as the company faces national security scrutiny over its chip sales. \n\nIs selling high-end AI chips to China a national security risk or just business?",
+    "x_post": "Jensen Huang just defended Nvidia’s China chip sales in congressional testimony. He denied violating export controls and addressed scrutiny over a suspected Chinese intelligence asset. National security risk or just business? #nvidia #ai",
+    "instagram_caption": "Nvidia CEO Jensen Huang just defended the company’s AI chip sales to China during congressional testimony. \n\nHe denied any export control violations and addressed his relationship with a suspected Chinese intelligence asset. The testimony comes as Nvidia faces national security scrutiny over its overseas operations. \n\nIs selling high-end AI chips to China a national security risk or just business?\n\n#nvidia #chips #ai #policy #jensenhuang",
+    "question": "Is selling high-end AI chips to China a national security risk or just business?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Jensen Huang congressional testimony",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "Jensen Huang defended selling AI chips to China in congressional testimony.",
+      "The CEO denied any violations of U.S. export controls.",
+      "Huang addressed ties to a suspected Chinese intelligence asset.",
+      "Nvidia faces national security scrutiny over its chip sales strategy."
+    ],
+    "slides": [
+      {
+        "title": "Huang testifies on China sales",
+        "text": "Nvidia CEO Jensen Huang defended his company's AI chip strategy before Congress."
+      },
+      {
+        "title": "No export control violations",
+        "text": "The CEO denied claims that Nvidia broke laws regarding chip exports to China."
+      },
+      {
+        "title": "Intelligence concerns addressed",
+        "text": "Huang spoke about his relationship with a suspected Chinese intelligence asset under national security scrutiny."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a clear, though brief, summary of the testimony's main points.",
+    "facts_used": [
+      "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony",
+      "denying export control violations",
+      "addressing his relationship with a suspected Chinese intelligence asset",
+      "amid national security scrutiny"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is short; I avoided adding details about which specific committee or the name of the suspected asset since they weren't provided.",
+    "card": {
+      "category": "Policy",
+      "headline": "Huang defends Nvidia AI chip sales to China",
+      "highlight": "chip sales to China",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Claims that Nvidia broke laws regarding chip exports to China",
+      "Claims that Nvidia faces national security scrutiny specifically over its overseas operations"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Claims that Nvidia broke laws regarding chip exports to China",
+    "Fact-check: not in the source: Claims that Nvidia faces national security scrutiny specifically over its overseas operations"
+  ],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/88f88b2961c612d8-huang-defends-china-chip-strategy-denies-national-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 82 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
