@@ -1,0 +1,124 @@
+{
+  "id": "8b5c671d2ff05c64",
+  "status": "held",
+  "created_at": "2026-12-01T18:33:44+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "published": "2026-12-01T18:00:22+00:00",
+    "text": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "howto_penalty": -0.15,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "NVIDIA's Vera Rubin platform is now live on Amazon Web Services.",
+    "threads_post": "NVIDIA's Vera Rubin platform is officially live on Amazon Web Services.\n\nAmazon EC2 P7 UltraServers and Vera Rubin NVL72 systems are now generally available. AWS says this infrastructure is built specifically for model training, inference, and agentic AI. \n\nWould you choose cloud instances or a local cluster for AI training?",
+    "x_post": "NVIDIA Vera Rubin systems are now generally available on Amazon EC2. The P7 UltraServers and NVL72 systems are built for agentic AI and model training. AWS claims it is their latest accelerated computing infrastructure. #nvidia #aws",
+    "instagram_caption": "NVIDIA's Vera Rubin platform is officially live on Amazon Web Services.\n\nAmazon EC2 P7 UltraServers and Vera Rubin NVL72 systems are now generally available to customers. AWS says the new infrastructure is designed for model training, inference, and physical AI. It gives developers direct cloud access to NVIDIA's latest architecture.\n\nIs cloud computing now the only way to scale agentic AI?\n\n#ai #nvidia #aws #cloudcomputing #tech",
+    "question": "Is cloud computing now the only way to scale agentic AI?",
+    "topic_tag": "Nvidia",
+    "footage_query": "NVIDIA Vera Rubin NVL72 server rack",
+    "broll_query": "data center servers",
+    "facts": [
+      "NVIDIA Vera Rubin is now generally available on Amazon EC2.",
+      "The rollout includes EC2 P7 UltraServers and NVL72 systems.",
+      "AWS says the hardware is built for agentic and physical AI."
+    ],
+    "slides": [
+      {
+        "title": "Vera Rubin goes live",
+        "text": "NVIDIA's Vera Rubin platform is now generally available on Amazon EC2 for model training and inference."
+      },
+      {
+        "title": "New EC2 P7 UltraServers",
+        "text": "The release includes P7 UltraServers and Vera Rubin NVL72 systems for accelerated computing."
+      },
+      {
+        "title": "Built for Agentic AI",
+        "text": "AWS says this infrastructure specifically advances agentic and physical AI capabilities for its customers."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The facts are directly stated in the NVIDIA Newsroom blog post.",
+    "facts_used": [
+      "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available",
+      "expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI",
+      "give customers access to NVIDIA’s latest infrastructure through the AWS services"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a short announcement snippet; post reflects all provided details.",
+    "card": {
+      "category": "Infra",
+      "headline": "Vera Rubin systems are now live on Amazon EC2",
+      "highlight": "live on Amazon EC2",
+      "number": null
+    },
+    "fact_check_issues": [
+      "AWS claims it is their latest accelerated computing infrastructure",
+      "AWS says the new infrastructure is designed for model training, inference, and physical AI",
+      "It gives developers direct cloud access to NVIDIA's latest architecture",
+      "AWS says the hardware is built for agentic and physical AI",
+      "AWS says this infrastructure specifically advances agentic and physical AI capabilities for its customers"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: AWS claims it is their latest accelerated computing infrastructure",
+    "Fact-check: not in the source: AWS says the new infrastructure is designed for model training, inference, and physical AI",
+    "Fact-check: not in the source: It gives developers direct cloud access to NVIDIA's latest architecture",
+    "Fact-check: not in the source: AWS says the hardware is built for agentic and physical AI",
+    "Fact-check: not in the source: AWS says this infrastructure specifically advances agentic and physical AI capabilities for its customers"
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -807,5 +807,18 @@
     ],
     "held_at": "2026-12-01T18:19:46+00:00",
     "message_id": 242
+  },
+  "8b5c671d2ff05c64": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: AWS claims it is their latest accelerated computing infrastructure",
+      "lint: Fact-check: not in the source: AWS says the new infrastructure is designed for model training, inference, and physical AI",
+      "lint: Fact-check: not in the source: It gives developers direct cloud access to NVIDIA's latest architecture",
+      "lint: Fact-check: not in the source: AWS says the hardware is built for agentic and physical AI",
+      "lint: Fact-check: not in the source: AWS says this infrastructure specifically advances agentic and physical AI capabilities for its customers"
+    ],
+    "held_at": "2026-12-01T18:35:14+00:00",
+    "message_id": 243
   }
 }

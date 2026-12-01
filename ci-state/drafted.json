@@ -710,5 +710,9 @@
   "64930e995c457e41": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/64930e995c457e41-release-v5-25-0.json",
     "drafted_at": "2026-12-01T18:18:36+00:00"
+  },
+  "8b5c671d2ff05c64": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/8b5c671d2ff05c64-nvidia-and-aws-bring-vera-rubin-to-general-availab.json",
+    "drafted_at": "2026-12-01T18:33:44+00:00"
   }
 }
