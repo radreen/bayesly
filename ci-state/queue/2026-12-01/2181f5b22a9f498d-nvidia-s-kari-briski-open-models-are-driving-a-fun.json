@@ -1,0 +1,138 @@
+{
+  "id": "2181f5b22a9f498d",
+  "status": "pending_review",
+  "created_at": "2026-12-01T23:34:09+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "published": "2026-12-01T23:13:57+00:00",
+    "text": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]"
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "NVIDIA says software development is shifting from manual logic to reasoning models.",
+    "threads_post": "For 30 years, developers have been typing logic and instructions into computers. NVIDIA says that’s changing as software starts to reason. Kari Briski, the company’s VP of open models, says we are in a “fundamental shift” in how software is built. She claims open models are driving this move away from traditional programming. \n\nWhich shift is bigger: the move to the cloud or the move to reasoning AI?",
+    "x_post": "For 30 years, devs coded logic by hand. NVIDIA says software is now starting to reason. VP Kari Briski claims open models are driving a \"fundamental shift\" in how we build software. Is software that reasons better than software with manual logic? #nvidia #ai",
+    "instagram_caption": "After 30 years of developers programming every instruction, software is starting to reason. \n\nKari Briski, NVIDIA’s VP of open models, says we are going through a “fundamental shift” in how software is built. She says open models are the main driver behind this change. Developers are moving from writing manual logic to building with reasoning models, according to the company. \n\nWhich shift is bigger: the move to the cloud or the move to reasoning AI?\n\n#ai #nvidia #software #openmodels",
+    "question": "Which shift is bigger: the move to the cloud or the move to reasoning AI?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Kari Briski NVIDIA GTC keynote speech",
+    "broll_query": "computer code scrolling",
+    "facts": [
+      "For 30 years, developers programmed logic and instructions into computers.",
+      "NVIDIA says software is shifting from manual instructions to reasoning.",
+      "VP Kari Briski claims open models are driving a fundamental shift in software."
+    ],
+    "slides": [
+      {
+        "title": "The end of manual coding?",
+        "text": "For 30 years, developers had to program every instruction. NVIDIA says that era is shifting as software starts to reason."
+      },
+      {
+        "title": "A fundamental shift",
+        "text": "NVIDIA VP Kari Briski says open models are changing how we develop and build software today."
+      },
+      {
+        "title": "From logic to reasoning",
+        "text": "Instead of just following logic, Briski says software is moving toward reasoning capabilities."
+      },
+      {
+        "title": "What comes next",
+        "text": "Briski highlighted these changes during her spotlight session at GTC Washington, D.C."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "The source text is a short excerpt and cuts off mid-sentence.",
+    "facts_used": [
+      "Kari Briski, vice president of open models and software at NVIDIA",
+      "We’re going through a fundamental shift in developing and building software",
+      "For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons\"",
+      "Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text provided was an excerpt. I have focused on the move from manual logic to reasoning and the role of open models as stated by Briski.",
+    "card": {
+      "category": "Models",
+      "headline": "NVIDIA says software is shifting from manual logic to reasoning",
+      "highlight": "shifting from manual",
+      "number": {
+        "value": "30",
+        "caption": "years of developers programming manual logic",
+        "footnote": "NVIDIA-reported"
+      }
+    },
+    "fact_check_issues": [
+      "She claims open models are driving this move away from traditional programming.",
+      "VP Kari Briski claims open models are driving a \"fundamental shift\" in how we build software.",
+      "She says open models are the main driver behind this change.",
+      "Developers are moving from writing manual logic to building with reasoning models, according to the company.",
+      "NVIDIA VP Kari Briski says open models are changing how we develop and build software today."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: She claims open models are driving this move away from traditional programming.",
+    "Fact-check: not in the source: VP Kari Briski claims open models are driving a \"fundamental shift\" in how we build software.",
+    "Fact-check: not in the source: She says open models are the main driver behind this change.",
+    "Fact-check: not in the source: Developers are moving from writing manual logic to building with reasoning models, according to the company.",
+    "Fact-check: not in the source: NVIDIA VP Kari Briski says open models are changing how we develop and build software today."
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/2181f5b22a9f498d-nvidia-s-kari-briski-open-models-are-driving-a-fun-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

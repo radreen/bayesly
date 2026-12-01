@@ -1,6 +1,6 @@
 # REVIEW: Anthropic seemed poised to end privacy — then its research dropped
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Verge AI (press, reliability 0.75)
 - Link: https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped
 - Published: 2026-12-01T21:07:43+00:00
