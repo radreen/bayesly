@@ -704,5 +704,14 @@
     ],
     "held_at": "2026-12-01T06:47:06+00:00",
     "message_id": 231
+  },
+  "682e1a1733bb2b3a": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The x_post claims South Korea is in the same league as the US and China, omitting Germany."
+    ],
+    "held_at": "2026-12-01T07:02:59+00:00",
+    "message_id": 232
   }
 }

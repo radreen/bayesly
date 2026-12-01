@@ -1,0 +1,122 @@
+{
+  "id": "682e1a1733bb2b3a",
+  "status": "held",
+  "created_at": "2026-12-01T07:02:40+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+    "title": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 (Daniel Tudor/Financial Times)",
+    "published": "2026-12-01T06:40:00+00:00",
+    "text": "Daniel Tudor / Financial Times : South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 — Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "South Korea's November exports doubled to $121.6B on massive AI chip demand.",
+    "threads_post": "South Korea's exports doubled this November to $121.6B, fueled by the global hunt for AI chips. Semiconductors now account for 51.8% of the nation's total exports. This surge, led by Samsung and SK Hynix, puts South Korea in the same export tier as the US, China, and Germany. Will South Korea's chip-heavy economy stay strong if AI demand eventually cools?",
+    "x_post": "South Korea's November exports doubled to $121.6B, driven by AI chip demand. Semiconductors from Samsung and SK Hynix now make up 51.8% of total exports. The nation is now in the same league as the US and China. #ai #chips",
+    "instagram_caption": "South Korea's monthly exports just doubled year-on-year to $121.6B. AI is the driver: semiconductors now make up 51.8% of everything the country ships abroad.\n\nSoaring demand for Samsung and SK Hynix hardware has pushed the nation into the same elite export league as the US, China, and Germany. Total exports for the year have already hit $1.05T, with forecasts climbing to $1.17T by 2026.\n\nWill South Korea's chip-heavy economy stay strong if AI demand eventually cools?\n\n#ai #semiconductors #chips #southkorea #samsung",
+    "question": "Will South Korea's chip-heavy economy stay strong if AI demand eventually cools?",
+    "topic_tag": "Chips",
+    "footage_query": "SK Hynix chip manufacturing",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "November exports doubled to $121.6B year-on-year.",
+      "Semiconductors now make up 51.8% of South Korea's total exports.",
+      "Total exports for the year have already reached $1.05T."
+    ],
+    "slides": [
+      {
+        "title": "The $121 Billion Month",
+        "text": "South Korea's exports doubled year-on-year in November, reaching a total of $121.6B."
+      },
+      {
+        "title": "Driven by AI Chips",
+        "text": "Huge demand for hardware from Samsung and SK Hynix is fueling the export boom."
+      },
+      {
+        "title": "Half of the Economy",
+        "text": "Semiconductors now account for 51.8% of the country's total shipments abroad."
+      },
+      {
+        "title": "A Global Leader",
+        "text": "South Korea has joined the ranks of the US, China, and Germany as a top global exporter."
+      },
+      {
+        "title": "The Path to 2026",
+        "text": "Exports hit $1.05T so far this year. Forecasts suggest that number will rise to $1.17T by 2026."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Facts are directly supported by the Financial Times report.",
+    "facts_used": [
+      "South Korea's November exports doubled YoY to $121.6B",
+      "chips making up 51.8%",
+      "exports hit $1.05T YTD with $1.17T forecast for 2026",
+      "demand for chips from Samsung and SK Hynix",
+      "helps country join ranks of US, China and Germany"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The data is very specific; ensure the $1.17T forecast remains attributed to the 2026 timeline.",
+    "card": {
+      "category": "Chips",
+      "headline": "South Korea's exports double to $121.6B on AI chip demand",
+      "highlight": "AI chip demand",
+      "number": {
+        "value": "51.8%",
+        "caption": "portion of exports made up by chips",
+        "footnote": "Financial Times report"
+      }
+    },
+    "fact_check_issues": [
+      "The x_post claims South Korea is in the same league as the US and China, omitting Germany."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The x_post claims South Korea is in the same league as the US and China, omitting Germany."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/682e1a1733bb2b3a-south-korea-s-november-exports-doubled-yoy-to-121-07.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
