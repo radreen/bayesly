@@ -1,0 +1,115 @@
+{
+  "id": "bfa154fc8081ff9f",
+  "status": "published",
+  "created_at": "2026-12-01T07:16:55+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+    "title": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors (Financial Times)",
+    "published": "2026-12-01T05:41:24+00:00",
+    "text": "Financial Times : Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors — ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "OpenAI is struggling to close its funding round after slashing its target from $30 billion to $20 billion.",
+    "threads_post": "OpenAI is struggling to close its latest funding round even after cutting the price tag. The company originally aimed for a $30 billion target at a valuation over $1.4 trillion. The goal is now $20 billion at $1.25 trillion, according to the Financial Times. The deadline for investors has also been extended.\n\nIs a $1.25 trillion valuation still too high for OpenAI?",
+    "x_post": "OpenAI is struggling to close its funding round after cutting the target from $30B to $20B. The valuation also dropped from $1.4T+ to $1.25T. FT reports the company extended the investor deadline.\n\nIs OpenAI's $1.25T valuation realistic? #openai #ai",
+    "instagram_caption": "OpenAI has slashed its fundraising target by $10 billion as it struggles to close its latest round.\n\nThe company originally aimed to raise $30 billion at a valuation over $1.4 trillion. The Financial Times reports the new goal is $20 billion at a $1.25 trillion valuation. Even with the lower price tag, the company has reportedly extended the deadline for investors to commit.\n\nShould investors be worried about the target cut?\n\n#ai #openai #chatgpt #techinvesting #siliconvalley",
+    "question": "Is a $1.25 trillion valuation still too high for OpenAI?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "venture capital office",
+    "facts": [
+      "OpenAI cut its funding target from $30B to $20B.",
+      "The valuation target dropped from $1.4T+ to $1.25T.",
+      "The company extended the deadline for investors to join the round."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI's $10B funding cut",
+        "text": "The ChatGPT maker is reportedly struggling to close its latest funding round."
+      },
+      {
+        "title": "Lowering the price tag",
+        "text": "Sources say the target was slashed from $30 billion down to $20 billion."
+      },
+      {
+        "title": "Valuation slide",
+        "text": "The expected valuation dropped from over $1.4 trillion to $1.25 trillion."
+      },
+      {
+        "title": "Extra time needed",
+        "text": "OpenAI has extended the deadline for investors to commit to the deal."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific old and new targets for both funding and valuation.",
+    "facts_used": [
+      "OpenAI has been struggling to close a $20B round",
+      "at a $1.25T valuation",
+      "having cut its $30B target at $1.4T+",
+      "extended the deadline for investors"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the $1.4T+ and $1.25T figures are valuation targets reported by sources, not confirmed finalized numbers.",
+    "card": {
+      "category": "Business",
+      "headline": "OpenAI struggles to close its $20B funding round",
+      "highlight": "$20B funding round",
+      "number": {
+        "value": "$1.25T",
+        "caption": "The new valuation target for the funding round",
+        "footnote": "Reported by Financial Times"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/bfa154fc8081ff9f-sources-openai-has-been-struggling-to-close-a-20b-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 80 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
