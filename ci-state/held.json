@@ -1004,5 +1004,14 @@
     ],
     "held_at": "2026-12-02T08:33:44+00:00",
     "message_id": 281
+  },
+  "9031f4dda24f8631": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption: 'This comes as the US continues to weigh export rules on high-end hardware.'"
+    ],
+    "held_at": "2026-12-02T08:47:30+00:00",
+    "message_id": 282
   }
 }

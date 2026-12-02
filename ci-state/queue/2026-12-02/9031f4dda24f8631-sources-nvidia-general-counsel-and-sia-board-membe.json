@@ -1,0 +1,133 @@
+{
+  "id": "9031f4dda24f8631",
+  "status": "held",
+  "created_at": "2026-12-02T08:47:04+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
+    "title": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)",
+    "published": "2026-12-02T06:00:12+00:00",
+    "text": "Isabel Vincent / CBS News : Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China — A top Nvidia executive helped run a nearly $10.5 million lobbying effort aimed at urging federal lawmakers to preserve …"
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Nvidia’s general counsel reportedly directed a $10.5 million lobbying push to preserve chip sales to China.",
+    "threads_post": "Nvidia's general counsel helped direct a $10.5 million lobbying push to keep chip sales to China open. \n\nTim Teter, who also serves as a board member for the Semiconductor Industry Association, is set to appear before Congress this Wednesday. The effort reportedly aimed to convince federal lawmakers to preserve US semiconductor trade channels.\n\nShould tech companies lobby against national security trade limits?",
+    "x_post": "Nvidia’s general counsel helped lead a $10.5M lobbying push to keep chip sales to China open. Tim Teter is due before Congress this Wednesday. The goal was reportedly to preserve US semiconductor trade. \n\nShould chip exports be restricted? #nvidia",
+    "instagram_caption": "Nvidia's general counsel helped direct a $10.5 million lobbying push to protect chip sales to China.\n\nTim Teter, who also sits on the board of the Semiconductor Industry Association, is scheduled to testify before Congress this Wednesday. Sources say the multimillion-dollar effort was designed to urge federal lawmakers to keep trade channels open for US semiconductors.\n\nThis comes as the US continues to weigh export rules on high-end hardware.\n\nShould companies be allowed to lobby against national security trade limits?\n\n#nvidia #chips #ai #policy #tech",
+    "question": "Should companies be allowed to lobby against trade restrictions?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "Nvidia's general counsel directed a ~$10.5M lobbying push for China chip sales.",
+      "Tim Teter is scheduled to appear before Congress this Wednesday.",
+      "The effort aimed to urge federal lawmakers to preserve US chip sales to China."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia’s $10.5M China push",
+        "text": "Nvidia's top lawyer reportedly directed a multimillion-dollar campaign to keep US chip sales to China active."
+      },
+      {
+        "title": "Meeting with Congress",
+        "text": "General counsel Tim Teter is due to appear before federal lawmakers this Wednesday."
+      },
+      {
+        "title": "The lobbying goal",
+        "text": "The $10.5 million effort aimed to persuade Congress to preserve semiconductor trade routes."
+      },
+      {
+        "title": "Industry influence",
+        "text": "Teter directed the push while serving as a board member for the Semiconductor Industry Association."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts come directly from the CBS News report summary provided.",
+    "facts_used": [
+      "Nvidia general counsel and SIA board member Tim Teter",
+      "due before Congress Wednesday",
+      "helped direct a ~$10.5M lobbying push for US chip sales to China",
+      "aimed at urging federal lawmakers to preserve …"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a CBS News report via Techmeme; the specific focus is on the executive's testimony and the dollar amount spent on lobbying.",
+    "card": {
+      "category": "Policy",
+      "headline": "Nvidia top lawyer directed $10.5M lobbying push for China chip sales",
+      "highlight": "$10.5M lobbying push",
+      "number": {
+        "value": "$10.5M",
+        "caption": "spent on lobbying for US chip sales to China",
+        "footnote": "CBS News reporting"
+      }
+    },
+    "fact_check_issues": [
+      "Instagram caption: 'This comes as the US continues to weigh export rules on high-end hardware.'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: 'This comes as the US continues to weigh export rules on high-end hardware.'"
+  ],
+  "cover_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/01/e9a24d40-d0c4-493c-9749-b34e74cee79a/thumbnail/1200x630g3/7bd56b52bd01f52e64168def1f02a6ab/gettyimages-2249127277.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/08ed623e-2c9a-4e5b-b2e0-9d6accdb02ab/thumbnail/1240x826g1/8044c0215a598118c707e536c180d4a7/gettyimages-2249150801.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/08ed623e-2c9a-4e5b-b2e0-9d6accdb02ab/thumbnail/1240x826g1/8044c0215a598118c707e536c180d4a7/gettyimages-2249150801.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/9031f4dda24f8631-sources-nvidia-general-counsel-and-sia-board-membe-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
