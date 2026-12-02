@@ -1,0 +1,145 @@
+{
+  "id": "943ab3d436231c1c",
+  "status": "held",
+  "created_at": "2026-12-02T14:47:24+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+    "published": "2026-12-02T14:43:22+00:00",
+    "text": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder ."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI is rolling out its Dots AI agents to European consumers ahead of Meta Muse and Claude Duet.",
+    "threads_post": "OpenAI is launching its proactive Dots AI agents in Europe ahead of Meta Muse and Claude Duet.\n\nThe new assistants monitor your connected services and reach out automatically when action is needed. However, the ChatGPT Wallet payment feature remains US-only for now.\n\nWould you let an AI monitor your services to message you when needed?",
+    "x_post": "OpenAI is bringing its Dots AI agents to Europe before Meta Muse and Claude Duet.\n\nThe assistants monitor connected services and reach out when action is needed. ChatGPT Wallet remains US-only.\n\nWould you let an AI monitor your apps to message you? #OpenAI #AI",
+    "instagram_caption": "OpenAI is launching its proactive Dots AI agents in Europe ahead of Meta Muse and Claude Duet.\n\nThe new assistants continuously monitor connected services and reach out automatically whenever action is required. While European users get access to the AI agents first, OpenAI's ChatGPT Wallet payment feature is staying US-only for now.\n\nWould you let an AI monitor your services to message you when needed?\n\n#openai #aiagents #claudeduet #metamuse #chatgpt",
+    "question": "Would you let an AI monitor your services to message you when needed?",
+    "topic_tag": "OpenAI",
+    "footage_query": "OpenAI Dots AI agent demo",
+    "broll_query": "smartphone notification screen",
+    "facts": [
+      "OpenAI is bringing its Dots AI agents to the European Economic Area.",
+      "The agents land in Europe before competitors Meta Muse and Claude Duet.",
+      "Dots agents monitor connected services and reach out when action is needed.",
+      "The ChatGPT Wallet payment feature remains US-only."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI beats rivals to Europe",
+        "text": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area."
+      },
+      {
+        "title": "Ahead of Meta and Anthropic",
+        "text": "The rollout puts OpenAI ahead of Meta Muse and Anthropic's Claude Duet in Europe."
+      },
+      {
+        "title": "How Dots works",
+        "text": "The proactive agents monitor connected services and reach out when action is needed."
+      },
+      {
+        "title": "Payments stay in the US",
+        "text": "While European users get Dots early, the ChatGPT Wallet feature remains US-only."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly states product names, availability region, and rival comparisons.",
+    "facts_used": [
+      "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet.",
+      "The proactive assistants monitor connected services and reach out when action is needed.",
+      "The ChatGPT Wallet payment feature remains US-only."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief; double-check exact release dates or regional restrictions if further details emerge.",
+    "card": {
+      "category": "Tools",
+      "headline": "OpenAI beats Meta and Anthropic to European AI agents",
+      "highlight": "European AI agents",
+      "number": null
+    },
+    "fact_check_issues": [
+      "The assistants monitor your *apps* (instead of services) to message you"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The assistants monitor your *apps* (instead of services) to message you"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.src0.mp4",
+      "credit": "the-decoder.com",
+      "duration": 20.8,
+      "start": 2.08
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.src1.mp4",
+      "credit": "the-decoder.com",
+      "duration": 35.306667,
+      "start": 3.0
+    }
+  ],
+  "clips_credit": "Video: the-decoder.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.src0.mp4",
+      "credit": "Video: the-decoder.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.src1.mp4",
+      "credit": "Video: the-decoder.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-03.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 80 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

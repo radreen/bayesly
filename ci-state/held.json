@@ -1034,5 +1034,14 @@
     ],
     "held_at": "2026-12-02T14:18:03+00:00",
     "message_id": 285
+  },
+  "943ab3d436231c1c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/943ab3d436231c1c-openai-gets-a-head-start-over-meta-and-anthropic-i.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The assistants monitor your *apps* (instead of services) to message you"
+    ],
+    "held_at": "2026-12-02T14:48:29+00:00",
+    "message_id": 286
   }
 }
