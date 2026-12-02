@@ -1,0 +1,112 @@
+{
+  "id": "4b50157fddeb2793",
+  "status": "held",
+  "created_at": "2026-12-02T14:17:23+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms",
+    "title": "Sources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026 (The Information)",
+    "published": "2026-12-02T14:10:02+00:00",
+    "text": "The Information : Sources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026 — Elon Musk's long-held plan to combine his two business empires, SpaceX and Tesla, into one could soon take a big step forward …"
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Tesla and SpaceX are building 100 million square feet of chip fabrication space via a joint venture.",
+    "threads_post": "Tesla and SpaceX are building 100 million square feet of chip fabrication space through a joint venture called Terafab. The Austin-based project is a major step toward a potential merger in 2026. Elon Musk reportedly plans to combine his business empires into one single entity.\n\nIs a SpaceX and Tesla merger a smart move for shareholders?",
+    "x_post": "Tesla and SpaceX are building 100M square feet of chip space in Austin through a JV called Terafab. Sources say a merger could happen in 2026 to combine Musk's empires.\n\nIs a SpaceX and Tesla merger a smart move for shareholders? #Tesla #SpaceX",
+    "instagram_caption": "Tesla and SpaceX are targeting 100 million square feet of chip fabrication space through a joint venture called Terafab.\n\nThe Austin-based operation is a significant step toward a potential merger in 2026. Sources say Elon Musk intends to combine his two business empires into one single entity.\n\nIs a SpaceX and Tesla merger a smart move for shareholders?\n\n#tesla #spacex #chips #elonmusk #austin",
+    "question": "Is a SpaceX and Tesla merger a smart move for shareholders?",
+    "topic_tag": "Tesla",
+    "footage_query": "Tesla Austin factory drone",
+    "broll_query": "microchip production",
+    "facts": [
+      "Tesla and SpaceX are operating an Austin-based joint venture called Terafab.",
+      "The project targets 100 million square feet of chip fabrication space.",
+      "Sources say a potential merger between the two companies could happen in 2026."
+    ],
+    "slides": [
+      {
+        "title": "100M Sq Ft for Chips",
+        "text": "SpaceX and Tesla are running a joint venture called Terafab in Austin to build massive chip fabrication space."
+      },
+      {
+        "title": "The 2026 Merger",
+        "text": "Sources say Elon Musk plans to combine his two business empires into a single entity as early as 2026."
+      },
+      {
+        "title": "Integrating the Empire",
+        "text": "The Terafab venture marks a major step in Musk's long-held goal of integrating his major companies."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific names, location, size, and date details.",
+    "facts_used": [
+      "SpaceX and Tesla are operating Terafab as an Austin-based JV",
+      "targeting 100M square feet of chip fabrication space",
+      "ahead of a potential merger in 2026",
+      "Elon Musk's long-held plan to combine his two business empires"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 100M square feet figure is a massive target; double-check for any updates on the specific scale or timeline from The Information.",
+    "card": {
+      "category": "Business",
+      "headline": "Tesla and SpaceX target 100M sq ft for chips",
+      "highlight": "100M sq ft",
+      "number": {
+        "value": "100M",
+        "caption": "square feet of chip fabrication space targeted by Terafab",
+        "footnote": "The Information"
+      }
+    },
+    "fact_check_issues": [
+      "Tesla and SpaceX are building 100 million square feet of chip fabrication space (source states they are 'targeting' 100M square feet, not 'building' it)",
+      "Elon Musk intends/plans to combine his two business empires into one single entity (source states it is Musk's 'long-held plan' / 'could soon take a big step forward' rather than a definitive current ",
+      "As early as 2026 (source states 'in 2026', not 'as early as 2026')"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Tesla and SpaceX are building 100 million square feet of chip fabrication space (source states they are 'targeting' 100M square feet, not 'building' it)",
+    "Fact-check: not in the source: Elon Musk intends/plans to combine his two business empires into one single entity (source states it is Musk's 'long-held plan' / 'could soon take a big step forward' rather than a definitive current ",
+    "Fact-check: not in the source: As early as 2026 (source states 'in 2026', not 'as early as 2026')"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4b50157fddeb2793-sources-spacex-and-tesla-are-operating-terafab-as-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
