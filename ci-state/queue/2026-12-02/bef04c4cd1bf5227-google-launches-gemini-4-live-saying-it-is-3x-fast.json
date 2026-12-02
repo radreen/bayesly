@@ -1,0 +1,132 @@
+{
+  "id": "bef04c4cd1bf5227",
+  "status": "published",
+  "created_at": "2026-12-02T17:47:18+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
+    "published": "2026-12-02T17:25:01+00:00",
+    "text": "Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half — Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video …"
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google launched Gemini 4 Live, claiming it is more than 3x faster than Gemini 3.8 Live.",
+    "threads_post": "Google says its new Gemini 4 Live is over 3x faster than Gemini 3.8 Live.\n\nThe company also launched Gemini 4 Live Translate, claiming it cuts initial translation latency nearly in half. Both new models aim to deliver faster, higher-quality real-time audio experiences alongside proactive video features.\n\nWould lower latency make you use live AI voice features more often?",
+    "x_post": "Google says its new Gemini 4 Live is 3x+ faster than Gemini 3.8 Live.\n\nIt also launched Gemini 4 Live Translate, which Google claims cuts initial translation latency nearly in half for real-time audio and video.\n\nIs latency your main issue with live AI?",
+    "instagram_caption": "Google says its new Gemini 4 Live is over 3x faster than Gemini 3.8 Live.\n\nThe tech giant also launched Gemini 4 Live Translate, which Google claims cuts initial translation latency nearly in half.\n\nAccording to Google, both releases deliver faster, higher-quality real-time audio experiences with proactive video.\n\nWould lower translation latency make you use live voice AI every day?\n\n#ai #google #gemini #tech #translation",
+    "question": "Would lower translation latency make you use live voice AI every day?",
+    "topic_tag": "Google",
+    "footage_query": "Gemini 4 Live demo",
+    "broll_query": "real time voice translation",
+    "facts": [
+      "Google launched Gemini 4 Live and Gemini 4 Live Translate.",
+      "Google says Gemini 4 Live is 3x+ faster than Gemini 3.8 Live.",
+      "Google claims Gemini 4 Live Translate cuts initial translation latency nearly in half.",
+      "The models deliver real-time audio experiences with proactive video."
+    ],
+    "slides": [
+      {
+        "title": "Google launches Gemini 4 Live",
+        "text": "Google has released Gemini 4 Live and Gemini 4 Live Translate for real-time audio experiences."
+      },
+      {
+        "title": "3x+ faster voice processing",
+        "text": "Google claims Gemini 4 Live operates over three times faster than Gemini 3.8 Live."
+      },
+      {
+        "title": "Latency cut nearly in half",
+        "text": "Gemini 4 Live Translate reduces initial translation latency nearly by half, according to Google."
+      },
+      {
+        "title": "Audio and proactive video",
+        "text": "Google says both new models deliver higher-quality real-time audio with proactive video features."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly states performance claims and product names directly.",
+    "facts_used": [
+      "Google launches Gemini 4 Live",
+      "saying it is 3x+ faster than Gemini 3.8 Live",
+      "Gemini 4 Live Translate, which cuts initial translation latency nearly in half",
+      "deliver faster, higher-quality, real-time audio experiences with proactive video"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source consists of a short announcement snippet; all claims are vendor-reported and properly attributed to Google.",
+    "card": {
+      "category": "Models",
+      "headline": "Google says Gemini 4 Live is 3x+ faster",
+      "highlight": "3x+ faster",
+      "number": {
+        "value": "3x+",
+        "caption": "Faster than Gemini 3.8 Live, according to Google",
+        "footnote": "Google-reported claim"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
