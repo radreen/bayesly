@@ -1,0 +1,119 @@
+{
+  "id": "91fae2cb0a63160d",
+  "status": "held",
+  "created_at": "2026-12-02T08:17:49+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "published": "2026-12-02T01:19:00+00:00",
+    "text": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]"
+  },
+  "score": 0.89,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.8,
+    "novelty": 1.0
+  },
+  "draft": {
+    "headline": "NVIDIA announced open models for humanoid robots, a safety-certified robot chip, and a research humanoid built with Agile Robots.",
+    "threads_post": "NVIDIA says the next tech wave is physical, not digital.\n\nAt GTC Washington, D.C., NVIDIA VP Rev Lebaredian announced new open models for humanoid robots and navigation. The company also unveiled a safety-certified robot chip and a research humanoid built with Agile Robots.\n\nAre open models the best way to speed up robot development?",
+    "x_post": "NVIDIA says the next tech wave is physical. At GTC Washington, D.C., the company announced open models for humanoid robots, a safety-certified robot chip, and a research humanoid built with Agile Robots.\n\nWill open models speed up real-world robotics?",
+    "instagram_caption": "NVIDIA says the next major technology wave is physical AI, not just digital software.\n\nAt GTC Washington, D.C., NVIDIA VP Rev Lebaredian announced a series of new robotics developments:\n\n• Open models for humanoid robots and navigation\n• A safety-certified robot chip\n• A research humanoid built with Agile Robots\n\nThe company is pushing deeper into physical AI simulation and hardware to help machines operate in the real world.\n\nAre open models the fastest path to mainstream humanoid robots?\n\n#ai #nvidia #robotics #humanoidrobot",
+    "question": "Are open models the best way to speed up humanoid robot development?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Agile Robots humanoid demo",
+    "broll_query": "humanoid robot factory",
+    "facts": [
+      "NVIDIA announced new open models for humanoid robots and navigation.",
+      "The company unveiled a safety-certified robot chip.",
+      "NVIDIA introduced a research humanoid built with Agile Robots."
+    ],
+    "slides": [
+      {
+        "title": "Physical AI takes center stage",
+        "text": "NVIDIA VP Rev Lebaredian stated at GTC Washington D.C. that the next tech wave is physical, not digital."
+      },
+      {
+        "title": "Open humanoid models",
+        "text": "NVIDIA announced new open models built specifically for humanoid robots and navigation."
+      },
+      {
+        "title": "Safety chip and research humanoid",
+        "text": "The company unveiled a safety-certified robot chip and a research humanoid built with Agile Robots."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source excerpt is short, but details three specific announcements.",
+    "facts_used": [
+      "Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C.",
+      "The last few technology waves were digital. The next one is physical",
+      "announced new open models for humanoid robots and navigation",
+      "a safety-certified robot chip",
+      "a research humanoid built with Agile Robots"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is truncated at the end of the intro paragraph, but all cited announcements are explicit.",
+    "card": {
+      "category": "Chips",
+      "headline": "NVIDIA announces open models and a safety-certified robot chip",
+      "highlight": "safety-certified robot chip",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Instagram caption: 'physical AI, not just digital software'",
+      "Instagram caption: 'The company is pushing deeper into physical AI simulation and hardware to help machines operate in the real world.'",
+      "Slides: 'Physical AI takes center stage'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: 'physical AI, not just digital software'",
+    "Fact-check: not in the source: Instagram caption: 'The company is pushing deeper into physical AI simulation and hardware to help machines operate in the real world.'",
+    "Fact-check: not in the source: Slides: 'Physical AI takes center stage'"
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

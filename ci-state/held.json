@@ -979,5 +979,16 @@
     "held_at": "2026-12-01T22:32:42+00:00",
     "message_id": 262,
     "decided_at": "2026-12-01T23:01:27+00:00"
+  },
+  "91fae2cb0a63160d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/91fae2cb0a63160d-nvidia-s-rev-lebaredian-america-s-factory-comeback.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption: 'physical AI, not just digital software'",
+      "lint: Fact-check: not in the source: Instagram caption: 'The company is pushing deeper into physical AI simulation and hardware to help machines operate in the real world.'",
+      "lint: Fact-check: not in the source: Slides: 'Physical AI takes center stage'"
+    ],
+    "held_at": "2026-12-02T08:18:26+00:00",
+    "message_id": 280
   }
 }
