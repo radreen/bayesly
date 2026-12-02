@@ -115,5 +115,6 @@
     "card.confidence_reason trimmed from 84 to 70 chars."
   ],
   "palette": "lime",
-  "layout": "text"
+  "layout": "text",
+  "video_skipped": "no live footage"
 }
