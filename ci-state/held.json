@@ -1043,5 +1043,18 @@
     ],
     "held_at": "2026-12-02T14:48:29+00:00",
     "message_id": 286
+  },
+  "0308e876406781ff": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: OpenAI just made its Dots AI agents $80 cheaper.",
+      "lint: Fact-check: not in the source: Dots are designed to handle tasks for you in the background.",
+      "lint: Fact-check: not in the source: Previously, you had to pay at least $100 a month on the Pro plan to use them.",
+      "lint: Fact-check: not in the source: Dots are now available in the UK, Switzerland, and the European Economic Area.",
+      "lint: Fact-check: not in the source: Dots are also launching in the UK, Switzerland, and the EEA today."
+    ],
+    "held_at": "2026-12-02T15:20:34+00:00",
+    "message_id": 287
   }
 }

@@ -1,0 +1,133 @@
+{
+  "id": "0308e876406781ff",
+  "status": "held",
+  "created_at": "2026-12-02T15:19:48+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "published": "2026-12-02T14:30:00+00:00",
+    "text": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the UK, and Switzerland, and the ChatGPT mobile app is getting a redesign to help you access Dots more easily. Dots are personal AI assistants that are designed to be always-on agents that you can hand tasks over to. My colleague Allison Johnson, who tested Dots shortly after they were released, said … Read the full story at The Verge."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI just dropped the cost of its Dots AI agents by $80 a month.",
+    "threads_post": "OpenAI just made its Dots AI agents $80 cheaper.\n\nThe always-on personal assistants are moving from the $100-per-month Pro tier to the $20 ChatGPT Plus plan starting today. Dots are designed to handle tasks for you in the background. OpenAI is also redesigning the ChatGPT mobile app to make them easier to use.\n\nWill you pay $20 for an always-on agent, or is standard chat enough?",
+    "x_post": "OpenAI just made its Dots AI agents $80 cheaper. The always-on assistants are moving from the $100 Pro tier to the $20 ChatGPT Plus plan today. OpenAI is also redesigning its mobile app for easier access. Is an automated agent worth $20 a month? #openai #ai",
+    "instagram_caption": "OpenAI just made its Dots AI agents $80 cheaper.\n\nThe company’s personal AI assistants are moving to the $20-per-month ChatGPT Plus tier today. Previously, you had to pay at least $100 a month on the Pro plan to use them.\n\nOpenAI says Dots are designed as always-on agents that can take over specific tasks for you. The update also brings Dots to the UK, Switzerland, and the EEA. To help people find them, OpenAI is rolling out a mobile app redesign.\n\nWill you pay $20 for an always-on agent, or is standard chat enough?\n\n#ai #openai #chatgpt #tech #productivity",
+    "question": "Will you pay $20 for an always-on agent, or is standard chat enough?",
+    "topic_tag": "OpenAI",
+    "footage_query": "ChatGPT Dots mobile app demo",
+    "broll_query": "smartphone app scrolling",
+    "facts": [
+      "Dots are moving from the $100 Pro plan to the $20 ChatGPT Plus tier today.",
+      "OpenAI says Dots are always-on agents designed to take over your tasks.",
+      "The ChatGPT mobile app is being redesigned for easier Dots access.",
+      "Dots are now available in the UK, Switzerland, and the European Economic Area."
+    ],
+    "slides": [
+      {
+        "title": "Dots just got $80 cheaper",
+        "text": "OpenAI is moving its Dots AI agents to the $20-a-month ChatGPT Plus tier. They previously cost $100 a month on the Pro plan."
+      },
+      {
+        "title": "Always-on AI assistants",
+        "text": "OpenAI says Dots are personal agents designed to stay active and handle tasks you hand over to them."
+      },
+      {
+        "title": "New app and new regions",
+        "text": "The ChatGPT mobile app is getting a redesign for easier access. Dots are also launching in the UK, Switzerland, and the EEA today."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides specific pricing, dates, and product functionality features.",
+    "facts_used": [
+      "OpenAI just dropped the cost of Dots by $80 a month",
+      "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today",
+      "first available on ChatGPT Pro tiers, which start at $100 per month",
+      "Dots are also coming to the European Economic Area, the UK, and Switzerland",
+      "ChatGPT mobile app is getting a redesign to help you access Dots more easily",
+      "Dots are personal AI assistants that are designed to be always-on agents that you can hand tasks over to"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The $80 drop refers to the difference between the previous entry point (Pro plan at $100) and the new entry point (Plus plan at $20).",
+    "card": {
+      "category": "Tools",
+      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
+      "highlight": "dropped the cost",
+      "number": {
+        "value": "$20",
+        "caption": "New monthly cost for Dots on ChatGPT Plus",
+        "footnote": "Company-reported price."
+      }
+    },
+    "fact_check_issues": [
+      "OpenAI just made its Dots AI agents $80 cheaper.",
+      "Dots are designed to handle tasks for you in the background.",
+      "Previously, you had to pay at least $100 a month on the Pro plan to use them.",
+      "Dots are now available in the UK, Switzerland, and the European Economic Area.",
+      "Dots are also launching in the UK, Switzerland, and the EEA today."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: OpenAI just made its Dots AI agents $80 cheaper.",
+    "Fact-check: not in the source: Dots are designed to handle tasks for you in the background.",
+    "Fact-check: not in the source: Previously, you had to pay at least $100 a month on the Pro plan to use them.",
+    "Fact-check: not in the source: Dots are now available in the UK, Switzerland, and the European Economic Area.",
+    "Fact-check: not in the source: Dots are also launching in the UK, Switzerland, and the EEA today."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/0308e876406781ff-openai-just-dropped-the-cost-of-dots-by-80-a-month-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 76 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
