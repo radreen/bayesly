@@ -1,0 +1,140 @@
+{
+  "id": "29773c990f06204c",
+  "status": "held",
+  "created_at": "2026-12-02T08:33:06+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "published": "2026-12-01T10:00:26+00:00",
+    "text": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.6,
+    "novelty": 1.0
+  },
+  "draft": {
+    "headline": "NVIDIA and U.S. life sciences leaders are using AI and physical robotics to speed up biomedical research and medical care.",
+    "threads_post": "NVIDIA is using AI and medical robotics to advance biomedical research and patient care.\n\nAt GTC Washington, D.C., the company showcased projects that connect biological data, scientific reasoning, and lab experiments. NVIDIA says the initiatives extend physical AI into medical robotics to bring specialized care closer to patients.\n\nWill physical AI in medical robotics noticeably transform hospital care in the next few years?",
+    "x_post": "NVIDIA is expanding AI into medical robotics and biomedical research.\n\nShowcased at GTC Washington, D.C., the projects link biological data and lab experiments to speed up treatments.\n\nWill robotics change hospital care soon?",
+    "instagram_caption": "NVIDIA is using AI and medical robotics to speed up biomedical research and patient treatments.\n\nAt GTC Washington, D.C., the company showcased projects connecting biological data, scientific reasoning, and laboratory experiments. NVIDIA says the work aims to bring specialized care, including stroke care, closer to patients by extending physical AI into medical robotics.\n\nWill physical AI in medical robotics noticeably transform hospital care in the next few years?\n\n#ai #nvidia #healthtech #robotics",
+    "question": "Will physical AI in medical robotics transform hospital care in the next few years?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "medical robot laboratory",
+    "facts": [
+      "NVIDIA and life sciences leaders are using AI for biomedical research.",
+      "Projects showcased at GTC Washington link biological data to lab experiments.",
+      "NVIDIA says projects extend physical AI into medical robotics."
+    ],
+    "slides": [
+      {
+        "title": "AI enters medical robotics",
+        "text": "NVIDIA is working with U.S. life sciences leaders to speed up biomedical research and patient treatments."
+      },
+      {
+        "title": "Connecting lab data to AI",
+        "text": "Showcased at GTC Washington, D.C., the projects link biological data, scientific reasoning, and lab experiments."
+      },
+      {
+        "title": "Bringing care to patients",
+        "text": "The initiatives extend physical AI into medical robotics to bring specialized care closer to patients."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is truncated after two intro sentences.",
+    "facts_used": [
+      "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.",
+      "Being showcased at GTC Washington, D.C.",
+      "the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics."
+    ],
+    "insufficient_source": true,
+    "editor_notes": "The source text provided is incomplete and cuts off at 'For someone [...]'. Specific details on medical projects, partner names, and numbers are missing.",
+    "card": {
+      "category": "Research",
+      "headline": "NVIDIA showcases AI and medical robotics at GTC Washington",
+      "highlight": "AI and medical robotics",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Claims in the x_post that the projects link biological data and lab experiments to 'speed up treatments'",
+      "Claims in the instagram_caption that NVIDIA is using AI and medical robotics to 'speed up' biomedical research and patient treatments, and that the work aims to bring 'stroke care' closer to patients",
+      "Claims in the slides that NVIDIA is 'working with' U.S. life sciences leaders to 'speed up' biomedical research and patient treatments"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: Claims in the x_post that the projects link biological data and lab experiments to 'speed up treatments'",
+    "Fact-check: not in the source: Claims in the instagram_caption that NVIDIA is using AI and medical robotics to 'speed up' biomedical research and patient treatments, and that the work aims to bring 'stroke care' closer to patients",
+    "Fact-check: not in the source: Claims in the slides that NVIDIA is 'working with' U.S. life sciences leaders to 'speed up' biomedical research and patient treatments"
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.src1.mp4",
+      "credit": "blogs.nvidia.com",
+      "duration": 5.3,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.src2.webm",
+      "credit": "blogs.nvidia.com",
+      "duration": 5.327,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.src3.mp4",
+      "credit": "blogs.nvidia.com",
+      "duration": 14.0,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: blogs.nvidia.com",
+  "article_images": [],
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.src1.mp4",
+      "credit": "Video: blogs.nvidia.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.src2.webm",
+      "credit": "Video: blogs.nvidia.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.src3.mp4",
+      "credit": "Video: blogs.nvidia.com"
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-04.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

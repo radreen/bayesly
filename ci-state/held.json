@@ -990,5 +990,19 @@
     ],
     "held_at": "2026-12-02T08:18:26+00:00",
     "message_id": 280
+  },
+  "29773c990f06204c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/29773c990f06204c-patients-move-closer-to-better-treatments-as-nvidi.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: Claims in the x_post that the projects link biological data and lab experiments to 'speed up treatments'",
+      "lint: Fact-check: not in the source: Claims in the instagram_caption that NVIDIA is using AI and medical robotics to 'speed up' biomedical research and patient treatments, and that the work aims to bring 'stroke care' closer to patients",
+      "lint: Fact-check: not in the source: Claims in the slides that NVIDIA is 'working with' U.S. life sciences leaders to 'speed up' biomedical research and patient treatments"
+    ],
+    "held_at": "2026-12-02T08:33:44+00:00",
+    "message_id": 281
   }
 }
