@@ -1,0 +1,130 @@
+{
+  "id": "080dc91e25e42012",
+  "status": "held",
+  "created_at": "2026-12-02T15:33:22+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+    "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+    "published": "2026-12-02T15:01:49+00:00",
+    "text": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon appeared first on The Decoder ."
+  },
+  "score": 0.94,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "George Hotz says AI models now write better code than he does.",
+    "threads_post": "Hacker George Hotz admits AI has surpassed him in coding. He says models like Astra 6.2 and Gemini Neon write better code than he can. Hotz notes the biggest advantage is how easy these AI models are to hire. He doesn't expect to take the lead back anytime soon.\n\nWill you keep learning to code if AI can already outclass top hackers?",
+    "x_post": "Famed hacker George Hotz says AI is now smarter than he is. He admits Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. Hotz says the lead isn't going away soon. Is coding still a viable career for humans? #ai #coding",
+    "instagram_caption": "George Hotz says AI is now smarter than he is.\n\nThe famed US security hacker admits that current models like Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. In a recent blog post, he says AI isn't going to lose this lead anytime soon.\n\nHotz notes that one of the biggest benefits of these models is how easy they are to \"hire\" compared to humans.\n\nWill you keep learning to code if AI can already outclass top hackers?\n\n#ai #coding #software #georgehotz",
+    "question": "Will you keep learning to code if AI can already outclass top hackers?",
+    "topic_tag": "AI Coding",
+    "footage_query": "George Hotz talking",
+    "broll_query": "hacker coding terminal",
+    "facts": [
+      "George Hotz says Astra 6.2 and Gemini Neon write better code than he does.",
+      "\"AI is smarter than me and it isn’t going to stop soon,\" says the famed US hacker.",
+      "Hotz highlights that AI models are significantly easier to \"hire\" than humans."
+    ],
+    "slides": [
+      {
+        "title": "AI beats the world's top hacker",
+        "text": "George Hotz admits that current AI models have officially surpassed his own coding abilities."
+      },
+      {
+        "title": "The models taking the lead",
+        "text": "Hotz specifically named Astra 6.2, Gemini Neon, and Fable 5.2 as models that write better code than him."
+      },
+      {
+        "title": "\"Easier to hire\"",
+        "text": "Beyond pure skill, Hotz says the real advantage is how easy it is to put these AI models to work."
+      },
+      {
+        "title": "No end in sight",
+        "text": "The hacker believes AI has taken a permanent lead and \"isn't going to stop soon.\""
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides direct quotes and specific model names.",
+    "facts_used": [
+      "US security hacker George Hotz says AI is now smarter than he is",
+      "Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does",
+      "AI is smarter than me and it isn’t going to stop soon",
+      "what’s awesome about the AIs is how easy they are to hire"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions specific model names (Astra 6.2, Gemini Neon, Fable 5.2) which appear to be fictional or future-dated versions based on the 2026 timestamp.",
+    "card": {
+      "category": "Models",
+      "headline": "Hacker George Hotz says AI is now smarter than he is",
+      "highlight": "AI is now smarter",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Hotz notes the biggest advantage is how easy these AI models are to hire (Threads post)",
+      "Hotz says the biggest advantage is the real advantage / one of the biggest benefits (X post, Instagram caption, and slides)",
+      "Hotz states AI has taken a permanent lead (slides)"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Hotz notes the biggest advantage is how easy these AI models are to hire (Threads post)",
+    "Fact-check: not in the source: Hotz says the biggest advantage is the real advantage / one of the biggest benefits (X post, Instagram caption, and slides)",
+    "Fact-check: not in the source: Hotz states AI has taken a permanent lead (slides)"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave-1200x692.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

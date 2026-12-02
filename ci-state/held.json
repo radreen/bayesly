@@ -1066,5 +1066,16 @@
     ],
     "held_at": "2026-12-02T15:23:45+00:00",
     "message_id": 289
+  },
+  "080dc91e25e42012": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/080dc91e25e42012-us-security-hacker-george-hotz-says-ai-is-now-smar.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Hotz notes the biggest advantage is how easy these AI models are to hire (Threads post)",
+      "lint: Fact-check: not in the source: Hotz says the biggest advantage is the real advantage / one of the biggest benefits (X post, Instagram caption, and slides)",
+      "lint: Fact-check: not in the source: Hotz states AI has taken a permanent lead (slides)"
+    ],
+    "held_at": "2026-12-02T15:33:58+00:00",
+    "message_id": 290
   }
 }
