@@ -935,7 +935,7 @@
     "decided_at": "2026-12-01T23:01:25+00:00"
   },
   "f800ce5db16a61aa": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/f800ce5db16a61aa-kernel-which-builds-cloud-browser-infrastructure-t.json",
     "reasons": [
       "lint: Fact-check: not in the source: AI agents need a way to browse the web like humans do",

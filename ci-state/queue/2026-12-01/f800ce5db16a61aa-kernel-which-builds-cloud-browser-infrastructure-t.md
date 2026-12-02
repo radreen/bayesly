@@ -1,6 +1,6 @@
 # REVIEW: Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m
 - Published: 2026-12-01T20:55:01+00:00

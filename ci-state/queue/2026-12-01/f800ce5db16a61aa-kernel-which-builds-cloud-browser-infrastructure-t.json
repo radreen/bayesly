@@ -1,6 +1,6 @@
 {
   "id": "f800ce5db16a61aa",
-  "status": "held",
+  "status": "published",
   "created_at": "2026-12-01T21:02:33+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -127,5 +127,6 @@
     "card.confidence_reason trimmed from 73 to 70 chars."
   ],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }
