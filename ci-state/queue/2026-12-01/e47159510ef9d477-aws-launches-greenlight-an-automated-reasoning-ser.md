@@ -1,6 +1,6 @@
 # REVIEW: AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem
 - Published: 2026-12-01T21:10:00+00:00
