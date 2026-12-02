@@ -2041,5 +2041,18 @@
       "attempts": 1,
       "at": "2026-12-01T23:36:34+00:00"
     }
+  },
+  "34a3a49e940f5288": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "17875832592644252",
+      "url": "https://www.threads.com/@bayesly.ai/post/DgbOSjMjX6_",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-02T00:04:22+00:00"
+    }
   }
 }

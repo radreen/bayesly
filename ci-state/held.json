@@ -971,7 +971,7 @@
     "decided_at": "2026-12-01T23:01:27+00:00"
   },
   "34a3a49e940f5288": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/34a3a49e940f5288-google-will-allow-you-to-opt-out-of-ai-training-wi.json",
     "reasons": [
       "lint: Fact-check: not in the source: Google says the update is designed to give users more specific options for how their data is used."
