@@ -1,0 +1,123 @@
+{
+  "id": "4651582460974535",
+  "status": "held",
+  "created_at": "2026-12-02T15:22:34+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users",
+    "title": "OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost in the US, the UK, the EEA, and Switzerland; US users can now use Wallet for purchases (Sabrina Ortiz/The Deep View)",
+    "published": "2026-12-02T14:36:31+00:00",
+    "text": "Sabrina Ortiz / The Deep View : OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost in the US, the UK, the EEA, and Switzerland; US users can now use Wallet for purchases — Proactive AI agents are the talk of the tech world right now, and OpenAI wants more users to experience what all the buzz is about."
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "ChatGPT Plus subscribers in the US and Europe now get Dots access at no extra cost.",
+    "threads_post": "ChatGPT Plus subscribers in the US and Europe now have access to Dots at no extra cost. The rollout covers the US, UK, EEA, and Switzerland. US users can also use a new Wallet feature to handle purchases through the platform. OpenAI says it wants more users to experience these proactive AI agents.\n\nWould you trust an AI agent to handle your purchases?",
+    "x_post": "OpenAI is rolling out Dots to ChatGPT Plus users in the US, UK, and Europe at no extra cost. US subscribers can now use a Wallet feature to make purchases through the agents. \n\nWould you let an AI agent handle your shopping? #openai",
+    "instagram_caption": "ChatGPT Plus subscribers in the US, UK, and Europe now have access to Dots at no extra cost. \n\nThe update includes a new Wallet feature for US users to make purchases directly. OpenAI is launching the access across the US, UK, EEA, and Switzerland as part of an app redesign for its proactive AI agents.\n\nWould you trust an AI agent to handle your purchases?\n\n#ai #openai #chatgpt #aiagents #tech",
+    "question": "Would you trust an AI agent to handle your purchases?",
+    "topic_tag": "AI agents",
+    "footage_query": "Dots AI agent interface",
+    "broll_query": "mobile payment transaction",
+    "facts": [
+      "OpenAI rolls out Dots to ChatGPT Plus subscribers at no extra cost.",
+      "Access is live in the US, UK, EEA, and Switzerland.",
+      "US users can now use a Wallet feature for purchases via the agents."
+    ],
+    "slides": [
+      {
+        "title": "Dots is out for Plus users",
+        "text": "OpenAI is giving ChatGPT Plus subscribers in the US and Europe access to its Dots agents at no extra cost."
+      },
+      {
+        "title": "US users get a Wallet",
+        "text": "A new Wallet feature allows US users to make purchases directly through the proactive AI agents."
+      },
+      {
+        "title": "Regional expansion",
+        "text": "The rollout includes the UK, Switzerland, and the EEA as part of an app redesign."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific locations, feature names, and user requirements.",
+    "facts_used": [
+      "OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost",
+      "in the US, the UK, the EEA, and Switzerland",
+      "US users can now use Wallet for purchases",
+      "Dots opens up with app redesign"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions an app redesign in the article title; included this in the slides for context.",
+    "card": {
+      "category": "Tools",
+      "headline": "Dots is now available at no extra cost for Plus users",
+      "highlight": "no extra cost",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Instagram caption: OpenAI is launching the access as part of an app redesign for its proactive AI agents.",
+      "Slides: The rollout includes the UK, Switzerland, and the EEA as part of an app redesign."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: OpenAI is launching the access as part of an app redesign for its proactive AI agents.",
+    "Fact-check: not in the source: Slides: The rollout includes the UK, Switzerland, and the EEA as part of an app redesign."
+  ],
+  "cover_image": "https://cdn.sanity.io/images/0no9te5e/production/57314f678e2873c69d027b5f0509fda969f6f62f-1672x941.png?rect=0,34,1672,874&w=1200&h=627&fm=jpg&q=85&fit=crop",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.sanity.io/images/0no9te5e/production/57314f678e2873c69d027b5f0509fda969f6f62f-1672x941.png?w=3840&amp;h=2161&amp;fit=max&amp;auto=format",
+    "https://cdn.sanity.io/images/0no9te5e/production/57314f678e2873c69d027b5f0509fda969f6f62f-1672x941.png?rect=142%2C0%2C1389%2C941&amp;w=3840&amp;h=2602&amp;fit=max&amp;auto=format"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/0no9te5e/production/57314f678e2873c69d027b5f0509fda969f6f62f-1672x941.png?w=3840&amp;h=2161&amp;fit=max&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/0no9te5e/production/57314f678e2873c69d027b5f0509fda969f6f62f-1672x941.png?rect=142%2C0%2C1389%2C941&amp;w=3840&amp;h=2602&amp;fit=max&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 77 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

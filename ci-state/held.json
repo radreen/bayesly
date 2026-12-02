@@ -1056,5 +1056,15 @@
     ],
     "held_at": "2026-12-02T15:20:34+00:00",
     "message_id": 287
+  },
+  "4651582460974535": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4651582460974535-openai-rolls-out-dots-access-to-chatgpt-plus-subsc.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption: OpenAI is launching the access as part of an app redesign for its proactive AI agents.",
+      "lint: Fact-check: not in the source: Slides: The rollout includes the UK, Switzerland, and the EEA as part of an app redesign."
+    ],
+    "held_at": "2026-12-02T15:23:45+00:00",
+    "message_id": 289
   }
 }
