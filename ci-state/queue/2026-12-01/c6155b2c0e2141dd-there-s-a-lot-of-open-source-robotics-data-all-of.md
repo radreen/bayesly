@@ -1,6 +1,6 @@
 # REVIEW: There’s a lot of open-source robotics data all of a sudden
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: TechCrunch AI (press, reliability 0.75)
 - Link: https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/
 - Published: 2026-12-01T20:50:04+00:00

@@ -921,7 +921,7 @@
     "decided_at": "2026-12-01T23:01:24+00:00"
   },
   "c6155b2c0e2141dd": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-01/c6155b2c0e2141dd-there-s-a-lot-of-open-source-robotics-data-all-of.json",
     "reasons": [
       "lint: Fact-check: not in the source: Robotics developers are sharing data at a record pace",
