@@ -1,0 +1,103 @@
+{
+  "id": "4434e3d54b7b3bb9",
+  "status": "published",
+  "created_at": "2026-12-02T09:03:34+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&smid=url-share",
+    "title": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)",
+    "published": "2026-12-02T08:50:00+00:00",
+    "text": "New York Times : Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY — A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI agents bought about $20M of goods over Black Friday week, according to Stripe and Shopify data.",
+    "threads_post": "AI agents bought about $20 million worth of items for their owners during Black Friday week.\n\nStripe says AI agent orders placed via Link reached ~$20M from Black Friday to Cyber Monday. Meanwhile, Shopify reported that orders involving AI-assisted product discovery jumped 560% year-over-year.\n\nWould you trust an AI agent to buy your holiday deals, or do you prefer shopping yourself?",
+    "x_post": "AI agents bought about $20 million in items for their owners over Black Friday week, according to Stripe data.\n\nShopify says orders involving AI-assisted product discovery jumped 560% year-over-year.\n\nWould you let an AI agent handle your online shopping? #ai",
+    "instagram_caption": "AI agents bought about $20 million worth of items for their owners during the busiest shopping week of the year.\n\nData from Stripe shows AI agent orders via Link totaled ~$20M between Black Friday and Cyber Monday.\n\nAt the same time, Shopify reported that orders involving AI-assisted product discovery grew 560% year-over-year.\n\nWould you let an AI agent handle your holiday shopping, or do you want full control over your cart?\n\n#ai #shopping #ecommerce #tech",
+    "question": "Would you trust an AI agent to buy your holiday deals, or do you prefer shopping yourself?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "online shopping checkout",
+    "facts": [
+      "AI agents bought ~$20M of items for owners from Black Friday to Cyber Monday.",
+      "Stripe says AI agent orders via Link reached about $20 million.",
+      "Shopify reported orders involving AI-assisted product discovery rose 560% YoY."
+    ],
+    "slides": [
+      {
+        "title": "AI agents enter Black Friday",
+        "text": "AI agents bought about $20M in items for their owners over the busiest shopping week of the year."
+      },
+      {
+        "title": "Stripe's payment data",
+        "text": "Stripe reported that AI agent orders via Link totaled ~$20M from Black Friday to Cyber Monday."
+      },
+      {
+        "title": "Shopify's discovery boom",
+        "text": "Shopify says orders involving AI-assisted product discovery jumped 560% year-over-year."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly states all figures from Stripe and Shopify.",
+    "facts_used": [
+      "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday",
+      "Shopify says orders involving AI-assisted product discovery rose 560% YoY",
+      "A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a brief excerpt summary of a New York Times article.",
+    "card": {
+      "category": "Business",
+      "headline": "AI agents bought $20M in goods over Black Friday week",
+      "highlight": "$20M in goods",
+      "number": {
+        "value": "560%",
+        "caption": "YoY growth in AI-assisted product discovery orders",
+        "footnote": "Shopify"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/4434e3d54b7b3bb9-stripe-ai-agent-orders-via-link-totaled-just-20m-f-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
