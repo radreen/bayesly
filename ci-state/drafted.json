@@ -854,5 +854,13 @@
   "bef04c4cd1bf5227": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/bef04c4cd1bf5227-google-launches-gemini-4-live-saying-it-is-3x-fast.json",
     "drafted_at": "2026-12-02T17:47:18+00:00"
+  },
+  "b167f8e7b13001d3": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-02T19:46:49+00:00"
+  },
+  "2f48306cefe015b9": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-02T19:46:49+00:00"
   }
 }
