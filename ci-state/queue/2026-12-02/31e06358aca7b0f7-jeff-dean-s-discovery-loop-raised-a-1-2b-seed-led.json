@@ -1,0 +1,115 @@
+{
+  "id": "31e06358aca7b0f7",
+  "status": "published",
+  "created_at": "2026-12-02T15:47:37+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235",
+    "title": "Jeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures to accelerate scientific progress using AI and hired 43 staff; the startup is a PBC (Stephen Morris/Financial Times)",
+    "published": "2026-12-02T15:28:55+00:00",
+    "text": "Stephen Morris / Financial Times : Jeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures to accelerate scientific progress using AI and hired 43 staff; the startup is a PBC — Investor in Jeffrey Dean's Discovery Loop predicts it could be ‘the most valuable company in the world’"
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Jeff Dean’s Discovery Loop raised a $1.2B seed round led by Radical Ventures.",
+    "threads_post": "Jeff Dean’s new startup just raised a $1.2 billion seed round. Discovery Loop is a Public Benefit Corporation designed to speed up scientific progress using AI. Radical Ventures led the deal. The team already has 43 employees. One investor claims it could become the most valuable company in the world. \n\nIs $1.2B too much for a seed round, or is Jeff Dean worth the bet?",
+    "x_post": "Jeff Dean’s Discovery Loop just raised a $1.2B seed round. The startup is a Public Benefit Corporation using AI to speed up scientific progress. It has already hired 43 staff. One investor says it could become the most valuable company in the world. #ai #tech",
+    "instagram_caption": "Jeff Dean’s new startup, Discovery Loop, just raised a $1.2 billion seed round. \n\nRadical Ventures led the investment. The startup is a Public Benefit Corporation focused on using AI to speed up scientific progress. The company has already hired 43 staff members. One investor predicts that Discovery Loop could eventually become the most valuable company in the world. \n\nIs $1.2B too much for a seed round, or is Jeff Dean’s track record worth the bet? \n\n#ai #science #tech #investing #funding",
+    "question": "Is $1.2B too much for a seed round, or is Jeff Dean's track record worth the premium?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "scientific laboratory researchers",
+    "facts": [
+      "Discovery Loop raised a $1.2B seed round led by Radical Ventures.",
+      "The startup is a Public Benefit Corporation using AI for science.",
+      "The company has already hired 43 staff members.",
+      "One investor predicts it could be the most valuable company in the world."
+    ],
+    "slides": [
+      {
+        "title": "Jeff Dean's $1.2B Seed Round",
+        "text": "Discovery Loop just raised a massive $1.2 billion seed round led by Radical Ventures."
+      },
+      {
+        "title": "AI for Scientific Discovery",
+        "text": "The startup is a Public Benefit Corporation focused on using AI to speed up scientific progress."
+      },
+      {
+        "title": "Scaling the Team",
+        "text": "The company has already hired 43 staff members to work on the project."
+      },
+      {
+        "title": "A High Stakes Prediction",
+        "text": "An investor predicts Discovery Loop could eventually become the most valuable company in the world."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly supported by the source text.",
+    "facts_used": [
+      "Jeff Dean's Discovery Loop raised a $1.2B seed",
+      "led by Radical Ventures",
+      "accelerate scientific progress using AI",
+      "hired 43 staff",
+      "the startup is a PBC",
+      "investor... predicts it could be ‘the most valuable company in the world’"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The startup is specifically identified as a Public Benefit Corporation (PBC).",
+    "card": {
+      "category": "Business",
+      "headline": "Discovery Loop raises a $1.2B seed round",
+      "highlight": "$1.2B seed round",
+      "number": {
+        "value": "$1.2B",
+        "caption": "Seed round funding raised by Discovery Loop",
+        "footnote": "Financial Times"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/31e06358aca7b0f7-jeff-dean-s-discovery-loop-raised-a-1-2b-seed-led-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
