@@ -1,6 +1,6 @@
 # REVIEW: Google will allow you to opt out of AI training without losing your search history
 
-- Status: **held** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: The Verge AI (press, reliability 0.75)
 - Link: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
 - Published: 2026-12-01T22:15:33+00:00
