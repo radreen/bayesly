@@ -1,0 +1,122 @@
+{
+  "id": "ba8e70d862fdaaa2",
+  "status": "held",
+  "created_at": "2026-12-02T13:05:57+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+    "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+    "published": "2026-12-02T12:42:42+00:00",
+    "text": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations. The article Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment appeared first on The Decoder ."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic alerted the FBI over a Claude user's bomb joke, leading to a tactical police raid.",
+    "threads_post": "A tactical unit raided a South Korean man's apartment after he made a bomb joke to Claude. Anthropic alerted the FBI about the chat, which led to a response by local police. The user threatened to bomb Anthropic’s headquarters during the conversation. This follows a similar incident that recently occurred in the US.\n\nShould AI companies report every violent joke to the police?",
+    "x_post": "Anthropic alerted the FBI after a South Korean user joked about bombing their HQ in a Claude chat. Local police and a tactical unit raided the user's home. The company monitors chats for safety. Should AI companies report every joke to police? #AI #Claude",
+    "instagram_caption": "Anthropic alerted the FBI after a South Korean user joked about bombing their headquarters during a chat with Claude. The threat triggered a response from local police and a tactical unit who raided the man's apartment.\n\nThe company monitors millions of human-AI conversations to flag potential risks. This isn't the first time this has happened; a similar incident recently took place in the US.\n\nWould you keep using an AI that reports your chats to the FBI?\n\n#ai #claude #anthropic #fbi #tech",
+    "question": "Should AI companies report every violent joke to the police?",
+    "topic_tag": "AI Safety",
+    "footage_query": "Claude AI chat interface",
+    "broll_query": "police tactical unit raid",
+    "facts": [
+      "Anthropic reported a South Korean user to the FBI over a Claude chat threat.",
+      "A tactical police unit raided the user's apartment after the bomb joke.",
+      "Anthropic monitors millions of human-AI conversations for safety risks.",
+      "The user threatened to bomb Anthropic's headquarters in the chat."
+    ],
+    "slides": [
+      {
+        "title": "Tactical raid over a Claude joke",
+        "text": "A South Korean user had his apartment raided by a tactical unit after joking about a bomb in a Claude chat."
+      },
+      {
+        "title": "Anthropic alerted the FBI",
+        "text": "The user threatened to bomb Anthropic's headquarters. The company flagged the chat and contacted federal authorities."
+      },
+      {
+        "title": "Not the first time",
+        "text": "A similar case recently occurred in the US. Anthropic says it monitors millions of conversations to manage safety."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides clear details on the locations, agencies involved, and the nature of the event.",
+    "facts_used": [
+      "Anthropic alerted the FBI over a Claude user's bomb joke",
+      "bringing South Korean police and a tactical unit to his apartment",
+      "The threat turned out to be a bad joke typed into a chat",
+      "A similar case had occurred earlier in the US",
+      "AI providers that have to monitor millions of human-AI conversations"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story mentions a previous US case but does not provide details; keep the focus on the South Korean event as requested by the source text.",
+    "card": {
+      "category": "Safety",
+      "headline": "Tactical unit raids user over Claude bomb joke",
+      "highlight": "Tactical unit raids",
+      "number": null
+    },
+    "fact_check_issues": [
+      "The company monitors chats for safety (X post - source says AI providers 'have to monitor', but does not state Anthropic specifically monitors them 'for safety' in this context).",
+      "Anthropic says it monitors millions of conversations to manage safety (slides - source states 'Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI convers"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The company monitors chats for safety (X post - source says AI providers 'have to monitor', but does not state Anthropic specifically monitors them 'for safety' in this context).",
+    "Fact-check: not in the source: Anthropic says it monitors millions of conversations to manage safety (slides - source states 'Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI convers"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat-1200x670.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-02/ba8e70d862fdaaa2-anthropic-alerted-the-fbi-over-a-claude-user-s-bom-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 99 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
