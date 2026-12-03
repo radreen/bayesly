@@ -1,0 +1,109 @@
+{
+  "id": "9012cae8a1a5509f",
+  "status": "published",
+  "created_at": "2026-12-03T07:46:42+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846",
+    "title": "Chip sector lobbyists concede they are unlikely to block new US export controls and seek concessions, as the Nvidia saga erodes their influence on Capitol Hill (Ari Hawkins/Politico)",
+    "published": "2026-12-03T07:00:00+00:00",
+    "text": "Ari Hawkins / Politico : Chip sector lobbyists concede they are unlikely to block new US export controls and seek concessions, as the Nvidia saga erodes their influence on Capitol Hill — Chipmakers are feeling increasingly isolated and frustrated on Capitol Hill as they try to fight off new legislation limiting their ability to sell overseas."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Chip sector lobbyists have conceded they are unlikely to block new US export controls.",
+    "threads_post": "Chip lobbyists have conceded they are unlikely to block new US export controls. The industry is pivoting to seek concessions instead of trying to stop the legislation. \n\nPolitico reports that the \"Nvidia saga\" has eroded the sector's influence on Capitol Hill. Chipmakers say they feel increasingly isolated and frustrated as they fight limits on overseas sales.\n\nShould the US prioritize national security or chip industry sales?",
+    "x_post": "Chip lobbyists admit they are unlikely to block new US export controls. Following the \"Nvidia saga,\" the industry is losing influence on Capitol Hill and seeking concessions instead. Chipmakers report feeling \"isolated and frustrated.\" #chips #policy",
+    "instagram_caption": "Chip lobbyists have conceded they are unlikely to block new US export controls.\n\nInstead of fighting to stop the rules, the industry is now pivoting to seek concessions. Politico reports that chipmakers feel increasingly isolated and frustrated on Capitol Hill.\n\nThe sector's influence has reportedly been eroded by the \"Nvidia saga.\" Companies are now struggling to fight off legislation that limits their ability to sell products overseas.\n\nShould the US prioritize national security or chip industry sales?\n\n#chips #nvidia #semiconductors #policy #tech",
+    "question": "Should the US prioritize national security or chip industry sales?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "Chip lobbyists concede they are unlikely to block new US export controls.",
+      "The chip industry is pivoting to seek concessions instead of a full block.",
+      "The \"Nvidia saga\" has reportedly eroded the industry's influence on Capitol Hill.",
+      "Chipmakers describe feeling increasingly isolated and frustrated."
+    ],
+    "slides": [
+      {
+        "title": "Lobbyists concede on export controls",
+        "text": "Chip sector lobbyists admit they are unlikely to stop new US legislation limiting overseas sales."
+      },
+      {
+        "title": "A shift to concessions",
+        "text": "Rather than blocking the rules entirely, the industry is now focused on seeking concessions."
+      },
+      {
+        "title": "Influence is fading",
+        "text": "The \"Nvidia saga\" has reportedly eroded the influence chipmakers once held on Capitol Hill."
+      },
+      {
+        "title": "Isolated and frustrated",
+        "text": "Chipmakers feel increasingly alone as they try to fight off new legislation limiting their ability to sell overseas."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The post strictly follows the provided Politico/Techmeme snippet.",
+    "facts_used": [
+      "Chip sector lobbyists concede they are unlikely to block new US export controls",
+      "seek concessions",
+      "the Nvidia saga erodes their influence on Capitol Hill",
+      "Chipmakers are feeling increasingly isolated and frustrated on Capitol Hill"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is short but clear about the lobbyists' change in strategy.",
+    "card": {
+      "category": "Policy",
+      "headline": "Chip lobbyists give up on blocking export controls",
+      "highlight": "give up",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9012cae8a1a5509f-chip-sector-lobbyists-concede-they-are-unlikely-to-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
