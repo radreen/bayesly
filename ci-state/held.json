@@ -1137,5 +1137,18 @@
     ],
     "held_at": "2026-12-03T01:33:15+00:00",
     "message_id": 301
+  },
+  "59b0e9522ccd80aa": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The solution was co-authored by Anthropic's Claude",
+      "lint: Fact-check: not in the source: The $1 million Riemann hypothesis prize is currently under review",
+      "lint: Fact-check: not in the source: Current prize rules do not address AI-assisted solutions",
+      "lint: Fact-check: not in the source: A massive math prize is on hold",
+      "lint: Fact-check: not in the source: The $1 million prize might not be paid out"
+    ],
+    "held_at": "2026-12-03T01:49:02+00:00",
+    "message_id": 303
   }
 }

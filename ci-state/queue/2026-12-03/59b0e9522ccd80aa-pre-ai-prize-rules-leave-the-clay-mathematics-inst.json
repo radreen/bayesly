@@ -1,0 +1,139 @@
+{
+  "id": "59b0e9522ccd80aa",
+  "status": "held",
+  "created_at": "2026-12-03T01:47:26+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+    "published": "2026-12-02T18:09:49+00:00",
+    "text": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof appeared first on The Decoder ."
+  },
+  "score": 0.77,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08
+  },
+  "draft": {
+    "headline": "A $1 million math prize is in limbo because the solution was co-authored by Claude.",
+    "threads_post": "A $1 million math prize is currently in limbo because the solution was co-authored by Anthropic's Claude. Mathematician Levent Alpöge provided the ideas while the AI handled the execution of the Riemann hypothesis proof. The Clay Mathematics Institute is now reviewing if the work qualifies under rules written before AI existed.\n\nShould a human keep the prize money if an AI did the execution?",
+    "x_post": "A $1M math prize is in limbo because Claude helped solve the Riemann hypothesis. Mathematician Levent Alpöge gave the ideas while the AI did the work. The Clay Mathematics Institute says pre-AI rules don't cover it. #ai #math",
+    "instagram_caption": "Anthropic's Claude just helped solve the Riemann hypothesis, but the $1 million prize might not be paid out. The Clay Mathematics Institute is reviewing the case because its rules were written before AI existed. \n\nMathematician Levent Alpöge provided the core ideas, but the AI handled the execution. Now, the institute isn't sure who—if anyone—gets the money. \n\nShould a human keep the prize money if an AI did the execution?\n\n#ai #mathematics #claude #anthropic #tech",
+    "question": "Should a human keep the prize money if an AI did the execution?",
+    "topic_tag": "AI research",
+    "footage_query": "Claude AI interface",
+    "broll_query": "chalkboard equations",
+    "facts": [
+      "The $1 million Riemann hypothesis prize is currently under review.",
+      "Anthropic’s Claude AI was heavily involved in the solution.",
+      "Mathematician Levent Alpöge provided the ideas; Claude did the execution.",
+      "Current prize rules do not address AI-assisted solutions."
+    ],
+    "slides": [
+      {
+        "title": "The $1 Million AI Problem",
+        "text": "A massive math prize is on hold because a human and an AI teamed up to solve it."
+      },
+      {
+        "title": "Human Ideas, AI Work",
+        "text": "Levent Alpöge provided the conceptual ideas while Anthropic's Claude handled the execution of the proof."
+      },
+      {
+        "title": "Stuck in the Past",
+        "text": "The Clay Mathematics Institute says its prize rules were written before AI existed and don't cover this case."
+      },
+      {
+        "title": "What's Next?",
+        "text": "The institute is currently reviewing if the Riemann hypothesis solution even qualifies for the payout."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly supported by the short source text.",
+    "facts_used": [
+      "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize",
+      "Anthropic's Claude heavily involved in the proof",
+      "Mathematician Levent Alpöge provided the ideas while the AI handled the execution",
+      "The pre-AI prize rules don't cover a case like this"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story centers on the conflict between legacy rules and AI-assisted research.",
+    "card": {
+      "category": "Research",
+      "headline": "AI help puts $1M math prize in limbo",
+      "highlight": "$1M math prize",
+      "number": {
+        "value": "$1M",
+        "caption": "Prize money for the Riemann hypothesis proof",
+        "footnote": "Clay Mathematics Institute"
+      }
+    },
+    "fact_check_issues": [
+      "The solution was co-authored by Anthropic's Claude",
+      "The $1 million Riemann hypothesis prize is currently under review",
+      "Current prize rules do not address AI-assisted solutions",
+      "A massive math prize is on hold",
+      "The $1 million prize might not be paid out"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The solution was co-authored by Anthropic's Claude",
+    "Fact-check: not in the source: The $1 million Riemann hypothesis prize is currently under review",
+    "Fact-check: not in the source: Current prize rules do not address AI-assisted solutions",
+    "Fact-check: not in the source: A massive math prize is on hold",
+    "Fact-check: not in the source: The $1 million prize might not be paid out"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

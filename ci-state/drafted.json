@@ -890,5 +890,13 @@
   "9f6df71e81b60d9f": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9f6df71e81b60d9f-jensen-huang-joins-agent-safety-panel-at-gtc-washi.json",
     "drafted_at": "2026-12-03T01:32:15+00:00"
+  },
+  "ab6d99471fba2e12": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-03T01:47:14+00:00"
+  },
+  "59b0e9522ccd80aa": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/59b0e9522ccd80aa-pre-ai-prize-rules-leave-the-clay-mathematics-inst.json",
+    "drafted_at": "2026-12-03T01:47:26+00:00"
   }
 }
