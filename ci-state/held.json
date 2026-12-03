@@ -1212,5 +1212,16 @@
     ],
     "held_at": "2026-12-03T17:43:19+00:00",
     "message_id": 323
+  },
+  "a0a053272ee014a0": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/a0a053272ee014a0-deepseek-says-it-may-no-longer-make-its-top-models.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Claims that the startup 'will' (definitely) set conditions, rather than 'may' or 'on which it would' as stated in the source text.",
+      "lint: Fact-check: not in the source: The company claims it must account for extreme risks when releasing powerful tech.",
+      "lint: Fact-check: not in the source: This move would change how one of the industry's most influential players shares its tech with the world."
+    ],
+    "held_at": "2026-12-03T18:03:57+00:00",
+    "message_id": 324
   }
 }
