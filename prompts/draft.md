@@ -22,7 +22,7 @@ Each platform gets its own wording (not the same text three times), with the sam
 
 ## Platform rules
 - Threads post ≤ 450 characters, no hashtags, no link. Hook line first, then 2–3 short facts, then the question.
-- X post ≤ 260 characters. NO link and NO domain name (no "http", no "example.com"): links cost us money on X. At most 2 hashtags (zero is fine).
+- X post ≤ 260 characters. NO link and NO domain name (no "http", no "example.com"): links cost us money on X. NO hashtags (on X they add nothing and look like spam). Shape for X: line 1 is the hook (the single most surprising fact, max ~90 characters); blank line; 1-2 short lines of detail; blank line; a short question or a sharp one-line takeaway. Write it like a person, not a headline feed.
 - Instagram caption ≤ 900 characters, no link. Hook line first, facts, then the question, then 3 to 5 lowercase topic hashtags (e.g. #ai #openai #llm).
 - "question": ONE short question (max 90 characters) people can answer from their own view, with two sides (would you use it, is it worth the price, who wins, will it last). Not a yes-man question ("Isn't this amazing?"), no "let us know in the comments".
 - "facts": the 3 or 4 most interesting facts of the story for the image slides and the video, each a standalone line of max 90 characters, concrete (numbers, names, what it does). Same grounding rules.

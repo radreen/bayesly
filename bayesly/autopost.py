@@ -412,7 +412,8 @@ class Autoposter:
                 except Exception as exc:  # noqa: BLE001 - that slide stays a still image
                     log.warning("slide video upload failed", extra={"draft": draft_id, "slide": k, "error": str(exc)[:200]})
         post = PublishPost(draft_id=draft_id, image_urls=urls, source_url=(rec.get("source") or {}).get("url", ""),
-                           texts={p: draft.get(k, "") or "" for p, k in TEXT_KEYS.items()},
+                           texts={p: x_clean(draft.get(k, "") or "") if p == "x" else draft.get(k, "") or ""
+                                  for p, k in TEXT_KEYS.items()},
                            video_url=video_url, video_path=video_path, slide_videos=slide_videos,
                            topic=draft.get("topic_tag") or (draft.get("card") or {}).get("category", "") or "AI")
         from bayesly.schedule import is_breaking, platform_cap, posted_today
@@ -544,6 +545,17 @@ def block_instagram(state_dir: Path, now: datetime, error: str) -> None:
     _ig_block_path(state_dir).write_text(json.dumps({"since": now.isoformat(timespec="seconds"),
         "until": until.isoformat(timespec="seconds"), "error": error[:300], "notified": False}, indent=2),
         encoding="utf-8")
+
+
+def x_clean(text: str) -> str:
+    """X without trailing hashtags (#ai #nvidia add no reach and read as spam); keeps one in the middle
+    of a sentence, e.g. "the #GTA6 leak"."""
+    import re
+    lines = text.rstrip().split("\n")
+    while lines and re.fullmatch(r"(\s*#\w+)+\s*", lines[-1]):
+        lines.pop()
+    out = "\n".join(lines)
+    return re.sub(r"(?:\s+#\w+)+\s*$", "", out).rstrip()
 
 
 def _video_ready(rec: dict) -> bool:

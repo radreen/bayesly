@@ -34,7 +34,7 @@ COMPANIES = {   # title keyword -> who is likely posting about it on Threads
 MAX_AGE_HOURS = 3        # early replies get the views; an old thread is not worth it
 MIN_SCORE = 0.8
 PER_CHECK = 2
-PER_DAY = 6
+PER_DAY = 10            # the owner's main growth lever on X: early replies under big accounts
 
 
 def company_of(title: str) -> str:
@@ -100,11 +100,18 @@ def search_url(company: str, title: str) -> str:
     return "https://www.threads.com/search?q=" + quote_plus(" ".join([company, *list(dict.fromkeys(words))[:3]]))
 
 
+def x_search_url(company: str, title: str) -> str:
+    """Latest X posts about the story: replying early under a big account is how a 0-follower X account
+    gets seen at all (X barely shows new accounts' own posts)."""
+    q = search_url(company, title).split("q=", 1)[1]
+    return f"https://x.com/search?q={q}&f=live"
+
+
 def idea_message(item: Item, company: str, replies: list[str]) -> str:
     lines = [f"💡 <b>Comment idea — {escape(company)}</b>", escape(item.title[:200]), ""]
     for n, r in enumerate(replies, 1):
         lines.append(f"{n}) <code>{escape(r)}</code>")
-    lines.append("\n<i>Tap a reply to copy it, open Threads, reply under the first big post about this.</i>")
+    lines.append("\n<i>Tap a reply to copy it, then reply under the first big post about this on X or Threads.</i>")
     return "\n".join(lines)
 
 
@@ -146,7 +153,8 @@ def comment_ideas(settings: Any, ranked: list[Item], generate: Callable[[str], s
         item, company = picks[i]
         try:
             send(idea_message(item, company, replies),
-                 [[("Find on Threads", search_url(company, item.title)), ("Source", item.url)]])
+                 [[("Find on X", x_search_url(company, item.title)), ("Find on Threads", search_url(company, item.title))],
+                  [("Source", item.url)]])
         except Exception as exc:  # noqa: BLE001
             log.warning("telegram idea failed: %s", exc)
             continue

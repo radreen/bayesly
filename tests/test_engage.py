@@ -29,7 +29,8 @@ def test_comment_ideas_pick_fresh_big_company_stories_once(tmp_path):
     assert len(out) == 2 and len(sent) == 2 and len(prompts) == 1
     assert "Nvidia unveils" in prompts[0] and "Old OpenAI" not in prompts[0] and "Anthropic adds" not in prompts[0]
     assert "<code>&lt;b&gt;a&lt;/b&gt;</code>" in sent[0][0]
-    assert sent[0][1][0][0][1].startswith("https://www.threads.com/search?q=Nvidia")
+    assert sent[0][1][0][0][1].startswith("https://x.com/search?q=Nvidia") and sent[0][1][0][0][1].endswith("&f=live")
+    assert sent[0][1][0][1][1].startswith("https://www.threads.com/search?q=Nvidia")
     engage.comment_ideas(settings, ranked, gen, lambda t, b: sent.append((t, b)), key=lambda i: i.url)
     assert len(sent) == 2                                          # never the same story twice
 
