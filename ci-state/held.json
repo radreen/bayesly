@@ -1089,5 +1089,17 @@
     ],
     "held_at": "2026-12-03T00:33:29+00:00",
     "message_id": 297
+  },
+  "076a2847d4367315": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The goal is to close the safety gap between internal testing and public releases.",
+      "lint: Fact-check: not in the source: The aim is to ensure internal model use doesn't outpace public safety checks.",
+      "lint: Fact-check: not in the source: Dario Amodei recently released a new essay about pacing AI development.",
+      "lint: Fact-check: not in the source: This proposal follows a new essay from Dario Amodei focused on how AI labs should pace their progress."
+    ],
+    "held_at": "2026-12-03T00:47:45+00:00",
+    "message_id": 298
   }
 }

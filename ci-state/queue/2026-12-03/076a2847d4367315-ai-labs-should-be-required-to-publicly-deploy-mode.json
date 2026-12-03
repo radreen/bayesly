@@ -1,0 +1,126 @@
+{
+  "id": "076a2847d4367315",
+  "status": "held",
+  "created_at": "2026-12-03T00:47:14+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "title": "AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI (Dwarkesh Patel/Dwarkesh Podcast)",
+    "published": "2026-12-03T00:15:02+00:00",
+    "text": "Dwarkesh Patel / Dwarkesh Podcast : AI labs should be required to publicly deploy models for 90+ days before using them for RSI; a model too dangerous for the public is too dangerous for RSI — You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts. — Dario Amodei just released a new essay about pacing."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI labs should wait 90+ days after public release before using models for RSI.",
+    "threads_post": "A model too dangerous for the public is too dangerous for RSI. Dwarkesh Patel argues that AI labs should be required to publicly deploy models for 90+ days before using them for RSI. This proposal follows a new essay from Dario Amodei about pacing. The goal is to close the safety gap between internal testing and public releases.\n\nShould labs wait 90 days or move faster?",
+    "x_post": "AI labs should wait 90+ days after public release before using models for RSI. Dwarkesh Patel argues that if a model is too dangerous for the public, it's too dangerous for RSI. \n\nShould labs wait 90 days or move faster? #ai #safety",
+    "instagram_caption": "AI labs should be required to publicly deploy models for at least 90 days before using them for RSI.\n\nDwarkesh Patel argues that any model too dangerous for the public is also too dangerous for RSI. This comes after Dario Amodei released a new essay about pacing. The aim is to ensure internal model use doesn't outpace public safety checks.\n\nShould labs have to wait 90 days, or is that too slow for AI progress?\n\n#ai #policy #safety #tech",
+    "question": "Should labs wait 90 days or move faster?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "AI labs should wait 90+ days after public release before using models for RSI.",
+      "Patel says a model too dangerous for the public is too dangerous for RSI.",
+      "Dario Amodei recently released a new essay about pacing AI development."
+    ],
+    "slides": [
+      {
+        "title": "The 90-day RSI rule",
+        "text": "Dwarkesh Patel argues that AI labs should wait 90+ days after a public model deployment before using it for RSI."
+      },
+      {
+        "title": "Internal vs. public safety",
+        "text": "The logic: if a model is considered too dangerous for the public, it is too dangerous to use for RSI."
+      },
+      {
+        "title": "The pacing problem",
+        "text": "This proposal follows a new essay from Dario Amodei focused on how AI labs should pace their progress."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a clear 90-day number and the specific logic behind the RSI proposal.",
+    "facts_used": [
+      "AI labs should be required to publicly deploy models for 90+ days before using them for RSI",
+      "a model too dangerous for the public is too dangerous for RSI",
+      "Dario Amodei just released a new essay about pacing"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that 'RSI' is used as in the source; while it typically stands for recursive self-improvement in this context, the post stays grounded in the source text's terminology.",
+    "card": {
+      "category": "Policy",
+      "headline": "90-day wait for AI models before RSI",
+      "highlight": "90-day wait",
+      "number": {
+        "value": "90+",
+        "caption": "days models should be public before RSI",
+        "footnote": "Dwarkesh Patel proposal"
+      }
+    },
+    "fact_check_issues": [
+      "The goal is to close the safety gap between internal testing and public releases.",
+      "The aim is to ensure internal model use doesn't outpace public safety checks.",
+      "Dario Amodei recently released a new essay about pacing AI development.",
+      "This proposal follows a new essay from Dario Amodei focused on how AI labs should pace their progress."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The goal is to close the safety gap between internal testing and public releases.",
+    "Fact-check: not in the source: The aim is to ensure internal model use doesn't outpace public safety checks.",
+    "Fact-check: not in the source: Dario Amodei recently released a new essay about pacing AI development.",
+    "Fact-check: not in the source: This proposal follows a new essay from Dario Amodei focused on how AI labs should pace their progress."
+  ],
+  "cover_image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/076a2847d4367315-ai-labs-should-be-required-to-publicly-deploy-mode-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 89 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
