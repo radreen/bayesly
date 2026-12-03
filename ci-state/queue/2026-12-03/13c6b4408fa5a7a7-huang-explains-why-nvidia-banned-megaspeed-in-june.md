@@ -1,6 +1,6 @@
 # REVIEW: Huang explains why Nvidia banned Megaspeed in June 2025
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: TechCrunch AI (press, reliability 0.75)
 - Link: https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
 - Published: 2026-12-03T16:40:08+00:00

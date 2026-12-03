@@ -76,28 +76,51 @@
   "raw_model_output": null,
   "lint_warnings": [],
   "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7.phone0.mp4",
+      "credit": "Forbes Breaking News",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7.phone1.mp4",
+      "credit": "Forbes Breaking News",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7.phone2.mp4",
+      "credit": "Forbes Breaking News",
+      "duration": 9.033333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: Forbes Breaking News",
   "article_images": [],
   "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
   "slide_media": [
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7.phone0.mp4",
+      "credit": "Video: Forbes Breaking News"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7.phone1.mp4",
+      "credit": "Video: Forbes Breaking News"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7.phone2.mp4",
+      "credit": "Video: Forbes Breaking News"
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-04.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-02.png",
@@ -114,5 +137,15 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "broll": {
+    "credit": "Video: Forbes Breaking News",
+    "page": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "source_video": true
+  },
+  "video": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.mp4",
+  "video_x": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.x.mp4",
+  "video_seconds": 23.8,
+  "video_voice": true,
+  "video_warnings": []
 }
