@@ -1126,5 +1126,16 @@
     ],
     "held_at": "2026-12-03T01:17:17+00:00",
     "message_id": 300
+  },
+  "9f6df71e81b60d9f": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/9f6df71e81b60d9f-jensen-huang-joins-agent-safety-panel-at-gtc-washi.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: They discussed securing autonomous AI / autonomous agents.",
+      "lint: Fact-check: not in the source: They focused on building protection into the next generation of software.",
+      "lint: Fact-check: not in the source: The goal is to ensure autonomous AI agents remain secure without sacrificing their power or speed."
+    ],
+    "held_at": "2026-12-03T01:33:15+00:00",
+    "message_id": 301
   }
 }
