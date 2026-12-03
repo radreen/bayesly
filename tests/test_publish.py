@@ -563,3 +563,14 @@ def test_instagram_action_block_pauses_instagram_only(tmp_path):
     led = Ledger(tmp_path)
     led.record("d", PublishResult("instagram", ok=False, error=err))
     assert led.entry("d", "instagram")["attempts"] == 1          # not a free retry: the cooldown handles it
+
+
+def test_instagram_blocks_escalate_and_restart_slowly(tmp_path):
+    from bayesly.autopost import block_instagram, ig_blocked, ig_restart_cap
+    t0 = datetime(2026, 11, 30, 20, tzinfo=timezone.utc)
+    block_instagram(tmp_path, t0, "2207051")
+    t1 = t0 + timedelta(days=3)
+    block_instagram(tmp_path, t1, "2207051")                      # came back: 3 days this time
+    assert ig_blocked(tmp_path, t1 + timedelta(hours=70)) and not ig_blocked(tmp_path, t1 + timedelta(hours=73))
+    assert ig_restart_cap(tmp_path, t1 + timedelta(hours=74)) == 1
+    assert ig_restart_cap(tmp_path, t1 + timedelta(days=7)) is None

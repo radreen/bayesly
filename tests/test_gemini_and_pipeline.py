@@ -179,3 +179,17 @@ def test_fact_check_issue_becomes_a_lint_warning(tmp_path, make_item):
     res = run_draft(settings, limit=1, generator=gen, items=[make_item()])
     record = json.loads(res.written[0].read_text(encoding="utf-8"))
     assert any(w.startswith("Fact-check:") for w in record["lint_warnings"])
+
+
+def test_fact_repair_rewrites_instead_of_holding():
+    from bayesly.pipeline import repair_facts
+    class G:
+        def __init__(self): self.prompts = []
+        def generate(self, p):
+            self.prompts.append(p)
+            return '{"threads_post": "Nvidia cut off chips to Megaspeed.", "x_post": "Nvidia cut off Megaspeed."}'
+    g = G()
+    d = {"threads_post": "Nvidia cut off chips. Washington keeps cracking down.", "x_post": "x", "question": "Q?"}
+    out = repair_facts(d, ["Washington keeps cracking down"], "Nvidia cut off chips to Megaspeed.", g)
+    assert out["threads_post"] == "Nvidia cut off chips to Megaspeed." and out["question"] == "Q?"
+    assert "Washington keeps cracking down" in g.prompts[0] and "Do not add anything new" in g.prompts[0]

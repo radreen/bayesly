@@ -6,6 +6,7 @@ Nothing here publishes anything. There is no publish step in Phase 0.
 from __future__ import annotations
 
 import json
+import re
 import logging
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -92,6 +93,15 @@ def run_draft(
         picked = [i for i in picked if i not in dupes][:limit]
     for item in picked:
         item_id = item_key(item)
+        if generator is not None and len(item.text or "") < SHORT_TEXT:
+            # RSS gave a line or two (CNBC, TechCrunch, Techmeme): read the article itself
+            full = article_text(item.url)
+            if len(full) > len(item.text or ""):
+                item.text = full
+            if len(item.text or "") < MIN_TEXT:            # paywall or empty page: no honest post possible
+                store.mark_skipped(item_id, "too little source text")
+                log.info("skipped thin source", extra={"title": item.title[:80], "chars": len(item.text or "")})
+                continue
         if generator is None:
             path = store.write(item, item_id, None, "", model="(skipped)", mark=False)
             result.written.append(path)
@@ -106,7 +116,12 @@ def run_draft(
         draft = parse_draft_json(raw)
         if draft:
             draft = shorten_if_needed(draft, helper_of(generator), item.url)
-            draft["fact_check_issues"] = fact_check(draft, item.text, helper_of(generator))
+            issues = fact_check(draft, item.text, helper_of(generator))
+            if issues:                     # try once to fix the wording instead of holding the draft
+                draft = repair_facts(draft, issues, item.text, helper_of(generator))
+                issues = fact_check(draft, item.text, helper_of(generator))
+                draft["fact_repaired"] = True
+            draft["fact_check_issues"] = issues
         path = store.write(item, item_id, draft, raw, model=generator.model)
         log.info("draft written", extra={"item_id": item_id, "path": str(path), "parsed": draft is not None})
         result.written.append(path)
@@ -222,3 +237,49 @@ def fact_check(draft: dict, source_text: str, generator) -> list[str]:
         log.warning("fact check failed", extra={"error": str(exc)[:200]})
         return []
     return [str(x)[:200] for x in data.get("unsupported", []) if str(x).strip()][:5]
+
+
+# -- repair instead of hold: 2026-12-04 audit found most held drafts failed the fact-check on one phrase
+REPAIR_KEYS = ("headline", "threads_post", "x_post", "instagram_caption", "facts", "slides", "question")
+
+
+def repair_facts(draft: dict, issues: list[str], source_text: str, generator) -> dict:
+    """One call: rewrite the posts without the unsupported claims (keep everything else). Unchanged on failure."""
+    part = {k: draft.get(k) for k in REPAIR_KEYS if draft.get(k)}
+    prompt = (
+        "These social posts contain claims the source does not support. Rewrite them so that every such claim "
+        "is removed or narrowed to exactly what the source says. Keep the style, length limits, structure and "
+        "all supported facts. Do not add anything new.\n\nUNSUPPORTED:\n"
+        + "\n".join(f"- {i}" for i in issues)
+        + f"\n\n<source_text>\n{source_text[:12000]}\n</source_text>\n\nPOSTS (JSON):\n{json.dumps(part, ensure_ascii=False)}\n\n"
+        "Return ONLY the same JSON object with the same keys."
+    )
+    try:
+        fixed = parse_draft_json(generator.generate(prompt)) or {}
+    except GeminiError as exc:
+        log.warning("fact repair failed", extra={"error": str(exc)[:200]})
+        return draft
+    out = dict(draft)
+    for k in REPAIR_KEYS:
+        if k in fixed and fixed[k]:
+            out[k] = fixed[k]
+    return out
+
+
+SHORT_TEXT = 600     # below this the RSS text is only a teaser
+MIN_TEXT = 250       # below this even the article page gave nothing usable (2026-12-04: 17 such drafts were held)
+_P = re.compile(r"<p(?:\s[^>]*)?>(.*?)</p>", re.I | re.S)
+_TAG = re.compile(r"<[^>]+>")
+
+
+def article_text(url: str) -> str:
+    """Plain text of the article's paragraphs (no scripts, menus or footers). '' on failure."""
+    from html import unescape
+    from bayesly.source_video import _page
+    html = _page(url) if url else ""
+    paras = []
+    for raw in _P.findall(html or ""):
+        t = " ".join(unescape(_TAG.sub(" ", raw)).split())
+        if len(t) >= 60 and not t.lower().startswith(("sign up", "subscribe", "advertisement", "©")):
+            paras.append(t)
+    return "\n".join(paras)[:12000]

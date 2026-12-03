@@ -345,7 +345,9 @@ class Autoposter:
             return set()
         draft = rec.get("draft") or {}
         query = (draft.get("footage_query") or "").strip()
-        vids = {p for p in self._pending_platforms(rec["id"]) if p in self.cfg.video_platforms}
+        # all networks wait (max WAIT_MINUTES): posting Threads before the clips arrive left 16 of 21
+        # posts without video although the phone had found it (2026-12-01..03)
+        vids = set(self._pending_platforms(rec["id"]))
         if not query or not vids or _video_ready(rec):
             return set()
         from bayesly.footage_handoff import FootageRequests, MediaRepo
@@ -384,6 +386,10 @@ class Autoposter:
     def publish_record(self, path: Path, rec: dict) -> list[PublishResult]:
         draft_id = rec["id"]
         draft = rec.get("draft") or {}
+        deferred = self._defer_for_footage(rec)      # wait for the home phone's live footage first
+        if deferred and deferred >= set(self._pending_platforms(draft_id)):
+            log.info("waiting for footage", extra={"draft": draft_id})
+            return []                                 # nothing rendered or posted yet: next run
         if self.render and not all(Path(p).exists() for p in rec.get("images_jpg") or ["-"]):
             try:
                 self.render(path)  # CI keeps only JSON between runs; images are re-rendered
@@ -396,7 +402,6 @@ class Autoposter:
                     for i, p in enumerate(rec.get("images_jpg") or [], start=1)]
         except Exception as exc:  # noqa: BLE001 - hosting failure: nothing was posted, retry next run
             return [PublishResult("media", ok=False, error=str(exc)[:300])]
-        deferred = self._defer_for_footage(rec)      # Instagram/X wait for the phone's live footage
         # Format (owner 2026-11-30): competitors post carousels whose slides are videos. That is the main
         # format; a voiced Reel goes out for about every third story that has footage.
         import zlib
@@ -411,6 +416,10 @@ class Autoposter:
                     slide_videos[int(k)] = self.video_upload(Path(local), f"{day}/{draft_id}/slide{k}.mp4")
                 except Exception as exc:  # noqa: BLE001 - that slide stays a still image
                     log.warning("slide video upload failed", extra={"draft": draft_id, "slide": k, "error": str(exc)[:200]})
+        if not video_path and has_clips:
+            # no Reel this time: X still gets moving pictures (first video slide, sized for X's limits)
+            first = sorted((rec.get("slide_videos") or {}).items(), key=lambda kv: int(kv[0]))[0][1]
+            video_path = str(x_slide_video(Path(first)) or "")
         post = PublishPost(draft_id=draft_id, image_urls=urls, source_url=(rec.get("source") or {}).get("url", ""),
                            texts={p: x_clean(draft.get(k, "") or "") if p == "x" else draft.get(k, "") or ""
                                   for p, k in TEXT_KEYS.items()},
@@ -431,6 +440,8 @@ class Autoposter:
                     self.ledger.record_skip(draft_id, platform, "instagram action block cooldown")
                 continue
             cap = platform_cap(platform, now, breaking)
+            if platform == "instagram" and ig_restart_cap(self.settings.state_dir, now) is not None:
+                cap = min(cap, ig_restart_cap(self.settings.state_dir, now))
             if posted_today(self.ledger, platform, now) >= cap:
                 log.info("daily cap", extra={"draft": draft_id, "platform": platform, "cap": cap})
                 if self.live:   # a news post is stale tomorrow: this platform simply skips it
@@ -541,10 +552,47 @@ def ig_blocked(state_dir: Path, now: datetime) -> bool:
 
 
 def block_instagram(state_dir: Path, now: datetime, error: str) -> None:
-    until = now + timedelta(hours=IG_BLOCK_HOURS)
-    _ig_block_path(state_dir).write_text(json.dumps({"since": now.isoformat(timespec="seconds"),
-        "until": until.isoformat(timespec="seconds"), "error": error[:300], "notified": False}, indent=2),
-        encoding="utf-8")
+    """Each repeat block within a month triples the pause (24 h, 3 days, 7 days max). The block of
+    2026-11-30 came back on 2026-12-03 right after a 24 h pause at the old pace."""
+    p = _ig_block_path(state_dir)
+    prev = {}
+    try:
+        prev = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    except ValueError:
+        pass
+    recent = prev.get("since") and now - datetime.fromisoformat(prev["since"]) < timedelta(days=30)
+    count = (int(prev.get("count", 1)) + 1) if recent else 1
+    hours = min(IG_BLOCK_HOURS * 3 ** (count - 1), 168)
+    until = now + timedelta(hours=hours)
+    p.write_text(json.dumps({"since": now.isoformat(timespec="seconds"), "until": until.isoformat(timespec="seconds"),
+                             "count": count, "error": error[:300], "notified": False}, indent=2), encoding="utf-8")
+
+
+def ig_restart_cap(state_dir: Path, now: datetime) -> int | None:
+    """For 3 days after a block lifts, Instagram gets 1 post a day (back slowly, not at full pace)."""
+    p = _ig_block_path(state_dir)
+    try:
+        data = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+        until = datetime.fromisoformat(data["until"])
+    except (ValueError, KeyError):
+        return None
+    return 1 if until <= now < until + timedelta(days=3) else None
+
+
+def x_slide_video(src: Path) -> Path | None:
+    """A 4:5 slide video scaled to 864x1080 (inside X's 1024x1280 portrait limit). None on failure."""
+    out = src.with_name(src.stem + ".x.mp4")
+    if out.exists():
+        return out
+    try:
+        from bayesly.video import _ffmpeg, _run_ffmpeg
+        done = _run_ffmpeg([_ffmpeg(), "-nostdin", "-y", "-loglevel", "error", "-i", str(src), "-vf", "scale=864:1080",
+                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "veryfast", "-crf", "22",
+                            "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(out)], timeout=120)
+        return out if done.returncode == 0 and out.exists() else None
+    except Exception as exc:  # noqa: BLE001 - X then gets the still image
+        log.warning("x slide video failed", extra={"error": str(exc)[:200]})
+        return None
 
 
 def x_clean(text: str) -> str:

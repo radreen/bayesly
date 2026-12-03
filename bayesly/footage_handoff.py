@@ -30,7 +30,7 @@ from bayesly import net
 
 log = logging.getLogger(__name__)
 
-WAIT_MINUTES = 30          # how long Instagram/X wait for the phone before the carousel goes out
+WAIT_MINUTES = 20          # how long a visual story waits for the phone (it usually answers in 5-10 min)
 REQUEST_TTL_MINUTES = 45   # the phone ignores older requests (the story has moved on)
 REQUESTS_FILE = "footage_requests.json"
 
@@ -199,7 +199,7 @@ def followups_due(state_dir: Path, media: MediaRepo, video_platforms: list[str])
     reqs = FootageRequests(state_dir)
     for draft_id in reqs.load():
         pending = [p for p in video_platforms if not ledger.done(draft_id, p)]
-        if not pending or not ledger.touched(draft_id):
+        if not pending:          # nothing left to post (a draft waiting for clips is not "touched" yet)
             continue
         if not reqs.waiting(draft_id) or media.manifest(draft_id):
             due.append(draft_id)

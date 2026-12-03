@@ -30,8 +30,7 @@ def test_requests_wait_then_time_out(tmp_path):
 
 
 def test_followups_due_when_clips_arrive_or_time_is_up(tmp_path):
-    led = Ledger(tmp_path)
-    led.record("d1", PublishResult("threads", ok=True, post_id="t"))        # Threads already out
+    led = Ledger(tmp_path)                                                    # nothing posted yet: all wait
     media = FakeMedia()
     fh.FootageRequests(tmp_path).ask("d1", "q", "h")
     assert fh.followups_due(tmp_path, media, ["instagram", "x"]) == []      # still waiting

@@ -359,7 +359,7 @@ def main(argv: list[str] | None = None) -> int:
         if not go and args.live and not is_paused(settings, cfg) and os.getenv("FOOTAGE_PHONE", "0") == "1":
             from bayesly.footage_handoff import MediaRepo, followups_due
             due = followups_due(settings.state_dir, MediaRepo(cfg.media_repo, cfg.media_token, cfg.media_branch),
-                                cfg.video_platforms)
+                                cfg.platforms)
             if due:
                 go, why = True, f"footage follow-up for {len(due)} post(s)"
         if not go and args.live and not is_paused(settings, cfg):
