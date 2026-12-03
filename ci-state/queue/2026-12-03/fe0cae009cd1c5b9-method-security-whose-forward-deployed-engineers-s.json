@@ -1,0 +1,119 @@
+{
+  "id": "fe0cae009cd1c5b9",
+  "status": "pending_review",
+  "created_at": "2026-12-03T15:18:00+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&reflink=desktopwebshare_permalink",
+    "title": "Method Security, whose forward deployed engineers secure critical institutions using AI, raised a $140M Series B led by Thrive and Elad Gil at a $1.4B valuation (Belle Lin/Wall Street Journal)",
+    "published": "2026-12-03T14:45:06+00:00",
+    "text": "Belle Lin / Wall Street Journal : Method Security, whose forward deployed engineers secure critical institutions using AI, raised a $140M Series B led by Thrive and Elad Gil at a $1.4B valuation — The startup, founded by ex-Palantir employees with cyber backgrounds, boosted its valuation to $1.4 billion"
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Method Security hit a $1.4 billion valuation to protect critical institutions with AI.",
+    "threads_post": "A startup founded by ex-Palantir employees just hit a $1.4B valuation to secure critical institutions with AI. \n\nMethod Security raised $140M in a Series B round led by Thrive and Elad Gil. They use \"forward deployed engineers\" to help organizations protect infrastructure with AI tools. \n\nIs the Palantir engineering model the best way to secure critical infrastructure?",
+    "x_post": "Ex-Palantir founders just took Method Security to a $1.4B valuation. The startup raised $140M led by Thrive and Elad Gil to secure critical infrastructure using AI and forward deployed engineers. \n\nIs $1.4B fair for critical AI security? #ai #cybersecurity",
+    "instagram_caption": "Method Security is now valued at $1.4 billion for using AI to protect critical institutions. \n\nThe startup just raised $140 million in Series B funding in a round led by Thrive and Elad Gil. The founders are former Palantir employees with cybersecurity backgrounds. \n\nThey use a \"forward deployed\" model where engineers work directly with institutions to implement AI security protocols. \n\nShould private AI firms be responsible for securing critical institutions?\n\n#ai #cybersecurity #methodsecurity #techinvesting #palantir",
+    "question": "Should private AI firms be responsible for securing critical institutions?",
+    "topic_tag": "AI startup",
+    "footage_query": "",
+    "broll_query": "cybersecurity digital lock",
+    "facts": [
+      "Method Security raised $140M in a Series B round led by Thrive and Elad Gil.",
+      "The startup reached a $1.4 billion valuation.",
+      "The company was founded by ex-Palantir employees with cyber backgrounds.",
+      "They use forward deployed engineers to secure institutions using AI."
+    ],
+    "slides": [
+      {
+        "title": "The $1.4 Billion AI Security Guard",
+        "text": "Method Security reached unicorn status to protect critical institutions using AI and forward-deployed engineers."
+      },
+      {
+        "title": "A $140M Series B",
+        "text": "Thrive and Elad Gil led the latest funding round for the cyber-focused startup."
+      },
+      {
+        "title": "The Palantir Pedigree",
+        "text": "The founders are former Palantir employees applying that firm's specific engineering model to AI security."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific funding amounts, valuation, investors, and founder background.",
+    "facts_used": [
+      "raised a $140M Series B",
+      "led by Thrive and Elad Gil at a $1.4B valuation",
+      "forward deployed engineers secure critical institutions using AI",
+      "founded by ex-Palantir employees with cyber backgrounds"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Business",
+      "headline": "Method Security hits $1.4B valuation to secure institutions with AI",
+      "highlight": "$1.4B valuation",
+      "number": {
+        "value": "$1.4B",
+        "caption": "Valuation after the latest Series B funding",
+        "footnote": "Wall Street Journal report"
+      }
+    },
+    "fact_check_issues": [
+      "The startup reached unicorn status",
+      "Method Security's founders are referred to as founders rather than employees",
+      "Engineers work directly with institutions to implement AI security protocols",
+      "They use a \"forward deployed\" model where engineers work directly with institutions",
+      "Applying that firm's specific engineering model to AI security"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The startup reached unicorn status",
+    "Fact-check: not in the source: Method Security's founders are referred to as founders rather than employees",
+    "Fact-check: not in the source: Engineers work directly with institutions to implement AI security protocols",
+    "Fact-check: not in the source: They use a \"forward deployed\" model where engineers work directly with institutions",
+    "Fact-check: not in the source: Applying that firm's specific engineering model to AI security"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 91 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

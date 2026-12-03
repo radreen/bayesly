@@ -122,5 +122,6 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }

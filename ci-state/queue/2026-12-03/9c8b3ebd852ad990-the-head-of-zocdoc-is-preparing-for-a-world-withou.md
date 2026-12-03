@@ -1,6 +1,6 @@
 # REVIEW: The head of Zocdoc is preparing for a world without websites
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: The Verge AI (press, reliability 0.75)
 - Link: https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps
 - Published: 2026-12-03T15:00:00+00:00
