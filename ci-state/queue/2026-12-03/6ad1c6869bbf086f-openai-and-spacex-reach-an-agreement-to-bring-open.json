@@ -1,0 +1,113 @@
+{
+  "id": "6ad1c6869bbf086f",
+  "status": "held",
+  "created_at": "2026-12-03T01:02:37+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+    "title": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)",
+    "published": "2026-12-03T00:25:00+00:00",
+    "text": "Carlos Méndez / Reuters : OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor — OpenAI and SpaceX (SPCX.O) on Wednesday reached an agreement that will make OpenAI's models available in Grok Build, formerly known as Cursor."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI and SpaceX reached a deal to bring OpenAI models to Grok Build, the tool formerly known as Cursor.",
+    "threads_post": "OpenAI and SpaceX have reached a deal to bring OpenAI models to Grok Build. The coding tool, formerly known as Cursor, was nearly cut off after OpenAI said in August it planned to stop providing models to the platform. Now, the two companies have a formal agreement in place to keep the integration alive.\n\nIs Grok Build a better name than Cursor?",
+    "x_post": "OpenAI and SpaceX reached a deal to put OpenAI models in Grok Build, the tool formerly known as Cursor. OpenAI previously planned to stop providing models to Cursor in August. \n\nIs Grok Build a better name than Cursor? #OpenAI #SpaceX",
+    "instagram_caption": "OpenAI models are coming to Grok Build through a new deal with SpaceX.\n\nThe coding platform, formerly known as Cursor, faced uncertainty in August when OpenAI said it planned to stop providing its models to the tool. This agreement ensures Grok Build users will have access to OpenAI's tech.\n\nIs Grok Build a better name than Cursor?\n\n#openai #spacex #grokbuild #coding #ai",
+    "question": "Is Grok Build a better name than Cursor?",
+    "topic_tag": "OpenAI",
+    "footage_query": "Grok Build AI coding demo",
+    "broll_query": "developer coding laptop",
+    "facts": [
+      "OpenAI and SpaceX reached a deal to bring models to Grok Build.",
+      "Grok Build is the new name for the coding tool formerly known as Cursor.",
+      "OpenAI previously planned to stop providing models to the tool in August."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI stays on Grok Build",
+        "text": "OpenAI and SpaceX reached an agreement on Wednesday to keep OpenAI models available in the Grok Build platform."
+      },
+      {
+        "title": "Formerly known as Cursor",
+        "text": "Grok Build is the new name for Cursor, the AI-powered code editor popular with developers."
+      },
+      {
+        "title": "Reversing the August cutoff",
+        "text": "In August, OpenAI said it planned to stop providing models to Cursor. This deal secures future access."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text clearly details the agreement, the renaming of the tool, and the previous August plan.",
+    "facts_used": [
+      "OpenAI and SpaceX (SPCX.O) on Wednesday reached an agreement",
+      "make OpenAI's models available in Grok Build, formerly known as Cursor",
+      "OpenAI said in August it planned to stop providing models to Cursor"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions SpaceX reached the deal for the tool; check if this implies SpaceX has acquired Cursor or is simply partnering with OpenAI for it.",
+    "card": {
+      "category": "Tools",
+      "headline": "OpenAI models are officially coming to Grok Build",
+      "highlight": "Grok Build",
+      "number": null
+    },
+    "fact_check_issues": [
+      "The coding tool / coding platform / AI-powered code editor",
+      "was nearly cut off / faced uncertainty / Reversing the August cutoff / secures future access / keep the integration alive",
+      "OpenAI previously planned to stop providing models to Cursor in August (source says OpenAI said in August it planned to stop providing models, not that the cutoff was planned for August)",
+      "the two companies have a formal agreement in place",
+      "Grok Build users will have access to OpenAI's tech"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The coding tool / coding platform / AI-powered code editor",
+    "Fact-check: not in the source: was nearly cut off / faced uncertainty / Reversing the August cutoff / secures future access / keep the integration alive",
+    "Fact-check: not in the source: OpenAI previously planned to stop providing models to Cursor in August (source says OpenAI said in August it planned to stop providing models, not that the cutoff was planned for August)",
+    "Fact-check: not in the source: the two companies have a formal agreement in place",
+    "Fact-check: not in the source: Grok Build users will have access to OpenAI's tech"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 102 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
