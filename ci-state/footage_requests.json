@@ -28,5 +28,10 @@
     "query": "Crashtral vehicle crash simulation",
     "subject": "Mistral AI’s new “Crashtral” model calculates car crash damage in seconds rather than hours.",
     "at": "2026-12-03T14:20:29+00:00"
+  },
+  "9c8b3ebd852ad990": {
+    "query": "Zocdoc app booking",
+    "subject": "AI agent bookings on Zocdoc have doubled every 12 days since September.",
+    "at": "2026-12-03T15:04:35+00:00"
   }
 }
