@@ -1,6 +1,6 @@
 # REVIEW: Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest (Financial Times)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e
 - Published: 2026-12-03T12:21:05+00:00
