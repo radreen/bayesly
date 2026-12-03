@@ -1150,5 +1150,17 @@
     ],
     "held_at": "2026-12-03T01:49:02+00:00",
     "message_id": 303
+  },
+  "3a190df9efc05321": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/3a190df9efc05321-sources-chinese-ai-companies-rush-to-distill-googl.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Gemini 4 Carbon and Neon (source text only mentions Gemini 4 Carbon and Neon without the 'Gemini 4' prefix or implies they are separate; specifically, source says 'Gemini 4 Carbon and Neon' or 'Gemini",
+      "lint: Fact-check: not in the source: Definitions of distillation and explanations of how it works in the slides, instagram_caption, and facts.",
+      "lint: Fact-check: not in the source: Details that companies use it to improve cheaper versions or train rivals.",
+      "lint: Fact-check: not in the source: Google is protecting its technology from being scraped."
+    ],
+    "held_at": "2026-12-03T02:15:46+00:00",
+    "message_id": 305
   }
 }
