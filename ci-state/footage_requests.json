@@ -1,9 +1,4 @@
 {
-  "phone-test-1": {
-    "query": "Unitree G1 robot",
-    "subject": "Phone helper test: Unitree G1 robot",
-    "at": "2026-11-30T19:38:48+00:00"
-  },
   "b308af417c2634f1": {
     "query": "Amazon Ergo model coding demo",
     "subject": "Amazon's new Ergo model is designed to challenge China's leading open-weight AI.",
@@ -23,5 +18,10 @@
     "query": "AWS Greenlight software interface",
     "subject": "Amazon is using mathematical proofs to stop AI agents from breaking company rules.",
     "at": "2026-12-02T00:32:25+00:00"
+  },
+  "dd96aba1b9ab1dac": {
+    "query": "Rene Haas Arm CEO interview",
+    "subject": "Arm CEO Rene Haas negotiated a pay package worth hundreds of millions of dollars in a single weekend.",
+    "at": "2026-12-03T13:03:40+00:00"
   }
 }

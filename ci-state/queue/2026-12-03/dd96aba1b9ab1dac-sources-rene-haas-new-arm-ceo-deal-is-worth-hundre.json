@@ -1,0 +1,109 @@
+{
+  "id": "dd96aba1b9ab1dac",
+  "status": "published",
+  "created_at": "2026-12-03T13:02:59+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e",
+    "title": "Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest (Financial Times)",
+    "published": "2026-12-03T12:21:05+00:00",
+    "text": "Financial Times : Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest — Rene Haas's package at chip group could make him among highest-paid bosses in US — Rene Haas negotiated a pay package worth hundreds …"
+  },
+  "score": 0.98,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Arm CEO Rene Haas negotiated a pay package worth hundreds of millions of dollars in a single weekend.",
+    "threads_post": "Arm CEO Rene Haas just secured a pay package worth hundreds of millions of dollars.\n\nHe negotiated the entire deal over a single weekend. Haas reportedly used interest from Nvidia as leverage to close the agreement. At Arm's current share price, the package could make him one of the highest-paid executives in the United States.\n\nIs any CEO worth hundreds of millions of dollars?",
+    "x_post": "Hundreds of millions of dollars: that is the value of Arm CEO Rene Haas's new pay deal. He negotiated it in one weekend by leveraging interest from Nvidia. It may make him one of the highest-paid bosses in the US.\n\nIs a CEO ever worth this much?",
+    "instagram_caption": "A single weekend was all it took for Arm CEO Rene Haas to negotiate a pay package worth hundreds of millions.\n\nHaas secured the deal by leveraging interest from Nvidia during the negotiations. Based on current share prices, the agreement could make him one of the highest-paid bosses in the United States.\n\nIs any CEO's performance worth hundreds of millions of dollars?\n\n#arm #nvidia #chips #ceo #business",
+    "question": "Is any CEO's performance worth hundreds of millions of dollars?",
+    "topic_tag": "Arm",
+    "footage_query": "Rene Haas Arm CEO interview",
+    "broll_query": "semiconductor chip manufacturing",
+    "facts": [
+      "Arm CEO Rene Haas's new pay deal is worth hundreds of millions of dollars.",
+      "Haas negotiated the entire package over a single weekend.",
+      "The deal reportedly leveraged interest from Nvidia during negotiations.",
+      "Haas could become one of the highest-paid executives in the United States."
+    ],
+    "slides": [
+      {
+        "title": "The Hundreds of Millions Payday",
+        "text": "Arm CEO Rene Haas secured a new pay package worth hundreds of millions at the company's current share price."
+      },
+      {
+        "title": "A Weekend Deal",
+        "text": "Haas negotiated the terms of his new agreement over the course of a single weekend."
+      },
+      {
+        "title": "The Nvidia Factor",
+        "text": "Sources say Haas used interest from Nvidia as leverage to secure the deal with Arm."
+      },
+      {
+        "title": "Record-Setting US Pay",
+        "text": "The package could make Haas one of the highest-paid corporate leaders in the United States."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly supported by the provided source text.",
+    "facts_used": [
+      "Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price",
+      "Haas negotiated it over a weekend",
+      "leveraging Nvidia's interest",
+      "could make him among highest-paid bosses in US"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a snippet of an FT article; the valuation of the deal is tied to current share prices which fluctuate.",
+    "card": {
+      "category": "Business",
+      "headline": "Arm CEO lands pay worth hundreds of millions",
+      "highlight": "hundreds of millions",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/dd96aba1b9ab1dac-sources-rene-haas-new-arm-ceo-deal-is-worth-hundre-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
