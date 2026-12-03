@@ -1,0 +1,115 @@
+{
+  "id": "e409e70e6a12b38c",
+  "status": "held",
+  "created_at": "2026-12-03T00:32:49+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai",
+    "title": "Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold (Ryan Lawler/Axios)",
+    "published": "2026-12-02T23:40:01+00:00",
+    "text": "Ryan Lawler / Axios : Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold — Narrative, which builds AI agents to help handle compliance reviews, is coming out of stealth with $30 million in total funding …"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Narrative comes out of stealth with $30M to build AI agents for bank compliance reviews.",
+    "threads_post": "A new startup called Narrative is building AI agents to handle bank compliance reviews. The company is coming out of stealth with $30 million in total funding. Threshold led their most recent $25 million Series A round to help automate bank audits. Should AI agents handle bank rules, or is the risk too high?",
+    "x_post": "AI agents are now handling bank compliance reviews. Narrative just came out of stealth with $30M in total funding. Threshold led their $25M Series A. Should AI agents handle bank rules, or is the risk too high? #ai #fintech",
+    "instagram_caption": "$30 million is the total funding for Narrative, a startup building AI agents to handle bank compliance reviews.\n\nThe company just came out of stealth to help banks automate the complex process of regulatory audits. Threshold led their most recent $25 million Series A round.\n\nShould AI agents be in charge of bank compliance reviews?\n\n#ai #fintech #banking #startup #aiagents",
+    "question": "Should AI agents handle bank rules, or is the risk too high?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "bank office paperwork",
+    "facts": [
+      "Narrative raised $30 million to build AI agents for bank compliance.",
+      "Threshold led the company's $25 million Series A round.",
+      "The startup's AI agents help banks handle regulatory compliance reviews."
+    ],
+    "slides": [
+      {
+        "title": "Banking agents launched",
+        "text": "Narrative is coming out of stealth with AI agents designed to handle bank compliance reviews."
+      },
+      {
+        "title": "$30 million raised",
+        "text": "The startup has secured $30 million in total funding to scale their technology."
+      },
+      {
+        "title": "Threshold leads round",
+        "text": "A $25 million Series A round was led by Threshold to fuel the company's growth."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific funding amounts, investors, and product use cases.",
+    "facts_used": [
+      "Narrative, which builds AI agents to help banks handle compliance reviews",
+      "comes out of stealth with $30M in funding",
+      "including a $25M Series A led by Threshold"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The funding breakdown is $30M total, with $25M coming from the Threshold-led Series A.",
+    "card": {
+      "category": "Business",
+      "headline": "Narrative launches AI agents for bank compliance reviews",
+      "highlight": "AI agents",
+      "number": {
+        "value": "$30M",
+        "caption": "Total funding raised by Narrative",
+        "footnote": "Axios"
+      }
+    },
+    "fact_check_issues": [
+      "Threshold led their most recent $25 million Series A round to help automate bank audits.",
+      "The company just came out of stealth to help banks automate the complex process of regulatory audits.",
+      "The startup has secured $30 million in total funding to scale their technology.",
+      "A $25 million Series A round was led by Threshold to fuel the company's growth."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Threshold led their most recent $25 million Series A round to help automate bank audits.",
+    "Fact-check: not in the source: The company just came out of stealth to help banks automate the complex process of regulatory audits.",
+    "Fact-check: not in the source: The startup has secured $30 million in total funding to scale their technology.",
+    "Fact-check: not in the source: A $25 million Series A round was led by Threshold to fuel the company's growth."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 79 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

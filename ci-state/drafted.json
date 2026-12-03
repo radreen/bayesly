@@ -866,5 +866,9 @@
   "815e8581e9efb5b6": {
     "path": "skipped: duplicate of a recent story",
     "drafted_at": "2026-12-02T20:46:32+00:00"
+  },
+  "e409e70e6a12b38c": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han.json",
+    "drafted_at": "2026-12-03T00:32:49+00:00"
   }
 }

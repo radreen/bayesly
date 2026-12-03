@@ -1077,5 +1077,17 @@
     ],
     "held_at": "2026-12-02T15:33:58+00:00",
     "message_id": 290
+  },
+  "e409e70e6a12b38c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e409e70e6a12b38c-narrative-which-builds-ai-agents-to-help-banks-han.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Threshold led their most recent $25 million Series A round to help automate bank audits.",
+      "lint: Fact-check: not in the source: The company just came out of stealth to help banks automate the complex process of regulatory audits.",
+      "lint: Fact-check: not in the source: The startup has secured $30 million in total funding to scale their technology.",
+      "lint: Fact-check: not in the source: A $25 million Series A round was led by Threshold to fuel the company's growth."
+    ],
+    "held_at": "2026-12-03T00:33:29+00:00",
+    "message_id": 297
   }
 }
