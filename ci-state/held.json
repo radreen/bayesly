@@ -1199,5 +1199,18 @@
     ],
     "held_at": "2026-12-03T14:48:01+00:00",
     "message_id": 318
+  },
+  "fe0cae009cd1c5b9": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/fe0cae009cd1c5b9-method-security-whose-forward-deployed-engineers-s.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The startup reached unicorn status",
+      "lint: Fact-check: not in the source: Method Security's founders are referred to as founders rather than employees",
+      "lint: Fact-check: not in the source: Engineers work directly with institutions to implement AI security protocols",
+      "lint: Fact-check: not in the source: They use a \"forward deployed\" model where engineers work directly with institutions",
+      "lint: Fact-check: not in the source: Applying that firm's specific engineering model to AI security"
+    ],
+    "held_at": "2026-12-03T17:43:19+00:00",
+    "message_id": 323
   }
 }
