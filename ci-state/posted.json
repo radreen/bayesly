@@ -2394,6 +2394,24 @@
       "detail": null,
       "attempts": 1,
       "at": "2026-12-03T14:21:19+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-03T14:34:14+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2128498047554293897",
+      "url": "https://x.com/bayesly_ai/status/2128498047554293897",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-03T14:34:15+00:00"
     }
   }
 }

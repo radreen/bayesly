@@ -1,6 +1,6 @@
 # REVIEW: Mistral AI applies language model architecture to vehicle crash physics
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: The Decoder (press, reliability 0.75)
 - Link: https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/
 - Published: 2026-12-03T14:00:08+00:00
