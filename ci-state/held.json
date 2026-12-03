@@ -1162,5 +1162,42 @@
     ],
     "held_at": "2026-12-03T02:15:46+00:00",
     "message_id": 305
+  },
+  "a7e163d2e4309dba": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/a7e163d2e4309dba-leading-ai-models-are-becoming-increasingly-diffic.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The UK AISI report warns that leading AI models are becoming nearly impossible to track effectively.",
+      "lint: Fact-check: not in the source: Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time, according to the report.",
+      "lint: Fact-check: not in the source: The UK AISI says current AI safety monitors are failing."
+    ],
+    "held_at": "2026-12-03T14:47:56+00:00",
+    "message_id": 316
+  },
+  "096fa89a02411aa5": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/096fa89a02411aa5-hiverge-which-uses-a-sandboxed-society-of-agents-t.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Ex-DeepMind researchers / Former DeepMind team founded or lead the startup",
+      "lint: Fact-check: not in the source: Building an 'AI discovery engine'",
+      "lint: Fact-check: not in the source: Instead of humans writing the code, these agents work in parallel",
+      "lint: Fact-check: not in the source: Search for and test new mathematical solutions",
+      "lint: Fact-check: not in the source: Aims to parallelize the discovery of new math and logic"
+    ],
+    "held_at": "2026-12-03T14:47:57+00:00",
+    "message_id": 317
+  },
+  "2a2dd0dfd358537c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/2a2dd0dfd358537c-an-observational-study-of-2-000-claude-users-80-re.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The company claims 80% of these users have a net-positive view of AI (Threads post attributes this specifically as a company claim not found in source)",
+      "lint: Fact-check: not in the source: It is the same type of research used to track the impact of smartphones or video games (Threads post)",
+      "lint: Fact-check: not in the source: Researchers say it's like measuring the impact of smartphones (X post)",
+      "lint: Fact-check: not in the source: Researchers are treating AI's impact similarly to how they study smartphones and video games (Instagram caption)",
+      "lint: Fact-check: not in the source: Anthropic claims the vast majority of surveyed users report net-positive views toward artificial intelligence (Slides text adds 'the vast majority')"
+    ],
+    "held_at": "2026-12-03T14:48:01+00:00",
+    "message_id": 318
   }
 }
