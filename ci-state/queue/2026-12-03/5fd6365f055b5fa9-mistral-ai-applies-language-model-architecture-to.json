@@ -1,0 +1,131 @@
+{
+  "id": "5fd6365f055b5fa9",
+  "status": "published",
+  "created_at": "2026-12-03T14:19:26+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "published": "2026-12-03T14:00:08+00:00",
+    "text": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language model architecture to vehicle crash physics appeared first on The Decoder ."
+  },
+  "score": 1.2,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Mistral AI’s new “Crashtral” model calculates car crash damage in seconds rather than hours.",
+    "threads_post": "Mistral AI is using language model tech to simulate car crashes in seconds instead of hours. Its new model, \"Crashtral,\" uses the transformer architecture to calculate front-impact deformations. Mistral says the model shows scaling laws similar to those seen in LLMs and was trained on 40,000+ simulations. The company plans to release the weights openly on Hugging Face in January 2027.\n\nWould you trust a car designed primarily through AI simulations?",
+    "x_post": "Mistral AI’s new \"Crashtral\" model calculates car crash damage in seconds, not hours. It uses transformer architecture trained on 40,000+ simulations. Mistral says open weights arrive on Hugging Face in January 2027. #mistralai #ai",
+    "instagram_caption": "Mistral AI just applied language model tech to vehicle crash physics. Their new model, \"Crashtral,\" calculates front-impact damage in seconds—a process that usually takes hours.\n\nMistral says the model shows scaling laws similar to language models, meaning it gets predictably better with more data. It was trained on more than 40,000 simulations.\n\nThe company plans to release the weights openly on Hugging Face starting in January 2027.\n\nWould you trust a car designed primarily through AI simulations?\n\n#ai #mistralai #engineering #safety #simulations",
+    "question": "Would you trust a car designed primarily through AI simulations?",
+    "topic_tag": "AI",
+    "footage_query": "Crashtral vehicle crash simulation",
+    "broll_query": "car crash test",
+    "facts": [
+      "Crashtral calculates front-impact deformations in seconds instead of hours.",
+      "The model uses the transformer architecture typically found in language models.",
+      "Mistral trained the system on more than 40,000 vehicle simulations.",
+      "Open weights are scheduled for release on Hugging Face in January 2027."
+    ],
+    "slides": [
+      {
+        "title": "Mistral's \"Crashtral\" model",
+        "text": "Mistral AI is applying the transformer architecture used for language to the physics of vehicle crashes."
+      },
+      {
+        "title": "Seconds, not hours",
+        "text": "The model calculates front-impact deformations in seconds. Traditional crash simulations usually take hours."
+      },
+      {
+        "title": "40,000+ simulations",
+        "text": "Mistral trained the model on a massive dataset, finding it follows scaling laws similar to LLMs."
+      },
+      {
+        "title": "Open release in 2027",
+        "text": "The company says weights will be released openly on Hugging Face starting in January 2027."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a specific name, training numbers, and a release date.",
+    "facts_used": [
+      "calculates front-impact deformations in seconds instead of hours",
+      "Trained on over 40,000 simulations",
+      "model weights are set to be released openly on Hugging Face starting in January 2027",
+      "applying the transformer architecture to vehicle physics",
+      "shows scaling laws similar to those seen in language models"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the future release date of January 2027.",
+    "card": {
+      "category": "Research",
+      "headline": "Mistral's Crashtral simulates car crashes in seconds",
+      "highlight": "in seconds",
+      "number": {
+        "value": "40,000",
+        "caption": "simulations used to train the model",
+        "footnote": "Mistral AI"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/5fd6365f055b5fa9-mistral-ai-applies-language-model-architecture-to-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
