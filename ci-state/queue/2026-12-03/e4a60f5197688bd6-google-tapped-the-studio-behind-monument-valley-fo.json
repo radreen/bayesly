@@ -1,0 +1,126 @@
+{
+  "id": "e4a60f5197688bd6",
+  "status": "published",
+  "created_at": "2026-12-03T18:17:09+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+    "published": "2026-12-03T18:00:00+00:00",
+    "text": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post . It's powered by the Gemini 4 model family. Google says that studios including Ustwo and Plai have used Pillowfort to build games. Here's what's available with Pillowfort today, per Google: Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google teamed up with the creators of Monument Valley to launch Pillowfort, a new AI game-making tool.",
+    "threads_post": "Google teamed up with the studio behind Monument Valley to launch a new AI game-making tool. The web tool is called Pillowfort and allows anyone to build, iterate, and publish 2D and 3D games. Google says it is powered by the Gemini 4 model family. It works by asking guided questions about your mechanics and art concepts. \n\nWould you rather build a 2D platformer or a 3D world?",
+    "x_post": "Google just launched Pillowfort, an AI tool for building 2D and 3D games. It’s powered by the Gemini 4 model family. Studios like Ustwo (Monument Valley) are already using it to create and publish. Would you trust an AI to build your game? #google #ai",
+    "instagram_caption": "Google tapped the studio behind Monument Valley to help launch its new AI game-making tool. \n\nThe web tool is called Pillowfort. It lets people create, iterate, and publish both 2D and 3D games through what Google calls \"co-creation with AI.\" \n\nGoogle claims the tool is powered by its Gemini 4 model family. Users start by answering guided questions about their game’s mechanics, visuals, and concepts. Studios like Ustwo and Plai are already testing it out to build new titles.\n\nShould game development be this easy for everyone?\n\n#google #gamedev #ai #monumentvalley #gemini",
+    "question": "Should game development be this easy for everyone?",
+    "topic_tag": "Google AI",
+    "footage_query": "Google Pillowfort AI game creation demo",
+    "broll_query": "person designing video game",
+    "facts": [
+      "Google's Pillowfort tool creates and publishes 2D and 3D games.",
+      "The system is powered by Google's Gemini 4 model family.",
+      "Monument Valley developer Ustwo is already using the tool."
+    ],
+    "slides": [
+      {
+        "title": "Google’s new game maker",
+        "text": "Google launched Pillowfort, a web tool that lets anyone build and publish 2D and 3D games with AI."
+      },
+      {
+        "title": "Powered by Gemini 4",
+        "text": "The tool uses Google’s Gemini 4 model family to help users iterate on game mechanics and visuals."
+      },
+      {
+        "title": "Pro studios are onboard",
+        "text": "The creators of Monument Valley, Ustwo, have already started using the platform to build games."
+      },
+      {
+        "title": "How it works",
+        "text": "You start with guided questions about your game’s concept and art, then co-create the world with AI."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides the tool name, model version, and partners.",
+    "facts_used": [
+      "Google is announcing a new experimental AI game-making tool",
+      "Monument Valley developer Ustwo has already started using it",
+      "Google Labs web tool, called Pillowfort",
+      "build, iterate on, and publish 2D and 3D games",
+      "powered by the Gemini 4 model family",
+      "Studios including Ustwo and Plai have used Pillowfort",
+      "Kick off with a few guided questions about your concept, mechanics, player, and visual"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions 'Gemini 4' which is futuristic relative to 2024, but matches the 2026 dateline provided in the prompt.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google's Pillowfort builds 3D games with AI",
+      "highlight": "builds 3D games",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
