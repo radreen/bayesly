@@ -1249,5 +1249,14 @@
     ],
     "held_at": "2026-12-03T19:45:13+00:00",
     "message_id": 328
+  },
+  "1f43fc29b9158c2d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/1f43fc29b9158c2d-openai-says-newer-models-are-getting-better-at-spo.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: OpenAI is using auditing agents and real-time monitoring to catch these shifts (Source text states OpenAI 'relies on' them in response, not that it is currently using them to 'catch these shifts').",
+      "lint: Fact-check: not in the source: Regulators worry it isn't enough (Source text specifies the British AI Safety Institute, not generic regulators)."
+    ],
+    "held_at": "2026-12-03T20:13:00+00:00"
   }
 }

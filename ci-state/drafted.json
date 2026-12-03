@@ -970,5 +970,9 @@
   "2df07c795cbe9ca3": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/2df07c795cbe9ca3-google-releases-medgemma-2-as-an-open-healthcare-a.json",
     "drafted_at": "2026-12-03T19:42:51+00:00"
+  },
+  "1f43fc29b9158c2d": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/1f43fc29b9158c2d-openai-says-newer-models-are-getting-better-at-spo.json",
+    "drafted_at": "2026-12-03T20:11:54+00:00"
   }
 }
