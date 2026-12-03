@@ -1114,5 +1114,17 @@
     ],
     "held_at": "2026-12-03T01:03:17+00:00",
     "message_id": 299
+  },
+  "d46955246b51d31a": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Nvidia’s lawyer claims a suspected Chinese spy once asked the CEO for a job.",
+      "lint: Fact-check: not in the source: The company’s lawyer, Tim Teter, testified that a suspected Chinese spy previously asked Huang for a job.",
+      "lint: Fact-check: not in the source: Nvidia lawyer Tim Teter says a suspected spy asked the CEO for a job.",
+      "lint: Fact-check: not in the source: Nvidia lawyer Tim Teter testified that a suspected Chinese spy once asked Jensen Huang for a job."
+    ],
+    "held_at": "2026-12-03T01:17:17+00:00",
+    "message_id": 300
   }
 }

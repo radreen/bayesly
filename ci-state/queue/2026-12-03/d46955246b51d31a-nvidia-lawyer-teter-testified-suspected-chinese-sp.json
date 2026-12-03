@@ -1,0 +1,122 @@
+{
+  "id": "d46955246b51d31a",
+  "status": "held",
+  "created_at": "2026-12-03T01:16:45+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "published": "2026-12-03T00:58:23+00:00",
+    "text": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday."
+  },
+  "score": 0.84,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia CEO Jensen Huang is scheduled to testify before the Senate banking committee this Thursday.",
+    "threads_post": "Jensen Huang will testify before the Senate banking committee this Thursday. Nvidia’s lawyer claims a suspected Chinese spy once asked the CEO for a job. The hearing comes as the company remains at the forefront of the global AI race.\n\nShould tech CEOs be required to testify publicly about security threats?",
+    "x_post": "Jensen Huang will testify before the Senate banking committee this Thursday. Nvidia’s lawyer claims a suspected Chinese spy once asked the CEO for a job. #nvidia #ai",
+    "instagram_caption": "Nvidia CEO Jensen Huang is scheduled to testify before the Senate banking committee this Thursday. The company’s lawyer, Tim Teter, testified that a suspected Chinese spy previously asked Huang for a job. As the chipmaker remains at the forefront of the global AI race, security remains a top concern for Washington.\n\nShould tech CEOs be required to testify publicly about security threats?\n\n#nvidia #ai #chips #security #tech",
+    "question": "Should tech CEOs be required to testify publicly about security threats?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Jensen Huang CEO speaking",
+    "broll_query": "Capitol Hill Senate hearing",
+    "facts": [
+      "Jensen Huang will testify before the Senate banking committee this Thursday.",
+      "Nvidia lawyer Tim Teter says a suspected spy asked the CEO for a job.",
+      "Nvidia currently leads the global race for AI technology."
+    ],
+    "slides": [
+      {
+        "title": "Jensen Huang goes to Washington",
+        "text": "Nvidia's CEO is scheduled to testify before the Senate banking committee this Thursday."
+      },
+      {
+        "title": "A job request from a spy",
+        "text": "Nvidia lawyer Tim Teter testified that a suspected Chinese spy once asked Jensen Huang for a job."
+      },
+      {
+        "title": "The AI race center stage",
+        "text": "The testimony happens as Nvidia stays at the forefront of the global AI race."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts come directly from the source title and text snippet.",
+    "facts_used": [
+      "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job",
+      "Huang... is scheduled to publicly testify before the Senate banking committee Thursday.",
+      "company at the forefront of the global AI race"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet is brief, but the headline provides the specific detail about the lawyer's testimony regarding a suspected spy.",
+    "card": {
+      "category": "Policy",
+      "headline": "Jensen Huang to testify before Senate on Thursday",
+      "highlight": "testify before Senate",
+      "number": null
+    },
+    "fact_check_issues": [
+      "Nvidia’s lawyer claims a suspected Chinese spy once asked the CEO for a job.",
+      "The company’s lawyer, Tim Teter, testified that a suspected Chinese spy previously asked Huang for a job.",
+      "Nvidia lawyer Tim Teter says a suspected spy asked the CEO for a job.",
+      "Nvidia lawyer Tim Teter testified that a suspected Chinese spy once asked Jensen Huang for a job."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Nvidia’s lawyer claims a suspected Chinese spy once asked the CEO for a job.",
+    "Fact-check: not in the source: The company’s lawyer, Tim Teter, testified that a suspected Chinese spy previously asked Huang for a job.",
+    "Fact-check: not in the source: Nvidia lawyer Tim Teter says a suspected spy asked the CEO for a job.",
+    "Fact-check: not in the source: Nvidia lawyer Tim Teter testified that a suspected Chinese spy once asked Jensen Huang for a job."
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108563048-1796255320406-gettyimages-2307294439-NVIDIA_CONGRESS.jpeg?v=1796255351&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -878,5 +878,13 @@
   "6ad1c6869bbf086f": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/6ad1c6869bbf086f-openai-and-spacex-reach-an-agreement-to-bring-open.json",
     "drafted_at": "2026-12-03T01:02:37+00:00"
+  },
+  "ff3b97bdd1f2fd2f": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-03T01:16:33+00:00"
+  },
+  "d46955246b51d31a": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/d46955246b51d31a-nvidia-lawyer-teter-testified-suspected-chinese-sp.json",
+    "drafted_at": "2026-12-03T01:16:45+00:00"
   }
 }
