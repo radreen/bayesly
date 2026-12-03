@@ -1,0 +1,145 @@
+{
+  "id": "ade2913cb6817ee2",
+  "status": "held",
+  "created_at": "2026-12-03T19:02:38+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes (Google)",
+    "published": "2026-12-03T18:45:01+00:00",
+    "text": "Google : Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes — Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories …"
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google’s new MedGemma 2 model lets doctors query patient histories using native medical tool calling.",
+    "threads_post": "Doctors could soon use AI to query patient histories with Google’s new MedGemma 2 model.\n\nIt is an open model built on Gemma 4, designed specifically for health AI developers. Google included native medical tool calling and grounding to help clinical tools function more reliably. It comes in two sizes: 26B Mixture of Experts (MoE) and E4B.\n\nShould doctors rely on AI to summarize a patient's medical history?",
+    "x_post": "Google’s new MedGemma 2 helps clinicians query patient histories. Built on Gemma 4, this open model features native medical tool calling and grounding. It comes in 26B MoE and E4B sizes for developers. Should doctors rely on AI summaries? #google #ai",
+    "instagram_caption": "Google just released MedGemma 2 to help developers build tools for doctors.\n\nThis open model is built on Gemma 4 and allows clinicians to query patient histories directly. It features native medical tool calling and grounding to improve how it handles clinical data. Developers can choose between the 26B MoE version or the E4B size.\n\nWould you trust an AI-summarized version of your medical records?\n\n#ai #google #healthtech #medgemma #gemma4",
+    "question": "Should doctors rely on AI to summarize a patient's history or is it too risky?",
+    "topic_tag": "Google AI",
+    "footage_query": "MedGemma 2 medical tool calling demo",
+    "broll_query": "doctor using tablet hospital",
+    "facts": [
+      "Google released MedGemma 2, an open model for health AI developers.",
+      "It is built on Gemma 4 with native medical tool calling and grounding.",
+      "Clinicians can use MedGemma 2 to query patient histories.",
+      "The model comes in 26B MoE and E4B sizes."
+    ],
+    "slides": [
+      {
+        "title": "Google’s new AI for doctors",
+        "text": "MedGemma 2 is an open model designed to help health AI developers build clinical tools."
+      },
+      {
+        "title": "Built on Gemma 4",
+        "text": "The model uses Gemma 4 as a foundation and includes native medical tool calling and grounding."
+      },
+      {
+        "title": "Query patient histories",
+        "text": "Google says clinicians can use MedGemma 2 to quickly search and query complex patient records."
+      },
+      {
+        "title": "Two distinct sizes",
+        "text": "Developers can access the model in either a 26B Mixture of Experts (MoE) or an E4B size."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific model names, sizes, and technical features.",
+    "facts_used": [
+      "Google releases MedGemma 2",
+      "open model for health AI developers",
+      "built on Gemma 4",
+      "native medical tool calling and grounding",
+      "26B MoE and E4B sizes",
+      "clinicians can use MedGemma 2 to query patient histories"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions 'E4B' size; this is kept exactly as written per grounding rules. 'Grounding' is a technical AI term mentioned in the text.",
+    "card": {
+      "category": "Models",
+      "headline": "Google releases MedGemma 2 for medical AI",
+      "highlight": "MedGemma 2",
+      "number": {
+        "value": "26B",
+        "caption": "Parameters in the Mixture of Experts version",
+        "footnote": "Google-reported"
+      }
+    },
+    "fact_check_issues": [
+      "Doctors could soon use AI to query patient histories (Source states developers can use it to build tools that clinicians can use to query patient histories)",
+      "Google included native medical tool calling and grounding to help clinical tools function more reliably",
+      "to improve how it handles clinical data",
+      "MedGemma 2 is an open model designed to help health AI developers build clinical tools",
+      "quickly search and complex patient records"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Doctors could soon use AI to query patient histories (Source states developers can use it to build tools that clinicians can use to query patient histories)",
+    "Fact-check: not in the source: Google included native medical tool calling and grounding to help clinical tools function more reliably",
+    "Fact-check: not in the source: to improve how it handles clinical data",
+    "Fact-check: not in the source: MedGemma 2 is an open model designed to help health AI developers build clinical tools",
+    "Fact-check: not in the source: quickly search and complex patient records"
+  ],
+  "cover_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

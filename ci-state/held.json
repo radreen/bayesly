@@ -1223,5 +1223,18 @@
     ],
     "held_at": "2026-12-03T18:03:57+00:00",
     "message_id": 324
+  },
+  "ade2913cb6817ee2": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ade2913cb6817ee2-google-releases-medgemma-2-an-open-model-for-healt.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Doctors could soon use AI to query patient histories (Source states developers can use it to build tools that clinicians can use to query patient histories)",
+      "lint: Fact-check: not in the source: Google included native medical tool calling and grounding to help clinical tools function more reliably",
+      "lint: Fact-check: not in the source: to improve how it handles clinical data",
+      "lint: Fact-check: not in the source: MedGemma 2 is an open model designed to help health AI developers build clinical tools",
+      "lint: Fact-check: not in the source: quickly search and complex patient records"
+    ],
+    "held_at": "2026-12-03T19:03:16+00:00",
+    "message_id": 327
   }
 }
