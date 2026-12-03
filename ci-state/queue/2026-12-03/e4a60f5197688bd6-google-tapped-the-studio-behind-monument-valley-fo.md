@@ -1,6 +1,6 @@
 # REVIEW: Google tapped the studio behind Monument Valley for its new AI game-making tool
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **published** (nothing is published automatically)
 - Source: The Verge AI (press, reliability 0.75)
 - Link: https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming
 - Published: 2026-12-03T18:00:00+00:00

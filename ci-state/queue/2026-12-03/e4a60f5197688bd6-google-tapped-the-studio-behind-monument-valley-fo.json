@@ -80,26 +80,26 @@
   "clips": [],
   "clips_credit": "",
   "article_images": [],
-  "page_shot": null,
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo.page.jpg",
   "slide_media": [
     {
-      "kind": "image",
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo.page.jpg",
       "credit": ""
     },
     {
-      "kind": "image",
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo.page.jpg",
       "credit": ""
     },
     {
-      "kind": "image",
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo.page.jpg",
       "credit": ""
     },
     {
-      "kind": "image",
-      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/e4a60f5197688bd6-google-tapped-the-studio-behind-monument-valley-fo.page.jpg",
       "credit": ""
     }
   ],
@@ -122,5 +122,6 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }
