@@ -1,0 +1,110 @@
+{
+  "id": "ae4ae550032e5697",
+  "status": "pending_review",
+  "created_at": "2026-12-03T02:32:19+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+    "title": "Rep. Brian Mast alleges Commerce's Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs (Axios)",
+    "published": "2026-12-03T02:30:00+00:00",
+    "text": "Axios : Rep. Brian Mast alleges Commerce's Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs — The Nvidia scandal is much larger and deeper than CEO Jensen Huang's affair — and reaches into the Trump administration …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Rep. Brian Mast claims a Commerce official helped Nvidia evade export controls.",
+    "threads_post": "Rep. Brian Mast claims a Commerce official helped Nvidia evade export controls. The representative alleges official Jeff Kessler assisted the company in bypassing trade rules. Mast also says CEO Jensen Huang has \"problematic ties\" to Chinese research labs. This scandal reportedly reaches into the Trump administration and goes beyond the CEO's personal affair.\n\nShould government officials be investigated for helping tech firms bypass trade rules?",
+    "x_post": "Rep. Brian Mast alleges a Commerce official helped Nvidia evade export controls. The claim targets Jeff Kessler for helping the company bypass rules. Mast also says Jensen Huang has \"problematic ties\" to Chinese research labs. #Nvidia #AI",
+    "instagram_caption": "Rep. Brian Mast claims a Commerce Department official helped Nvidia evade export controls. \n\nRepresentative Mast alleges that official Jeff Kessler assisted the company in bypassing trade rules. He also says CEO Jensen Huang has \"problematic ties\" to Chinese research labs. According to Axios, these claims suggest the scandal reaches into the Trump administration, moving past the news of the CEO's personal affair.\n\nShould tech companies be more transparent about their ties to foreign research labs?\n\n#nvidia #ai #policy #chips #politics",
+    "question": "Should government officials be investigated for helping tech firms bypass trade rules?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "chip export rules",
+    "facts": [
+      "Rep. Brian Mast alleges official Jeff Kessler helped Nvidia evade export controls.",
+      "Mast says CEO Jensen Huang has problematic ties to Chinese research labs.",
+      "The allegations suggest the scandal reaches into the Trump administration."
+    ],
+    "slides": [
+      {
+        "title": "The Nvidia Export Scandal",
+        "text": "Rep. Brian Mast claims the Commerce Department helped Nvidia bypass export controls."
+      },
+      {
+        "title": "Official Allegations",
+        "text": "Mast alleges official Jeff Kessler assisted the company in evading trade rules."
+      },
+      {
+        "title": "Chinese Research Ties",
+        "text": "The representative claims CEO Jensen Huang has \"problematic ties\" to Chinese research labs."
+      },
+      {
+        "title": "Reaching the Administration",
+        "text": "Axios reports the scandal reaches into the Trump administration and goes deeper than the CEO's affair."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The post strictly follows the allegations reported in the Axios snippet.",
+    "facts_used": [
+      "Rep. Brian Mast alleges Commerce's Jeff Kessler helped Nvidia evade export controls",
+      "says Jensen Huang has many problematic ties to Chinese research labs",
+      "scandal is much larger and deeper than CEO Jensen Huang's affair",
+      "reaches into the Trump administration"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a short Axios snippet via Techmeme. It references a 'scandal' involving an 'affair' as context for the new allegations regarding export controls.",
+    "card": {
+      "category": "Policy",
+      "headline": "Rep. Brian Mast claims Nvidia evaded export controls",
+      "highlight": "evaded export controls",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/ae4ae550032e5697-rep-brian-mast-alleges-commerce-s-jeff-kessler-hel-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
