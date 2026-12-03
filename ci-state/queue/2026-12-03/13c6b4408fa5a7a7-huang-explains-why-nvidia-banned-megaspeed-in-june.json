@@ -1,0 +1,118 @@
+{
+  "id": "13c6b4408fa5a7a7",
+  "status": "published",
+  "created_at": "2026-12-03T16:47:38+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "published": "2026-12-03T16:40:08+00:00",
+    "text": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia cut off a data center firm over concerns about smuggling chips to China.",
+    "threads_post": "Nvidia stopped shipping AI chips to Malaysian operator Megaspeed in June 2025. CEO Jensen Huang says the firm resisted equipment inspections meant to stop hardware from being smuggled to China. Megaspeed operates data centers in Malaysia. \n\nShould chip makers be allowed to inspect their customers' hardware?",
+    "x_post": "Nvidia cut off AI chip supplies to Malaysian firm Megaspeed in June 2025. CEO Jensen Huang says the operator blocked inspections meant to stop smuggling to China. #nvidia #ai",
+    "instagram_caption": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025.\n\nCEO Jensen Huang told lawmakers the ban happened after the firm resisted efforts to inspect its equipment. Nvidia was concerned the chips were being smuggled into China.\n\nShould hardware companies have the right to inspect their customers?\n\n#ai #nvidia #chips #datacenters #policy",
+    "question": "Should hardware companies have the right to inspect their customers?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Jensen Huang testifying",
+    "broll_query": "data center servers",
+    "facts": [
+      "Nvidia stopped supplying Megaspeed with AI chips in June 2025.",
+      "CEO Jensen Huang says the firm resisted efforts to inspect its equipment.",
+      "The ban followed concerns about AI chips being smuggled to China.",
+      "Megaspeed is a data center operator based in Malaysia."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia cuts off Megaspeed",
+        "text": "The company stopped supplying AI chips to the Malaysian data center operator in June 2025."
+      },
+      {
+        "title": "Resistance to inspections",
+        "text": "Jensen Huang told lawmakers that Megaspeed blocked efforts to inspect its equipment."
+      },
+      {
+        "title": "Smuggling concerns",
+        "text": "The move was triggered by fears that Nvidia hardware was being smuggled into China."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are taken directly from the brief provided source text.",
+    "facts_used": [
+      "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025",
+      "the company resisted efforts to inspect its equipment",
+      "concerns about chip smuggling to China",
+      "Nvidia CEO Jensen Huang told lawmakers"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the date of the ban was June 2025, which is in the past relative to the article publication date.",
+    "card": {
+      "category": "Policy",
+      "headline": "Nvidia banned a client over smuggling fears",
+      "highlight": "smuggling fears",
+      "number": {
+        "value": "2025",
+        "caption": "The year Nvidia stopped supplies to Megaspeed",
+        "footnote": "Nvidia CEO statement to lawmakers"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/13c6b4408fa5a7a7-huang-explains-why-nvidia-banned-megaspeed-in-june-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

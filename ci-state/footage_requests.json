@@ -33,5 +33,10 @@
     "query": "Zocdoc app booking",
     "subject": "AI agent bookings on Zocdoc have doubled every 12 days since September.",
     "at": "2026-12-03T15:04:35+00:00"
+  },
+  "13c6b4408fa5a7a7": {
+    "query": "Jensen Huang testifying",
+    "subject": "Nvidia cut off a data center firm over concerns about smuggling chips to China.",
+    "at": "2026-12-03T16:48:13+00:00"
   }
 }
