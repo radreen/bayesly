@@ -1236,5 +1236,18 @@
     ],
     "held_at": "2026-12-03T19:03:16+00:00",
     "message_id": 327
+  },
+  "2df07c795cbe9ca3": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/2df07c795cbe9ca3-google-releases-medgemma-2-as-an-open-healthcare-a.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The models are open-source and can run on local computers.",
+      "lint: Fact-check: not in the source: It keeps your medical data on your device.",
+      "lint: Fact-check: not in the source: These new open models prioritize local privacy over raw benchmark scores.",
+      "lint: Fact-check: not in the source: it still trails models like GPT-5.6 Sol in benchmarks.",
+      "lint: Fact-check: not in the source: The 26B model uses 4 billion parameters per query while the smaller E4B variant is built for mobile use."
+    ],
+    "held_at": "2026-12-03T19:45:13+00:00",
+    "message_id": 328
   }
 }
