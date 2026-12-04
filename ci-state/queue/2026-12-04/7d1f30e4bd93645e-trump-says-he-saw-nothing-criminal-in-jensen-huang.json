@@ -1,0 +1,101 @@
+{
+  "id": "7d1f30e4bd93645e",
+  "status": "published",
+  "created_at": "2026-12-04T15:47:08+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony",
+    "title": "Trump says he saw \"nothing criminal\" in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is \"up largely to the senators\" (Bloomberg)",
+    "published": "2026-12-04T15:10:06+00:00",
+    "text": "Bloomberg : Trump says he saw “nothing criminal” in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is “up largely to the senators” — President Donald Trump stood by Nvidia Corp.'s Jensen Huang following a bruising public hearing …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Trump says he saw nothing criminal in Jensen Huang's Senate testimony and wants the hearings to end.",
+    "threads_post": "President Donald Trump says he saw nothing criminal in Nvidia CEO Jensen Huang’s Senate testimony.\n\nTrump stood by Huang after the public hearing and said he wants the inquiries to end. But Trump added that whether Huang stays as CEO is up largely to the senators.\n\nShould politicians have a say in who leads tech companies?",
+    "x_post": "Trump says he saw nothing criminal in Nvidia CEO Jensen Huang's Senate testimony.\n\nTrump wants the hearings to end, but claims Huang's job as CEO is largely up to the senators.\n\nShould politicians influence who leads tech companies?",
+    "instagram_caption": "President Donald Trump says he saw nothing criminal in Nvidia CEO Jensen Huang’s recent Senate testimony.\n\nFollowing a public hearing, Trump stood by Huang and stated he wants the inquiries to end. However, Trump also noted that whether Huang remains CEO of Nvidia is up largely to the senators involved.\n\nShould politicians have a say in who leads major tech companies?\n\n#nvidia #jensenhuang #tech #chips #policy",
+    "question": "Should politicians have a say in who leads major tech companies?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "capitol building hallway",
+    "facts": [
+      "Trump said he saw nothing criminal in Jensen Huang's testimony.",
+      "Trump wants the Senate hearings focused on Huang to end.",
+      "Trump claimed whether Huang stays CEO is up largely to senators."
+    ],
+    "slides": [
+      {
+        "title": "Trump backs Nvidia CEO",
+        "text": "Trump says he saw nothing criminal in Jensen Huang's Senate testimony following a public hearing."
+      },
+      {
+        "title": "Push to end hearings",
+        "text": "Trump stood by Huang after the hearing and stated that he wants the inquiries to end."
+      },
+      {
+        "title": "Future of Nvidia's lead",
+        "text": "Trump stated that whether Huang remains CEO is up largely to the senators involved."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly taken from the source text excerpt.",
+    "facts_used": [
+      "Trump says he saw “nothing criminal” in Jensen Huang's testimony",
+      "Trump wants the hearings to end",
+      "whether Huang stays as CEO is “up largely to the senators”",
+      "President Donald Trump stood by Nvidia Corp.'s Jensen Huang following a bruising public hearing"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No numbers appear in the source text, so card.number is set to null per instructions.",
+    "card": {
+      "category": "Policy",
+      "headline": "Trump backs Nvidia CEO Jensen Huang after Senate hearing",
+      "highlight": "Nvidia CEO Jensen Huang",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/7d1f30e4bd93645e-trump-says-he-saw-nothing-criminal-in-jensen-huang-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
