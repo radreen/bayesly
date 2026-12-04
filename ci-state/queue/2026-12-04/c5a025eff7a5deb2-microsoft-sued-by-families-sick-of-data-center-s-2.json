@@ -1,0 +1,129 @@
+{
+  "id": "c5a025eff7a5deb2",
+  "status": "pending_review",
+  "created_at": "2026-12-04T08:32:20+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+    "published": "2026-12-03T18:39:06+00:00",
+    "text": "Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known. Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed. Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances. But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans. Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations. Read full article Comments"
+  },
+  "score": 0.77,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08
+  },
+  "draft": {
+    "headline": "Families in New Jersey are suing Microsoft over constant wall-shaking noise from a nearby data center.",
+    "threads_post": "A New Jersey data center built by Microsoft partners is shaking nearby walls and beds 24/7—and residents are now suing.\n\nThe DataOne facility sits less than a mile from homes. Noise from 62 gas generators, exhaust systems, and cooling fans creates continuous roaring and squealing.\n\nAfter local officials couldn't help, families sued.\n\nShould courts be able to shut down data centers over noise pollution?",
+    "x_post": "A New Jersey data center is shaking nearby beds 24/7, driving neighbors to sue Microsoft.\n\nThe site relies on 62 gas generators, exhaust systems, and cooling fans under a mile from homes.\n\nShould courts be able to shut down noisy data centers?",
+    "instagram_caption": "A New Jersey data center less than a mile from residential homes is shaking walls and beds 24 hours a day—and affected families are now suing Microsoft.\n\nThe DataOne facility runs 62 gas generators, alongside heavy exhaust systems and cooling fans. Residents describe the constant sound as a mix of high-pitched squealing, low-frequency rumbling, and continuous engine roaring that bedroom sound-proofing cannot block out.\n\nWhen county health officials said they could not do anything about the noise, neighbors teamed up to file a lawsuit. They are asking a court to order Microsoft and its partners to fix the noise pollution or cease operations entirely.\n\nShould courts force data centers to fix noise pollution or shut down?\n\n#microsoft #datacenter #tech #lawsuit #infrastructure",
+    "question": "Should courts force data centers to fix noise pollution or shut down?",
+    "topic_tag": "Microsoft",
+    "footage_query": "",
+    "broll_query": "data center exterior",
+    "facts": [
+      "Microsoft and partners were sued by New Jersey residents over 24/7 data center noise.",
+      "The DataOne facility operates 62 gas generators less than a mile from homes.",
+      "Neighbors report constant engine roaring, low-frequency rumbling, and squealing.",
+      "The lawsuit asks a court to force the operators to fix the noise or cease operations."
+    ],
+    "slides": [
+      {
+        "title": "Data center noise sparks lawsuit",
+        "text": "Families in New Jersey are suing Microsoft and its partners over 24/7 noise shaking their homes from a nearby data center."
+      },
+      {
+        "title": "62 gas generators running 24/7",
+        "text": "The DataOne facility sits under a mile from houses, running 62 gas generators, cooling fans, and heavy exhaust systems."
+      },
+      {
+        "title": "High-pitched squealing and roaring",
+        "text": "Residents report wall-shaking rumbling and high-pitched squeals that bedroom sound-proofing cannot block out."
+      },
+      {
+        "title": "Demanding a shutdown or fix",
+        "text": "After local officials said they couldn't help, neighbors went to court to force a noise fix or a full shutdown."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly details the lawsuit, noise causes, and location.",
+    "facts_used": [
+      "Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home",
+      "the 24-hour noise not only shakes their walls but also her bed",
+      "the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans",
+      "complained to the county health department... told him there was nothing they could do",
+      "banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims directly backed by Ars Technica summary of the lawsuit. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Infra",
+      "headline": "Families sue Microsoft over 24/7 data center noise",
+      "highlight": "sue Microsoft",
+      "number": {
+        "value": "62",
+        "caption": "gas generators powering the DataOne facility near homes",
+        "footnote": "Cited in lawsuit against Microsoft"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c5a025eff7a5deb2-microsoft-sued-by-families-sick-of-data-center-s-2-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
