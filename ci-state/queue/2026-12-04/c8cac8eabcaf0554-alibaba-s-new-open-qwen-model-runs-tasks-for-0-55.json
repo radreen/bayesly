@@ -1,0 +1,135 @@
+{
+  "id": "c8cac8eabcaf0554",
+  "status": "published",
+  "created_at": "2026-12-04T10:33:00+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+    "published": "2026-12-04T10:17:36+00:00",
+    "text": "Qwen has released Qwen4-35B-A3B, an open AI model for longer agent tasks. The language model with image processing shares its architecture with the flagship Qwen4-Max but activates only 3 billion of its 35 billion parameters. According to Qwen , it handles inputs of up to 1 million tokens with lower memory requirements and solves tasks in fewer intermediate steps—for example, in frontend, 3D, and game development. Users can control reasoning effort in stages or turn it off entirely.\nAccording to Artificial Analysis , Qwen4-35B-A3B scores 25 points on the Intelligence Index, making it the most powerful model among those with 150 billion parameters. Models of comparable size, such as Inkling 2 Mini, Nanbeige4.3-33B, and Qwen3.8-27B, each score 20 points.\nAt $0.55 per task, it's roughly 6x cheaper than Qwen3.8-27B ($3.53). The weights are released under the Apache 2.0 license and run locally via Ollama , vLLM , and SGLang ; an API is available through Qwen Cloud . Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Qwen released Qwen4-35B-A3B, an open model that runs tasks for $0.55, roughly 6x cheaper than Qwen3.8-27B.",
+    "threads_post": "Qwen's new open AI model runs tasks for $0.55—roughly 6x cheaper than Qwen3.8-27B.\n\nQwen4-35B-A3B has 35 billion parameters but activates just 3 billion during execution. It handles inputs up to 1 million tokens and runs locally via Ollama under an Apache 2.0 license.\n\nAccording to Artificial Analysis, it scored 25 points on its Intelligence Index, outperforming Qwen3.8-27B.\n\nWould you run agent models locally or use cloud APIs?",
+    "x_post": "Qwen's new open AI model runs agent tasks for $0.55, roughly 6x cheaper than Qwen3.8-27B.\n\nQwen4-35B-A3B activates 3B of its 35B parameters and takes 1M token inputs. It runs locally via Ollama.\n\nWould you host agent models locally or use cloud APIs?",
+    "instagram_caption": "Qwen’s new open model runs tasks for $0.55, making it roughly 6x cheaper than Qwen3.8-27B.\n\nThe model, Qwen4-35B-A3B, has 35 billion parameters but activates only 3 billion during execution. It processes inputs up to 1 million tokens and helps solve tasks in frontend, 3D, and game development in fewer steps.\n\nAccording to Artificial Analysis, it scored 25 points on its Intelligence Index. The weights are released under the Apache 2.0 license to run locally on Ollama, vLLM, and SGLang, or via Qwen Cloud.\n\nWould you run agent models locally or use cloud APIs?\n\n#ai #qwen #llm #opensource #tech",
+    "question": "Would you run agent models locally or use cloud APIs?",
+    "topic_tag": "AI models",
+    "footage_query": "",
+    "broll_query": "developer coding on screen",
+    "facts": [
+      "Qwen4-35B-A3B runs tasks for $0.55, roughly 6x cheaper than Qwen3.8-27B at $3.53.",
+      "It activates 3B of its 35B parameters and accepts up to 1M token inputs.",
+      "The open weights use Apache 2.0 and run locally via Ollama, vLLM, and SGLang."
+    ],
+    "slides": [
+      {
+        "title": "6x cheaper agent tasks",
+        "text": "Qwen released Qwen4-35B-A3B, an open model running tasks for $0.55 compared to $3.53 for Qwen3.8-27B."
+      },
+      {
+        "title": "3B active parameters",
+        "text": "The model has 35B parameters but activates only 3B, while supporting context inputs up to 1 million tokens."
+      },
+      {
+        "title": "Scores 25 on index",
+        "text": "Artificial Analysis reported it scored 25 points on its Intelligence Index, leading comparable 150B-class models."
+      },
+      {
+        "title": "Local execution",
+        "text": "Released under Apache 2.0, developers can run it locally with Ollama, vLLM, and SGLang, or via Qwen Cloud API."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All numbers, claims, and license details are directly from source text.",
+    "facts_used": [
+      "runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "Qwen4-35B-A3B, an open AI model for longer agent tasks",
+      "activates only 3 billion of its 35 billion parameters",
+      "inputs of up to 1 million tokens",
+      "According to Artificial Analysis , Qwen4-35B-A3B scores 25 points on the Intelligence Index",
+      "Qwen3.8-27B ($3.53)",
+      "weights are released under the Apache 2.0 license and run locally via Ollama , vLLM , and SGLang"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All facts sourced directly from The Decoder article covering Alibaba's Qwen release.",
+    "card": {
+      "category": "Models",
+      "headline": "Alibaba releases open Qwen4 model running tasks for $0.55",
+      "highlight": "Qwen4 model running tasks",
+      "number": {
+        "value": "$0.55",
+        "caption": "Cost per task, roughly 6x cheaper than Qwen3.8-27B",
+        "footnote": "Reported by Qwen"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/08/qwenlogo.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

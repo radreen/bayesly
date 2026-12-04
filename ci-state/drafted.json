@@ -986,5 +986,9 @@
   "41f654663dd329d8": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.json",
     "drafted_at": "2026-12-04T08:47:07+00:00"
+  },
+  "c8cac8eabcaf0554": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.json",
+    "drafted_at": "2026-12-04T10:33:00+00:00"
   }
 }
