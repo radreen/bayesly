@@ -1276,5 +1276,16 @@
     ],
     "held_at": "2026-12-04T11:33:24+00:00",
     "message_id": 351
+  },
+  "532dbb82caf9f234": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Nvidia's pending Hugging Face deal is $12.9 billion",
+      "image: card.number '41.6%' not found in the source text; number slide dropped.",
+      "image: Some text was too long to fit a slide even after shrinking. Shorten it."
+    ],
+    "held_at": "2026-12-04T17:18:02+00:00",
+    "message_id": 353
   }
 }

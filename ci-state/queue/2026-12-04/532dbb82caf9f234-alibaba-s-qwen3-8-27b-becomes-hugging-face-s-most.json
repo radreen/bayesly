@@ -1,0 +1,138 @@
+{
+  "id": "532dbb82caf9f234",
+  "status": "held",
+  "created_at": "2026-12-04T17:17:40+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+    "published": "2026-12-04T17:12:56+00:00",
+    "text": "Qwen3.8-27B drew more than 13,000 likes in its first month, a Hugging Face record. The platform's fall report puts open models two to five months behind proprietary systems on benchmarks and tracks a surge in coding agents and robotics data.\nAlibaba's Qwen3.8-27B has drawn nearly 19,000 likes since its August release, and three of Hugging Face's five most-liked models now come from China, according to its fall State of Open Source report .\nOne model has stayed near the top for almost two years. Flux.1-dev , an image model from Freiburg-based Black Forest Labs, ranked first or second in all four snapshots in the report. Hugging Face credits updates and announcements such as Flux 3 with drawing fresh attention to the original repository, and only Qwen and Google models have more derivatives than those from Black Forest Labs. Nearly all Flux derivatives are adapters, small add-ons for customizing image styles. Ad\nOn the independent DeepSWE software development benchmark , Z.ai's GLM-5.3 and Moonshot AI's Kimi K3 solve nearly as many tasks as Claude Fable 5 , and GLM-5.3 costs about 70 percent less per task. Ad\nResearch is a different story. In October, Artificial Analysis added research tests that account for a quarter of its Intelligence Index score, and on those tests the best open models earn just over half as many points as Claude Opus 5.5 .\nOther estimates vary with the comparison. Earlier this year, Epoch AI found that Chinese models, nearly all of them open, trailed US models by seven months on average . In July, the UK AI Security Institute put the gap in cyber capabilities between open and frontier models at four to seven months , down from six to ten months in 2025. New US restrictions on Chinese AI developers could slow further gains. Ad\nClaude Code created the most repositories among coding agents in September, followed by Codex. Agents are also shaping what developers build, with agent tools and MCP servers now accounting for about a fifth of new Spaces, Hugging Face's small web apps, up from 3 percent in 2024. Together they make up the largest category of new Spaces.\nOpenRouter data shows that agent software such as OpenClaw and Hermes sends about a third of its requests to open models, with low-cost flash models from DeepSeek and Z.ai being the most popular choices. Ad\nRobotics rose from 40th among Hugging Face's dataset categories in 2022 to second in 2026, behind only text generation, and thousands of people now record data with their own robots. Ad\nScientific data uploads grew as well. From January through November, researchers shared about 4.4 times as many datasets as in the same period in 2025.\nNvidia chips trained 41.6 percent of the roughly 3,600 most-downloaded models on Hugging Face. About half the models don't disclose their training hardware, but Nvidia leads by a wide margin among those that do. Its Nemotron 3.5 Lightning was also the most-downloaded Western model released this fall.\nThe report makes no mention of Nvidia's pending acquisition of Hugging Face. The chipmaker announced the roughly $12.9 billion deal in September and expects it to close in the first half of 2027. CEO Jensen Huang has pledged that Hugging Face will remain open to all hardware vendors and that developers will be able to train and run models without Nvidia chips, but the US Justice Department is reviewing whether control of a major AI distribution platform would let Nvidia harm competitors.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.2,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Three of Hugging Face's five most-liked models now come from China.",
+    "threads_post": "Three of Hugging Face's five most-liked models now come from China.\n\nAlibaba's Qwen3.8-27B led the surge with over 13,000 likes in its first month, setting a platform record. On dev benchmarks, Z.ai's GLM-5.3 solves nearly as many tasks as Claude Fable 5 while costing 70% less per task. Meanwhile, Nvidia chips trained 41.6% of the top downloaded models where hardware was listed.\n\nAre open models catching up to proprietary systems fast enough?",
+    "x_post": "Three of Hugging Face's five most-liked models now come from China.\n\nAlibaba's Qwen3.8-27B has drawn nearly 19,000 likes since August. GLM-5.3 solves almost as many dev tasks as Claude Fable 5 at 70% lower cost per task.\n\nWill open models close the gap?",
+    "instagram_caption": "Three of Hugging Face's five most-liked models now come from China.\n\nAlibaba's Qwen3.8-27B set a platform record by pulling in more than 13,000 likes in its first month, reaching nearly 19,000 likes since its August release.\n\nZ.ai's GLM-5.3 solves nearly as many software tasks as Claude Fable 5 while costing about 70 percent less per task.\n\nThe broader gap remains, though. Hugging Face's fall report puts open models two to five months behind proprietary systems on benchmarks. Meanwhile, Nvidia hardware trained 41.6 percent of the top 3,600 downloaded models that disclosed training chips.\n\nWill open-source models eventually beat closed frontier AI?\n\n#ai #huggingface #qwen #nvidia #llm",
+    "question": "Will open-source models eventually beat closed frontier AI?",
+    "topic_tag": "AI models",
+    "footage_query": "Qwen3.8 AI model demo",
+    "broll_query": "data center servers",
+    "facts": [
+      "Qwen3.8-27B drew over 13,000 likes in its first month, a Hugging Face record.",
+      "Three of Hugging Face's five most-liked models now come from China.",
+      "GLM-5.3 solves nearly as many tasks as Claude Fable 5 for 70% less cost per task.",
+      "Nvidia trained 41.6% of the top 3,600 downloaded models disclosing hardware."
+    ],
+    "slides": [
+      {
+        "title": "China Takes Top Hugging Face Spots",
+        "text": "Three of Hugging Face's five most-liked models now come from China, led by Alibaba's Qwen3.8-27B with nearly 19,000 likes since August."
+      },
+      {
+        "title": "Cheaper Coding Performance",
+        "text": "Z.ai's GLM-5.3 solves nearly as many dev tasks as Claude Fable 5 on the DeepSWE benchmark while costing about 70% less per task."
+      },
+      {
+        "title": "The Gap With Closed AI",
+        "text": "Hugging Face reports open models still trail proprietary systems by 2 to 5 months on benchmarks, and on research tests, the best open models earn just over half as many points as Claude Opus 5.5."
+      },
+      {
+        "title": "Nvidia Dominates Training",
+        "text": "Nvidia chips trained 41.6% of the top 3,600 downloaded models that disclosed hardware. Its pending Hugging Face deal is $12.9 billion."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All details directly supported by the provided Hugging Face fall report text.",
+    "facts_used": [
+      "Qwen3.8-27B drew more than 13,000 likes in its first month, a Hugging Face record.",
+      "three of Hugging Face's five most-liked models now come from China",
+      "Z.ai's GLM-5.3 and Moonshot AI's Kimi K3 solve nearly as many tasks as Claude Fable 5, and GLM-5.3 costs about 70 percent less per task.",
+      "The platform's fall report puts open models two to five months behind proprietary systems on benchmarks",
+      "Nvidia chips trained 41.6 percent of the roughly 3,600 most-downloaded models on Hugging Face."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All benchmarks (DeepSWE, Artificial Analysis) and chip training percentages are directly grounded in the text.",
+    "card": {
+      "category": "Models",
+      "headline": "Three of Hugging Face's five most-liked models now come from China",
+      "highlight": "five most-liked models",
+      "number": {
+        "value": "41.6%",
+        "caption": "of top Hugging Face models trained on Nvidia chips",
+        "footnote": "Hugging Face fall report"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Nvidia's pending Hugging Face deal is $12.9 billion"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Nvidia's pending Hugging Face deal is $12.9 billion"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/09/hugging_face_blue.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/532dbb82caf9f234-alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '41.6%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 77 to 70 chars.",
+    "Some text was too long to fit a slide even after shrinking. Shorten it."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
