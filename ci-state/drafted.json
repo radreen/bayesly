@@ -974,5 +974,9 @@
   "1f43fc29b9158c2d": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-03/1f43fc29b9158c2d-openai-says-newer-models-are-getting-better-at-spo.json",
     "drafted_at": "2026-12-03T20:11:54+00:00"
+  },
+  "9dc657458ee72ca3": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9dc657458ee72ca3-release-v5-26-0.json",
+    "drafted_at": "2026-12-04T08:17:10+00:00"
   }
 }

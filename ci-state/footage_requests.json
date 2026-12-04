@@ -1,24 +1,4 @@
 {
-  "b308af417c2634f1": {
-    "query": "Amazon Ergo model coding demo",
-    "subject": "Amazon's new Ergo model is designed to challenge China's leading open-weight AI.",
-    "at": "2026-12-01T20:53:24+00:00"
-  },
-  "6dfcbbdeee2b0b0b": {
-    "query": "Mistral Clipstral AI model demo",
-    "subject": "Mistral's new 'Clipstral' model matches the performance of AI systems six times larger.",
-    "at": "2026-12-01T23:03:21+00:00"
-  },
-  "34a3a49e940f5288": {
-    "query": "Google Search settings interface",
-    "subject": "Google is letting users opt out of AI training without deleting their search history.",
-    "at": "2026-12-02T00:03:19+00:00"
-  },
-  "e47159510ef9d477": {
-    "query": "AWS Greenlight software interface",
-    "subject": "Amazon is using mathematical proofs to stop AI agents from breaking company rules.",
-    "at": "2026-12-02T00:32:25+00:00"
-  },
   "dd96aba1b9ab1dac": {
     "query": "Rene Haas Arm CEO interview",
     "subject": "Arm CEO Rene Haas negotiated a pay package worth hundreds of millions of dollars in a single weekend.",
@@ -43,5 +23,10 @@
     "query": "Google Pillowfort AI game creation demo",
     "subject": "Google teamed up with the creators of Monument Valley to launch Pillowfort, a new AI game-making tool.",
     "at": "2026-12-03T18:18:00+00:00"
+  },
+  "9dc657458ee72ca3": {
+    "query": "Molmo3 3D object tracking demo",
+    "subject": "Hugging Face Transformers adds Ai2's spatial 3D vision model Molmo3, Qwen4, and Liquid Codec.",
+    "at": "2026-12-04T08:17:39+00:00"
   }
 }
