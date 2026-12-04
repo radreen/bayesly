@@ -1,0 +1,119 @@
+{
+  "id": "a214e331cbb4bb87",
+  "status": "published",
+  "created_at": "2026-12-04T19:17:40+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/sam_mccandlish/status/2128885908955160845",
+    "title": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)",
+    "published": "2026-12-04T19:05:40+00:00",
+    "text": "Sam McCandlish / @sam_mccandlish : An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold — People tend to overestimate how much compute goes into training Anthropic's models. Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a t..."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic says most of the Claude models released this year were trained using less compute than the 1e26 FLOPs regulatory threshold.",
+    "threads_post": "Anthropic co-founder Sam McCandlish says people overestimate how much compute goes into training Claude models.\n\nMost Claude models released this year were trained with less compute than the 1e26 FLOPs regulatory threshold. The company says that includes models that pushed the frontier of AI capabilities.\n\nAre regulatory compute caps keeping up with AI efficiency?",
+    "x_post": "Anthropic says people overestimate how much compute goes into Claude.\n\nCo-founder Sam McCandlish says most models released this year stayed under the 1e26 FLOPs regulatory threshold, even frontier ones.\n\nAre regulatory compute caps keeping up with AI efficiency?",
+    "instagram_caption": "Anthropic co-founder Sam McCandlish says people overestimate how much compute goes into training Claude models.\n\nAccording to McCandlish, most of the Claude models released this year were trained below the 1e26 FLOPs regulatory threshold. The company claims this includes models that pushed frontier AI capabilities.\n\nAre regulatory compute caps keeping up with AI efficiency?\n\n#ai #anthropic #claude #aipolicy #tech",
+    "question": "Are regulatory compute caps keeping up with AI efficiency?",
+    "topic_tag": "AI Policy",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Anthropic co-founder says public overestimates Claude training compute",
+      "Most Claude models released this year used less compute than 1e26 FLOPs regulatory limit",
+      "Company claims frontier capability models stayed below the threshold"
+    ],
+    "slides": [
+      {
+        "title": "Claude trained on less compute",
+        "text": "Anthropic co-founder Sam McCandlish says people overestimate how much compute goes into training Claude models."
+      },
+      {
+        "title": "Under the regulatory limit",
+        "text": "Most Claude models released this year stayed below the 1e26 FLOPs regulatory threshold."
+      },
+      {
+        "title": "Pushing frontier performance",
+        "text": "Anthropic claims models trained under the 1e26 FLOPs limit still managed to push frontier AI capabilities."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct statement from Anthropic co-founder detailing model compute usage.",
+    "facts_used": [
+      "People tend to overestimate how much compute goes into training Anthropic's models.",
+      "Most of the Claude models we released this year were trained with less compute than 1e26 FLOPs regulatory threshold.",
+      "Models trained below 1e26 FLOPs included ones that have pushed the frontier of capabilities."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a single tweet quote from Anthropic co-founder Sam McCandlish. All details strictly reflect his statement.",
+    "card": {
+      "category": "Policy",
+      "headline": "Anthropic trained frontier Claude models under regulatory compute limits",
+      "highlight": "under regulatory compute limits",
+      "number": {
+        "value": "1e26",
+        "caption": "FLOPs threshold most 2026 Claude models stayed under",
+        "footnote": "Anthropic co-founder Sam McCandlish statement"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/a214e331cbb4bb87-an-anthropic-co-founder-says-people-overestimate-c-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
