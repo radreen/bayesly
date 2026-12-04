@@ -1,0 +1,126 @@
+{
+  "id": "41f654663dd329d8",
+  "status": "pending_review",
+  "created_at": "2026-12-04T08:47:07+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "title": "My AI shopping agent failed me on Black Friday",
+    "published": "2026-12-03T17:42:52+00:00",
+    "text": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents - instead, they seem to have barely made a ripple. The New York Times reported that orders from agents using Link, a digital wallet developed by Stripe, spent j … Read the full story at The Verge."
+  },
+  "score": 0.76,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0
+  },
+  "draft": {
+    "headline": "AI shopping agents barely made a ripple during their first Black Friday test.",
+    "threads_post": "AI shopping agents were supposed to handle Black Friday deals, but they barely made a ripple.\n\nTech companies launched bots to read emails, browse retail sites, and buy items after user approval. The New York Times tracked agent orders using Stripe's Link wallet. But during the biggest shopping days of the year, autonomous checkout barely made a splash.\n\nWould you trust an AI agent to buy your Black Friday deals?",
+    "x_post": "AI shopping agents barely made a ripple during their first Black Friday test.\n\nBots can browse sites and buy items after user approval. \n\nWould you let an AI shop for you?",
+    "instagram_caption": "AI shopping agents were supposed to handle Black Friday, but they barely made a ripple.\n\nTech companies introduced bots this season that can read your email, search retailer sites, and handle checkout once you approve the purchase.\n\nThe holiday season was the first big test for autonomous shopping bots. The New York Times tracked agent orders using Stripe's Link digital wallet, but usage remained minimal.\n\nWould you trust an AI agent to do your holiday shopping?\n\n#ai #aiagents #ecommerce #tech #shopping",
+    "question": "Would you trust an AI agent to buy your Black Friday deals?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "online shopping checkout",
+    "facts": [
+      "AI shopping agents barely made a ripple during their first Black Friday test.",
+      "New bots can read emails, search retail sites, and handle checkouts after user approval.",
+      "The New York Times tracked AI agent orders using Stripe's digital wallet called Link."
+    ],
+    "slides": [
+      {
+        "title": "AI agents and Black Friday",
+        "text": "Tech companies launched bots to search for deals and handle online checkout. During Black Friday, they barely made a ripple."
+      },
+      {
+        "title": "How shopping bots work",
+        "text": "The bots read emails, browse retail websites, and complete purchases automatically once a human approves the spending."
+      },
+      {
+        "title": "First big real-world test",
+        "text": "The New York Times tracked automated orders made using Stripe's Link wallet."
+      },
+      {
+        "title": "What happens next",
+        "text": "Despite heavy hype before the holiday shopping season."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is cut off mid-sentence near the end of the excerpt.",
+    "facts_used": [
+      "Tech companies introduced consumer-facing bots that can read email, browse the web, and make purchases on behalf of users.",
+      "AI agents search for items and complete checkout once a human approves spending.",
+      "Black Friday and Cyber Monday was the first big test for AI agents, but they barely made a ripple.",
+      "The New York Times reported on agent orders using Link, a digital wallet developed by Stripe."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text cuts off mid-sentence ('spent j…'). Check the full NYT/Stripe spending numbers before publishing.",
+    "card": {
+      "category": "Tools",
+      "headline": "AI shopping agents barely made a ripple on Black Friday",
+      "highlight": "barely made a ripple",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The New York Times tracked agent orders using Stripe's Link wallet / Stripe's digital wallet called Link (Source text states: 'The New York Times reported that orders from agents using Link, a digital"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The New York Times tracked agent orders using Stripe's Link wallet / Stripe's digital wallet called Link (Source text states: 'The New York Times reported that orders from agents using Link, a digital"
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
