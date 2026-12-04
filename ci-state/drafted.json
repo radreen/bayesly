@@ -990,5 +990,9 @@
   "c8cac8eabcaf0554": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/c8cac8eabcaf0554-alibaba-s-new-open-qwen-model-runs-tasks-for-0-55.json",
     "drafted_at": "2026-12-04T10:33:00+00:00"
+  },
+  "9af6a3fdaffd16e4": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.json",
+    "drafted_at": "2026-12-04T11:32:20+00:00"
   }
 }

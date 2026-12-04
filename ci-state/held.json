@@ -1258,5 +1258,23 @@
       "lint: Fact-check: not in the source: Regulators worry it isn't enough (Source text specifies the British AI Safety Institute, not generic regulators)."
     ],
     "held_at": "2026-12-03T20:13:00+00:00"
+  },
+  "9af6a3fdaffd16e4": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.json",
+    "reasons": [
+      "image: card.number '20%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-04T11:33:01+00:00",
+    "message_id": 350
+  },
+  "41f654663dd329d8": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/41f654663dd329d8-my-ai-shopping-agent-failed-me-on-black-friday.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The New York Times tracked agent orders using Stripe's Link wallet / Stripe's digital wallet called Link (Source text states: 'The New York Times reported that orders from agents using Link, a digital"
+    ],
+    "held_at": "2026-12-04T11:33:24+00:00",
+    "message_id": 351
   }
 }

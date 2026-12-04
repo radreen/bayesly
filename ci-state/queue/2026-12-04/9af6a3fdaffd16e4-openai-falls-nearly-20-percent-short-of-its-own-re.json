@@ -1,0 +1,134 @@
+{
+  "id": "9af6a3fdaffd16e4",
+  "status": "held",
+  "created_at": "2026-12-04T11:32:20+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+    "published": "2026-12-04T11:23:35+00:00",
+    "text": "OpenAI is falling behind its internal revenue targets ahead of a potential IPO. The Wall Street Journal, citing people familiar with the matter, reports that OpenAI's annualized revenue stood at $50 billion at the end of November . That figure is roughly unchanged from two months earlier and nearly 20 percent below its internal quarterly forecast, according to the paper.\nSources point primarily to the muted rollout of GPT-6.2 , while GPT-6 , released in September, was well received by users. The slowdown complicates OpenAI's effort to catch Anthropic, which has pulled ahead in coding and AI productivity tools and recently raised $81 billion in its IPO . OpenAI has committed about $750 billion for compute through the end of the decade and scaled back its latest funding round .\nThe company says it plans to expand ads in ChatGPT after that business reached $3 billion in annualized revenue. It's also preparing new models for areas such as cybersecurity and this week rolled out its AI agent Dots in the EU . Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI missed its internal quarterly revenue target by nearly 20 percent ahead of a potential IPO.",
+    "threads_post": "OpenAI missed its internal quarterly revenue forecast by nearly 20%, sitting flat at $50 billion annualized revenue in late November.\n\nThe Wall Street Journal reports revenue hasn't grown in two months, partly due to a muted GPT-6.2 rollout. Meanwhile, rival Anthropic recently raised $81 billion in an IPO after pulling ahead in coding. OpenAI plans to expand ads in ChatGPT after hitting $3 billion in ad revenue.\n\nCan ChatGPT ads fix OpenAI's revenue growth?",
+    "x_post": "OpenAI missed its internal quarterly revenue forecast by nearly 20% ahead of a potential IPO.\n\nAnnualized revenue flatlined at $50 billion in late November following a muted GPT-6.2 rollout.\n\nCan ads in ChatGPT save their growth targets?",
+    "instagram_caption": "OpenAI missed its internal quarterly revenue forecast by nearly 20% as growth stalled ahead of a potential IPO.\n\nAccording to a Wall Street Journal report citing people familiar with the matter, OpenAI's annualized revenue held flat at $50 billion at the end of November.\n\nKey details from the report:\n- Sources attribute the slowdown to a muted rollout of GPT-6.2.\n- Competitor Anthropic pulled ahead in coding tools and recently raised $81 billion in its IPO.\n- OpenAI has committed about $750 billion for compute through 2030.\n- OpenAI says ChatGPT ad revenue reached $3 billion annualized and plans to expand ads.\n\nCan ChatGPT ads close the gap, or is growth slowing down?\n\n#ai #openai #chatgpt #tech #business",
+    "question": "Can ChatGPT ads save OpenAI's revenue growth?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "stock market trading chart",
+    "facts": [
+      "OpenAI hit $50 billion in annualized revenue in November, flat for two months.",
+      "OpenAI fell nearly 20 percent short of its internal quarterly revenue forecast.",
+      "OpenAI has committed about $750 billion for compute through the end of the decade.",
+      "ChatGPT ad business reached $3 billion in annualized revenue, with plans to expand."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI Misses Revenue Forecast",
+        "text": "OpenAI's annualized revenue stalled at $50 billion in late November, missing internal targets by nearly 20 percent."
+      },
+      {
+        "title": "GPT-6.2 Rollout Slows Growth",
+        "text": "Sources blame a muted rollout for GPT-6.2 for flatlining revenue over two months ahead of a potential IPO."
+      },
+      {
+        "title": "Anthropic Leads Coding Tools",
+        "text": "Rival Anthropic raised $81 billion in its IPO after taking the lead in coding and AI productivity software."
+      },
+      {
+        "title": "Ads Expand on ChatGPT",
+        "text": "OpenAI says its ChatGPT ad business hit $3 billion in annualized revenue and plans to expand ad placements."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides clear metrics from WSJ reporting on revenue and compute.",
+    "facts_used": [
+      "OpenAI's annualized revenue stood at $50 billion at the end of November",
+      "nearly 20 percent below its internal quarterly forecast",
+      "muted rollout of GPT-6.2",
+      "Anthropic, which has pulled ahead in coding and AI productivity tools and recently raised $81 billion in its IPO",
+      "OpenAI has committed about $750 billion for compute through the end of the decade",
+      "ChatGPT reached $3 billion in annualized revenue"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All financial numbers are grounded directly in the WSJ report cited by The Decoder.",
+    "card": {
+      "category": "Business",
+      "headline": "OpenAI falls nearly 20 percent short of internal revenue forecast",
+      "highlight": "20 percent short of",
+      "number": {
+        "value": "20%",
+        "caption": "short of internal quarterly revenue forecast",
+        "footnote": "Reported by Wall Street Journal sources"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/9af6a3fdaffd16e4-openai-falls-nearly-20-percent-short-of-its-own-re-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '20%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
