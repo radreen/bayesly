@@ -1,0 +1,132 @@
+{
+  "id": "0c92568705192579",
+  "status": "held",
+  "created_at": "2026-12-05T16:17:01+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "published": "2026-12-05T16:07:52+00:00",
+    "text": "Chinese AI developers are increasingly trying to copy the capabilities of Google’s new Gemini 4 Carbon and Gemini 4 Neon models through distillation.\nDistillation involves training one model on another model’s outputs . People familiar with the matter told The Information that developers are turning to Google after Anthropic and OpenAI cracked down on attempts to distill Claude and GPT-6 Astra.\nAccording to two people familiar with Google’s internal discussions, Google Deepmind recently spotted unusual access patterns and is now blocking suspicious accounts and preparing additional safeguards. Ad\nA Google spokesperson said Deepmind actively monitors for distillation attempts and will block even enterprise accounts when it finds evidence of such activity. Employees at Chinese AI companies told The Information that their efforts to distill Gemini have yielded little so far. Ad\nAnthropic says it cut the extraction of internal reasoning tokens from Claude by 90 to 99 percent and banned tens of thousands of accounts. Developers later turned to OpenAI, but extracting internal reasoning became harder after the company tightened protections in GPT-6.2 Astra and GPT-6.2 Sol . In automated internal tests, earlier prompts succeeded in extracting protected reasoning 0.2 percent of the time on GPT-6.2 Astra, down from 54 percent on GPT-6 Astra. OpenAI says it bans thousands to tens of thousands of accounts tied to coordinated campaigns each week.\nGoogle had already seen large-scale distillation attempts before Anthropic and OpenAI tightened their defenses. In a September report , Google’s Threat Intelligence Group said some coordinated campaigns against Gemini each involved more than 100 million prompts and relied on proxy infrastructure, compromised credentials, and fake accounts. In February, Google disclosed a campaign involving more than 100,000 prompts aimed at extracting Gemini’s internal reasoning steps. Ad\nThe Information previously reported that US efforts to slow China’s progress toward catching up with leading US models are already having an effect . Alongside anti-distillation measures, the US is tightening controls on chip exports and remote access to data centers. Many projects are already facing delays as a result, according to the report. DeepSeek researchers estimated internally that without distillation, the gap with leading US models could widen to nine months, up from an estimated three to six months.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI reduced reasoning token extraction from 54% to 0.2% on GPT-6.2 Astra as AI labs crack down on model distillation.",
+    "threads_post": "OpenAI reduced protected reasoning extraction from 54% to 0.2% on GPT-6.2 Astra.\n\nAnthropic says it cut Claude reasoning leaks by 90% to 99%. As both lock down models, Chinese AI developers are targeting Google's Gemini 4 Carbon and Neon.\n\nDeepSeek researchers estimated that without distillation, China's AI gap could widen from 3–6 months to 9 months.\n\nCan AI labs successfully block model distillation?",
+    "x_post": "OpenAI cut reasoning extraction from 54% to 0.2% on GPT-6.2 Astra.\n\nWith OpenAI and Anthropic blocking distillation, developers turned to Google's Gemini 4. DeepSeek estimates China's AI gap could grow to 9 months without it.\n\nWill blocking accounts work?",
+    "instagram_caption": "OpenAI says internal reasoning extraction dropped from 54% to 0.2% on GPT-6.2 Astra after tightening defenses.\n\nAnthropic reports cutting reasoning token extraction from Claude by 90 to 99 percent and banning tens of thousands of accounts. With OpenAI and Anthropic locking down access, Chinese developers have turned to Google's Gemini 4 Carbon and Neon models.\n\nGoogle DeepMind recently spotted unusual access patterns and is blocking suspicious accounts. In September, Google reported campaigns against Gemini involving over 100 million prompts using proxy networks and fake accounts.\n\nDeepSeek researchers internally estimated that without distillation, China's gap with leading US models could widen to 9 months, up from 3 to 6 months. Chinese engineers report little success distilling Gemini so far.\n\nCan anti-distillation safeguards permanently protect AI models?\n\n#ai #google #openai #deepmind #llm",
+    "question": "Can AI labs successfully block model distillation?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "OpenAI reduced protected reasoning extraction from 54% to 0.2% on GPT-6.2 Astra.",
+      "Anthropic says it cut reasoning token extraction from Claude by 90% to 99%.",
+      "DeepSeek estimates China's AI gap could widen to 9 months without distillation.",
+      "Chinese developers turned to Google's Gemini 4 after Anthropic and OpenAI locked down models."
+    ],
+    "slides": [
+      {
+        "title": "AI labs lock down model reasoning",
+        "text": "OpenAI says extraction of protected reasoning dropped from 54% to 0.2% on GPT-6.2 Astra after tightening safeguards."
+      },
+      {
+        "title": "Developers pivot to Google's Gemini",
+        "text": "After Anthropic and OpenAI blocked distillation attempts, Chinese developers began targeting Google's Gemini 4 Carbon and Neon."
+      },
+      {
+        "title": "Google blocks suspicious accounts",
+        "text": "Google DeepMind spotted unusual access patterns and is blocking accounts. One past campaign hit Gemini with over 100 million prompts."
+      },
+      {
+        "title": "The gap could widen to 9 months",
+        "text": "DeepSeek researchers estimated that without distillation, China's gap with top US AI models could grow from 3-6 months to 9 months."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides specific figures from OpenAI, Anthropic, Google, and DeepSeek.",
+    "facts_used": [
+      "Chinese AI developers are increasingly trying to copy the capabilities of Google's new Gemini 4 Carbon and Gemini 4 Neon models through distillation.",
+      "Anthropic says it cut the extraction of internal reasoning tokens from Claude by 90 to 99 percent.",
+      "In automated internal tests, earlier prompts succeeded in extracting protected reasoning 0.2 percent of the time on GPT-6.2 Astra, down from 54 percent on GPT-6 Astra.",
+      "DeepSeek researchers estimated internally that without distillation, the gap with leading US models could widen to nine months, up from an estimated three to six months.",
+      "Google's Threat Intelligence Group said some coordinated campaigns against Gemini each involved more than 100 million prompts."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All percentages and model names (GPT-6.2 Astra, Gemini 4 Carbon/Neon) are directly quoted from the reporting by The Information via The Decoder.",
+    "card": {
+      "category": "Models",
+      "headline": "OpenAI cuts model reasoning leaks from 54% to 0.2%",
+      "highlight": "leaks from 54% to 0.2%",
+      "number": {
+        "value": "0.2%",
+        "caption": "Extraction rate of protected reasoning on GPT-6.2 Astra",
+        "footnote": "OpenAI internal test result"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/0c92568705192579-chinese-ai-developers-target-google-s-gemini-4-for-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '0.2%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 78 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
