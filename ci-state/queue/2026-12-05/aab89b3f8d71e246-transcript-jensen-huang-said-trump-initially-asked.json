@@ -1,0 +1,104 @@
+{
+  "id": "aab89b3f8d71e246",
+  "status": "published",
+  "created_at": "2026-12-05T06:47:08+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+    "title": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
+    "published": "2026-12-05T06:10:01+00:00",
+    "text": "Nick Wingfield / The Information : Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% — President Donald Trump initially asked for a 50% share of Nvidia's chip sales in China, and Jensen Huang initiated …"
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Donald Trump initially asked for a 50% cut of Nvidia's China chip sales before settling at 25%, according to Jensen Huang.",
+    "threads_post": "Donald Trump initially asked for a 50% US government cut on Nvidia’s chip sales in China, according to a transcript from CEO Jensen Huang.\n\nHuang counter-proposed a 15% fee instead. Both sides ultimately agreed to settle on 25%.\n\nShould governments take a direct cut from corporate overseas sales?",
+    "x_post": "Trump initially asked for a 50% cut of Nvidia's China chip sales, per Jensen Huang.\n\nHuang counter-offered 15%. Both sides eventually settled on 25%.\n\nIs a 25% cut on tech exports fair policy?",
+    "instagram_caption": "President Donald Trump initially asked for a 50% US government cut on Nvidia's chip sales in China, according to CEO Jensen Huang.\n\nDuring negotiations, Huang proposed a 15% cut instead. The two sides settled on a 25% share for the government, Huang revealed in a transcript reported by The Information.\n\nIs a 25% government cut on export sales a reasonable policy or a dangerous precedent?\n\n#nvidia #chips #techpolicy #trump #ai",
+    "question": "Is a 25% government cut on chip export sales fair policy or too far?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor chip manufacturing",
+    "facts": [
+      "Trump initially asked for a 50% cut of Nvidia's China chip sales.",
+      "Jensen Huang counter-proposed a 15% share for the US government.",
+      "Both sides ultimately settled on a 25% cut."
+    ],
+    "slides": [
+      {
+        "title": "Trump asked for 50%",
+        "text": "Jensen Huang said Donald Trump initially asked for a 50% US government cut on Nvidia's China chip sales."
+      },
+      {
+        "title": "The counter-offer",
+        "text": "Huang initiated a counter-proposal of 15% during the discussions."
+      },
+      {
+        "title": "Settling at 25%",
+        "text": "Both sides ultimately agreed to settle on a 25% share for the government."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct facts from transcript reported by The Information.",
+    "facts_used": [
+      "Trump initially asked for a 50% US government cut on Nvidia's China chip sales",
+      "Huang proposed 15%",
+      "both sides settled on 25%"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details sourced directly from Jensen Huang transcript reported by Nick Wingfield / The Information.",
+    "card": {
+      "category": "Policy",
+      "headline": "Trump asked for a 50% cut of Nvidia China sales, settled on 25%",
+      "highlight": "settled on 25%",
+      "number": {
+        "value": "25%",
+        "caption": "Agreed US government cut on Nvidia China chip sales",
+        "footnote": "Jensen Huang transcript via The Information"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/aab89b3f8d71e246-transcript-jensen-huang-said-trump-initially-asked-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
