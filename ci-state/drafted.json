@@ -1042,5 +1042,13 @@
   "cf520d8e4c137954": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou.json",
     "drafted_at": "2026-12-05T17:46:47+00:00"
+  },
+  "71430ecc648cb262": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-05T23:02:08+00:00"
+  },
+  "695a4739b28f9e4a": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog.json",
+    "drafted_at": "2026-12-05T23:05:01+00:00"
   }
 }

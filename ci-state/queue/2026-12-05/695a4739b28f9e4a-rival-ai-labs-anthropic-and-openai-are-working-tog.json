@@ -1,0 +1,125 @@
+{
+  "id": "695a4739b28f9e4a",
+  "status": "published",
+  "created_at": "2026-12-05T23:05:01+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+    "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+    "published": "2026-12-05T13:32:45+00:00",
+    "text": "OpenAI and Anthropic are debating shared limits for increasingly powerful AI models. Anthropic followed OpenAI in releasing its internal pretraining loss curve but warns against using that metric alone to measure progress.\nAnthropic co-founder and chief scientist Jared Kaplan shared the company’s curve for the first time in a new blog post. The metric measures how well a model predicts the next token in code it hasn’t seen during pretraining.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Anthropic and OpenAI are debating shared limits for powerful AI models",
+    "threads_post": "Anthropic and OpenAI are in talks over shared limits for increasingly powerful AI models.\n\nAnthropic chief scientist Jared Kaplan shared the company's internal pretraining loss curve for the first time, following OpenAI. The metric tracks how well a model predicts unseen code, but Anthropic warns against using it alone to gauge progress.\n\nCan rival labs effectively self-regulate, or do we need outside rules?",
+    "x_post": "Anthropic and OpenAI are discussing shared limits for powerful AI models.\n\nAnthropic just published its pretraining loss curve, but warns against relying on one metric.\n\nCan AI rivals successfully self-regulate?",
+    "instagram_caption": "OpenAI and Anthropic are debating shared limits for increasingly powerful AI models.\n\nAnthropic chief scientist Jared Kaplan just published the lab's pretraining loss curve for the first time, following a similar move by OpenAI.\n\nThe metric shows how well an AI predicts the next token in code it has never seen during training. However, Anthropic warns that labs shouldn't rely on loss curves alone to measure progress.\n\nCan AI rivals effectively regulate themselves, or will external rules be necessary?\n\n#ai #anthropic #openai #aisafety",
+    "question": "Can AI rivals effectively regulate themselves, or do we need outside rules?",
+    "topic_tag": "AI Safety",
+    "footage_query": "",
+    "broll_query": "code terminal screen",
+    "facts": [
+      "Anthropic and OpenAI are debating shared limits for powerful AI models.",
+      "Anthropic shared its internal pretraining loss curve publicly for the first time.",
+      "The metric tracks how well a model predicts unseen code tokens.",
+      "Anthropic warns against using pretraining loss curves alone to gauge progress."
+    ],
+    "slides": [
+      {
+        "title": "Rival AI labs talk limits",
+        "text": "OpenAI and Anthropic are actively debating shared limits for increasingly powerful AI models."
+      },
+      {
+        "title": "Anthropic opens its curve",
+        "text": "Co-founder Jared Kaplan shared Anthropic's pretraining loss curve for the first time, following OpenAI."
+      },
+      {
+        "title": "What the metric tracks",
+        "text": "The curve measures how accurately a model predicts the next token in code it has not seen before."
+      },
+      {
+        "title": "One metric isn't enough",
+        "text": "Anthropic warned that AI labs should not use pretraining loss curves alone to gauge overall progress."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source is very brief, but key facts and statements are clear.",
+    "facts_used": [
+      "OpenAI and Anthropic are debating shared limits for increasingly powerful AI models",
+      "Anthropic followed OpenAI in releasing its internal pretraining loss curve",
+      "Anthropic warns against using that metric alone to measure progress",
+      "Anthropic co-founder and chief scientist Jared Kaplan shared the company's curve for the first time in a new blog post",
+      "The metric measures how well a model predicts the next token in code it hasn't seen during pretraining"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is very short (snippet length); all claims are strictly constrained to the text.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic and OpenAI debate shared limits for powerful AI models",
+      "highlight": "debate shared limits",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/695a4739b28f9e4a-rival-ai-labs-anthropic-and-openai-are-working-tog-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
