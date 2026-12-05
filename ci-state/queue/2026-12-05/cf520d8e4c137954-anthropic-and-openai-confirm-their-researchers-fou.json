@@ -1,0 +1,128 @@
+{
+  "id": "cf520d8e4c137954",
+  "status": "published",
+  "created_at": "2026-12-05T17:46:47+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+    "published": "2026-12-05T17:35:01+00:00",
+    "text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement .\nWe strongly support the government’s call to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography .\nAI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\nWe test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week , slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.\nAnthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Unreleased AI models from Anthropic and OpenAI discovered mathematical weaknesses in internet cryptography.",
+    "threads_post": "Unreleased AI models from OpenAI and Anthropic found mathematical weaknesses in internet cryptography.\n\nThe labs say the flaws pose no immediate public threat and do not affect NIST post-quantum standards. Both companies reported the findings to the US government and are pulling forward their internal security migration to the first half of 2027.\n\nTo prevent aiding attacks, neither company will publish their methods.",
+    "x_post": "Unreleased AI models from OpenAI and Anthropic found math flaws in internet cryptography.\n\nThe labs reported them to the US government and are accelerating security updates to 2027.\n\nShould labs publish AI-found flaws or keep them secret?",
+    "instagram_caption": "Unreleased AI models from OpenAI and Anthropic discovered mathematical weaknesses in widely used internet cryptography.\n\nThe findings were reported to the US government, and both companies claim there is no immediate public threat. NIST's post-quantum standards remain unaffected.\n\nIn response, both labs are accelerating their internal migration to post-quantum cryptography, moving their target to the first half of 2027. Neither company plans to publish exact methods or discovery timelines to prevent aiding new attacks.\n\nShould AI labs keep cryptographic discoveries secret or publish them for defenders?\n\n#ai #cryptography #anthropic #openai #cybersecurity",
+    "question": "Should AI labs keep cryptographic discoveries secret or publish them?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "cybersecurity chalkboard math equations",
+    "facts": [
+      "Anthropic and OpenAI models found weaknesses in internet cryptography.",
+      "The labs say the flaws pose no immediate public threat and don't affect NIST standards.",
+      "Both companies are speeding up internal post-quantum migration to early 2027."
+    ],
+    "slides": [
+      {
+        "title": "AI spots crypto flaws",
+        "text": "Researchers testing unreleased models at OpenAI and Anthropic found mathematical weaknesses in internet cryptography."
+      },
+      {
+        "title": "No immediate threat",
+        "text": "The labs reported the flaws to the US government and confirmed NIST post-quantum standards remain unaffected."
+      },
+      {
+        "title": "2027 migration target",
+        "text": "Both companies are accelerating their internal post-quantum migration to the first half of 2027."
+      },
+      {
+        "title": "Methods kept secret",
+        "text": "Neither lab will publish exact discovery methods or timelines to avoid aiding potential attacks."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source is a direct joint statement from Anthropic and OpenAI.",
+    "facts_used": [
+      "while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet",
+      "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public",
+      "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027",
+      "are not publishing our methods or exact discovery timelines"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims are strictly backed by the joint statement text.",
+    "card": {
+      "category": "Research",
+      "headline": "Anthropic and OpenAI models spot weaknesses in internet cryptography",
+      "highlight": "spot weaknesses in internet",
+      "number": {
+        "value": "2027",
+        "caption": "target deadline for full internal post-quantum migration",
+        "footnote": "Anthropic and OpenAI joint statement"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cf520d8e4c137954-anthropic-and-openai-confirm-their-researchers-fou-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
