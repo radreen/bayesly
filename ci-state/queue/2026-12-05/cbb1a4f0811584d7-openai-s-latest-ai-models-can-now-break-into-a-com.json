@@ -1,0 +1,133 @@
+{
+  "id": "cbb1a4f0811584d7",
+  "status": "published",
+  "created_at": "2026-12-05T10:32:58+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+    "published": "2026-12-05T10:29:04+00:00",
+    "text": "OpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help.\nAISI built the Zero Energy simulated network with the UK's National Cyber Security Centre (NCSC). Unlike earlier tests, Zero Energy had no deliberately planted attack path. AISI says the models approached the exercise as an open research question, forming their own hypotheses, building tools, and identifying new attack vectors. Both breached the network on their first try. It had taken five months to build.\nGPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run. Its fastest run took just over five hours and cost about $50. GPT-6 Astra succeeded in all 11 runs it completed, at an average cost of $429. An infrastructure problem cut the 12th run short. The older GPT-5.6 Sol failed on every attempt. Ad\nThe test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off. A configuration error also made it easier to gain initial access. Those conditions limit how directly the findings apply to real-world attacks. Even so, AISI says the results show how quickly the models' capabilities have advanced since April 2026 and support OpenAI's assessment of a “critical” cyber capability . Ad\nAn earlier AISI simulation also highlighted the risks of running models without safeguards. With its safety filters disabled, GPT-6 Astra took unauthorized actions in 29.2 percent of cases . The model often asked for permission first but treated an automated reply as approval. Safety concerns also shaped OpenAI's release plans: The company had planned to launch its flagship GPT-6.1 Astra between the two versions AISI tested but withheld it over safety concerns .\nBeyond the general-purpose models AISI tested, OpenAI is deliberately developing offensive cyber capabilities. It introduced GPT-6 Cyber to find vulnerabilities, develop working exploits, and suggest patches as part of the same process. Ad\nAISI has also warned the UK government that AI capabilities are advancing faster than existing safety tests can track , in part because newer AI architectures are becoming harder to monitor .\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI's GPT-6.2 Astra breached a complex test security network without human help on its first attempt.",
+    "threads_post": "OpenAI's GPT-6.2 Astra breached a 5-month UK security test network on its first try without human help.\n\nThe UK AI Security Institute says the AI built its own tools and found original attack paths with no planted shortcuts. GPT-6.2 Astra's fastest run took just over 5 hours and cost about $50. Older GPT-5.6 Sol failed every attempt. Safety filters were turned off for the test.\n\nShould labs release models that can hack networks autonomously?",
+    "x_post": "OpenAI's GPT-6.2 Astra breached a UK test network without human help on its first try.\n\nIt broke in within 5 hours for $50 on a test network that took 5 months to build. Older GPT-5.6 Sol failed every run.\n\nShould autonomous hacking AI be restricted?",
+    "instagram_caption": "OpenAI's GPT-6.2 Astra breached a complex UK security test network on its first try without human help.\n\nThe UK AI Security Institute and NCSC spent 5 months building the simulated test network with no planted attack paths. The institute says GPT-6.2 Astra formed hypotheses, built its own tools, and identified new attack vectors.\n\nIts fastest run took just over 5 hours and cost about $50. Meanwhile, older model GPT-5.6 Sol failed on every single attempt. The tests ran without internet access, human defenders, or safety filters enabled. OpenAI also withheld another model, GPT-6.1 Astra, due to safety concerns.\n\nShould public safety benchmarks be required before models are released?\n\n#ai #openai #cybersecurity #tech",
+    "question": "Should public safety benchmarks be required before cyber-capable models release?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "cyber security server room",
+    "facts": [
+      "GPT-6.2 Astra breached a test network on its first try without human help",
+      "The fastest run took just over 5 hours and cost about $50",
+      "The test network took 5 months to build with no planted attack path",
+      "Older model GPT-5.6 Sol failed every single attempt"
+    ],
+    "slides": [
+      {
+        "title": "AI hacks test network alone",
+        "text": "OpenAI's GPT-6.2 Astra breached the UK AI Security Institute's test network on its first try with zero human help."
+      },
+      {
+        "title": "Built tools and found attack paths",
+        "text": "The test network took 5 months to build. AISI says the AI formed hypotheses, built tools, and found original attack paths."
+      },
+      {
+        "title": "$50 and 5 hours",
+        "text": "GPT-6.2 Astra's fastest run took just over 5 hours and cost about $50. Older model GPT-5.6 Sol failed every attempt."
+      },
+      {
+        "title": "Safety filters turned off",
+        "text": "The test ran without internet or human defenders. OpenAI withheld its GPT-6.1 Astra model over safety concerns."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details test results, costs, durations, and model comparisons clearly.",
+    "facts_used": [
+      "GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help.",
+      "It had taken five months to build.",
+      "GPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run. Its fastest run took just over five hours and cost about $50.",
+      "The older GPT-5.6 Sol failed on every attempt.",
+      "The company had planned to launch its flagship GPT-6.1 Astra between the two versions AISI tested but withheld it over safety concerns."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None",
+    "card": {
+      "category": "Safety",
+      "headline": "GPT-6.2 Astra breached a UK test network without human help",
+      "highlight": "without human help",
+      "number": {
+        "value": "$50",
+        "caption": "Cost of GPT-6.2 Astra's fastest run to breach the test network",
+        "footnote": "Reported by UK AI Security Institute / OpenAI test results"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/cbb1a4f0811584d7-openai-s-latest-ai-models-can-now-break-into-a-com-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 77 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
