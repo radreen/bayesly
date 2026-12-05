@@ -1,0 +1,107 @@
+{
+  "id": "b9b1b7f821e33113",
+  "status": "published",
+  "created_at": "2026-12-05T01:32:19+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f",
+    "title": "Transcript summary: Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his closed-door testimony on December 1 (Associated Press)",
+    "published": "2026-12-05T00:51:06+00:00",
+    "text": "Associated Press : Transcript summary: Jensen Huang said “I do not recall” 138 times and “I don't know” 122 times during his closed-door testimony on December 1 — Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during his private interview …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia CEO Jensen Huang said 'I do not recall' 138 times during closed-door testimony.",
+    "threads_post": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during a closed-door testimony on December 1.\n\nHe also said \"I don't know\" 122 times during the private interview. In total, he testified that he did not know or could not recall details more than 200 times.\n\nIs saying \"I do not recall\" a smart legal defense or dodging accountability?",
+    "x_post": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during a closed-door testimony.\n\nHe also said \"I don't know\" 122 times during the Dec 1 private interview—totaling over 200 times.\n\nSmart legal defense or dodging accountability?",
+    "instagram_caption": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during a private closed-door interview on December 1.\n\nHe also said \"I don't know\" 122 times throughout the session.\n\nIn total, Huang stated he did not know or could not recall details more than 200 times during the testimony.\n\nIs saying \"I do not recall\" a smart legal defense or dodging accountability?\n\n#nvidia #jensenhuang #tech #policy #ai",
+    "question": "Smart legal defense or dodging accountability?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "capitol building congress",
+    "facts": [
+      "Nvidia CEO Jensen Huang gave closed-door testimony on December 1.",
+      "Huang said 'I do not recall' 138 times during the private interview.",
+      "He said 'I don't know' 122 times during the testimony."
+    ],
+    "slides": [
+      {
+        "title": "Jensen Huang's testimony",
+        "text": "Nvidia CEO Jensen Huang gave private, closed-door testimony on December 1."
+      },
+      {
+        "title": "138 times: 'I do not recall'",
+        "text": "During the private interview, Huang said 'I do not recall' 138 separate times."
+      },
+      {
+        "title": "122 times: 'I don't know'",
+        "text": "He also stated 'I don't know' 122 times, totaling over 200 memory gaps."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Specific metrics and details directly extracted from AP transcript summary.",
+    "facts_used": [
+      "Jensen Huang said 'I do not recall' 138 times",
+      "said 'I don't know' 122 times",
+      "closed-door testimony on December 1",
+      "Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Very brief AP summary source item, but facts provided are specific and unambiguous.",
+    "card": {
+      "category": "Policy",
+      "headline": "Jensen Huang said 'I do not recall' 138 times in testimony",
+      "highlight": "138 times",
+      "number": {
+        "value": "138",
+        "caption": "Times Nvidia CEO Jensen Huang said 'I do not recall' in testimony",
+        "footnote": "Associated Press transcript summary"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca.page.jpg",
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/b9b1b7f821e33113-transcript-summary-jensen-huang-said-i-do-not-reca-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
