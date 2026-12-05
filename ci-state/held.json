@@ -1287,5 +1287,16 @@
     ],
     "held_at": "2026-12-04T17:18:02+00:00",
     "message_id": 353
+  },
+  "c0b2da17d1e067ee": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting."
+    ],
+    "held_at": "2026-12-05T00:03:04+00:00",
+    "message_id": 359
   }
 }

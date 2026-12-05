@@ -1,0 +1,101 @@
+{
+  "id": "c0b2da17d1e067ee",
+  "status": "held",
+  "created_at": "2026-12-05T00:02:32+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
+    "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
+    "published": "2026-12-04T23:55:00+00:00",
+    "text": "Financial Times : Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights — Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research"
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Security reviews found Anthropic and OpenAI remain vulnerable to nation-state hackers aiming to steal model weights.",
+    "threads_post": "Security reviews found OpenAI and Anthropic remain vulnerable to nation-state hackers.\n\nReviews show the top AI labs lack sufficient protection against sophisticated cyberattacks aimed at stealing model weights. The attacks also target other sensitive AI research at the companies.\n\nCan AI labs keep their model weights safe from state-backed hackers?",
+    "x_post": "OpenAI and Anthropic remain vulnerable to nation-state hackers, security reviews found.\n\nThe labs lack sufficient protection against attacks aiming to steal model weights and sensitive research.\n\nCan AI labs keep model weights safe from state hackers?",
+    "instagram_caption": "Security reviews found OpenAI and Anthropic remain vulnerable to nation-state hackers.\n\nAccording to security reviews reported by the Financial Times, top AI labs lack sufficient protection against sophisticated cyberattacks aiming to steal model weights. The attacks also target other sensitive research.\n\nCan AI labs keep their model weights safe from state-backed hackers?\n\n#ai #cybersecurity #openai #anthropic #tech",
+    "question": "Can AI labs keep their model weights safe from state-backed hackers?",
+    "topic_tag": "AI security",
+    "footage_query": "",
+    "broll_query": "cyber security hacker server",
+    "facts": [
+      "OpenAI and Anthropic remain vulnerable to nation-state hackers.",
+      "Labs lack sufficient protection against cyberattacks targeting model weights.",
+      "Sophisticated attacks also target other sensitive AI research."
+    ],
+    "slides": [
+      {
+        "title": "AI models vulnerable to hackers",
+        "text": "Security reviews found Anthropic and OpenAI models remain vulnerable to nation-state hackers."
+      },
+      {
+        "title": "Model weights at risk",
+        "text": "Top AI labs lack sufficient protection against cyberattacks aiming to steal model weights."
+      },
+      {
+        "title": "Sensitive research targeted",
+        "text": "Sophisticated attacks are also targeting other sensitive AI research at the companies."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is only a brief headline and summary snippet.",
+    "facts_used": [
+      "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers",
+      "lacking sufficient protection against attacks to steal weights",
+      "aiming to steal model weights and other sensitive research"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source text is very brief (Techmeme snippet of FT story). Check full Financial Times report for further details on specific security findings.",
+    "card": {
+      "category": "Safety",
+      "headline": "OpenAI and Anthropic remain vulnerable to nation-state hackers",
+      "highlight": "vulnerable to nation-state hackers",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

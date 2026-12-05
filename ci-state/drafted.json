@@ -1014,5 +1014,9 @@
   "3267369d65391175": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-04/3267369d65391175-responding-to-openai-releasing-its-models-perplexi.json",
     "drafted_at": "2026-12-04T20:17:18+00:00"
+  },
+  "c0b2da17d1e067ee": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-05/c0b2da17d1e067ee-security-reviews-find-anthropic-and-openai-models.json",
+    "drafted_at": "2026-12-05T00:02:32+00:00"
   }
 }
