@@ -1,0 +1,104 @@
+{
+  "id": "b8ca9a348b80d1f2",
+  "status": "published",
+  "created_at": "2026-12-06T18:48:30+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+    "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+    "published": "2026-12-06T18:35:22+00:00",
+    "text": "Jim VandeHei / Axios : Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases — I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic, OpenAI, and Google reportedly told the NSA their AI could plausibly crack current encryption with enough compute.",
+    "threads_post": "Anthropic, OpenAI, and Google have told the NSA that their models could plausibly crack current encryption if given enough compute. \n\nThe NSA at times slows new model releases.\n\nShould the government have the power to delay new AI releases?",
+    "x_post": "OpenAI, Google, and Anthropic say their AI could plausibly crack current encryption with enough compute.\n\nThe NSA at times slows new model releases.\n\nIs national security worth slower tech progress?",
+    "instagram_caption": "Anthropic, OpenAI, and Google have told the NSA that their models could plausibly crack current encryption given enough compute.\n\nThe NSA at times slows new model releases.\n\nShould the NSA be allowed to delay AI launches?\n\n#ai #encryption #nsa #cybersecurity #tech",
+    "question": "Should the NSA have the power to delay new AI model releases?",
+    "topic_tag": "AI Policy",
+    "footage_query": "",
+    "broll_query": "digital encryption lock",
+    "facts": [
+      "Anthropic, OpenAI, and Google say AI could crack current encryption.",
+      "The NSA is reportedly slowing down some new AI model releases.",
+      "The companies say cracking encryption requires access to enough compute."
+    ],
+    "slides": [
+      {
+        "title": "AI vs Encryption",
+        "text": "Anthropic, OpenAI, and Google told the NSA their models could plausibly crack current encryption with enough compute."
+      },
+      {
+        "title": "NSA slows releases",
+        "text": "The NSA at times slows new model releases."
+      },
+      {
+        "title": "The D.C. Firestorm",
+        "text": "Insight was picked up into the encryption firestorm."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Based on direct reporting from Axios regarding specific claims made to the NSA.",
+    "facts_used": [
+      "Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute",
+      "the NSA at times slows new model releases",
+      "insight into the encryption firestorm"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story is based on Axios reporting (Jim VandeHei). The 'enough compute' caveat is essential for accuracy.",
+    "card": {
+      "category": "Policy",
+      "headline": "AI companies say their models could crack current encryption",
+      "highlight": "crack current encryption",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/b8ca9a348b80d1f2-sources-anthropic-openai-and-google-told-the-nsa-t-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 79 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
