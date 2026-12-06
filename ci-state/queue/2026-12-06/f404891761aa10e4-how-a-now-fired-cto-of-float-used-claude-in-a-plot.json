@@ -1,0 +1,107 @@
+{
+  "id": "f404891761aa10e4",
+  "status": "held",
+  "created_at": "2026-12-06T12:18:22+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting",
+    "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+    "published": "2026-12-06T12:05:00+00:00",
+    "text": "Bloomberg : How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his problems at work."
+  },
+  "score": 1.05,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A now-fired CTO used Anthropic's Claude in a plot to steal a Danish startup's entire codebase.",
+    "threads_post": "A now-fired CTO used Anthropic's Claude to steal an entire codebase from Danish startup Float.\n\nBloomberg reports the employee used the AI chatbot as part of a plot to exfiltrate the startup's code, highlighting how AI tools could supercharge insider threats. Float subsequently fired the CTO.\n\nShould companies restrict access to AI coding assistants to prevent insider theft?",
+    "x_post": "A fired CTO used Anthropic's Claude in a plot to steal a Danish startup's entire codebase.\n\nBloomberg reports the incident shows how AI tools can supercharge insider threats.\n\nAre current security controls enough to stop AI-assisted theft?",
+    "instagram_caption": "A now-fired CTO used Anthropic's Claude in a plot to steal Danish startup Float's entire codebase.\n\nAccording to a Bloomberg report, the employee turned to Anthropic's chatbot during the plot to exfiltrate the code. The incident highlights how AI tools could supercharge insider threats.\n\nShould startups limit how developers use AI chatbots on proprietary code?\n\n#ai #anthropic #claude #cybersecurity #tech",
+    "question": "Should companies restrict developer AI access to prevent code theft?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "cybersecurity code monitor",
+    "facts": [
+      "Float fired its CTO after he used Claude in a plot to steal its entire codebase.",
+      "Bloomberg reports the incident shows how AI tools can supercharge insider threats.",
+      "A struggling employee at a Danish startup used Anthropic's chatbot."
+    ],
+    "slides": [
+      {
+        "title": "CTO uses Claude to steal code",
+        "text": "A now-fired CTO of Danish startup Float used Anthropic's chatbot in a plot to steal the company's entire codebase."
+      },
+      {
+        "title": "Supercharging insider threats",
+        "text": "Bloomberg reports the incident highlights how AI tools can supercharge insider threats."
+      },
+      {
+        "title": "Struggling employee turned to AI",
+        "text": "To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his problems at work."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source is a short Bloomberg article summary containing basic details.",
+    "facts_used": [
+      "A now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase.",
+      "Bloomberg reported that AI tools could supercharge insider threats.",
+      "Anthropic's chatbot seemed like a solution to problems at work for the struggling employee."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a short feature summary. No specific timeline, dates, or financial figures were provided in the excerpt.",
+    "card": {
+      "category": "Safety",
+      "headline": "A fired CTO used Claude to steal an entire codebase",
+      "highlight": "steal an entire codebase",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Float fired the CTO",
+      "The CTO was the struggling employee at the Danish startup"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Float fired the CTO",
+    "Fact-check: not in the source: The CTO was the struggling employee at the Danish startup"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

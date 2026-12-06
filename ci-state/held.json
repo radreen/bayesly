@@ -1307,5 +1307,15 @@
     ],
     "held_at": "2026-12-05T16:17:45+00:00",
     "message_id": 373
+  },
+  "f404891761aa10e4": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/f404891761aa10e4-how-a-now-fired-cto-of-float-used-claude-in-a-plot.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Float fired the CTO",
+      "lint: Fact-check: not in the source: The CTO was the struggling employee at the Danish startup"
+    ],
+    "held_at": "2026-12-06T12:18:41+00:00",
+    "message_id": 385
   }
 }
