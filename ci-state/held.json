@@ -1351,5 +1351,14 @@
     ],
     "held_at": "2026-12-06T15:18:23+00:00",
     "message_id": 388
+  },
+  "7f70ff4c5990ef86": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/7f70ff4c5990ef86-apple-could-build-an-app-store-for-ai-agents.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: This move would create an App Store model specifically for AI agents."
+    ],
+    "held_at": "2026-12-06T19:35:03+00:00",
+    "message_id": 395
   }
 }
