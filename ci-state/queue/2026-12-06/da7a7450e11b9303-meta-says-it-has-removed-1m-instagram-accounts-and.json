@@ -1,0 +1,130 @@
+{
+  "id": "da7a7450e11b9303",
+  "status": "published",
+  "created_at": "2026-12-06T15:34:02+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+    "title": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
+    "published": "2026-12-06T06:50:03+00:00",
+    "text": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’\nTech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’\nMore than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance.\nThe fresh data comes as the social media ban for young people nears its first anniversary with the global tech company revealing it had doubled the number of account removals in the five months since its last update.\nThe communications minister, Anika Wells, welcomed the removals but warned social media sites needed to “lift their game and comply with Australian law or face the consequences”.\nMeta said it had removed more than 1 million Instagram accounts and 477,000 Facebook accounts since 4 December 2025. It noted the figures represented accounts, not individuals, as a person can have more than one account across its platforms.\nThe company said it was continuing to improve its detection systems with the use of AI, including to prevent re-registrations by children under-16.\nEarlier this year, Wells announced the eSafety commissioner was investigating Facebook, Instagram, Snapchat, TikTok and YouTube for potential non-compliance.\nAn eSafety spokesperson said the investigations remained ongoing.\n“eSafety welcomes any age-restricted platforms’ transparency with the public about their actions taken in relation to the social media minimum age legislation,” the spokesperson said.\nMeta’s vice-president and global head of safety, Antigone Davis, said enforcing the ban required an “approach that keeps improving over time”.\n“That’s what we’ve been doing: building on our initial rollout and strengthening the tools we use to identify and remove under-16 accounts. Stronger proactive AI detection and AI-supported review are helping us identify and remove more of these accounts,” Davis said.\n“This work is ongoing, and we’ll continue to be transparent about our progress.”\nWells said the technological improvements should have been deployed a year ago when the ban first came into effect.\n“Every underage social media account closed represents an Australian child who is not being fed by an algorithm designed to keep them hooked to the platform,” Wells said.\n“We have always said that systemic change takes time, but we won’t tolerate social media companies dragging their feet. Two years ago, they said enforcing a minimum age for social media was too hard. Then they said the age of 16 was too novel. One year since the law started they’re saying they’ve removed about 1.5 million accounts.\n“We know there are still far too many kids on social media. Social media companies need to lift their game and comply with Australian law or face the consequences.”\nAustralia’s social media ban came into effect on 10 December 2025 to a mixed reaction.\nThe US-based platform Reddit has challenged the ban in the high court as one of two cases against the ban . In oral arguments last month, Reddit described the laws as “ill-thought-out, over-broad legislation”.\nThe government argued the ban was aimed at preventing children engaging with design features that keep them engaged on social media, such as endless scroll, likes and comments, personalised recommendations and push notifications.\nIt argued there was a “credible risk” that those features lead to harms for under-16s, including sleep issues, depression, anxiety and suicide ideation.\nThe government conceded there wasn’t yet scientific consensus on the link between mental health harms and social media use, but argued the “credible risks” of issues such as addictive behaviours and anxiety justified the policy.\nAustralia also passed new laws last month giving social media account holders the ability to opt out of the powerful algorithms pushing dangerous and divisive content into users’ feeds.\nThe laws mean big tech companies can also face “multibillion-dollar” fines and individuals can sue social media companies in court if in breach of the rules."
+  },
+  "score": 0.8,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08
+  },
+  "draft": {
+    "headline": "Meta says it has removed over 1.5 million under-16 Instagram and Facebook accounts in Australia to comply with the country's youth social media ban.",
+    "threads_post": "Meta says it removed over 1.5 million under-16 accounts in Australia over the past year to comply with the country's youth social media ban.\n\nThe company deleted 1M+ Instagram accounts and 477,000 Facebook accounts using AI detection. Removals doubled in the last five months.\n\nAustralia's communications minister welcomed the move but warns too many kids remain online.\n\nCan AI tools ever fully enforce age bans on social media?",
+    "x_post": "Meta says it deleted over 1.5 million under-16 accounts in Australia in one year.\n\nThat includes 1M+ on Instagram and 477K on Facebook using AI detection. Australia says it's still not enough.\n\nCan AI age checks actually keep kids off social media?",
+    "instagram_caption": "Meta says it has removed over 1.5 million under-16 accounts in Australia over the past year to comply with the nation's youth social media ban.\n\nThe company reported deleting more than 1 million Instagram accounts and 477,000 Facebook accounts. Meta says it doubled its account removal rate in the past five months by using stronger AI detection to spot underage users and prevent them from re-registering.\n\nDespite the removals, Australian communications minister Anika Wells warned that social media companies must do more, stating there are still far too many kids on social media. The country's eSafety commissioner is currently investigating Meta, TikTok, Snapchat, and YouTube for potential non-compliance.\n\nShould governments ban under-16s from social media, or should platforms just build better parental controls?\n\n#socialmedia #meta #australia #ai #tech",
+    "question": "Can AI tools ever fully enforce age bans on social media?",
+    "topic_tag": "Social media",
+    "footage_query": "",
+    "broll_query": "teen smartphone screen",
+    "facts": [
+      "Meta says it deleted 1M+ Instagram and 477K Facebook accounts of under-16s in Australia.",
+      "The company doubled its rate of account removals over the last five months using AI.",
+      "Australia's minister warns too many kids remain online despite 1.5M account purges."
+    ],
+    "slides": [
+      {
+        "title": "1.5M accounts purged",
+        "text": "Meta says it removed over 1.5 million under-16 accounts in Australia to comply with the nation's social media ban."
+      },
+      {
+        "title": "Instagram and Facebook numbers",
+        "text": "The tech giant deleted over 1 million Instagram accounts and 477,000 Facebook accounts since December 2025."
+      },
+      {
+        "title": "AI detection powers removals",
+        "text": "Meta says stronger AI tools helped double removals over five months and prevent kids from re-registering."
+      },
+      {
+        "title": "Government says not enough",
+        "text": "Australia's communications minister warned that far too many kids are still on social media platforms."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides clear specific stats and quotes directly from Meta and Australian officials.",
+    "facts_used": [
+      "Meta says it has removed more than 1.5m Facebook and Instagram accounts used by under-16s over the past year.",
+      "Meta removed more than 1 million Instagram accounts and 477,000 Facebook accounts since 4 December 2025.",
+      "The company doubled the number of account removals in the five months since its last update using AI detection.",
+      "Communications minister Anika Wells said there are still far too many kids on social media."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the numbers refer to total accounts removed, not individual users, as Meta noted one person can hold multiple accounts.",
+    "card": {
+      "category": "Policy",
+      "headline": "Meta purges 1.5M under-16 accounts in Australia social media ban",
+      "highlight": "purges 1.5M under-16 accounts",
+      "number": {
+        "value": "1.5m",
+        "caption": "Facebook and Instagram under-16 accounts removed in Australia",
+        "footnote": "Meta-reported data"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/453_0_4343_3475/master/4343.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=17efcc7c24d0210fe915d11254cedee3",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/da7a7450e11b9303-meta-says-it-has-removed-1m-instagram-accounts-and-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 92 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
