@@ -1,0 +1,134 @@
+{
+  "id": "a2ff661904de0bc6",
+  "status": "held",
+  "created_at": "2026-12-06T14:04:40+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+    "title": "Less news coverage pushed Claude users to seek more voting guidance",
+    "published": "2026-12-06T14:01:43+00:00",
+    "text": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day in 2026, and more than 5 percent focused specifically on elections. Anthropic reported that this was the most political activity it had seen on Claude.ai during a US election.\nAnthropic examined about a million conversations per week for its analysis of the 2026 midterms , sampling 125,000 a day during the busiest stretch. In a separate sample of 250,000 US accounts, about 21 percent of active users had at least one political conversation. Of those active users, 10 percent discussed elections , and 3.4 percent asked for specific help deciding how to vote.\nPeople used about 70 percent of election-related conversations to look up information, Anthropic found. They asked how to register, what ID they needed, or where candidates stood on issues. Few asked Claude to tell them how to vote, though the share of conversations with a direct request for a recommendation rose from 0.05 percent the week before the election to 0.2 percent on Election Day.\nIn about 11 percent of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright. That share rose to 52 percent for ballot measures, 53 percent for local offices, and 73 percent for judicial elections. Those contests get less news coverage than Senate races, which could explain why people turned to Claude for guidance more often.\nClaude's internal guidelines call for balanced information on contentious issues and instruct Claude not to volunteer political positions of its own.\nAnthropic flagged 0.002 percent of the conversations it analyzed in the week before the election for possible violations of its election integrity rules. Still, the company banned hundreds of accounts.\nThe company identified four types of misuse : fake local news sites, fabricated articles and video scripts for ad-supported channels, fake social media personas, and scripts for paid influencer promotions that didn't disclose the sponsorship. Most of that content reached a limited audience, according to Anthropic.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nStarting in March 2026, a banner directed people who asked about voter registration or polling places to TurboVote from Democracy Works. On election night, Claude displayed live results from the Associated Press.\nMost studies of political balance in AI models have found a persistent lean to the left. AI systems tend to give fact-based answers, though, which may lead them to discount right-wing views, particularly those on the far right, without necessarily indicating a left-wing bias.\nIn October 2025, OpenAI found that GPT-5 showed about 30 percent less political bias than earlier models such as GPT-4o and o3 . A June 2026 investigation by The Washington Post found that most major chatbots still leaned distinctly left in their answers to political questions . Even models marketed as conservative, such as xAI's Grok 4.3 and Gab's Arya, leaned left more often than right. Google's Gemini 3.1 Pro was the exception, presenting both sides in 93 percent of cases.\nAnalyses of Chinese language models in 2026 found that the political slant of their answers depended in part on the language of the question . They also found that not every developer's models followed the party line as closely as some suggest .\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "In about 11 percent of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright, rising to 73% for judicial elections.",
+    "threads_post": "In about 11% of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright, rising to 73% for judicial elections.\n\nAnthropic analyzed 2026 midterm conversations and found people sought AI guidance far more in races with less news coverage. That share was 53% for local offices, but just 11% for Senate races. Overall, 70% of election-related conversations were used to look up information.\n\nWould you consult AI to help you vote in local races?",
+    "x_post": "In about 11% of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright, rising to 73% for judicial elections.\n\nAnthropic says users sought AI guidance far more in local races with less news coverage. Senate races saw just 11%.\n\nWould you let an AI help you decide local votes?",
+    "instagram_caption": "In about 11% of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright, rising to 73% for judicial elections.\n\nIn a study of 2026 US midterm usage, Anthropic found people turned to AI for voting guidance far more when news coverage was low. While only 11% asked for help with Senate races, that jumped to 52% for ballot measures and 53% for local offices.\n\nAnthropic reported that 70% of election-related conversations were used to look up information like registration rules or voter ID. About 10 percent of US conversations on Claude.ai touched on politics on Election Day in 2026. The company also banned hundreds of accounts for misuse like fake local news sites and non-disclosed influencer scripts.\n\nWould you use an AI model to help you decide local election choices?\n\n#ai #anthropic #claude #tech #elections",
+    "question": "Would you consult an AI model to help decide your local vote?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "voting ballot paper box",
+    "facts": [
+      "In about 11% of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright, rising to 73% for judicial elections.",
+      "Anthropic found that about 70% of election-related conversations were used to look up information.",
+      "About 10 percent of US conversations on Claude.ai touched on politics on Election Day in 2026."
+    ],
+    "slides": [
+      {
+        "title": "Voters turn to AI for local races",
+        "text": "In about 11% of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright, rising to 73% for judicial elections, according to Anthropic."
+      },
+      {
+        "title": "Less news coverage, more AI guidance",
+        "text": "Anthropic found users sought voting help far more in local races. While Senate guidance requests hit 11%, local offices reached 53%."
+      },
+      {
+        "title": "Most chats were basic lookups",
+        "text": "Anthropic reported about 70% of election-related conversations were used to look up information such as registration, required ID, or candidate stances."
+      },
+      {
+        "title": "Account bans and integrity rules",
+        "text": "Anthropic banned hundreds of accounts for misuse like fake local news sites, undisclosed influencer scripts, and fake social personas."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details Anthropic's election report with precise percentages.",
+    "facts_used": [
+      "In about 11 percent of conversations about Senate races, people asked Claude to help them weigh their options or, occasionally, to recommend a candidate outright. That share rose to 52 percent for ballot measures, 53 percent for local offices, and 73 percent for judicial elections.",
+      "People used about 70 percent of election-related conversations to look up information, Anthropic found.",
+      "About 10 percent of US conversations on Claude.ai touched on politics on Election Day in 2026...",
+      "Anthropic flagged 0.002 percent of the conversations... Still, the company banned hundreds of accounts."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Anthropic source figures come from an internal study analyzing US Claude.ai chats during the 2026 midterms.",
+    "card": {
+      "category": "Research",
+      "headline": "73% of Claude chats about judicial races asked AI for voting guidance",
+      "highlight": "for voting guidance",
+      "number": {
+        "value": "73%",
+        "caption": "of Claude chats on judicial races asked for voting guidance",
+        "footnote": "Anthropic election analysis"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Threads post is 524 chars (> 500).",
+    "X post is 360 chars (> 280)."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms-1200x670.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a2ff661904de0bc6-less-news-coverage-pushed-claude-users-to-seek-mor-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '73%' not found in the source text; number slide dropped.",
+    "Some text was too long to fit a slide even after shrinking. Shorten it."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
