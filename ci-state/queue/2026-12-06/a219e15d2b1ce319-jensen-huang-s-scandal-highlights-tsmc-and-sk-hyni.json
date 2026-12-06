@@ -1,0 +1,104 @@
+{
+  "id": "a219e15d2b1ce319",
+  "status": "published",
+  "created_at": "2026-12-06T06:16:52+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
+    "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+    "published": "2026-12-06T06:15:00+00:00",
+    "text": "Financial Times : Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scandal's fallout …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia accounts for nearly 20% of revenues at both TSMC and SK Hynix, according to Financial Times.",
+    "threads_post": "Nvidia makes up nearly 20% of total revenue at both TSMC and SK Hynix, according to the Financial Times.\n\nA recent scandal involving Jensen Huang has highlighted how heavily chipmakers rely on Nvidia—and why both companies need to diversify their customer base. Nvidia now drives roughly a fifth of sales for both giant suppliers.\n\nShould chip suppliers cap how much revenue comes from a single customer?",
+    "x_post": "Nvidia accounts for ~20% of all revenue at both TSMC and SK Hynix.\n\nA scandal around Jensen Huang is pushing chip suppliers to diversify after relying on Nvidia for nearly a fifth of their sales.\n\nCan chipmakers safely reduce their Nvidia reliance?",
+    "instagram_caption": "Nvidia now drives nearly 20% of total revenue at both TSMC and SK Hynix, according to the Financial Times.\n\nFallout from a recent scandal involving CEO Jensen Huang has put a spotlight on chip suppliers' heavy reliance on Nvidia. Both TSMC and SK Hynix count on Nvidia for almost a fifth of their sales, raising questions about whether they need to diversify their customer bases.\n\nShould major chip manufacturers cap how much revenue comes from a single client?\n\n#nvidia #tsmc #skhynix #semiconductors #tech",
+    "question": "Should chip suppliers cap how much revenue comes from a single buyer?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer production",
+    "facts": [
+      "Nvidia accounts for ~20% of revenue at both TSMC and SK Hynix.",
+      "Fallout from a Jensen Huang scandal highlights heavy reliance on Nvidia.",
+      "Financial Times reports both chip giants now need to diversify."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia drives ~20% of key supplier sales",
+        "text": "Nvidia accounts for nearly a fifth of total revenue at both TSMC and SK Hynix, according to the Financial Times."
+      },
+      {
+        "title": "Scandal sparks diversification push",
+        "text": "Fallout from a Jensen Huang scandal has highlighted how heavily major chipmakers depend on Nvidia."
+      },
+      {
+        "title": "Why chip giants need new buyers",
+        "text": "Relying on a single tech giant for 20% of revenue leaves top manufacturers vulnerable to shifts."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Facts are directly supported by the provided summary of the FT report.",
+    "facts_used": [
+      "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify",
+      "Nvidia accounts for ~20% of their respective revenues",
+      "SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet mentions a 'scandal' involving Jensen Huang without detailing the nature of the scandal; keep references strictly attributed to FT's report.",
+    "card": {
+      "category": "Chips",
+      "headline": "Nvidia accounts for ~20% of revenue at TSMC and SK Hynix",
+      "highlight": "~20% of revenue",
+      "number": {
+        "value": "~20%",
+        "caption": "Share of TSMC and SK Hynix revenues driven by Nvidia",
+        "footnote": "Reported by Financial Times"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/a219e15d2b1ce319-jensen-huang-s-scandal-highlights-tsmc-and-sk-hyni-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
