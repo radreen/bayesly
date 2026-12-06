@@ -1,0 +1,136 @@
+{
+  "id": "5b0122c6f80f2f10",
+  "status": "published",
+  "created_at": "2026-12-06T10:04:14+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+    "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+    "published": "2026-12-06T09:47:05+00:00",
+    "text": "Ai2 had AI agents write practice tasks and built a search environment for training. A 4-billion-parameter agent trained this way outperformed much larger open research agents.\nA single training run for a research agent generates about 10 million searches. For the original DR Tulu, commercial search API fees alone came to about $5,000 per run.\nThe Allen Institute for Artificial Intelligence (Ai2) trained the successor, DR Tulu 2, in a simulated search environment on its own computers. The environment cost $17.52 to build, while running the same training queries, just over 9 million in all, through a search API would've cost about $4,548.\nAt 4 billion parameters, DR Tulu 2 is unusually small for a research agent. Yet on nine of 10 research tests, it beat every other open research agent Ai2 compared it with, including Alibaba's 30-billion-parameter Tongyi DeepResearch. Qwen3.5-397B has nearly 100 times as many parameters as DR Tulu 2 but scored just 0.9 points higher on average.\nResearch agents search dozens of web pages on their own and use what they find to write answers or entire reports. Most learn through reinforcement learning, trying tasks repeatedly and earning rewards for good results. That takes plenty of practice questions, rules for scoring the answers, and a search engine to practice with.\nAi2's new tool, DR-Anything, generates all three from a collection of documents and a handful of seed terms. An already-trained research agent searches the documents for facts it can support, then uses those facts to write a difficult question along with either a model answer or criteria for scoring one.\nOne task began with a search for physiological measurements in capybaras. The agent ran 35 searches across a collection of scientific papers, read 17 pages, and collected 75 facts from 50 documents. It wrote a question asking whether the higher body weight of capybaras in human-altered landscapes in Brazil could count as a nutritional advantage, along with 20 criteria for scoring the answer.\nDR-Anything also adds pages that would turn up in a real search, since a collection containing only relevant documents would make the task too easy. The tool generates likely queries, runs each on the web, and downloads the top 10 results for each query just once. For the capybara task, 11 queries yielded 73 additional pages. After that, training runs entirely on local machines.\nAi2 tested the prevailing assumption that agents trained in simulation performed worse on the real web than agents trained there. The team gave both groups the same training questions, then tested both on the real web. Across three benchmarks, the agents trained in simulation averaged 38.2 points, compared with 35.4 for the live-trained agents.\nAgents spent an average of 0.8 seconds per practice run waiting for search results in the simulation, compared with 186 seconds on the live web. The shorter wait let Ai2 allow up to 150 search and reading actions per task, compared with as few as 10 for some earlier open agents.\nAi2 chose BM25, a simple keyword search algorithm, and compared it with a newer search model that could also match results by meaning. On the real web, the agent trained with the better search engine searched only half as often as the BM25 agent and gave up on 17.4 percent of questions, compared with 5.4 percent for the BM25 agent. The researchers concluded that a harder practice environment taught agents to search more persistently.\nAi2 built two specialized environments alongside its general web tasks based on Wikipedia. The finance environment used mandatory filings from US companies, while the science environment used research papers. Each needed just 100 practice questions, and each improved the model's performance outside its specialty.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nAfter finance training, for example, the model's score on the FrontierScience-Research science benchmark rose from 28.8 to 39. Ai2 wants developers and researchers to be able to train specialized research agents this way using their own documents.\nDR Tulu 2 ran 24 searches and read 26 pages to answer a research question about the ALS protein TDP-43. Its answer came in at just under 3,200 words and received a perfect score.\nSearch accounted for almost all of DR Tulu 2's performance. Across nine of the 10 tests, the agent averaged 48.8 points with search and just 7.9 without it, barely ahead of its base model's 6.9 points without search. A small model can pack reasoning or retrieval skills into relatively few parameters , but the broad knowledge larger models bring is much harder to compress. OpenAI's GPT-6.1 Sol averaged 37.3 points even without search and 65.7 with it.\nAi2 released DR Tulu 2 on Hugging Face under the Apache 2.0 license as part of its “Beyond the Model” week of open research projects. The model card recommends a GPU with 24 GB of video memory for research tasks. Ai2 also published the code, training environments, and technical report .\nGoogle recently built Mirror Dimension, a simulated web for agents in Chrome , where AI agents create the pages themselves. In 2025, Alibaba's Tongyi Lab trained search assistants with ZeroSearch without using live web search at all. One study found that leading AI search agents often search the web only to confirm what they learned during training . Ai2's other projects include SERA, which trains coding agents inexpensively on custom codebases , and MolmoBot, which trains robots entirely in simulation .\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.01,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Ai2 built a fake search environment for $17.52 that trained a 4B parameter research AI to outperform models seven times its size.",
+    "threads_post": "Ai2 built a simulated web environment for $17.52 to train AI research agents instead of paying thousands in search API fees.\n\nThe resulting 4-billion-parameter model, DR Tulu 2, beat Alibaba's 30-billion-parameter Tongyi DeepResearch on 9 out of 10 research tests. Simulation wait times dropped from 186 seconds on the live web to 0.8 seconds. Ai2 has released the model and code under Apache 2.0.\n\nShould developers train AI on simulated environments or live web data?",
+    "x_post": "Ai2 built a fake internet for $17.52 to train AI research tools.\n\nIts 4B model beat Alibaba's 30B research agent on 9 of 10 tests while saving $4,500 in search API fees.\n\nShould AI developers switch to simulated web training?",
+    "instagram_caption": "Ai2 built a simulated search environment for $17.52 to train AI research agents, saving over $4,500 in search API fees.\n\nThe resulting 4-billion-parameter model, DR Tulu 2, beat Alibaba's 30-billion-parameter Tongyi DeepResearch on 9 of 10 research tests. Agents trained in simulation also performed better on the real web than agents trained on the live web, averaging 38.2 points compared to 35.4.\n\nPractice wait times dropped to 0.8 seconds in simulation compared to 186 seconds on the live web. Ai2 released the model, code, and environments open source under the Apache 2.0 license.\n\nShould developers train AI on simulated environments or live web data?\n\n#ai #research #aiagents #opensource #tech",
+    "question": "Should developers train AI on simulated environments or live web data?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "typing code laptop",
+    "facts": [
+      "Ai2 built a simulated search environment for $17.52 instead of paying $4,548 in API fees.",
+      "The 4B parameter DR Tulu 2 beat Alibaba's 30B Tongyi DeepResearch on 9 of 10 tests.",
+      "Simulation search wait times averaged 0.8 seconds versus 186 seconds on the live web."
+    ],
+    "slides": [
+      {
+        "title": "A $18 simulated internet",
+        "text": "Ai2 built a search environment for $17.52. Running the same 9 million queries via search APIs would cost $4,548."
+      },
+      {
+        "title": "Beating 7x larger models",
+        "text": "At 4 billion parameters, DR Tulu 2 beat Alibaba's 30B Tongyi DeepResearch on 9 out of 10 research benchmarks."
+      },
+      {
+        "title": "Faster practice runs",
+        "text": "Agents waited just 0.8 seconds per practice search in simulation, compared to 186 seconds on the live web."
+      },
+      {
+        "title": "Better live web performance",
+        "text": "Agents trained in simulation averaged 38.2 points on live web tests, beating live-trained agents at 35.4 points."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All details fully detailed in the provided press text.",
+    "facts_used": [
+      "The environment cost $17.52 to build, while running the same training queries... would've cost about $4,548.",
+      "At 4 billion parameters, DR Tulu 2 is unusually small... beat every other open research agent Ai2 compared it with, including Alibaba's 30-billion-parameter Tongyi DeepResearch.",
+      "Agents spent an average of 0.8 seconds per practice run waiting for search results in the simulation, compared with 186 seconds on the live web.",
+      "Across three benchmarks, the agents trained in simulation averaged 38.2 points, compared with 35.4 for the live-trained agents.",
+      "Ai2 released DR Tulu 2 on Hugging Face under the Apache 2.0 license"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Research",
+      "headline": "Ai2 built a fake search web for $17.52 to train AI research tools",
+      "highlight": "$17.52",
+      "number": {
+        "value": "$17.52",
+        "caption": "Cost to build the simulated search training environment",
+        "footnote": "Allen Institute for AI"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train.src0.mp4",
+      "credit": "Rick Astley",
+      "duration": 90.0,
+      "start": 3.0
+    }
+  ],
+  "clips_credit": "Video: Rick Astley",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train.src0.mp4",
+      "credit": "Video: Rick Astley"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/5b0122c6f80f2f10-a-fake-mini-internet-built-for-under-20-can-train-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
