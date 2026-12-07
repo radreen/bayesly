@@ -1,0 +1,102 @@
+{
+  "id": "3cdb056bf75c7fd2",
+  "status": "pending_review",
+  "created_at": "2026-12-07T11:32:38+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+    "title": "Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times)",
+    "published": "2026-12-07T11:30:04+00:00",
+    "text": "Rebecca Chao / New York Times : Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products — Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate."
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Sellers are bypassing holiday retail bans on AI plush toys simply by rebranding them.",
+    "threads_post": "Sellers are bypassing major retail bans on AI plush toys simply by rebranding them.\n\nAhead of the holidays, Amazon, eBay, Target, Walmart, and Macy's restricted or removed several chatty, AI-powered plush toys. But even as marketplaces strip them from digital shelves, sellers keep products circulating under new names.\n\nShould online stores be responsible for stopping rebranded AI toys?",
+    "x_post": "Sellers are bypassing retail bans on AI toys just by rebranding them.\n\nAmazon, Target, Walmart, eBay, and Macy's restricted chatty plush AI toys ahead of the holidays. Yet they keep circulating online.\n\nShould stores do more to enforce these bans?",
+    "instagram_caption": "Sellers are bypassing major retail bans on AI plush toys simply by rebranding their products.\n\nAhead of the holiday season, Amazon, eBay, Target, Walmart, and Macy's restricted or pulled several chatty AI toys from their digital shelves. However, sellers are quickly dodging the restrictions by changing product names and listings, allowing the AI-powered plushies to stay on the market.\n\nShould major marketplaces be held responsible when banned products get rebranded?\n\n#aitoys #retail #ecommerce #ai #technews",
+    "question": "Should major marketplaces be held responsible when banned products get rebranded?",
+    "topic_tag": "AI toys",
+    "footage_query": "",
+    "broll_query": "plush toy kid",
+    "facts": [
+      "Amazon, Target, Walmart, eBay, and Macy's restricted chatty AI plush toys.",
+      "Sellers bypass retailer bans simply by rebranding their AI toys.",
+      "Chatty AI plush toys continue to circulate online despite removals."
+    ],
+    "slides": [
+      {
+        "title": "Bypassing AI toy bans",
+        "text": "Major retailers restricted chatty AI plush toys, but sellers are keeping them online by simply rebranding them."
+      },
+      {
+        "title": "Retailers pull products",
+        "text": "Amazon, eBay, Target, Walmart, and Macy's restricted or removed several AI toys ahead of the holidays."
+      },
+      {
+        "title": "How sellers bypass it",
+        "text": "Sellers dodge store restrictions by changing product listings and names so the AI plushies keep circulating."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly names the retailers, products, and rebranding tactic.",
+    "facts_used": [
+      "Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys ahead of the holidays.",
+      "Sellers can bypass bans by rebranding products.",
+      "Chatty plush toys that use artificial intelligence continue to circulate."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source snippet is concise. No specific numbers or brand names of individual AI toys were provided.",
+    "card": {
+      "category": "Policy",
+      "headline": "Major retailers pulled AI plush toys, but sellers bypass bans",
+      "highlight": "pulled AI plush toys",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/3cdb056bf75c7fd2-ahead-of-the-holidays-amazon-ebay-target-walmart-a-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
