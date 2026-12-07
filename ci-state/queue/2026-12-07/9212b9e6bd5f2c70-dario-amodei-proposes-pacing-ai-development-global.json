@@ -1,0 +1,117 @@
+{
+  "id": "9212b9e6bd5f2c70",
+  "status": "published",
+  "created_at": "2026-12-07T05:47:41+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/darioamodei/status/2129780817027379486",
+    "title": "Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China (Dario Amodei/@darioamodei)",
+    "published": "2026-12-07T05:40:00+00:00",
+    "text": "Dario Amodei / @darioamodei : Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China — To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it. I think the chances of that happenin..."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Dario Amodei says Anthropic and the US shouldn't pause AI unilaterally, but would support a global pause that includes China.",
+    "threads_post": "Dario Amodei says Anthropic and the US AI industry should not pause AI development on their own.\n\nInstead, he proposes pacing AI development globally through regulation, chip export curbs, and limits on distillation to slow down China. But if a truly global, verifiable pause including China were possible, he says the US and Anthropic should do it.\n\nIs a global AI pause that includes China actually possible?",
+    "x_post": "Anthropic shouldn't pause AI unilaterally, says Dario Amodei.\n\nHe proposes pacing AI globally with chip export curbs to slow China. But he would back a pause if it is global, verifiable, and includes China.\n\nIs a global AI pause with China possible?",
+    "instagram_caption": "Dario Amodei says Anthropic and the US AI industry should not pause AI development unilaterally.\n\nIn a proposal on global AI pacing, Amodei suggests democracies use regulation, chip export curbs, and limits on distillation to slow AI progress in China.\n\nHowever, he says he would support an AI pause if it were truly global, verifiable, and included China.\n\nIs a verifiable global AI pause realistic?\n\n#ai #aipolicy #tech #techgovernance #china",
+    "question": "Is a verifiable global AI pause with China actually possible?",
+    "topic_tag": "AI policy",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "Dario Amodei proposes pacing AI development globally.",
+      "He says Anthropic and the US AI industry should not pause unilaterally.",
+      "He supports a pause if it is globally verifiable and includes China.",
+      "His proposal includes curbing chip exports and distillation to slow China."
+    ],
+    "slides": [
+      {
+        "title": "No Unilateral AI Pause",
+        "text": "Dario Amodei says neither Anthropic nor the US AI industry should pause AI development on their own."
+      },
+      {
+        "title": "Pacing Global AI",
+        "text": "He proposes democracies introduce regulation while curbing chip exports and distillation to slow China."
+      },
+      {
+        "title": "The Global Condition",
+        "text": "Amodei says he would support an AI pause if it is truly global, verifiable, and includes China."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text directly contains Amodei's statements on pacing and pauses.",
+    "facts_used": [
+      "Dario Amodei proposes pacing AI development globally.",
+      "Anthropic and the US AI industry should not unilaterally pause.",
+      "He would support a pause if it was truly global, verifiable, and included China.",
+      "Democracies should introduce regulation while curbing chip exports and distillation to slow down China."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet cuts off at 'I think the chances of that happenin...'. Kept posts strictly to the complete statements provided.",
+    "card": {
+      "category": "Policy",
+      "headline": "Dario Amodei calls for global AI pacing and chip export curbs",
+      "highlight": "global AI pacing",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/9212b9e6bd5f2c70-dario-amodei-proposes-pacing-ai-development-global-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
