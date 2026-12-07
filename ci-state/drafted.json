@@ -1086,5 +1086,13 @@
   "7f70ff4c5990ef86": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-06/7f70ff4c5990ef86-apple-could-build-an-app-store-for-ai-agents.json",
     "drafted_at": "2026-12-06T19:34:01+00:00"
+  },
+  "cb19b5ee82cdf75b": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-07T00:02:23+00:00"
+  },
+  "f16e28738ba201d4": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f16e28738ba201d4-sources-the-doj-is-investigating-alice-huang-for-p.json",
+    "drafted_at": "2026-12-07T00:02:38+00:00"
   }
 }
