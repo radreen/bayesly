@@ -1372,5 +1372,18 @@
     "held_at": "2026-12-07T11:04:01+00:00",
     "message_id": 410,
     "decided_at": "2026-12-07T11:15:50+00:00"
+  },
+  "1d3a7a7f1d55e7ea": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/1d3a7a7f1d55e7ea-datology-which-curates-and-generates-ai-training-d.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: By organizing training data before process begins, it helps companies cut down on compute needs.",
+      "lint: Fact-check: not in the source: Is cutting compute needs the key to scaling AI?",
+      "lint: Fact-check: not in the source: Its main focus is helping companies cut down on the heavy compute needs required to train AI models.",
+      "lint: Fact-check: not in the source: Is compute cost the biggest bottleneck in AI right now?",
+      "lint: Fact-check: not in the source: Would you trust an outside startup with data inside your private cloud?"
+    ],
+    "held_at": "2026-12-07T12:03:48+00:00",
+    "message_id": 415
   }
 }
