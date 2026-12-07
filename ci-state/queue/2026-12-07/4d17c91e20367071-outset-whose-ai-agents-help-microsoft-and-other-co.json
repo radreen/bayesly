@@ -1,0 +1,134 @@
+{
+  "id": "4d17c91e20367071",
+  "status": "published",
+  "created_at": "2026-12-07T05:02:44+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/",
+    "title": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)",
+    "published": "2026-12-07T04:55:01+00:00",
+    "text": "Aaron Cannon thinks in terms of outputs. The inputs, whether they involve AI or not, are kind of beside the point. “I just wanted to build cool stuff that people wanted,” the CEO of the San Francisco startup Outset told Fortune .\nOutset, which sends AI interviewers to talk with customers of companies like Microsoft , Uber and Nestlé, is raising $80 million at an $800 million valuation, Fortune can exclusively reveal. Scale Venture Partners is leading the Series C, Cannon said, and three of Outset’s customers, Figma, Dropbox and HubSpot , are putting in money too.\nOver the past year, Outset said it doubled its customer base and achieved net revenue retention above 200%, meaning existing customers more than doubled their spend. General Mills , Dropbox and Figma joined a roster that includes Microsoft, Google, Uber and Bain. The platform has recorded more than 10 million interview minutes across more than 40 languages.\nWhen Fortune talked to Cannon about ending up running a firm where, essentially, robots interview humans about their secret desires better than another human could, he was pragmatic.\nCannon has been a researcher for over a decade, working as a consultant at Deloitte and at an agency that helped big companies understand their customers better. For a medical device company, he once had to sit in during a knee surgery, saying he watched surgery videos on YouTube the night before so he wouldn’t pass out. He later led product and design teams at Tesla and other startups, he said, and decided to start Outset while on paternity leave.\n“I actually spent time in people’s homes, spent time in people’s workplaces as a researcher,” Cannon said, describing it as “ethnographic-style research” that can become very academic in others’ hands. “That was not me,” Cannon said, adding that he became obsessed with answering practical questions about customers. “How will they behave in the future? Will they buy the thing? Will they use the product? Will they like the product?” Now that AI exists to help answer these questions, he sees a natural evolution of what he’s always done.\n“The absence of human can sometimes be a feature, not a bug,” Cannon said. In Outset’s research on sensitive topics, for instance, participants have told the company they share more with the AI than they would with a person, because there’s no human there to judge them. He called it a version of social desirability bias, the old polling problem of people answering the way they think they should.\nIn a 2014 study, a University of Southern California team split 239 people into two groups for conversations with a virtual interviewer named Ellie. Those who believed Ellie was fully automated reported less fear of disclosing personal information and less impression management than those who believed a human was operating her. The researchers found the belief alone was enough, even when Ellie asked questions like what the person felt guilty about.\nOutset describes itself as “an AI-native customer understanding platform.” The AI asks the questions, by voice or in text, at the participant’s choice, and the software helps the customer run the study and analyze what comes back. “We don’t have an AI avatar. We don’t give it a silly name,” Cannon said, explaining that he thinks it works better as plain technology: “much more effective for it to be a computer.”\nHis first customer was WeightWatchers, which used the AI to interview people about their weight loss journeys. “The level of depth was just incredible,” he said, and the lesson he took was that “AI is very good at asking deep, thoughtful, useful questions. And humans are willing to share.”Another customer, a company that serves men with erectile dysfunction, had never been able to do rigorous research with those men or their partners until it used Outset, Cannon said. “With Outset, the social desirability bias and taboo nature of the topic were removed, so participants were much more willing to open up, and the company was able to conduct the research they needed to help bring their new product to market.”\nCannon remarked in the funding round press release that “people are more candid with an AI moderator” because it creates a “confessional booth effect” that surfaces insights companies would never find otherwise.\nHubSpot, Cannon said, runs deep qualitative research every quarter on one key customer type, with hundreds of people, to keep “a constant finger on the pulse.” That feeds its roadmap and how it positions products. The reason to pay for it, he said, is that a friend’s opinion won’t do. If you ask your best friend whether they’d pay for a product, “that’s not data you want to bring to your CEO.”\nFigma, Dropbox and HubSpot all started as ordinary customers, he said, and invested because they saw outsized value in a vendor. It isn’t Outset’s first customer-adjacent money. A $30 million Series B led by Radical Ventures in December 2025 brought total funding to $51 million, the company said. That round included M12, Microsoft’s venture fund. The company declined to disclose revenue except to say it was in “eight figures” of annual recurring revenue, which has grown 6x year-over-year.\n“At Figma, our goal is to help teams create the world’s best digital products, by design,” said Viral Shah, VP of Research at Figma. Outset helps us get there by ensuring our customers’ voices are represented in all our decisions at scale.”\nA big share of the new money goes to simulations, Cannon said. Outset’s interviewer talks to a real person at length, drawing out values, personality and perceptions, and then builds what he called a digital twin that can be asked how that person might respond to something new. A product marketer with 50 ideas on a whiteboard could ask a twin which ones resonate before paying for research on each one. In the company’s own testing, the twins matched people’s answers 89% as well as those people matched their own answers when asked again two weeks later.\n“Failed launches are usually a failure to understand the customer,” said Jeremy Kaufmann, Partner at Scale Venture Partners. “Outset gets to customers’ real motivations at a speed and scale no one else can match. That’s why companies like Microsoft and HubSpot are putting it at the center of how they build.”\nAsked whether simulations can go wrong, Cannon said the comparison with human-driven focus groups is instructive. Customers can’t be trusted to say what they want, which is why ethnographers watch people’s lives.\nAt the same time, Cannon pointed to his 38 years of human experience as a differentiating factor. “You need a blend,” he said, explaining that “not all data is created equal” when it comes to consumer research and methodologies. “The reality is you need to have rigor.”\nNick Lichtenberg is business editor and was formerly Fortune 's executive editor of global news."
+  },
+  "score": 1.05,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Outset raised $80M at an $800M valuation for customer research platforms used by Microsoft and Uber.",
+    "threads_post": "People share more candid answers with AI interviewers than humans because there is no human there to judge them.\n\nSan Francisco startup Outset uses AI to run customer research for Microsoft, Uber, and Nestlé. It just raised $80M at an $800M valuation, with actual customers like Figma and Dropbox investing. Its platform has already logged over 10 million interview minutes in 40+ languages.\n\nWould you speak more openly to an AI interviewer than a human?",
+    "x_post": "People share more truths with an AI interviewer than a human because they don't feel judged.\n\nOutset raised $80M at an $800M valuation. Its platform runs customer research for Microsoft, Uber, and Figma.\n\nWould you be more honest with an AI or a human?",
+    "instagram_caption": "People often share more secrets with an AI interviewer than a human researcher because they do not feel judged.\n\nStartup Outset uses AI interviewers by voice or in text at the participant's choice to interview customers for companies like Microsoft, Uber, and Nestlé. The San Francisco company just raised an $80 million Series C round at an $800 million valuation led by Scale Venture Partners.\n\nThree of Outset’s own enterprise customers—Figma, Dropbox, and HubSpot—also invested in the round. Outset says its platform has recorded over 10 million interview minutes across more than 40 languages. Outset's interviewer talks to a real person at length and then builds a digital twin that can be asked how that person might respond to something new.\n\nWould you be more candid in a research study with an AI or a human?\n\n#ai #tech #research #startup #aiagents",
+    "question": "Would you speak more openly to an AI interviewer than a human researcher?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "customer research interview",
+    "facts": [
+      "Outset raised $80M at an $800M valuation led by Scale Venture Partners.",
+      "Customers including Figma, Dropbox, and HubSpot invested in the round.",
+      "The platform has logged over 10M interview minutes across 40+ languages.",
+      "The startup says people share more with AI interviewers due to zero judgment."
+    ],
+    "slides": [
+      {
+        "title": "Customer research platforms",
+        "text": "Outset conducts customer research for companies like Microsoft, Uber, and Nestlé."
+      },
+      {
+        "title": "$80M round at $800M valuation",
+        "text": "Scale Venture Partners led the Series C. Three of Outset's customers—Figma, Dropbox, and HubSpot—also put in money."
+      },
+      {
+        "title": "The confessional booth effect",
+        "text": "Outset says people share more candid details with AI than human researchers because there is zero judgment."
+      },
+      {
+        "title": "10M+ minutes logged",
+        "text": "The platform has recorded over 10 million interview minutes across more than 40+ languages."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, names, and metrics are direct quotes or claims from the Fortune article.",
+    "facts_used": [
+      "Outset, which sends AI interviewers to talk with customers of companies like Microsoft, Uber and Nestlé, is raising $80 million at an $800 million valuation",
+      "Scale Venture Partners is leading the Series C, Cannon said, and three of Outset’s customers, Figma, Dropbox and HubSpot, are putting in money too.",
+      "The platform has recorded more than 10 million interview minutes across more than 40 languages.",
+      "participants have told the company they share more with the AI than they would with a person, because there’s no human there to judge them.",
+      "annual recurring revenue... has grown 6x year-over-year."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Outset's revenue metrics and valuation come directly from CEO comments and company disclosures in Fortune.",
+    "card": {
+      "category": "Business",
+      "headline": "Outset raises $80M for AI customer interviewers",
+      "highlight": "raises $80M",
+      "number": {
+        "value": "$80M",
+        "caption": "Series C raised at an $800M valuation",
+        "footnote": "Company-reported / Fortune"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/aaron-cannon.png?resize=1200,600",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/4d17c91e20367071-outset-whose-ai-agents-help-microsoft-and-other-co-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
