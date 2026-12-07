@@ -1362,7 +1362,7 @@
     "message_id": 395
   },
   "89c0b97279606ccb": {
-    "status": "pending",
+    "status": "skipped",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for.json",
     "reasons": [
       "model said the source text is insufficient",
@@ -1370,6 +1370,7 @@
       "lint: Model flagged the source text as insufficient. Check the source before posting."
     ],
     "held_at": "2026-12-07T11:04:01+00:00",
-    "message_id": 410
+    "message_id": 410,
+    "decided_at": "2026-12-07T11:15:50+00:00"
   }
 }

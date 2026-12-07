@@ -1,0 +1,106 @@
+{
+  "id": "f6c050c8d0efcf51",
+  "status": "pending_review",
+  "created_at": "2026-12-07T11:18:24+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html?unlocked_article_code=1.V1E.HfG1.ZsKWR00_Y3UO&smid=url-share",
+    "title": "GTA VI's massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers; PS5 Pro secondary market prices are as high as $1,600 (Emmett Lindner/New York Times)",
+    "published": "2026-12-07T11:10:01+00:00",
+    "text": "Emmett Lindner / New York Times : GTA VI's massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers; PS5 Pro secondary market prices are as high as $1,600 — Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online."
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "GTA VI's launch is causing widespread PS5 and Xbox shortages, pushing PS5 Pro resale prices up to $1,600.",
+    "threads_post": "PS5 Pro secondary market prices are reaching $1,600 as GTA VI triggers widespread console shortages.\n\nAfter waiting over a decade for the game, fans in North America are finding both PS5 and Xbox hardware sold out at major retailers. The consoles needed to play GTA VI are flying off shelves, driving up secondary market prices online.\n\nWould you pay reseller prices to play on launch day, or wait for restocks?",
+    "x_post": "PS5 Pro resale prices have hit $1,600 after GTA VI launched.\n\nPS5 and Xbox shortages are hitting major retailers across North America. Fans waited over a decade, but hardware is sold out.\n\nWould you pay reseller prices or wait for restocks?",
+    "instagram_caption": "PS5 Pro secondary market prices are reaching $1,600 as GTA VI triggers widespread console shortages.\n\nFans waited more than a decade for the game, only to find the consoles needed to play it are flying off store shelves. \n\nMajor retailers across North America are facing shortages of both PS5 and Xbox hardware, pushing buyers to online secondary markets.\n\nWould you pay reseller prices to play now, or wait for official restocks?\n\n#gtavi #ps5 #xbox #gaming #playstation",
+    "question": "Would you pay reseller prices to play now, or wait for official restocks?",
+    "topic_tag": "Gaming",
+    "footage_query": "GTA VI trailer gameplay",
+    "broll_query": "game console store shelf",
+    "facts": [
+      "PS5 Pro secondary market prices are reaching as high as $1,600.",
+      "GTA VI's launch is causing PS5 and Xbox shortages across North America.",
+      "Major retailers are running out of consoles needed to play the game.",
+      "Fans waited more than ten years for GTA VI to launch."
+    ],
+    "slides": [
+      {
+        "title": "Resale prices hit $1,600",
+        "text": "PS5 Pro prices on secondary markets have jumped to $1,600 following GTA VI's launch."
+      },
+      {
+        "title": "Widespread console shortages",
+        "text": "Both PS5 and Xbox consoles are selling out at major retailers across North America."
+      },
+      {
+        "title": "A decade-long wait",
+        "text": "Fans waited over ten years for the game, only to find the hardware needed to play it sold out."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly details shortages, $1,600 resale prices, and wait time.",
+    "facts_used": [
+      "GTA VI's massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers",
+      "PS5 Pro secondary market prices are as high as $1,600",
+      "Fans waited more than a decade for the game"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details directly supported by New York Times report cited in Techmeme.",
+    "card": {
+      "category": "Business",
+      "headline": "PS5 Pro resale prices hit $1,600 amid GTA VI console shortages",
+      "highlight": "hit $1,600",
+      "number": {
+        "value": "$1,600",
+        "caption": "PS5 Pro secondary market price following GTA VI launch",
+        "footnote": "Reported by The New York Times"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/f6c050c8d0efcf51-gta-vi-s-massive-launch-is-causing-widespread-ps5-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
