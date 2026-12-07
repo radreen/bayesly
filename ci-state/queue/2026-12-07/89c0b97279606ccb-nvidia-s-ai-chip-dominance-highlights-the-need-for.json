@@ -1,0 +1,102 @@
+{
+  "id": "89c0b97279606ccb",
+  "status": "held",
+  "created_at": "2026-12-07T11:03:32+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink",
+    "title": "Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes (Greg Ip/Wall Street Journal)",
+    "published": "2026-12-07T08:50:01+00:00",
+    "text": "Greg Ip / Wall Street Journal : Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes — Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile"
+  },
+  "score": 0.89,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "A Wall Street Journal column argues the US must cut its reliance on Nvidia's AI chip dominance.",
+    "threads_post": "Treating Nvidia as a national champion makes the U.S. vulnerable and the AI industry fragile, argues a new Wall Street Journal column.\n\nGreg Ip writes that the U.S. needs to lower its reliance on the chipmaker. Instead of shielding Nvidia from its mistakes, the U.S. should promote competition or regulation.\n\nShould the U.S. regulate Nvidia or let competitors catch up?",
+    "x_post": "Treating Nvidia as a national champion makes the U.S. vulnerable, warns the WSJ.\n\nGreg Ip argues the U.S. must cut reliance on Nvidia through competition or regulation, not shield its mistakes.\n\nShould the U.S. regulate Nvidia's market lead?",
+    "instagram_caption": "Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry fragile, according to a Wall Street Journal column.\n\nWriting for the WSJ, Greg Ip argues that Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company. Rather than shielding the company from its mistakes, Ip says the U.S. should reduce its reliance on Nvidia through competition or regulation.\n\nShould the U.S. reduce chip reliance through regulation or competition?\n\n#nvidia #chips #ai #policy #tech",
+    "question": "Should the U.S. regulate Nvidia or rely on competition to address chip dominance?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor microchip manufacturing",
+    "facts": [
+      "Greg Ip writes in the WSJ that Nvidia's AI chip lead makes the U.S. vulnerable.",
+      "Treating Nvidia as a national champion makes the AI industry more fragile.",
+      "The U.S. should reduce reliance on Nvidia via regulation or competition."
+    ],
+    "slides": [
+      {
+        "title": "Reducing Reliance on Nvidia",
+        "text": "A Wall Street Journal column warns that treating Nvidia as a national champion puts the U.S. at risk."
+      },
+      {
+        "title": "The Case Against Protection",
+        "text": "Greg Ip argues the U.S. should not shield Nvidia from mistakes, but actively reduce reliance on it."
+      },
+      {
+        "title": "Regulation vs Competition",
+        "text": "The WSJ piece suggests using regulation or competition to build a resilient AI industry."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is only a headline/summary of an opinion column.",
+    "facts_used": [
+      "Greg Ip / Wall Street Journal writes that Nvidia dominates AI chips.",
+      "Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile.",
+      "The U.S. needs to reduce its reliance on Nvidia via regulation or competition, not shield it from mistakes."
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source item contains only an opinion article summary without data, dates, or specific bill details.",
+    "card": {
+      "category": "Policy",
+      "headline": "WSJ column warns U.S. reliance on Nvidia makes AI industry fragile",
+      "highlight": "makes AI industry fragile",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/89c0b97279606ccb-nvidia-s-ai-chip-dominance-highlights-the-need-for-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
