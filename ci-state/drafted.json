@@ -1182,5 +1182,13 @@
   "3fa7b774f807b597": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst.json",
     "drafted_at": "2026-12-08T21:32:55+00:00"
+  },
+  "fa6d7eb1bbe4a84b": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-08T22:02:27+00:00"
+  },
+  "aecfc841126c1610": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.json",
+    "drafted_at": "2026-12-08T22:04:17+00:00"
   }
 }

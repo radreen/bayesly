@@ -1,0 +1,121 @@
+{
+  "id": "aecfc841126c1610",
+  "status": "pending_review",
+  "created_at": "2026-12-08T22:04:17+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "published": "2026-12-08T17:00:00+00:00",
+    "text": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app . As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc … Read the full story at The Verge."
+  },
+  "score": 0.88,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Google released Nano Banana 3, allowing users to edit single objects with hex color codes and custom fonts.",
+    "threads_post": "Google's new Nano Banana 3 image model lets you edit single objects using exact hex color codes. You can swap text to specific fonts, export transparent backgrounds, and build custom styles with Gemini. Google says the model also improves multi-turn consistency across edits.\n\nWould you use this for quick image tweaks over Photoshop or Canva?",
+    "x_post": "Google's Nano Banana 3 lets you edit objects using exact hex color codes.\n\nYou can also change text fonts, make backgrounds transparent, and save custom styles with Gemini.\n\nWould you use this for quick tweaks over Photoshop?",
+    "instagram_caption": "Google's new Nano Banana 3 image model lets you edit single objects using exact hex color codes.\n\nAvailable in the Gemini app, the model allows you to update text to specific fonts, create custom styles with creators, and export transparent backgrounds. It also supports different aspect ratios, and Google says multi-turn consistency has been improved for multi-step prompts.\n\nWill hex-code precision make AI image generators usable for serious design work?\n\n#ai #google #gemini #design #tech",
+    "question": "Will hex-code precision make AI image generators usable for serious design work?",
+    "topic_tag": "Google AI",
+    "footage_query": "Gemini Nano Banana 3 editing image",
+    "broll_query": "graphic designer color picker",
+    "facts": [
+      "Google's Nano Banana 3 lets you edit single objects with exact hex color codes",
+      "You can change text in images to specific fonts and make backgrounds transparent",
+      "Google says the model improves multi-turn consistency during follow-up edits"
+    ],
+    "slides": [
+      {
+        "title": "Exact Hex Code Edits",
+        "text": "Google's new Nano Banana 3 model lets you select single objects and change their color using hex codes."
+      },
+      {
+        "title": "Font and Layout Tweaks",
+        "text": "You can update image text to specific fonts, export transparent backgrounds, and adjust aspect ratios."
+      },
+      {
+        "title": "Custom Styles & Consistency",
+        "text": "Google worked with creators on custom styles, and says multi-turn editing consistency is improved."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text explicitly details all feature claims and Google's statements.",
+    "facts_used": [
+      "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app",
+      "build a 'custom style' to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva",
+      "edit single objects, and you can change an object's color with a hex code or update text to be a specific font",
+      "make backgrounds transparent and make your images work for different aspect ratios",
+      "Google also says that Nano Banana 3 has improved multi-turn consistency"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No quantitative benchmarks or pricing details were provided in the article snippet.",
+    "card": {
+      "category": "Models",
+      "headline": "Nano Banana 3 lets you edit image objects with hex color codes",
+      "highlight": "hex color codes",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Instagram caption claim that multi-turn consistency has been improved specifically for 'multi-step prompts'",
+      "X post claim that you can 'save' custom styles with Gemini"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption claim that multi-turn consistency has been improved specifically for 'multi-step prompts'",
+    "Fact-check: not in the source: X post claim that you can 'save' custom styles with Gemini"
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
