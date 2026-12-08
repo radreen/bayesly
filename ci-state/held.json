@@ -1395,5 +1395,18 @@
     "held_at": "2026-12-08T12:04:46+00:00",
     "message_id": 433,
     "decided_at": "2026-12-08T12:31:13+00:00"
+  },
+  "f2a693c6a944aedb": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The claim that the model handles coding subtasks agents send off 'hundreds of times a session' (the source text says 'hundreds of times a session' for coding subtasks, but does not explicitly attribut",
+      "lint: Fact-check: not in the source: The claim in the 'facts' list that it is 'Free through December 15 on Muse Code and Meta Model API' (the source says available on Muse Code and Meta Model API, and free through December 15, but combin",
+      "lint: Fact-check: not in the source: Wait, let's review all posts and facts against the text:",
+      "lint: Fact-check: not in the source: Threads post: no unsupported claims.",
+      "lint: Fact-check: not in the source: X post: no unsupported claims."
+    ],
+    "held_at": "2026-12-08T16:57:36+00:00",
+    "message_id": 438
   }
 }

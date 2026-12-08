@@ -1,6 +1,6 @@
 {
   "id": "8f8e5ac8ddc625a9",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-08T12:48:49+00:00",
   "model": "gemini-3.5-flash",
   "source": {
@@ -129,5 +129,15 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "broll": {
+    "credit": "Video: blogs.microsoft.com",
+    "page": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "source_video": true
+  },
+  "video": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/8f8e5ac8ddc625a9-microsoft-urges-congress-to-pass-ai-laws-in-h1-202.mp4",
+  "video_x": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/8f8e5ac8ddc625a9-microsoft-urges-congress-to-pass-ai-laws-in-h1-202.x.mp4",
+  "video_seconds": 26.3,
+  "video_voice": true,
+  "video_warnings": []
 }
