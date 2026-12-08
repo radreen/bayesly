@@ -1,0 +1,114 @@
+{
+  "id": "820f0445307b15bd",
+  "status": "published",
+  "created_at": "2026-12-08T20:33:05+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "published": "2026-12-08T19:40:46+00:00",
+    "text": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times . The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re … Read the full story at The Verge."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "US prosecutors claim Megaspeed and a Super Micro cofounder helped divert Nvidia AI chips to China.",
+    "threads_post": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia AI chips to China.\n\nAccording to an updated federal indictment, Shuwei 'Sam' Shao helped the Singapore-based company procure servers with Nvidia GPUs and coordinate shipments to China. The case also names Super Micro cofounder Yih-Shyan 'Wally' Liaw for export violations.\n\nCan export sanctions actually stop chip smuggling?",
+    "x_post": "The DOJ claims a tech executive worked with Megaspeed to divert Nvidia AI chips to China.\n\nAn updated indictment alleges Shuwei 'Sam' Shao shipped GPU servers to China. Super Micro cofounder Wally Liaw is also accused.\n\nCan export rules stop GPU smuggling?",
+    "instagram_caption": "The US Department of Justice claims a Chinese tech executive worked on behalf of Singapore-based Megaspeed to divert Nvidia AI chips to China.\n\nFederal prosecutors allege Shuwei 'Sam' Shao helped procure servers with Nvidia GPUs and coordinated their shipments into China. The unsealed indictment expands on a federal case that involves Super Micro cofounder Yih-Shyan 'Wally' Liaw in violation of US export laws.\n\nCan export sanctions actually stop chip smuggling?\n\n#nvidia #doj #tech #chips #semiconductors",
+    "question": "Can export sanctions actually stop chip smuggling?",
+    "topic_tag": "Chips",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "DOJ claims Megaspeed executive diverted Nvidia AI chips to China",
+      "Exec Shuwei Shao alleged to have coordinated GPU server shipments",
+      "Super Micro cofounder Yih-Shyan Liaw accused of export violations"
+    ],
+    "slides": [
+      {
+        "title": "DOJ alleges Nvidia chip smuggling",
+        "text": "US prosecutors claim a tech executive worked on behalf of Megaspeed to divert Nvidia AI GPUs to China."
+      },
+      {
+        "title": "Servers and GPU shipments",
+        "text": "Federal prosecutors allege Shuwei 'Sam' Shao helped procure Nvidia GPU servers and coordinate shipments."
+      },
+      {
+        "title": "Super Micro cofounder named",
+        "text": "The unsealed indictment also names Super Micro cofounder Yih-Shyan 'Wally' Liaw for export violations."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All core facts, names, and DOJ allegations are explicitly in the text.",
+    "facts_used": [
+      "US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China",
+      "Shuwei 'Sam' Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China",
+      "Super Micro cofounder Yih-Shyan 'Wally' Liaw, accused of funneling chips to China in violation of US export laws",
+      "Megaspeed is the Singapore-based company"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet cuts off at the end, but contains all necessary factual details regarding the DOJ indictment.",
+    "card": {
+      "category": "Chips",
+      "headline": "DOJ accuses Megaspeed of diverting Nvidia AI chips to China",
+      "highlight": "Nvidia AI chips",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/820f0445307b15bd-doj-links-megaspeed-to-alleged-nvidia-chip-smuggli-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

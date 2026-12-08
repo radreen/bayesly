@@ -1397,7 +1397,7 @@
     "decided_at": "2026-12-08T12:31:13+00:00"
   },
   "f2a693c6a944aedb": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter.json",
     "reasons": [
       "lint: Fact-check: not in the source: The claim that the model handles coding subtasks agents send off 'hundreds of times a session' (the source text says 'hundreds of times a session' for coding subtasks, but does not explicitly attribut",
@@ -1407,7 +1407,8 @@
       "lint: Fact-check: not in the source: X post: no unsupported claims."
     ],
     "held_at": "2026-12-08T16:57:36+00:00",
-    "message_id": 438
+    "message_id": 438,
+    "decided_at": "2026-12-08T20:31:06+00:00"
   },
   "75868dfac9d31446": {
     "status": "pending",
