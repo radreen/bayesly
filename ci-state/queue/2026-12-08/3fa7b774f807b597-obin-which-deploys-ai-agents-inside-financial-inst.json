@@ -1,0 +1,104 @@
+{
+  "id": "3fa7b774f807b597",
+  "status": "pending_review",
+  "created_at": "2026-12-08T21:32:55+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows",
+    "title": "Obin, which deploys AI agents inside financial institutions' existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M (Natalie Breymeyer/Axios)",
+    "published": "2026-12-08T21:30:01+00:00",
+    "text": "Natalie Breymeyer / Axios : Obin, which deploys AI agents inside financial institutions' existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M — Obin, which builds AI agents for financial institutions, raised $28 million in Series A funding, CEO Apoorv Saxena tells Axios Pro exclusively."
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Obin raised $28M in Series A funding led by Peak XV to deploy AI agents inside financial institutions' existing tech stacks.",
+    "threads_post": "Obin just raised a $28M Series A to deploy AI agents directly inside financial institutions' existing tech stacks.\n\nThe round was led by Peak XV, bringing the startup's total funding to $35M. CEO Apoorv Saxena says Obin builds AI agents designed to work within banks' current software systems.\n\nWould you trust AI agents handling backend operations inside major banks?",
+    "x_post": "Obin just raised $28M to put AI agents inside financial institutions' tech stacks.\n\nThe Series A was led by Peak XV, pushing total funding to $35M. CEO Apoorv Saxena says Obin builds agents for existing bank software.\n\nWould you trust AI agents handling bank workflows?",
+    "instagram_caption": "Obin just raised a $28M Series A to deploy AI agents directly inside financial institutions' existing tech stacks.\n\nThe round was led by Peak XV, bringing total funding to $35M for the startup. CEO Apoorv Saxena confirmed the deal, which focuses on building AI agents that integrate into existing bank software.\n\nWould you trust AI agents running operations inside financial institutions?\n\n#ai #fintech #aiagents #tech #startups",
+    "question": "Would you trust AI agents handling backend operations inside major banks?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "bank computer screen",
+    "facts": [
+      "Obin raised a $28M Series A led by Peak XV, bringing total funding to $35M.",
+      "The startup deploys AI agents inside financial institutions' existing tech stacks.",
+      "CEO Apoorv Saxena confirmed the Series A deal."
+    ],
+    "slides": [
+      {
+        "title": "AI agents enter bank tech stacks",
+        "text": "Obin raised a $28M Series A to build and deploy AI agents inside existing financial software systems."
+      },
+      {
+        "title": "$35M total funding",
+        "text": "Venture firm Peak XV led the $28M round, bringing Obin's total funding to $35M."
+      },
+      {
+        "title": "Built for existing software",
+        "text": "CEO Apoorv Saxena says Obin focuses on integrating agents directly into banks' current tech stacks."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts come directly from the source text.",
+    "facts_used": [
+      "Obin, which deploys AI agents inside financial institutions' existing tech stacks, raised a $28M Series A",
+      "led by Peak XV, bringing its total funding to $35M",
+      "CEO Apoorv Saxena tells Axios Pro"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Funding news reported exclusively by Axios Pro.",
+    "card": {
+      "category": "Business",
+      "headline": "Obin raises $28M to deploy AI agents inside banks",
+      "highlight": "$28M to deploy AI",
+      "number": {
+        "value": "$28M",
+        "caption": "Series A funding led by Peak XV",
+        "footnote": "Reported by Axios Pro"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/3fa7b774f807b597-obin-which-deploys-ai-agents-inside-financial-inst-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
