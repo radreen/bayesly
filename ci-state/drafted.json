@@ -1162,5 +1162,9 @@
   "824e7e6ad863aeaa": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us.json",
     "drafted_at": "2026-12-08T19:38:44+00:00"
+  },
+  "75868dfac9d31446": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/75868dfac9d31446-microsoft-president-says-ai-models-converse-using.json",
+    "drafted_at": "2026-12-08T20:03:14+00:00"
   }
 }

@@ -1408,5 +1408,15 @@
     ],
     "held_at": "2026-12-08T16:57:36+00:00",
     "message_id": 438
+  },
+  "75868dfac9d31446": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/75868dfac9d31446-microsoft-president-says-ai-models-converse-using.json",
+    "reasons": [
+      "lint: Threads post uses hype word: 'unprecedented'.",
+      "lint: Instagram post uses hype word: 'unprecedented'."
+    ],
+    "held_at": "2026-12-08T20:03:54+00:00",
+    "message_id": 442
   }
 }
