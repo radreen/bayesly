@@ -1387,7 +1387,7 @@
     "message_id": 415
   },
   "858dd5a4cd423f81": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c.json",
     "reasons": [
       "lint: Fact-check: not in the source: The lawsuit claims Grok was trained on news articles without permission (the source text does not contain the word \"permission\")."

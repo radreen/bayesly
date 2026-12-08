@@ -1,6 +1,6 @@
 # REVIEW: New York Times sues Elon Musk’s SpaceX over Grok copyright infringement
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Verge AI (press, reliability 0.75)
 - Link: https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
 - Published: 2026-12-08T11:35:34+00:00
