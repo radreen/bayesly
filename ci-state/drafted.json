@@ -1122,5 +1122,9 @@
   "1d3a7a7f1d55e7ea": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-07/1d3a7a7f1d55e7ea-datology-which-curates-and-generates-ai-training-d.json",
     "drafted_at": "2026-12-07T12:03:22+00:00"
+  },
+  "7c1f74b90239383c": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/7c1f74b90239383c-release-v5-27-0.json",
+    "drafted_at": "2026-12-08T08:17:30+00:00"
   }
 }
