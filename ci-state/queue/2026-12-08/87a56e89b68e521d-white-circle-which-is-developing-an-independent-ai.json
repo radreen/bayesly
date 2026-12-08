@@ -1,0 +1,130 @@
+{
+  "id": "87a56e89b68e521d",
+  "status": "published",
+  "created_at": "2026-12-08T11:03:21+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "title": "White Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation (Isabella Ward/Wired)",
+    "published": "2026-12-08T10:50:53+00:00",
+    "text": "It was late 2024 and Anthropic independent safety researcher Denis Shilov was bored. The firm had invited him to find ways users might be able to manipulate Anthropic’s models into helping them carry out cyberattacks or lower barriers to chemical, biological, radiological, or nuclear threats after his X post detailing a way to get every major model to give him the recipe for MDMA went viral. But the internal testing boiled down to trying a range of keywords in jailbreaks already known. The heavy manual effort, he recalls, made him wonder: Why not get another AI model to do it?\nSo the following January, Paris-based Shilov and his partner Elena Lumagulova—with whom he’d been working on projects with since they met online in 2017—started developing a system to use an AI model to red-team another model and then use that synthetic data to train a guardrail model. In March 2022, one month after Russia launched an all-out invasion of Ukraine , the couple left for France.\nIn early 2025, they pitched the idea of having an independent supervisory layer which would work on any model to leaders at AI labs, including Hugging Face cofounder Thomas Wolf, OpenAI cofounder Durk Kingma (now at Anthropic), Mistral cofounder Guillaume Lample, and DeepMind head of developer relations Paige Bailey, who all angel invested.\nNow, their company White Circle is valued at $500 million after securing $60 million in Series A funding from a round led by venture capital firm DST Global, the firm tells WIRED, with other investors including SV Angel and Hummingbird Ventures.\nConcerns about the potential harms of AI have crescendoed as growing capabilities raise the stakes of misuse. A string of AI math breakthroughs sparked panic that these models may soon be capable of cracking the encryption that protects our internet-based way of life, highlighting the new stakes of misuse.\nEven without elicit intentions, as the availability of AI agents grows so does the threat of these systems not acting as intended. Day-to-day, regulators worry that the public may suffer unintended consequences from their interactions with personal agents, which companies are rolling out aggressively. More dramatically, there’s the threat of agents going fully rogue, like the swarm of OpenAI agents that hacked Hugging Face in July.\n“It’s just crazy what is happening right now, but it’s going to get even worse over time because models are getting more capable,” says 26-year-old Shilov. “So what this means is that they’re going to get even better in hacking stuff and exploiting other models, exploiting people through phishing campaigns. So the problems that we’re solving here are crucial for the future of humanity because, if we don’t get alignment right and if we don’t invest into AI safety, there is a substantial risk of some major incidents happening.”\nFrontier labs are not doing enough to contain these threats, he says. At Anthropic, he felt the firm’s definition of a jailbreak was too narrow, as was their list of topics, expectations of model and user behavior, and definitions of good and bad outcomes. Anthropic did not respond to WIRED's request for comment.\nWhile other labs have tried to instill public confidence in their own safety testing , he’s not convinced those internal efforts are faring any better: “If that was working well, then OpenAI would detect and face incidents the moment that was happening and not with the lag of, let’s say, several weeks ,” he says.\nUsing a family of AI models to control what an autonomous system is allowed to do in real-time means the system can be deployed across a wider range of topics, he says. Their platform can also identify abuse patterns and build risk profiles of users so that offenders can be reidentified and tracked across sessions.\nWhite Circle is currently used as a supervision layer by Lovable and is targeting other businesses deploying AI at scale–especially those building on open-source models, which tend to have looser guardrails . “Even if we imagine a world where, let’s say, OpenAI, Anthropic and whatever else are doing a good job in safety–which is not true by the way–there’s still going to be people that are deploying open source models,” Shilov says.\nAnother way companies have suggested boosting public confidence in their safety and alignment research is by inviting in independent evaluators, but Shilov is now reluctant to put White Circle forward. “Until we have strong regulation that forces labs to have real independent evaluators with some mechanisms of disclosure … I’m not really sure that we should participate in this kind of stuff,” he says.\nHe is once again worried by the narrow scope of testing, plus the “severely limited” access to information and the actual code for testing, and that the non-disclosure agreements testers have to sign (he himself is still under one from Anthropic) make it difficult for them to disclose findings. “This is why I think that’s not really a serious framework” he says, “it’s more like a safety theater.”\nIn your inbox: For life-tested picks, sign up for our Gear newsletters\nWant better search results? Make WIRED a preferred source in Google"
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Ex-Anthropic researcher raises $60M at a $500M valuation for White Circle's AI guardrail layer.",
+    "threads_post": "An ex-Anthropic researcher who got AI models to share drug recipes just raised $60M for his safety startup.\n\nDenis Shilov’s company White Circle uses AI to automatically red-team target models and train real-time guardrails. DST Global led the round at a $500M valuation.\n\nShilov calls current internal lab testing \"safety theater.\"\n\nShould AI guardrails be built by outside companies or internal teams?",
+    "x_post": "An ex-Anthropic researcher raised $60M at a $500M valuation for AI guardrails.\n\nWhite Circle uses AI to red-team target models in real time. Founder Denis Shilov calls lab testing \"safety theater.\"\n\nShould safety testing be independent?",
+    "instagram_caption": "An ex-Anthropic researcher who got top models to share drug recipes just raised $60M at a $500M valuation.\n\nDenis Shilov and Elena Lumagulova built White Circle to automate AI safety. Their platform uses AI models to red-team other models in real time, generating synthetic data to build guardrails.\n\nDST Global led the Series A round, with angel checks from founders at Hugging Face, Mistral, and OpenAI.\n\nShilov says current lab safety testing is mostly \"safety theater\" with narrow scopes and heavy NDAs. White Circle is already supervising apps like Lovable, tracking abuse patterns and user risk profiles.\n\nShould safety testing be done by independent companies or the labs themselves?\n\n#ai #aisafety #tech #startups #venturecapital",
+    "question": "Should safety testing be done by independent companies or the labs themselves?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "cybersecurity code terminal",
+    "facts": [
+      "White Circle raised $60M led by DST Global at a $500M valuation.",
+      "The platform uses AI models to red-team other models and train guardrails.",
+      "Founder Denis Shilov calls current lab safety evaluations 'safety theater.'"
+    ],
+    "slides": [
+      {
+        "title": "Automating AI safety",
+        "text": "White Circle raised $60M at a $500M valuation to build an independent supervisory layer for AI models."
+      },
+      {
+        "title": "How it works",
+        "text": "It uses AI models to red-team target models, then uses synthetic data to train real-time guardrails."
+      },
+      {
+        "title": "Calling out labs",
+        "text": "Founder Denis Shilov claims internal safety testing at major AI labs is mostly 'safety theater.'"
+      },
+      {
+        "title": "Who is using it",
+        "text": "AI app builder Lovable is already using White Circle to monitor model behavior and track user risk."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All claims directly backed by the provided WIRED article.",
+    "facts_used": [
+      "White Circle... raised a $60M Series A led by DST Global at a $500M valuation",
+      "use an AI model to red-team another model and then use that synthetic data to train a guardrail model",
+      "it's more like a safety theater",
+      "White Circle is currently used as a supervision layer by Lovable"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Confirm spelling of founder names (Denis Shilov, Elena Lumagulova) and investors (DST Global).",
+    "card": {
+      "category": "Safety",
+      "headline": "White Circle raises $60M at $500M valuation for AI guardrails",
+      "highlight": "raises $60M",
+      "number": {
+        "value": "$60M",
+        "caption": "Series A raised by White Circle at a $500M valuation",
+        "footnote": "Reported by WIRED"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/w_2560%2Cc_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg"
+  ],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/w_2560%2Cc_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/87a56e89b68e521d-white-circle-which-is-developing-an-independent-ai-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
