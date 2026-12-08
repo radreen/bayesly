@@ -1,0 +1,132 @@
+{
+  "id": "858dd5a4cd423f81",
+  "status": "held",
+  "created_at": "2026-12-08T12:03:23+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "published": "2026-12-08T11:35:34+00:00",
+    "text": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit , filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely paraphrase[s]\" Times content. It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web traffic from the Times and reduces demand for subscriptions. If individuals can access its content without having to pay or visit the website directly, \"many will do so,\" the lawsuit claim … Read the full story at The Verge."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The New York Times is suing SpaceX for training Grok on its news articles.",
+    "threads_post": "The New York Times is suing SpaceX for using its news articles to train the Grok chatbot. \n\nA lawsuit filed in San Francisco claims the AI \"regurgitates\" or closely paraphrases Times content. The paper says Grok produces verbatim extracts that divert web traffic and reduce the need for paid subscriptions. \n\nShould news organizations be paid for AI training data, or is it fair use?",
+    "x_post": "The New York Times is suing SpaceX for training Grok on its news articles.\n\nThe lawsuit says the chatbot produces verbatim extracts of Times content. The Times says this diverts its web traffic.\n\nShould AI training be free for all web content?",
+    "instagram_caption": "The New York Times is suing SpaceX for copyright infringement over its chatbot, Grok.\n\nThe lawsuit, filed in San Francisco, claims the AI was trained on Times articles. The lawsuit says Grok provides verbatim extracts of news stories, which the paper says diverts traffic away from its website and reduces the demand for subscriptions. The Times argues that if individuals can access its content without having to pay or visit the website directly, many will do so.\n\nShould news organizations be paid for AI training data, or is it fair use?\n\n#ai #grok #spacex #copyright #news",
+    "question": "Should news organizations be paid for AI training data, or is it fair use?",
+    "topic_tag": "AI law",
+    "footage_query": "Grok chatbot interface",
+    "broll_query": "newspaper printing press",
+    "facts": [
+      "The New York Times is suing SpaceX for copyright infringement.",
+      "The lawsuit claims Grok was trained on news articles without permission.",
+      "The Times says the chatbot provides verbatim extracts of its content.",
+      "The filing claims this diverts web traffic and hurts subscription demand."
+    ],
+    "slides": [
+      {
+        "title": "NYT sues SpaceX",
+        "text": "The New York Times has filed a lawsuit in San Francisco claiming its articles were used unlawfully to train the Grok chatbot."
+      },
+      {
+        "title": "Verbatim extracts",
+        "text": "The lawsuit claims Grok regurgitates or closely paraphrases news content, sometimes providing word-for-word extracts."
+      },
+      {
+        "title": "The traffic threat",
+        "text": "The Times says this diverts readers from its website and reduces the demand for paid subscriptions."
+      },
+      {
+        "title": "What happens next",
+        "text": "The lawsuit claims that if individuals can access its content without having to pay or visit the website directly, many will do so."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific legal allegations and filing details.",
+    "facts_used": [
+      "The New York Times is suing Elon Musk's SpaceX for copyright infringement",
+      "claiming the company unlawfully used its news articles to train and run its AI chatbot Grok",
+      "filed in a San Francisco federal court on Monday",
+      "claims the chatbot regurgitates or 'closely paraphrase[s]' Times content",
+      "includes examples of Grok producing verbatim extracts from Times articles",
+      "diverts web traffic from the Times and reduces demand for subscriptions"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source identifies SpaceX as the defendant for the Grok chatbot; the draft follows this exactly as per grounding rules.",
+    "card": {
+      "category": "Policy",
+      "headline": "The NYT is suing SpaceX for training Grok on its news",
+      "highlight": "NYT is suing SpaceX",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The lawsuit claims Grok was trained on news articles without permission (the source text does not contain the word \"permission\")."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The lawsuit claims Grok was trained on news articles without permission (the source text does not contain the word \"permission\")."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0%2C10.726602525648%2C100%2C78.546794948703&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/858dd5a4cd423f81-new-york-times-sues-elon-musk-s-spacex-over-grok-c-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
