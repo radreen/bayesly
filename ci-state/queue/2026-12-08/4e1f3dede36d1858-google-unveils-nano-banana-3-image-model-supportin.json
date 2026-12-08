@@ -1,0 +1,136 @@
+{
+  "id": "4e1f3dede36d1858",
+  "status": "published",
+  "created_at": "2026-12-08T17:40:13+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+    "published": "2026-12-08T17:14:00+00:00",
+    "text": "Google's summer AI drought is well and truly over. After releasing a spate of text and audio models , the company is now returning to images following its early 2026 Nano Banana 2 release. Nano Banana 3 is rolling out today , and Google says it incorporates much of the feedback it has gotten on image generation over the past year. The new model promises better accuracy thanks to Gemini's real-world knowledge, plus better multi-turn editing and support for transparency and layers. The new model is just called Nano Banana 3—Google is dropping the more specific Gemini lineage naming, for example, Gemini 3.1 Flash Image for Nano Banana 2.1. The company won't even confirm if this model is part of the Gemini 4 family, saying only that it's \"built on Gemini's core intelligence.\" Multi-turn editing consistency Multi-turn editing consistency Consistency is a big focus of Nano Banana 3. Whether you're uploading a reference image or making multiple edits to a piece of content, the model's outputs should be more accurate. So if you're giving it an image of a person, the results should look more like them and less like typical AI slop. Likewise, Nano Banana 3 preserves details across multiple editing steps, allowing you to refine an image without the slippage common in earlier image models. Read full article Comments"
+  },
+  "score": 1.32,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google launched Nano Banana 3 today with support for transparency and image layers.",
+    "threads_post": "Google's new Nano Banana 3 image model now supports transparency and layers.\n\nGoogle says the update focuses on multi-turn editing consistency. Reference photos should look more like the actual subject, and details stay consistent across multiple edits without distortion. Google also dropped the old Gemini lineage branding for the model's official name and won't confirm if it's built on Gemini 4.\n\nWill built-in layers make you switch to Google's image generator?",
+    "x_post": "Google's new Nano Banana 3 image model supports transparency and layers.\n\nGoogle says it preserves details across multiple edits without image slippage.\n\nWill built-in layers make you switch to Google's image generator?",
+    "instagram_caption": "Google's new Nano Banana 3 image model now supports transparency and layers.\n\nThe update rolls out today, following the Nano Banana 2 release from earlier this year. Google says Nano Banana 3 focuses on editing consistency: reference photos look more like real people, and details are preserved across multiple editing steps.\n\nGoogle also dropped the Gemini lineage naming for this release and won't confirm if the model is built on Gemini 4, saying only that it is built on Gemini's core intelligence.\n\nWill built-in layers make you switch to Google's image generator?\n\n#ai #google #design #tech",
+    "question": "Will built-in layers make you switch to Google's image generator?",
+    "topic_tag": "Google AI",
+    "footage_query": "Nano Banana 3 image generation",
+    "broll_query": "digital photo editing layers",
+    "facts": [
+      "Google launched Nano Banana 3 today with support for layers and transparency.",
+      "Google says the model preserves details across multiple editing steps.",
+      "Google dropped Gemini lineage branding for Nano Banana 3's official name."
+    ],
+    "slides": [
+      {
+        "title": "Google launches Nano Banana 3",
+        "text": "Google released Nano Banana 3 today, adding support for transparency and image layers."
+      },
+      {
+        "title": "Better multi-turn consistency",
+        "text": "Google says the model preserves key details across editing steps so images stay consistent as you tweak them."
+      },
+      {
+        "title": "Dropping Gemini lineage names",
+        "text": "Google dropped Gemini lineage branding for this release and won't say if it is built on Gemini 4."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly details Nano Banana 3 features and naming changes.",
+    "facts_used": [
+      "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "Nano Banana 3 is rolling out today",
+      "preserves details across multiple editing steps, allowing you to refine an image without the slippage common in earlier image models",
+      "Google is dropping the more specific Gemini lineage naming"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No pricing or benchmark numbers were included in the source article.",
+    "card": {
+      "category": "Models",
+      "headline": "Google releases Nano Banana 3 with layer and transparency support",
+      "highlight": "layer and transparency support",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.src0.mp4",
+      "credit": "arstechnica.com",
+      "duration": 10.005333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.src1.mp4",
+      "credit": "arstechnica.com",
+      "duration": 9.045333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.src2.mp4",
+      "credit": "arstechnica.com",
+      "duration": 15.018667,
+      "start": 1.5018667
+    }
+  ],
+  "clips_credit": "Video: arstechnica.com",
+  "article_images": [],
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.src0.mp4",
+      "credit": "Video: arstechnica.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.src1.mp4",
+      "credit": "Video: arstechnica.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.src2.mp4",
+      "credit": "Video: arstechnica.com"
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-04.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
