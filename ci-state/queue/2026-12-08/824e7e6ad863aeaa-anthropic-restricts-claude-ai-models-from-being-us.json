@@ -1,0 +1,130 @@
+{
+  "id": "824e7e6ad863aeaa",
+  "status": "published",
+  "created_at": "2026-12-08T19:38:44+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "published": "2026-12-08T18:46:38+00:00",
+    "text": "Anthropic on Tuesday said it expanded its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to \"break widely used cryptography deployed in real-world systems.\"\nThe update follows a rare joint statement from Anthropic and its chief rival, OpenAI , on Saturday, where both companies said their models had found weaknesses in some of the cryptography that protects the internet. The companies said their findings \"aren't an immediate threat to the public,\" but the disclosure rattled experts and researchers across the tech sector.\n\"AI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace,\" Sam McCandlish, Anthropic's chief architect, wrote in a post on X . \"Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\"\nAnthropic said its expanded safeguards are live across its Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models. The company said users should still be able to fix outdated cipher suites and update code to follow existing best practices.\nLate last month, Anthropic released a set of theoretical papers on lattice cryptography, which is a complex encryption method involving quantum computers. The company emphasized that its results did not \"have practical, real-world consequences for today's security systems.\"\nEven so, the National Security Agency and Cybersecurity and Infrastructure Security Agency issued a joint statement days later, urging an immediate transition to post-quantum cryptography. The agencies said leading AI companies had engaged with the government to \"responsibly disclose\" discoveries that impact the security of \"some cryptographic systems currently in use.\"\n\"This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information,\" the statement said.\nWATCH: Anthropic to prohibit using Claude for work on breaking cryptography\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 0.98,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic restricted its Claude AI models from being used to break real-world cryptography after finding internet security weaknesses.",
+    "threads_post": "Anthropic is officially blocking its Claude AI models from being used to break real-world cryptography.\n\nThe move follows a joint disclosure with OpenAI, where both companies admitted their models discovered weaknesses in internet encryption.\n\nAnthropic says the updated safeguards are live across Claude Opus 5.5, Fable 5.2, and Mythos 5.2. US cyber agencies are now urging an immediate shift to post-quantum cryptography.\n\nShould AI labs lock down security risks or publish them?",
+    "x_post": "Anthropic is blocking Claude AI from being used to break internet encryption.\n\nIt follows joint findings with OpenAI of weaknesses in cryptography. Safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\n\nShould labs lock down these findings?",
+    "instagram_caption": "Anthropic is restricting its Claude AI models from being used to break real-world cryptography.\n\nThe move comes after Anthropic and OpenAI issued a joint statement revealing their AI models found weaknesses in encryption protecting the internet. While the companies said the findings are not an immediate public threat, the disclosure prompted the NSA and CISA to urge an immediate transition to post-quantum cryptography.\n\nAnthropic says its expanded safeguards are live across Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Users can still use the models to patch code and update outdated ciphers.\n\nShould AI labs lock down these security findings or share them openly with researchers?\n\n#ai #cybersecurity #anthropic #claude #openai",
+    "question": "Should AI labs lock down security findings or share them openly with researchers?",
+    "topic_tag": "Anthropic",
+    "footage_query": "Anthropic Claude coding prompt demo",
+    "broll_query": "cybersecurity digital encryption code",
+    "facts": [
+      "Anthropic restricted Claude models from breaking real-world cryptography.",
+      "Anthropic and OpenAI models found weaknesses in internet encryption.",
+      "Safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2.",
+      "NSA and CISA urged an immediate transition to post-quantum cryptography."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic blocks crypto breaking",
+        "text": "Anthropic expanded cyber safeguards to stop Claude from advancing methods to break real-world encryption."
+      },
+      {
+        "title": "Weaknesses found in security",
+        "text": "Anthropic and OpenAI revealed their models discovered weaknesses in cryptography protecting the internet."
+      },
+      {
+        "title": "Live across newest models",
+        "text": "The new safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, while still allowing defense updates."
+      },
+      {
+        "title": "US government reacts",
+        "text": "The NSA and CISA urged an immediate transition to post-quantum cryptography following the disclosures."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text contains clear facts about Anthropic's policy update and models.",
+    "facts_used": [
+      "Anthropic on Tuesday said it expanded its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to 'break widely used cryptography deployed in real-world systems.'",
+      "The update follows a rare joint statement from Anthropic and its chief rival, OpenAI, on Saturday, where both companies said their models had found weaknesses in some of the cryptography that protects the internet.",
+      "Anthropic said its expanded safeguards are live across its Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models.",
+      "the National Security Agency and Cybersecurity and Infrastructure Security Agency issued a joint statement days later, urging an immediate transition to post-quantum cryptography."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic restricts Claude models from breaking real-world encryption",
+      "highlight": "breaking real-world encryption",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108566605-17967539371796753935-50118583716-1080pnbcnews.jpg?v=1796753936&amp;w=750&amp;h=422&amp;vtcrop=y"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108566605-17967539371796753935-50118583716-1080pnbcnews.jpg?v=1796753936&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 76 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

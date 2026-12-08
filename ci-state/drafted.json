@@ -1154,5 +1154,13 @@
   "4e1f3dede36d1858": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/4e1f3dede36d1858-google-unveils-nano-banana-3-image-model-supportin.json",
     "drafted_at": "2026-12-08T17:40:13+00:00"
+  },
+  "85be454710ec2ffc": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-08T19:36:16+00:00"
+  },
+  "824e7e6ad863aeaa": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/824e7e6ad863aeaa-anthropic-restricts-claude-ai-models-from-being-us.json",
+    "drafted_at": "2026-12-08T19:38:44+00:00"
   }
 }
