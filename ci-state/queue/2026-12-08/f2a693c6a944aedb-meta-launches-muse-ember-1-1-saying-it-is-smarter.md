@@ -1,6 +1,6 @@
 # REVIEW: Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0 (Meta AI Research)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://research.meta.ai/blog/muse-ember-1-1
 - Published: 2026-12-08T16:21:14+00:00

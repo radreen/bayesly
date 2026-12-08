@@ -1,6 +1,6 @@
 {
   "id": "f2a693c6a944aedb",
-  "status": "held",
+  "status": "published",
   "created_at": "2026-12-08T16:56:21+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -95,35 +95,58 @@
     "Fact-check: not in the source: X post: no unsupported claims."
   ],
   "cover_image": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb.phone0.mp4",
+      "credit": "AI with Surya",
+      "duration": 9.033008,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb.phone1.mp4",
+      "credit": "AI with Surya",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb.phone2.mp4",
+      "credit": "AI with Surya",
+      "duration": 9.033333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: AI with Surya",
   "article_images": [
     "https://research.meta.ai/articles/muse-ember-1-1/hero/blog-header-light-v2.webp?dpl=dpl_FcFvdQcZ1U27JKpcsDspuxF69iii"
   ],
   "page_shot": null,
   "slide_media": [
     {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb.phone0.mp4",
+      "credit": "Video: AI with Surya"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb.phone1.mp4",
+      "credit": "Video: AI with Surya"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb.phone2.mp4",
+      "credit": "Video: AI with Surya"
+    },
+    {
       "kind": "image",
       "src": "https://research.meta.ai/articles/muse-ember-1-1/hero/blog-header-light-v2.webp?dpl=dpl_FcFvdQcZ1U27JKpcsDspuxF69iii",
       "credit": ""
-    },
-    {
-      "kind": "image",
-      "src": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "image",
-      "src": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "image",
-      "src": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg",
-      "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter-04.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/f2a693c6a944aedb-meta-launches-muse-ember-1-1-saying-it-is-smarter-02.png",

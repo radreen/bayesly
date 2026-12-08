@@ -1,0 +1,131 @@
+{
+  "id": "55e667c252598f98",
+  "status": "pending_review",
+  "created_at": "2026-12-08T20:56:30+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "published": "2026-12-08T20:32:13+00:00",
+    "text": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker? It’s one of the most bedeviling questions in enterprise AI, and it’s inspiring a new generation of startups to reexamine the fundamental elements of model training in search of changes that could make model intelligence more useful in the working world.\nConcept is one such new startup. It emerged from stealth on Tuesday with $18 million in seed funding. The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.\nCalling itself an “applied AI research company,” Concept arrives on the scene with a working product: Operator, an AI agent designed to substitute for a human worker. Operator is already deployed in some early-stage startups, most notably the robotics data company Mecka, and Concept’s main goal with the new funding is to expand its reach.\nOne of the new agent’s quirks is that, unlike agents that aim for a plug-and-play setup process, Operator requires a full onboarding process, similar to what you would provide to a new employee.\n“You onboard it just like a new hire,” says CEO and co-founder TK Kong. “You give it a mission, you give it a job description, you give it tools and access. You tell it, ‘these are the wins that you want have within the first week.’ So it’s able to actually understand what it should be doing.”\nConcept’s unique approach is to focus on corporate alignment: using the tools of alignment training to give AI agents the skills and context they need to understand a company. As the company sees it, the lack of those skills and context is what’s causing the current generation of enterprise agents to fail.\n“When you imagine an employee joining a company or a business, they understand the company’s mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that’s a huge missing link within agents today.”\nTo fix that missing link, Concept pre-trained Operator with an emphasis on communication skills, treating that communication as a critical capability gap in contemporary AI. Beyond that, Operator’s harness is built to pick up on subtle feedback and remember small details that many AI agents miss. As with any enterprise agent product, the proof will be in how Operator performs with users — but Concept already has an interesting approach, and they’ll have plenty of runway to test it out.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nAllstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ Sarah Perez\nVibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh\nUS banks are sharing Social Security numbers with advertising giants Reddit and X Zack Whittaker\nSomeone made a website to help you find your Spotify Wrapped Audio Twin Sarah Perez\nNvidia CEO Jensen Huang’s hearing in a word: Yikes Rebecca Bellan\nAmbani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture Jagmeet Singh\nSpotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine Sarah Perez"
+  },
+  "score": 0.95,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Concept raised $18M to build Operator, an AI agent that gets onboarded like a human employee.",
+    "threads_post": "An AI startup just raised $18 million to build agents that get onboarded like real employees.\n\nConcept launched Operator, an AI agent built to substitute for human workers. Instead of a plug-and-play setup, managers give it a job description, tools, access, and first-week goals. Concept pre-trained the agent specifically on office communication skills and picking up subtle feedback.\n\nWould you want an AI teammate that needs its own onboarding process?",
+    "x_post": "An AI startup raised $18M for agents onboarded like human hires.\n\nConcept gives its Operator agent a job description, tools, and week-one goals. The team pre-trained it for office communication.\n\nWould you onboard an AI like a new hire?",
+    "instagram_caption": "An AI startup just raised $18 million to build agents that get onboarded like real employees.\n\nConcept emerged from stealth with seed funding led by Andreessen Horowitz. Its main product, Operator, is an AI agent designed to substitute for human workers.\n\nInstead of a plug-and-play setup, managers onboard Operator like a new hire. CEO TK Kong says users give it a mission, job description, tools, access, and target wins for the first week.\n\nConcept pre-trained Operator with an emphasis on communication skills and catching subtle feedback. It is already deployed at early-stage startups like robotics data company Mecka.\n\nWould you want an AI teammate that requires its own onboarding process?\n\n#ai #aiagents #startups #tech #futureofwork",
+    "question": "Would you want an AI teammate that requires its own onboarding process?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "office worker laptop employee",
+    "facts": [
+      "Concept raised $18M in seed funding led by Andreessen Horowitz.",
+      "Operator is an AI agent designed to substitute for a human worker.",
+      "Managers onboard Operator with a job description, tools, and week-one goals.",
+      "Operator is already deployed at early startups like robotics firm Mecka."
+    ],
+    "slides": [
+      {
+        "title": "AI agents that get onboarded",
+        "text": "Concept raised $18M to build Operator, an AI agent that takes job descriptions and first-week goals."
+      },
+      {
+        "title": "How onboarding works",
+        "text": "Managers give Operator a mission, tools, access, and expected wins for week one, just like a human hire."
+      },
+      {
+        "title": "Built for communication",
+        "text": "Concept pre-trained the agent to handle subtle feedback and corporate alignment that other agents miss."
+      },
+      {
+        "title": "Already in the wild",
+        "text": "Operator is deployed at early startups like robotics data company Mecka, with plans to expand reach."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Fully supported by TechCrunch story on Concept's $18M round and Operator agent.",
+    "facts_used": [
+      "Concept raised $18 million in seed funding led by Andreessen Horowitz.",
+      "Operator is an AI agent designed to substitute for a human worker.",
+      "Operator requires a full onboarding process with mission, job description, tools, access, and week 1 wins.",
+      "Operator is deployed in early-stage startups, including robotics data company Mecka.",
+      "CEO TK Kong says Concept pre-trained Operator with an emphasis on communication skills."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Business",
+      "headline": "Concept raises $18M for AI agents onboarded like human employees",
+      "highlight": "AI agents onboarded",
+      "number": {
+        "value": "$18M",
+        "caption": "Seed funding led by Andreessen Horowitz for Concept's Operator agent",
+        "footnote": "Company-reported"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/55e667c252598f98-concept-raises-18m-to-teach-ai-agents-how-to-be-go-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 79 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
