@@ -1,0 +1,114 @@
+{
+  "id": "a3cca636973cdc76",
+  "status": "published",
+  "created_at": "2026-12-09T08:02:41+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking",
+    "title": "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production (Tsubasa Suruga/Nikkei Asia)",
+    "published": "2026-12-09T07:50:01+00:00",
+    "text": "State-backed venture launches 'virtual fab' initiative amid production delay\nRapidus is taking part in semiconductor industry trade show Semicon Japan in Tokyo this week. (Photo by Tsubasa Suruga)\nTOKYO -- Japanese chipmaker Rapidus on Wednesday announced an initiative to use artificial intelligence and virtual replicas of its factories to speed up the development and production of advanced semiconductors, with support from U.S. chip giant Nvidia."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Japanese chipmaker Rapidus is partnering with Nvidia to build virtual AI factory replicas to speed up chip production.",
+    "threads_post": "Rapidus is building virtual AI replicas of its factories to speed up semiconductor production.\n\nThe state-backed Japanese chipmaker is launching the initiative with support from Nvidia. The project uses AI and digital twins of its fabs to accelerate advanced chip development as the company works through production delays.\n\nCan virtual factory replicas solve real-world chip production delays?",
+    "x_post": "Rapidus is building virtual AI factory replicas to speed up chipmaking.\n\nThe state-backed Japanese chipmaker is partnering with Nvidia on the project amid production delays.\n\nCan virtual fabs fix real-world chip delays?",
+    "instagram_caption": "Japanese chipmaker Rapidus is building virtual AI replicas of its factories to speed up advanced semiconductor production.\n\nThe state-backed venture announced the initiative at the Semicon Japan trade show in Tokyo.\n\nNvidia is supporting the project, which uses AI and factory digital twins to accelerate chip development amid production delays.\n\nCan virtual factory replicas actually solve real-world chip delays?\n\n#rapidus #nvidia #semiconductors #ai #chips",
+    "question": "Can virtual factory replicas solve real-world chip production delays?",
+    "topic_tag": "Chips",
+    "footage_query": "",
+    "broll_query": "semiconductor factory cleanroom",
+    "facts": [
+      "Rapidus is using AI and virtual factory replicas to speed up chip development.",
+      "Nvidia is supporting the state-backed Japanese chipmaker's new initiative.",
+      "The virtual fab initiative comes as Rapidus faces semiconductor production delays."
+    ],
+    "slides": [
+      {
+        "title": "Virtual AI chip factories",
+        "text": "Japanese chipmaker Rapidus is building AI digital twins of its factories to accelerate chipmaking."
+      },
+      {
+        "title": "Nvidia joins the effort",
+        "text": "Nvidia is supporting the state-backed initiative to speed up advanced semiconductor production."
+      },
+      {
+        "title": "Beating production delays",
+        "text": "The virtual fab initiative was announced at Semicon Japan as Rapidus works through production delays."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is brief but clearly states the core facts.",
+    "facts_used": [
+      "Rapidus announced an initiative to use AI and virtual factory replicas to speed up chip development and production.",
+      "The initiative is supported by U.S. chip giant Nvidia.",
+      "Rapidus is a state-backed Japanese chipmaker.",
+      "The announcement was made at Semicon Japan in Tokyo amid production delays."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet is brief; check full Nikkei Asia reporting if specific launch dates or technical details are needed.",
+    "card": {
+      "category": "Chips",
+      "headline": "Rapidus taps Nvidia to build virtual AI factory replicas",
+      "highlight": "virtual AI factory replicas",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F0%2F1%2F6%2F13556103-1-eng-GB%2F2f8d6b7c5973-DSC00403f.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/a3cca636973cdc76-rapidus-announces-rapidus-dream-an-initiative-back-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
