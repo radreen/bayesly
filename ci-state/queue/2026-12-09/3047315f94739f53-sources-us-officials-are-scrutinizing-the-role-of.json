@@ -1,0 +1,125 @@
+{
+  "id": "3047315f94739f53",
+  "status": "pending_review",
+  "created_at": "2026-12-09T14:47:31+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.culpium.com/p/us-examining-aws-microsoft-role-in",
+    "title": "Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium)",
+    "published": "2026-12-09T13:15:00+00:00",
+    "text": "US officials are examining the role major American cloud-service providers play in giving Chinese entities access to high-end Nvidia servers and advanced AI models, my sources tell me.\nCatch the Supply-Chained Podcast Chinese AI: An Open Challenge to the World — Tim & Jon discuss how the Chinese approach is different, and whether China will ever win the AI race.\nAccess beyond this point is for registered free Culpium members.\nIs read by dozens of Fortune 500 CEOs, CFOs, investment managers, supply chain professionals, journalists, think tanks, political leaders.\nIs fully independent . No agenda. No “model portfolio.” No fluff.\nSharing this article is the best way to help Culpium expand its reach and boost the role of independent journalism. Thanks."
+  },
+  "score": 0.89,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "US officials are examining major American cloud-service providers over Chinese access to Nvidia AI servers and advanced models.",
+    "threads_post": "US officials are examining major American cloud-service providers over how Chinese entities access advanced AI.\n\nReports indicate officials are examining major US cloud providers' role in offering access to high-end Nvidia servers. The inquiry also covers access to advanced AI models.\n\nShould cloud providers face strict export controls on remote AI access?",
+    "x_post": "US officials are examining major American cloud-service providers over Chinese access to Nvidia AI servers.\n\nInvestigators are examining how major American cloud-service providers give access to high-end chips and advanced AI models.\n\nShould remote cloud access face chip export rules?",
+    "instagram_caption": "US officials are examining whether major American cloud providers give Chinese entities access to high-end Nvidia servers and advanced AI models.\n\nReports state that regulators are examining major American cloud-service providers. The probe focuses on how high-end AI chips and advanced models are made available through cloud services.\n\nShould cloud access be restricted under tech export rules?\n\n#ai #cloud #nvidia #policy #tech",
+    "question": "Should cloud providers face strict export controls on remote AI access?",
+    "topic_tag": "AI policy",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "US officials are probing major American cloud-service providers over Chinese cloud access.",
+      "The inquiry examines access to high-end Nvidia servers.",
+      "Officials are also looking into access to advanced AI models."
+    ],
+    "slides": [
+      {
+        "title": "US cloud probe",
+        "text": "US officials are examining major American cloud providers over access to high-end AI tech."
+      },
+      {
+        "title": "Nvidia servers scrutinized",
+        "text": "Investigators are looking into how Chinese entities get access to high-end Nvidia servers."
+      },
+      {
+        "title": "AI models included",
+        "text": "The inquiry also covers access to advanced AI models."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is truncated behind a paywall after one main sentence.",
+    "facts_used": [
+      "US officials are examining the role major American cloud-service providers play in giving Chinese entities access to high-end Nvidia servers and advanced AI models",
+      "US officials are scrutinizing the role of AWS and Microsoft"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source text is paywalled after the opening paragraph. Double-check full Culpium story if available.",
+    "card": {
+      "category": "Policy",
+      "headline": "US scrutinizes AWS and Microsoft over Chinese access to Nvidia servers",
+      "highlight": "AWS and Microsoft",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Reports indicate/state that officials/regulators are examining major US cloud providers",
+      "The inquiry also covers access to advanced AI models (in the context of a formal 'inquiry', 'probe', or 'investigation' rather than sources telling the author)",
+      "Investigators are examining / The probe focuses on how high-end AI chips and advanced models are made available through cloud services",
+      "The probe focuses on how high-end Nvidia servers are made available"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "X post is 285 chars (> 280).",
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: Reports indicate/state that officials/regulators are examining major US cloud providers",
+    "Fact-check: not in the source: The inquiry also covers access to advanced AI models (in the context of a formal 'inquiry', 'probe', or 'investigation' rather than sources telling the author)",
+    "Fact-check: not in the source: Investigators are examining / The probe focuses on how high-end AI chips and advanced models are made available through cloud services",
+    "Fact-check: not in the source: The probe focuses on how high-end Nvidia servers are made available"
+  ],
+  "cover_image": "https://substackcdn.com/image/fetch/$s_!LwuN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F432bdaa2-ce39-45b3-b010-a220c0d07aa3_1800x1350.jpeg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://substackcdn.com/image/fetch/$s_!zjzv!,e_trim:10:white/e_trim:10:transparent/h_190,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facc82431-08c8-4f69-99f6-f16df2cc2554_3480x1965.png"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://substackcdn.com/image/fetch/$s_!zjzv!,e_trim:10:white/e_trim:10:transparent/h_190,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facc82431-08c8-4f69-99f6-f16df2cc2554_3480x1965.png",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

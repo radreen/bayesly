@@ -1222,5 +1222,13 @@
   "eed9115bfa1f2165": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/eed9115bfa1f2165-google-is-rolling-out-its-gemini-ai-agent-for-work.json",
     "drafted_at": "2026-12-09T14:33:16+00:00"
+  },
+  "740f018a84eb4ed3": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-09T14:46:57+00:00"
+  },
+  "3047315f94739f53": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of.json",
+    "drafted_at": "2026-12-09T14:47:31+00:00"
   }
 }
