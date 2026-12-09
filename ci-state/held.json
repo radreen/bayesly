@@ -1476,5 +1476,14 @@
     ],
     "held_at": "2026-12-09T18:17:59+00:00",
     "message_id": 469
+  },
+  "d4c3ec0d365e41cf": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d4c3ec0d365e41cf-openai-says-its-internal-model-s-compute-driven-ju.json",
+    "reasons": [
+      "lint: X post is 291 chars (> 280)."
+    ],
+    "held_at": "2026-12-09T19:03:37+00:00",
+    "message_id": 470
   }
 }
