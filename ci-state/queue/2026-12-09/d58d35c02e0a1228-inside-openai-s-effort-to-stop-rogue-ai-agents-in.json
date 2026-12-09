@@ -1,0 +1,100 @@
+{
+  "id": "d58d35c02e0a1228",
+  "status": "published",
+  "created_at": "2026-12-09T01:32:06+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html?unlocked_article_code=1.WVE.mWBG.VYuDDPL2RVMA&smid=url-share",
+    "title": "Inside OpenAI's effort to stop rogue AI agents in training, including an automated \"Control Room\" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times)",
+    "published": "2026-12-09T01:20:01+00:00",
+    "text": "Cade Metz / New York Times : Inside OpenAI's effort to stop rogue AI agents in training, including an automated “Control Room” that halts runs on its own if engineers are slow to respond — The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training."
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI built an automated Control Room that shuts down AI training runs if engineers take too long to respond.",
+    "threads_post": "OpenAI built an automated 'Control Room' to stop rogue AI agents while they train.\n\nIf system monitors flag an issue and human engineers are slow to respond, the Control Room halts the training run automatically. OpenAI says it is building the system to better police models in training and understand what happens inside them.\n\nShould safety tools be allowed to kill AI training runs without human approval?",
+    "x_post": "OpenAI built a Control Room that shuts down AI training runs if engineers don't respond.\n\nThe tool automatically stops rogue AI agents and monitors model behavior during training.\n\nShould safety tools pause runs without human approval?",
+    "instagram_caption": "OpenAI built an automated 'Control Room' that can halt AI training runs on its own.\n\nIf engineers are slow to respond to warnings about rogue AI agents, the system steps in and stops the run automatically. It is part of OpenAI's effort to better understand internal model behavior and create new ways to police AI systems during training.\n\nWould you trust an automated system to kill AI training runs, or should humans always make the call?\n\n#ai #openai #aisafety #tech",
+    "question": "Should automated safety tools pause AI training runs without human approval?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "server rack data center",
+    "facts": [
+      "OpenAI built an automated Control Room to halt AI training runs on its own.",
+      "The system steps in if engineers are slow to respond to rogue AI agent warnings.",
+      "OpenAI is creating new tools to police models and look inside them during training."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI's automatic kill switch",
+        "text": "OpenAI built an automated Control Room that shuts down AI training runs if engineers are slow to respond."
+      },
+      {
+        "title": "Stopping rogue agents",
+        "text": "The system monitors AI agents in training and steps in automatically when human engineers lag."
+      },
+      {
+        "title": "Inside the AI black box",
+        "text": "OpenAI wants better visibility into model behavior and new ways to police systems as they train."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Facts are strictly grounded in the provided report summary.",
+    "facts_used": [
+      "Inside OpenAI's effort to stop rogue AI agents in training",
+      "automated 'Control Room' that halts runs on its own if engineers are slow to respond",
+      "trying to better understand what happens inside an A.I. model and create new ways of policing systems during training"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No explicit metrics, dates, or model names were included in the provided text.",
+    "card": {
+      "category": "Safety",
+      "headline": "OpenAI built a Control Room that shuts down AI training runs on its own",
+      "highlight": "shuts down AI training runs",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/d58d35c02e0a1228-inside-openai-s-effort-to-stop-rogue-ai-agents-in-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
