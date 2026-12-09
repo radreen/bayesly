@@ -1,0 +1,115 @@
+{
+  "id": "5c362c3d49b56d6d",
+  "status": "published",
+  "created_at": "2026-12-09T19:47:26+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "published": "2026-12-09T17:50:19+00:00",
+    "text": "After arriving in Instagram DMs last month , Meta’s AI agent Muse is now coming to Messenger chats, both directly in the stand-alone Messenger app and on Facebook, the company announced on Monday.\nThe expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. (Messenger had 1.3 billion monthly users in 2017, but the company no longer breaks out the app’s individual users in its quarterly earnings reports.)\nWith the addition of Messenger, Muse is now available across both of Meta’s messaging services, as it was already supported within WhatsApp.\n🚨 MUSE LAUNCH ALERT 🚨 muse is now available inside your chats on facebook and messenger! muse is already live in your ig dms and your whatsapp. all the apps you love, jollified. pic.twitter.com/ceNVzSq4co\nMeta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping — something Meta hopes to eventually monetize. CEO Mark Zuckerberg told investors that the company believes the AI agent will become profitable after it scales, adding that Meta is building out the capacity to serve “more than a billion people” over the next few years. He also admitted the application is still very compute-intensive to run today, but noted that the company aims to improve its cost efficiency by more than 10 times in the next year.\nMuse is facing competition from a growing number of startups that also offer personal AI agents, with Instinct, valued at $ 1 0 billion as of its last funding round, being one of the more popular entries into this space. Google, Anthropic, and OpenAI also now offer consumer-facing agents, with Dots , Duet , and, as of today’s launch, Google minis , respectively.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\nTechCrunch Mobility is your destination for transportation news and insight.\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\nProvides movers and shakers with the info they need to start their day.\nBy submitting your email, you agree to our Terms and Privacy Notice ."
+  },
+  "score": 1.01,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Meta is bringing its AI agent Muse to Messenger and Facebook chats after rolling it out on Instagram and WhatsApp.",
+    "threads_post": "Meta's AI agent Muse is coming to Messenger and Facebook chats.\n\nMeta says more than 10 million people currently use Muse, with shopping as its most popular activity. CEO Mark Zuckerberg says the company aims to cut the agent’s compute costs by more than 10 times in the next year to help scale to over a billion people.\n\nWill AI built into messaging apps replace standalone AI apps?",
+    "x_post": "Meta's AI agent Muse is expanding to Messenger and Facebook chats.\n\nMeta says over 10 million people use Muse, mostly for shopping. Mark Zuckerberg aims to cut compute costs by over 10 times next year to scale to a billion users.\n\nWill chat app AI agents beat standalone apps?",
+    "instagram_caption": "Meta's AI agent Muse is coming to Messenger and Facebook chats.\n\nThe assistant was already live on WhatsApp and Instagram DMs. Meta says over 10 million people currently use Muse, and shopping has been its most popular activity so far.\n\nCEO Mark Zuckerberg told investors Meta is building capacity to serve more than a billion people, while aiming to improve Muse's cost efficiency by more than 10 times over the next year.\n\nWill AI built into messaging apps replace standalone AI apps?\n\n#ai #meta #messenger #aiagents #tech",
+    "question": "Will AI built into messaging apps replace standalone AI apps?",
+    "topic_tag": "AI agents",
+    "footage_query": "Meta Muse AI Messenger chat demo",
+    "broll_query": "smartphone messaging text chat",
+    "facts": [
+      "Meta is expanding its AI agent Muse to Messenger and Facebook chats.",
+      "Meta says over 10 million users currently use Muse, with shopping as the top activity.",
+      "Mark Zuckerberg says Meta aims to improve Muse's cost efficiency by over 10x next year."
+    ],
+    "slides": [
+      {
+        "title": "Meta brings Muse to Messenger",
+        "text": "Meta is expanding its AI agent Muse to Messenger and Facebook, after launching on Instagram and WhatsApp."
+      },
+      {
+        "title": "10 million users and counting",
+        "text": "Meta says over 10 million people use Muse, with shopping being the most popular activity so far."
+      },
+      {
+        "title": "Scaling to 1 billion people",
+        "text": "CEO Mark Zuckerberg says Meta aims to cut compute costs by over 10x next year to make Muse profitable at scale."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from Meta statements in TechCrunch story.",
+    "facts_used": [
+      "Meta’s AI agent Muse is now coming to Messenger chats, both directly in the stand-alone Messenger app and on Facebook",
+      "Muse is now available across both of Meta’s messaging services, as it was already supported within WhatsApp",
+      "Meta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping",
+      "CEO Mark Zuckerberg told investors that the company believes the AI agent will become profitable after it scales, adding that Meta is building out the capacity to serve 'more than a billion people' over the next few years",
+      "aims to improve its cost efficiency by more than 10 times in the next year"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions Google minis launched today alongside existing consumer agents like Dots and Duet. Kept focus primary on Meta's Muse expansion as the central story line.",
+    "card": {
+      "category": "Business",
+      "headline": "Meta expands AI agent Muse to Messenger and Facebook",
+      "highlight": "expands AI agent Muse",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/5c362c3d49b56d6d-as-google-launches-its-ai-agent-minis-meta-s-muse-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
