@@ -1,0 +1,144 @@
+{
+  "id": "55e327dde743e5da",
+  "status": "held",
+  "created_at": "2026-12-09T17:33:00+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+    "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+    "published": "2026-12-09T17:17:03+00:00",
+    "text": "Gemini 4 Carbon showed the largest gain from practice on the EBR-bench board game benchmark, improving 80 percent as much as the average human player. After eight unscored practice rounds of the board game Earthborne Rangers, Gemini 4 Carbon completed 7.2 more objectives than without practice. The 13 human players averaged nine more, according to Epoch AI . By November 2026, Gemini 4 Neon and Claude Fable 5.2 gained 5.0 and 4.4 objectives, respectively. GPT-5.6 Sol gained 2.4 and Claude Fable 5 gained 1.3.\nLike human players, AI models discover the game’s objectives through trial and error. Earlier models often failed to improve with practice because they took notes on irrelevant details. They also skipped their notes 15 percent of the time after their conversation history was compressed . But newer models keep track of objectives, powerful cards, and rewards. They find tasks 62 percent more efficiently, update their notes four times as often, and almost always check them after compression.\nThe test has limits. Human players initially struggle with the rules, while current models already complete 15 to 18 of the 21 objectives without practice. Because the models’ parameters stay fixed, the benchmark tells us more about how well they accumulate facts than how much their playing skills improve. Epoch AI plans to develop new tests to address those limits. Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Gemini 4 Carbon improved 80 percent as much from practice as human players on a board game benchmark.",
+    "threads_post": "Gemini 4 Carbon improved 80 percent as much as the average human player after practicing a complex board game.\n\nEpoch AI tested models on Earthborne Rangers. After eight unscored practice rounds, Gemini 4 Carbon completed 7.2 more objectives. Human players averaged 9 more. Claude Fable 5 gained 1.3.\n\nDo practice gains show AI is learning, or just storing more facts?",
+    "x_post": "Gemini 4 Carbon gained 80% as much performance from practice as human board game players.\n\nAfter 8 practice rounds of Earthborne Rangers, it completed 7.2 more objectives, according to Epoch AI.\n\nDo practice gains show AI is learning, or just storing facts?",
+    "instagram_caption": "Gemini 4 Carbon improved 80 percent as much as the average human player after practicing a complex board game.\n\nEpoch AI tested several AI models on the Earthborne Rangers benchmark. After eight unscored practice rounds, Gemini 4 Carbon completed 7.2 more objectives than without practice. The 13 human players in the test averaged nine more objectives.\n\nEarlier models struggled to improve with practice because they took notes on irrelevant details and skipped their notes 15% of the time after conversation history was compressed. Newer models update notes four times as often and track cards, rewards, and objectives.\n\nWithout practice, current AI models already complete 15 to 18 of the 21 game objectives.\n\nDo practice gains show AI is learning, or just storing facts?\n\n#ai #epochai #boardgames #tech #llm",
+    "question": "Do practice gains show AI is learning, or just storing facts?",
+    "topic_tag": "AI",
+    "footage_query": "Earthborne Rangers board game overview",
+    "broll_query": "board game cards playing",
+    "facts": [
+      "Gemini 4 Carbon improved 80% as much from practice as humans on Earthborne Rangers.",
+      "After 8 practice rounds, Gemini 4 Carbon completed 7.2 more objectives.",
+      "Human players averaged 9 more objectives after practice, according to Epoch AI.",
+      "Newer AI models update notes 4 times as often and find tasks 62% more efficiently."
+    ],
+    "slides": [
+      {
+        "title": "Gemini 4 practice gains",
+        "text": "Gemini 4 Carbon improved 80% as much from practice as the average human board game player, according to Epoch AI."
+      },
+      {
+        "title": "The practice test",
+        "text": "After eight unscored practice rounds of Earthborne Rangers, Gemini 4 Carbon completed 7.2 more objectives. Humans averaged 9 more."
+      },
+      {
+        "title": "Why older AI failed",
+        "text": "Earlier models skipped notes 15% of the time after their conversation history was compressed. Newer models update notes 4 times as often."
+      },
+      {
+        "title": "What this really measures",
+        "text": "Because model parameters stay fixed, Epoch AI says the test shows how models accumulate facts rather than skill gains."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All specific numbers, model names, and benchmark details directly backed by source.",
+    "facts_used": [
+      "Gemini 4 Carbon showed the largest gain from practice on the EBR-bench board game benchmark, improving 80 percent as much as the average human player.",
+      "After eight unscored practice rounds of the board game Earthborne Rangers, Gemini 4 Carbon completed 7.2 more objectives than without practice.",
+      "The 13 human players averaged nine more, according to Epoch AI .",
+      "Earlier models often failed to improve with practice because they took notes on irrelevant details. They also skipped their notes 15 percent of the time after their conversation history was compressed .",
+      "They find tasks 62 percent more efficiently, update their notes four times as often, and almost always check them after compression.",
+      "Because the models’ parameters stay fixed, the benchmark tells us more about how well they accumulate facts than how much their playing skills improve."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Benchmark results conducted by Epoch AI using Earthborne Rangers (EBR-bench).",
+    "card": {
+      "category": "Research",
+      "headline": "Gemini 4 Carbon matches 80% of human practice gains",
+      "highlight": "80% of human practice gains",
+      "number": {
+        "value": "80%",
+        "caption": "as much improvement from practice as human board game players",
+        "footnote": "According to Epoch AI benchmark on Earthborne Rangers"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "threads_post: 'complex board game'",
+      "instagram_caption: 'complex board game'",
+      "instagram_caption: 'several AI models'",
+      "slides (title: 'Gemini 4 practice gains'): 'according to Epoch AI'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: threads_post: 'complex board game'",
+    "Fact-check: not in the source: instagram_caption: 'complex board game'",
+    "Fact-check: not in the source: instagram_caption: 'several AI models'",
+    "Fact-check: not in the source: slides (title: 'Gemini 4 practice gains'): 'according to Epoch AI'"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/55e327dde743e5da-gemini-4-carbon-nears-human-practice-gains-on-eart-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '80%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
