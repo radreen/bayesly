@@ -1,0 +1,98 @@
+{
+  "id": "0ad5d1d7b14a5266",
+  "status": "pending_review",
+  "created_at": "2026-12-09T23:33:06+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+    "title": "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI (Natalie Lung/Bloomberg)",
+    "published": "2026-12-09T23:30:01+00:00",
+    "text": "Natalie Lung / Bloomberg : OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI — OpenAI is testing a feature that would let its artificial intelligence agent, Dots, place outbound phone calls on users' behalf …"
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI is testing an outbound phone calling feature for its Dots AI agents",
+    "threads_post": "OpenAI says its Dots AI agents are testing the ability to place phone calls on your behalf.\n\nThe company is running the test with a small group of users. OpenAI says the agent will explicitly disclose that it is an AI when placing an outbound call.\n\nWould you trust an AI agent to place phone calls on your behalf?",
+    "x_post": "OpenAI says its AI agent Dots can make phone calls for users.\n\nThe feature is in testing with a small group. OpenAI says the agents disclose they are AI when calling.\n\nWould you let an AI make phone calls for you?",
+    "instagram_caption": "OpenAI says its Dots AI agent is testing the ability to place phone calls for users.\n\nThe company is currently testing outbound calling with a small group. When making a call on a user's behalf, OpenAI says the agent discloses that it is an AI.\n\nWould you let an AI agent make phone calls on your behalf?\n\n#ai #openai #aiagents #tech",
+    "question": "Would you let an AI agent make phone calls on your behalf?",
+    "topic_tag": "OpenAI",
+    "footage_query": "OpenAI Dots AI agent phone call",
+    "broll_query": "smartphone making phone call",
+    "facts": [
+      "OpenAI is testing outbound phone calls for its Dots agents.",
+      "The test is currently limited to a small group of users.",
+      "OpenAI says the agents disclose to call recipients that they are AI."
+    ],
+    "slides": [
+      {
+        "title": "AI agents start making calls",
+        "text": "OpenAI says it is testing a feature that lets its Dots agents place outbound phone calls on users' behalf."
+      },
+      {
+        "title": "Limited testing rollout",
+        "text": "The company says the outbound phone calling feature is currently being tested with a small group."
+      },
+      {
+        "title": "Built-in AI disclosure",
+        "text": "OpenAI says the Dots agents will disclose to whoever answers the phone that they are talking to an AI."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text directly supports all stated facts clearly.",
+    "facts_used": [
+      "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf",
+      "the agents disclose they're AI"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source item is very brief, but contains all clear facts needed for a straightforward update.",
+    "card": {
+      "category": "Tools",
+      "headline": "OpenAI tests AI agents making outbound phone calls",
+      "highlight": "outbound phone calls",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/0ad5d1d7b14a5266-openai-says-it-s-testing-with-a-small-group-the-ab-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
