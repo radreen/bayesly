@@ -1190,5 +1190,13 @@
   "aecfc841126c1610": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.json",
     "drafted_at": "2026-12-08T22:04:17+00:00"
+  },
+  "a60ac911e7b4b36d": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-09T00:02:36+00:00"
+  },
+  "90b908b76159bc06": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/90b908b76159bc06-openai-says-an-internal-model-showed-instances-of.json",
+    "drafted_at": "2026-12-09T00:02:54+00:00"
   }
 }

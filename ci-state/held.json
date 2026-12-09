@@ -1419,5 +1419,24 @@
     ],
     "held_at": "2026-12-08T20:03:54+00:00",
     "message_id": 442
+  },
+  "90b908b76159bc06": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/90b908b76159bc06-openai-says-an-internal-model-showed-instances-of.json",
+    "reasons": [
+      "image: card.number '0.008%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-09T00:03:24+00:00",
+    "message_id": 449
+  },
+  "aecfc841126c1610": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-08/aecfc841126c1610-google-s-nano-banana-3-ai-image-generator-can-matc.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claim that multi-turn consistency has been improved specifically for 'multi-step prompts'",
+      "lint: Fact-check: not in the source: X post claim that you can 'save' custom styles with Gemini"
+    ],
+    "held_at": "2026-12-09T00:03:41+00:00",
+    "message_id": 450
   }
 }
