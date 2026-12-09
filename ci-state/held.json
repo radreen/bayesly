@@ -1438,5 +1438,21 @@
     ],
     "held_at": "2026-12-09T00:03:41+00:00",
     "message_id": 450
+  },
+  "3047315f94739f53": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: X post is 285 chars (> 280).",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: Reports indicate/state that officials/regulators are examining major US cloud providers",
+      "lint: Fact-check: not in the source: The inquiry also covers access to advanced AI models (in the context of a formal 'inquiry', 'probe', or 'investigation' rather than sources telling the author)",
+      "lint: Fact-check: not in the source: Investigators are examining / The probe focuses on how high-end AI chips and advanced models are made available through cloud services",
+      "lint: Fact-check: not in the source: The probe focuses on how high-end Nvidia servers are made available"
+    ],
+    "held_at": "2026-12-09T15:17:23+00:00",
+    "message_id": 466
   }
 }

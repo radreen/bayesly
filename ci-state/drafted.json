@@ -1230,5 +1230,13 @@
   "3047315f94739f53": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/3047315f94739f53-sources-us-officials-are-scrutinizing-the-role-of.json",
     "drafted_at": "2026-12-09T14:47:31+00:00"
+  },
+  "df960ef59384eae0": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-09T15:16:43+00:00"
+  },
+  "8f15e3915103dea7": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-09T15:16:43+00:00"
   }
 }
