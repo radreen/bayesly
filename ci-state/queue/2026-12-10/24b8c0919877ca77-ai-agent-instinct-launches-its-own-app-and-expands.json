@@ -1,0 +1,103 @@
+{
+  "id": "24b8c0919877ca77",
+  "status": "pending_review",
+  "created_at": "2026-12-10T21:17:19+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
+    "title": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)",
+    "published": "2026-12-10T20:55:04+00:00",
+    "text": "Bloomberg : AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction — Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.'s iMessage, is expanding to its own standalone app …"
+  },
+  "score": 1.03,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI agent Instinct is launching a standalone app, expanding to Android, and taking up to 30% on transaction deals.",
+    "threads_post": "AI agent Instinct could take up to a 20%-30% cut per transaction on its deals.\n\nThe personal AI assistant originally worked inside Apple's iMessage. Now, it is launching its own standalone app and expanding to Android.\n\nIts CEO says the app will stay free for users as costs drop.\n\nWould you use a free AI agent if it makes money from your transactions?",
+    "x_post": "AI agent Instinct could take up to a 20%-30% cut per transaction on its deals.\n\nThe iMessage assistant is launching its own app and expanding to Android. Its CEO says it will stay free as costs drop.\n\nWould you let an AI handle transactions for a 30% cut?",
+    "instagram_caption": "AI agent Instinct could take up to a 20%-30% cut per transaction on deals.\n\nThe personal AI assistant, which originally ran inside Apple's iMessage, is launching its own standalone app and expanding to Android.\n\nThe CEO says the tool will remain free for users as running costs fall, taking its cut from transactions instead.\n\nWould you use a free AI assistant that takes a cut of purchases?\n\n#ai #tech #android #aiagents",
+    "question": "Would you use a free AI assistant that takes a cut of your purchases?",
+    "topic_tag": "AI agents",
+    "footage_query": "Instinct AI app demo",
+    "broll_query": "mobile app online shopping",
+    "facts": [
+      "Instinct is expanding from iMessage to its own standalone app and Android.",
+      "The CEO says the personal AI assistant will stay free as costs fall.",
+      "Instinct's deals could take up to 20%-30% per transaction."
+    ],
+    "slides": [
+      {
+        "title": "Instinct leaves iMessage",
+        "text": "Personal AI assistant Instinct is launching its own standalone app and expanding to Android."
+      },
+      {
+        "title": "Staying free for users",
+        "text": "The company's CEO says the AI agent will remain free to use as costs drop."
+      },
+      {
+        "title": "Taking transaction cuts",
+        "text": "The agent's deals could take up to a 20%-30% cut per transaction."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source snippet clearly details the app launch, platform, and pricing model.",
+    "facts_used": [
+      "Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.'s iMessage, is expanding to its own standalone app",
+      "expands to Android",
+      "CEO says it will stay free as costs fall",
+      "its deals could take up to 20%-30% per transaction"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a short excerpt of a Bloomberg report. All figures and claims are directly attributed.",
+    "card": {
+      "category": "Tools",
+      "headline": "AI agent Instinct launches standalone app and expands to Android",
+      "highlight": "standalone app",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

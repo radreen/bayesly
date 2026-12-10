@@ -1338,5 +1338,13 @@
   "0c5f3f469565a325": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th.json",
     "drafted_at": "2026-12-10T20:47:14+00:00"
+  },
+  "91a47f99934d7218": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-10T21:16:49+00:00"
+  },
+  "24b8c0919877ca77": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands.json",
+    "drafted_at": "2026-12-10T21:17:19+00:00"
   }
 }
