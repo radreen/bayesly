@@ -1,0 +1,133 @@
+{
+  "id": "a53e8e7f73d08fa6",
+  "status": "held",
+  "created_at": "2026-12-10T17:32:31+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "published": "2026-12-10T17:25:57+00:00",
+    "text": "Gemini Notebook (previously known as NotebookLM ) was one of Google's earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate. Google began releasing models in the Gemini 4 family this fall, once again making Google's AI products competitive with those from other leading AI labs. While basic notebook functionality was already available with the updated models in the Gemini app, adding Gemini 4 to the core Gemini Notebook product unlocks additional functionality. According to Google , Gemini Notebook's outputs will now be much more grounded in reality. In the company's internal NotebookBench test, the move to Gemini 4 reduced total hallucinations by 93 percent. Citation accuracy was improved by 21 percent as well. Google also dubiously claims that Gemini 4 eliminated 100 percent of \"major factual errors\" compared to Gemini 3. Read full article Comments"
+  },
+  "score": 1.08,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google claims the latest update to Gemini Notebook reduces AI hallucinations by 93%.",
+    "threads_post": "Google claims the latest update to Gemini Notebook reduces AI hallucinations by 93%.\n\nThe tool is now running on the Gemini 4 family of models. Google says citation accuracy is also up by 21%. The company even claims it eliminated 100% of \"major factual errors\" compared to the previous Gemini 3 version.\n\nIs a 93% reduction enough to trust AI with your research, or do you still double-check every line?",
+    "x_post": "Gemini Notebook just got an accuracy boost. \n\nGoogle claims its new Gemini 4 models reduced hallucinations by 93%. Citation accuracy improved by 21%. The company says \"major factual errors\" are now at 0%.\n\nDo you trust these internal benchmarks?",
+    "instagram_caption": "Google claims the latest update to Gemini Notebook reduces hallucinations by 93%.\n\nThe research tool now runs on Gemini 4 models. Citation accuracy improved by 21%. The company also claims it eliminated 100% of \"major factual errors\" found in the previous Gemini 3 version.\n\nIs a 93% reduction enough to stop double-checking AI sources, or is any hallucination still too many?\n\n#ai #google #gemini #notebooklm #tech",
+    "question": "Is a 93% reduction enough to stop double-checking AI sources?",
+    "topic_tag": "Google Gemini",
+    "footage_query": "Gemini Notebook research tool",
+    "broll_query": "university student library",
+    "facts": [
+      "Gemini Notebook moved to Gemini 4 models to improve accuracy.",
+      "Google claims hallucinations dropped by 93% in internal tests.",
+      "Citation accuracy in the tool improved by 21%.",
+      "Google claims Gemini 4 eliminated 100% of major factual errors versus Gemini 3."
+    ],
+    "slides": [
+      {
+        "title": "Gemini Notebook’s 93% accuracy jump",
+        "text": "Google moved the research tool to Gemini 4 models. Internal tests show a massive drop in hallucinations."
+      },
+      {
+        "title": "Better citations, fewer errors",
+        "text": "Citation accuracy is up by 21%. Google claims \"major factual errors\" have been completely eliminated compared to Gemini 3."
+      },
+      {
+        "title": "What is Gemini Notebook?",
+        "text": "Previously known as NotebookLM, it is an AI research tool."
+      },
+      {
+        "title": "The Gemini 4 upgrade",
+        "text": "Google began releasing these models this fall. The new tech is now baked directly into the core Notebook product."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific percentages and model names directly from Google.",
+    "facts_used": [
+      "Gemini Notebook (previously known as NotebookLM ) was one of Google's earliest generative AI products.",
+      "Google has now migrated Gemini Notebook to the latest Gemini 4 models",
+      "In the company's internal NotebookBench test, the move to Gemini 4 reduced total hallucinations by 93 percent.",
+      "Citation accuracy was improved by 21 percent as well.",
+      "Google also... claims that Gemini 4 eliminated 100 percent of 'major factual errors' compared to Gemini 3."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the change from NotebookLM to Gemini Notebook. The 100% claim is attributed to Google as per the source's skeptical phrasing.",
+    "card": {
+      "category": "Tools",
+      "headline": "Gemini Notebook hallucinations drop by 93%",
+      "highlight": "drop by 93%",
+      "number": {
+        "value": "93%",
+        "caption": "fewer hallucinations in internal tests",
+        "footnote": "Google-reported NotebookBench test"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '93%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 78 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
