@@ -1547,7 +1547,7 @@
     "decided_at": "2026-12-10T20:01:27+00:00"
   },
   "d1ff52a4f4d8acc2": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.json",
     "reasons": [
       "lint: Fact-check: not in the source: The object is roughly 900 km across (the source states it measures an estimated 700 to 900 km across).",

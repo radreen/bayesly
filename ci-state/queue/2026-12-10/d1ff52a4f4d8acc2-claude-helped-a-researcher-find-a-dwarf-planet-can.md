@@ -1,6 +1,6 @@
 # REVIEW: Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Decoder (press, reliability 0.75)
 - Link: https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/
 - Published: 2026-12-10T16:40:59+00:00
