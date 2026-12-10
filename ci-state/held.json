@@ -1556,5 +1556,14 @@
     "held_at": "2026-12-10T19:36:45+00:00",
     "message_id": 497,
     "decided_at": "2026-12-10T20:01:27+00:00"
+  },
+  "34bd10baf40b7da1": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Nvidia CEO Jensen Huang told the US House Intelligence Committee that this new policy gives Nvidia direct visibility into where every system is and who is using it (the source text states his remarks "
+    ],
+    "held_at": "2026-12-10T22:03:43+00:00",
+    "message_id": 503
   }
 }

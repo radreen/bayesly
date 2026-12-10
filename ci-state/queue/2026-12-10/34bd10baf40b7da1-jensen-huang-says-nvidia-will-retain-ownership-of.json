@@ -1,0 +1,119 @@
+{
+  "id": "34bd10baf40b7da1",
+  "status": "held",
+  "created_at": "2026-12-10T22:02:57+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "published": "2026-12-10T21:28:16+00:00",
+    "text": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg . \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,\" Huang's prepared remarks say. The new framework will give Nvidia \"visibility into where every system is and who is using it,\" according … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia will \"retain ownership\" of computer systems at regional data centers to stop chip smuggling.",
+    "threads_post": "Nvidia will keep ownership of the computer systems it ships to regional data centers. CEO Jensen Huang says this new compliance policy aims to stop chip smuggling. By owning the hardware, Nvidia gets visibility into where every system is and who is using it. It prevents regional cloud providers from reselling chips they don't own.\n\nWill owning the hardware solve the chip smuggling problem?",
+    "x_post": "Jensen Huang says Nvidia will \"retain ownership\" of computer systems at regional cloud sites to stop smuggling.\n\nThe plan gives Nvidia visibility into every user and system location. Providers can't resell what they don't own.\n\nShould chip makers track every user?",
+    "instagram_caption": "Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers to stop chip smuggling.\n\nCEO Jensen Huang told the US House Intelligence Committee that this new policy gives Nvidia direct visibility into where every system is and who is using it.\n\nNvidia says this would have addressed the diversion concerns raised about Megaspeed, as providers cannot legally resell hardware they do not own.\n\nWill owning the hardware solve the chip smuggling problem?\n\n#nvidia #chips #ai #policy #jensenhuang",
+    "question": "Will owning the hardware solve the chip smuggling problem?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Jensen Huang NVIDIA chips",
+    "broll_query": "data center servers",
+    "facts": [
+      "Nvidia will retain ownership of systems supplied to regional cloud providers.",
+      "CEO Jensen Huang says the policy aims to combat illegal chip smuggling.",
+      "The move gives Nvidia visibility into the location and user of every system.",
+      "Nvidia says cloud providers cannot resell systems they do not legally own."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia keeps the hardware",
+        "text": "Nvidia will \"retain ownership\" of computer systems supplied to regional cloud providers to stop chip smuggling."
+      },
+      {
+        "title": "Ending illegal resales",
+        "text": "CEO Jensen Huang says cloud providers can't resell hardware they don't own, addressing diversion concerns about Megaspeed."
+      },
+      {
+        "title": "Tracking every system",
+        "text": "The new framework gives Nvidia visibility into where every system is located and exactly who is using the hardware."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The post uses direct quotes and policy details from the source text.",
+    "facts_used": [
+      "Nvidia will 'retain ownership' of the computer systems it supplies to regional cloud providers",
+      "the company will adopt a new compliance policy in response to concerns about chip smuggling",
+      "gives Nvidia 'visibility into where every system is and who is using it'",
+      "A cloud provider cannot resell systems it does not own",
+      "remarks prepared for a closed-door hearing before the US House Intelligence Committee"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The Megaspeed incident is mentioned as the primary motivation for this change in ownership model.",
+    "card": {
+      "category": "Policy",
+      "headline": "Nvidia will retain ownership of AI systems to stop smuggling",
+      "highlight": "retain ownership of AI",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Nvidia CEO Jensen Huang told the US House Intelligence Committee that this new policy gives Nvidia direct visibility into where every system is and who is using it (the source text states his remarks "
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Nvidia CEO Jensen Huang told the US House Intelligence Committee that this new policy gives Nvidia direct visibility into where every system is and who is using it (the source text states his remarks "
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

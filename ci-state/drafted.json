@@ -1350,5 +1350,13 @@
   "b276a875d4d0c0e5": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b276a875d4d0c0e5-uk-court-rules-an-ai-model-trained-on-copyrighted.json",
     "drafted_at": "2026-12-10T21:32:16+00:00"
+  },
+  "4de50612ae85d357": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-10T22:02:33+00:00"
+  },
+  "34bd10baf40b7da1": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/34bd10baf40b7da1-jensen-huang-says-nvidia-will-retain-ownership-of.json",
+    "drafted_at": "2026-12-10T22:02:57+00:00"
   }
 }
