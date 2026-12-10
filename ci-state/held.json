@@ -1485,5 +1485,25 @@
     ],
     "held_at": "2026-12-09T19:03:37+00:00",
     "message_id": 470
+  },
+  "7aa2ed52edfd3822": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/7aa2ed52edfd3822-mattel-says-it-has-no-ai-toys-in-development-amid.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Mattel says it has no AI toys in development due to safety concerns (the 'due to' causal link is not in the source text)",
+      "lint: Fact-check: not in the source: Mattel partnered with OpenAI in June 2025 (the source text says they announced a collaboration, not that they partnered/finalized a deal)",
+      "lint: Fact-check: not in the source: The company was expected to unveil its first AI product by the end of 2025 (the source text states Mattel had planned to unveil it, not that it was generally 'expected')"
+    ],
+    "held_at": "2026-12-10T05:03:13+00:00",
+    "message_id": 482
+  },
+  "14fd495f21ac0df8": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-09/14fd495f21ac0df8-try-your-google-ai-ultra-plan-in-eligible-coding-a.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The claim in the Instagram caption and slides that 'an initial 30-day pilot runs through January 9, 2027' contains a logical contradiction/unsupported duration, as the time span from a start date toda"
+    ],
+    "held_at": "2026-12-10T05:03:24+00:00",
+    "message_id": 483
   }
 }
