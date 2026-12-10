@@ -23,5 +23,10 @@
     "query": "Gemini Transcribe Live demo",
     "subject": "Google launched Gemini Transcribe 1 and Transcribe Live 1, supporting 8-hour recordings and 1,000 custom glossary terms.",
     "at": "2026-12-10T18:49:14+00:00"
+  },
+  "a53e8e7f73d08fa6": {
+    "query": "Gemini Notebook research tool",
+    "subject": "Google claims the latest update to Gemini Notebook reduces AI hallucinations by 93%.",
+    "at": "2026-12-10T20:33:21+00:00"
   }
 }

@@ -1326,5 +1326,13 @@
   "244848c45d07c313": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/244848c45d07c313-black-forest-labs-releases-flung-8b-its-first-lang.json",
     "drafted_at": "2026-12-10T19:47:23+00:00"
+  },
+  "be188a8d7f752e80": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-10T20:31:44+00:00"
+  },
+  "b408acb8bb70e8c3": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust.json",
+    "drafted_at": "2026-12-10T20:32:37+00:00"
   }
 }

@@ -1537,7 +1537,7 @@
     "message_id": 494
   },
   "84b41e3b58a690ab": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/84b41e3b58a690ab-anthropic-s-claude-duet-agent-exits-research-previ.json",
     "reasons": [
       "image: card.number '150+' not found in the source text; number slide dropped."

@@ -1,0 +1,112 @@
+{
+  "id": "b408acb8bb70e8c3",
+  "status": "pending_review",
+  "created_at": "2026-12-10T20:32:37+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "published": "2026-12-10T19:48:22+00:00",
+    "text": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg's Power On podcast. Panay didn’t specify the types of mobile AI gadgets that Amazon is exploring but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.” “There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. They want it.” Read full article Comments"
+  },
+  "score": 0.96,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Amazon plans to release mobile AI gadgets starting next year, according to devices chief Panos Panay.",
+    "threads_post": "Amazon plans to bring Alexa’s AI reasoning out of your house and directly into your pocket starting next year.\n\nDevices head Panos Panay told Bloomberg that Amazon is planning a whole slew of new AI devices across different form factors over the next few years. Panay says customers are actively asking for agentic AI in a mobile form factor.\n\nWould you carry a dedicated AI gadget alongside your smartphone?",
+    "x_post": "Amazon plans to launch mobile AI gadgets starting next year.\n\nDevices chief Panos Panay says Alexa's AI features need to move from the home into your pocket. Amazon is planning new form factors over the next few years.\n\nWould you carry a pocket AI device?",
+    "instagram_caption": "Amazon plans to bring Alexa’s AI reasoning out of the home and into your pocket starting next year.\n\nSpeaking on Bloomberg’s Power On podcast, devices chief Panos Panay confirmed Amazon will push into mobile AI gadgets next year. Amazon is planning a whole slew of new devices across different form factors over the next few years. Panay says Alexa's deeper reasoning and agentic capabilities need to translate to pocket devices, claiming customers are asking for it.\n\nWould you carry a standalone AI gadget, or do you prefer AI built into your phone?\n\n#amazon #ai #gadgets #alexa #tech",
+    "question": "Would you carry a dedicated AI gadget alongside your phone?",
+    "topic_tag": "Amazon AI",
+    "footage_query": "",
+    "broll_query": "person using smartphone",
+    "facts": [
+      "Amazon plans to push into mobile AI gadgets starting next year, says Panos Panay.",
+      "The company is planning multiple new device form factors over the next few years.",
+      "Panay says Alexa's deeper reasoning and agentic capabilities need to move into the pocket."
+    ],
+    "slides": [
+      {
+        "title": "Amazon targeting mobile AI",
+        "text": "Amazon plans to push into mobile AI hardware starting next year, according to devices chief Panos Panay."
+      },
+      {
+        "title": "Moving Alexa to your pocket",
+        "text": "Panay says Alexa's deeper reasoning and agentic capabilities need to translate from home devices into pocket gadgets."
+      },
+      {
+        "title": "Multiple new form factors",
+        "text": "Amazon is planning a whole slew of new devices over the next few years across different form factors."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Directly grounded in executive quotes and facts from the source text.",
+    "facts_used": [
+      "Amazon will 'for sure' start pushing into the mobile AI gadgets space next year",
+      "Panos Panay, SVP of devices and services, told Bloomberg's Power On podcast",
+      "planning 'a whole slew of new devices' over the next few years and pointed to 'different form factors'",
+      "agentic capabilities... and the deeper reasoning... now need to translate to... the pocket"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source article published Dec 2026 refers to 'next year' as 2027, matching the title.",
+    "card": {
+      "category": "Business",
+      "headline": "Amazon plans to launch mobile AI gadgets in 2027",
+      "highlight": "mobile AI gadgets",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b408acb8bb70e8c3-amazon-will-release-mobile-ai-gadgets-in-2027-cust-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

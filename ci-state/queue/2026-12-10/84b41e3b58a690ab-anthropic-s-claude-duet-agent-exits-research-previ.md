@@ -1,6 +1,6 @@
 # REVIEW: Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://claude.com/resources/articles/claude-duet-waitlist-lifted
 - Published: 2026-12-10T19:20:01+00:00
