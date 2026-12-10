@@ -1565,5 +1565,14 @@
     ],
     "held_at": "2026-12-10T22:03:43+00:00",
     "message_id": 503
+  },
+  "b6cc94788c382332": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: IT executives were hearing a refrain that their companies' employees were asking AI agents (the source states that the author, Aaron Holmes, started hearing this refrain *from* IT executives, not that"
+    ],
+    "held_at": "2026-12-10T22:33:14+00:00",
+    "message_id": 505
   }
 }

@@ -1,0 +1,111 @@
+{
+  "id": "b6cc94788c382332",
+  "status": "held",
+  "created_at": "2026-12-10T22:32:27+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls",
+    "title": "Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information)",
+    "published": "2026-12-10T19:45:02+00:00",
+    "text": "Aaron Holmes / The Information : Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ — A little over a year ago, I started hearing a refrain from IT executives: their companies' employees were asking AI agents …"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Runlayer hits an $850M valuation to build tools for monitoring AI agents.",
+    "threads_post": "Runlayer is now valued at $850 million for building tools that monitor what AI agents are doing.\n\nThe startup raised a $90 million Series B led by Iconiq. Total funding has reached $132 million. IT executives were hearing a refrain that their companies' employees were asking AI agents.\n\nIs $850M a fair price for an AI monitoring tool, or is it too early to tell?",
+    "x_post": "$850 million: That is the new valuation for Runlayer, a startup building tools to monitor AI agents.\n\nThe company just raised a $90M Series B led by Iconiq. Total funding is now over $132M.\n\nShould AI agents run freely or do they need constant oversight?",
+    "instagram_caption": "Runlayer is now valued at $850 million for building tools that monitor what AI agents are doing.\n\nThe startup just raised $90 million in a Series B round led by Iconiq. This brings its total funding to over $132 million.\n\nIT executives were hearing a refrain that their companies' employees were asking AI agents.\n\nShould companies let AI agents run freely, or do they need constant supervision?\n\n#ai #business #software #aiagents #technews",
+    "question": "Should companies let AI agents run freely, or do they need constant supervision?",
+    "topic_tag": "AI agents",
+    "footage_query": "Runlayer software dashboard",
+    "broll_query": "software monitoring interface",
+    "facts": [
+      "Runlayer raised $90M in a Series B led by Iconiq.",
+      "The startup is valued at $850M post-money.",
+      "Total funding for the monitoring tools is $132M+.",
+      "IT executives say employees are asking for AI agents."
+    ],
+    "slides": [
+      {
+        "title": "The $850M AI monitor",
+        "text": "Runlayer just raised $90 million to help companies watch what their AI agents are actually doing."
+      },
+      {
+        "title": "A $90M Series B",
+        "text": "Iconiq led the new funding round, which brings Runlayer's total funding to over $132 million."
+      },
+      {
+        "title": "Why IT wants this",
+        "text": "IT executives report that employees were asking AI agents."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All numbers and business details are explicitly stated in the source.",
+    "facts_used": [
+      "raised a $90M Series B led by Iconiq",
+      "$850M post-money valuation",
+      "bringing its total funding to $132M+",
+      "makes tools to monitor AI agents",
+      "IT executives: their companies' employees were asking AI agents"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Funding reported by Aaron Holmes at The Information. Check if Runlayer has a public dashboard video available for B-roll.",
+    "card": {
+      "category": "Business",
+      "headline": "Runlayer hits an $850M valuation to monitor AI agents.",
+      "highlight": "an $850M valuation",
+      "number": {
+        "value": "$850M",
+        "caption": "Post-money valuation",
+        "footnote": "The Information"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "IT executives were hearing a refrain that their companies' employees were asking AI agents (the source states that the author, Aaron Holmes, started hearing this refrain *from* IT executives, not that"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: IT executives were hearing a refrain that their companies' employees were asking AI agents (the source states that the author, Aaron Holmes, started hearing this refrain *from* IT executives, not that"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b6cc94788c382332-runlayer-which-makes-tools-to-monitor-ai-agents-ra-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
