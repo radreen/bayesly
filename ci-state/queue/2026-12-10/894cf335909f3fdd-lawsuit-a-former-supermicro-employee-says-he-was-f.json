@@ -1,0 +1,114 @@
+{
+  "id": "894cf335909f3fdd",
+  "status": "published",
+  "created_at": "2026-12-10T05:16:59+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480",
+    "title": "Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university (Gretchen Morgenson/NBC News)",
+    "published": "2026-12-10T03:55:03+00:00",
+    "text": "Gretchen Morgenson / NBC News : Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university — A former sales director says he warned executives in 2023 that a deal with a Chinese university could violate export controls."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "A former Supermicro employee says he was fired after flagging Nvidia chip sales to a Chinese university.",
+    "threads_post": "A former Supermicro sales director says he was fired after warning executives about selling Nvidia chip equipment to China.\n\nAccording to a lawsuit reported by NBC News, the employee raised concerns in 2023 that a deal with a Chinese university could violate export controls. He says the company fired him later that year.\n\nShould tech companies face stricter penalties if export rules are bypassed?",
+    "x_post": "Former Supermicro director says he was fired after flagging Nvidia chip deals with China.\n\nA lawsuit alleges he warned executives in 2023 about potential export control violations.\n\nAre export rules effective enough to stop chip sales?",
+    "instagram_caption": "A former Supermicro sales director says he was fired after raising concerns about selling Nvidia chip equipment to China.\n\nAccording to a lawsuit reported by NBC News, the former employee warned executives that a deal with a Chinese university could violate export controls. He alleges the company terminated his employment after he flagged the issue.\n\nShould companies bear more liability when export controls are questioned?\n\n#supermicro #nvidia #tech #chips",
+    "question": "Should tech companies face stricter penalties if export rules are bypassed?",
+    "topic_tag": "Supermicro",
+    "footage_query": "",
+    "broll_query": "server rack data center",
+    "facts": [
+      "Former Supermicro sales director says he was fired in 2023 after raising concerns.",
+      "He warned executives that selling Nvidia chip gear to a university could break rules.",
+      "The allegations come from a lawsuit reported by NBC News."
+    ],
+    "slides": [
+      {
+        "title": "Fired over China chip deal?",
+        "text": "A former Supermicro sales director says he was fired after warning executives about selling Nvidia chip equipment to China."
+      },
+      {
+        "title": "Export control warning",
+        "text": "The lawsuit alleges he warned leadership in 2023 that a deal with a Chinese university could violate export controls."
+      },
+      {
+        "title": "Termination allegation",
+        "text": "According to NBC News reporting, a former Supermicro employee says he was fired in 2023 after raising concerns."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is brief NBC News summary, but core facts are clear.",
+    "facts_used": [
+      "A former sales director warned executives in 2023 that a deal with a Chinese university could violate export controls.",
+      "The former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment.",
+      "Reported by Gretchen Morgenson / NBC News."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source item is a short summary paragraph; verify full court filings if expanded coverage is needed.",
+    "card": {
+      "category": "Policy",
+      "headline": "Former Supermicro employee alleges firing over Nvidia chip sales to China",
+      "highlight": "firing over Nvidia chip sales",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-nvidia-supermicro-vl-1034a-c2f3a2.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/894cf335909f3fdd-lawsuit-a-former-supermicro-employee-says-he-was-f-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
