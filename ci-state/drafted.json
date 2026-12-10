@@ -1310,5 +1310,9 @@
   "943cb21e642c292e": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/943cb21e642c292e-google-launches-gemini-transcribe-1-and-transcribe.json",
     "drafted_at": "2026-12-10T18:48:30+00:00"
+  },
+  "d1ff52a4f4d8acc2": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.json",
+    "drafted_at": "2026-12-10T19:03:38+00:00"
   }
 }

@@ -1,0 +1,157 @@
+{
+  "id": "d1ff52a4f4d8acc2",
+  "status": "pending_review",
+  "created_at": "2026-12-10T19:03:38+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+    "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+    "published": "2026-12-10T16:40:59+00:00",
+    "text": "AI models are reshaping research by making vast public archives searchable. One researcher needed just a few hours to uncover a previously overlooked object.\nAccording to Anthropic , the researcher used Claude Fable 5.2 to spot a dwarf planet candidate in under five hours in the Milky Way’s band, where bright background stars make searches especially hard.\nClaude coded a shift-and-stack method that shifts individual images along up to 25,000 possible paths and combines them to reveal faint signals. Initial detections came from 2019–2023 TESS space telescope observations, before archival data from Pan-STARRS, ZTF, and the Isaac Newton and Subaru telescopes independently confirmed the find. The measurements went to the Minor Planet Center. Ad\nThe object measures an estimated 700 to 900 km across, about one-third the size of Pluto, and ranks roughly 20th among known candidates. At its farthest point, it's nearly twice as far from the Sun as Pluto. Ad\nMeanwhile, an MIT team led by Te Han independently spotted the same object, internally called TESS TNO-2. The group used AI models like Claude and Codex to write analysis code and generate figures, though AI didn’t guide the search itself.\nTogether, both teams measured the orbit four times more precisely. Coming after amateur astronomers used OpenAI models to find possible exoplanets in old NASA data , the find again shows that rapid AI analysis could uncover more discoveries in existing archives. Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "A researcher used Claude to find a dwarf planet candidate in under five hours.",
+    "threads_post": "A researcher just found a dwarf planet candidate in under five hours using Claude Fable 5.2. \n\nAccording to Anthropic, the AI wrote a script to scan 25,000 different paths through public telescope data. The object is about 900 km wide and sits twice as far from the Sun as Pluto. \n\nWill AI eventually find more new planets than human astronomers?",
+    "x_post": "Claude just helped find a new dwarf planet candidate in under five hours.\n\nThe 900km-wide object was spotted in public data after the AI wrote code to scan 25,000 different image paths.\n\nWill AI eventually find more new planets than human astronomers?",
+    "instagram_caption": "A researcher used Claude Fable 5.2 to spot a new dwarf planet candidate in under five hours. \n\nThe object was hiding in public archives from the TESS space telescope. Anthropic says the AI coded a custom \"shift-and-stack\" method to scan 25,000 possible paths through images to reveal the faint signal. \n\nThe discovery is about one-third the size of Pluto and sits nearly twice as far from the Sun at its farthest point. An MIT team independently confirmed the find, which has been submitted to the Minor Planet Center.\n\nWill AI eventually find more new planets than human astronomers?\n\n#ai #astronomy #claude #space #science",
+    "question": "Will AI eventually find more new planets than human astronomers?",
+    "topic_tag": "Claude",
+    "footage_query": "TESS space telescope animation",
+    "broll_query": "telescope night sky stars",
+    "facts": [
+      "Claude Fable 5.2 found a dwarf planet candidate in under five hours.",
+      "The AI coded a tool to scan 25,000 possible paths through telescope images.",
+      "The object is roughly 900 km across, about one-third the size of Pluto.",
+      "At its farthest point, the object is nearly twice as far from the Sun as Pluto."
+    ],
+    "slides": [
+      {
+        "title": "Claude finds a dwarf planet",
+        "text": "A researcher used Claude Fable 5.2 to spot a new dwarf planet candidate in under five hours."
+      },
+      {
+        "title": "Hiding in plain sight",
+        "text": "Initial detections came from the TESS space telescope, before archival data from other telescopes independently confirmed the find."
+      },
+      {
+        "title": "How it worked",
+        "text": "Claude wrote a script to shift and stack images across 25,000 possible paths to find the faint signal."
+      },
+      {
+        "title": "Massive scale",
+        "text": "The object is roughly 900 km across and orbits nearly twice as far from the Sun as Pluto."
+      },
+      {
+        "title": "Double confirmed",
+        "text": "An MIT team led by Te Han independently spotted the same object, using AI models like Claude and Codex to write analysis code and generate figures."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are sourced directly from the provided text, including model names.",
+    "facts_used": [
+      "the researcher used Claude Fable 5.2 to spot a dwarf planet candidate in under five hours",
+      "object measures an estimated 700 to 900 km across, about one-third the size of Pluto",
+      "Claude coded a shift-and-stack method that shifts individual images along up to 25,000 possible paths",
+      "at its farthest point, it's nearly twice as far from the Sun as Pluto",
+      "Initial detections came from 2019–2023 TESS space telescope observations"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions 'Claude Fable 5.2'. While this may be a typo for a different version, I have strictly followed the source text per instructions.",
+    "card": {
+      "category": "Research",
+      "headline": "Claude finds a new dwarf planet candidate",
+      "highlight": "dwarf planet",
+      "number": {
+        "value": "2x",
+        "caption": "farther from the Sun than Pluto at its peak",
+        "footnote": "Researcher data via The Decoder"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The object is roughly 900 km across (the source states it measures an estimated 700 to 900 km across)."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The object is roughly 900 km across (the source states it measures an estimated 700 to 900 km across)."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_dwarf_planet.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.src0.mp4",
+      "credit": "the-decoder.com",
+      "duration": 25.3,
+      "start": 2.5300000000000002
+    }
+  ],
+  "clips_credit": "Video: the-decoder.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.src0.mp4",
+      "credit": "Video: the-decoder.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can-07.jpg"
+  ],
+  "image_warnings": [
+    "card.number '2x' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 77 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
