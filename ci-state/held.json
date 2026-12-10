@@ -1534,5 +1534,24 @@
     ],
     "held_at": "2026-12-10T18:49:17+00:00",
     "message_id": 494
+  },
+  "84b41e3b58a690ab": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/84b41e3b58a690ab-anthropic-s-claude-duet-agent-exits-research-previ.json",
+    "reasons": [
+      "image: card.number '150+' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-10T19:36:29+00:00",
+    "message_id": 496
+  },
+  "d1ff52a4f4d8acc2": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/d1ff52a4f4d8acc2-claude-helped-a-researcher-find-a-dwarf-planet-can.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The object is roughly 900 km across (the source states it measures an estimated 700 to 900 km across).",
+      "image: card.number '2x' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-10T19:36:45+00:00",
+    "message_id": 497
   }
 }
