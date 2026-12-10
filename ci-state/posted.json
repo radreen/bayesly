@@ -3963,5 +3963,36 @@
       "attempts": 1,
       "at": "2026-12-10T12:49:35+00:00"
     }
+  },
+  "9f60058f177a30e6": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "18106384037381270",
+      "url": "https://www.threads.com/@bayesly.ai/post/DgxPj0Klv90",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-10T13:18:45+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-10T13:18:45+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": false,
+      "dry_run": false,
+      "post_id": null,
+      "url": null,
+      "error": "POST https://api.x.com/2/media/upload -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-aLwVVOk3XIsApy1F848NqP&#39; &#39;unsafe-ev",
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-10T13:18:46+00:00"
+    }
   }
 }
