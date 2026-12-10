@@ -1322,5 +1322,9 @@
   "84b41e3b58a690ab": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/84b41e3b58a690ab-anthropic-s-claude-duet-agent-exits-research-previ.json",
     "drafted_at": "2026-12-10T19:35:26+00:00"
+  },
+  "244848c45d07c313": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/244848c45d07c313-black-forest-labs-releases-flung-8b-its-first-lang.json",
+    "drafted_at": "2026-12-10T19:47:23+00:00"
   }
 }
