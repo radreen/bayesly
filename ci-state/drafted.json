@@ -1278,5 +1278,9 @@
   "8b15b12db47fb02c": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/8b15b12db47fb02c-anthropic-finds-that-claude-models-can-learn-some.json",
     "drafted_at": "2026-12-10T07:32:54+00:00"
+  },
+  "47fafe520a3c4cf3": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-10T09:32:09+00:00"
   }
 }
