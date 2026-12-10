@@ -1,6 +1,6 @@
 # REVIEW: Gemini Notebook upgrade promises 93% fewer hallucinations
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Ars Technica AI (press, reliability 0.8)
 - Link: https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
 - Published: 2026-12-10T17:25:57+00:00

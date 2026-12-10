@@ -1,6 +1,6 @@
 {
   "id": "a53e8e7f73d08fa6",
-  "status": "held",
+  "status": "published",
   "created_at": "2026-12-10T17:32:31+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -81,25 +81,44 @@
   "raw_model_output": null,
   "lint_warnings": [],
   "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6.phone0.mp4",
+      "credit": "Julian Goldie SEO",
+      "duration": 9.033333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6.phone1.mp4",
+      "credit": "Julian Goldie SEO",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6.phone2.mp4",
+      "credit": "Julian Goldie SEO",
+      "duration": 9.0,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: Julian Goldie SEO",
   "article_images": [],
   "page_shot": null,
   "slide_media": [
     {
-      "kind": "image",
-      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6.phone0.mp4",
+      "credit": "Video: Julian Goldie SEO"
     },
     {
-      "kind": "image",
-      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6.phone1.mp4",
+      "credit": "Video: Julian Goldie SEO"
     },
     {
-      "kind": "image",
-      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6.phone2.mp4",
+      "credit": "Video: Julian Goldie SEO"
     },
     {
       "kind": "image",
@@ -107,7 +126,11 @@
       "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-04.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin-02.png",

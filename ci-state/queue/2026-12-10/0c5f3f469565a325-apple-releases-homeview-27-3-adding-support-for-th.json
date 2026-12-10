@@ -1,0 +1,112 @@
+{
+  "id": "0c5f3f469565a325",
+  "status": "pending_review",
+  "created_at": "2026-12-10T20:47:14+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+    "title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
+    "published": "2026-12-10T20:35:01+00:00",
+    "text": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details.\nApple’s HomeView has a unique system for supporting third-party apps. Rather than offering its own App Store, the HomeView can automatically add supported apps from your iPhone—but they have to belong to certain CarPlay categories.\nEssentially, if an iPhone app supports CarPlay and is classified as an audio or video app, the HomeView gets it automatically.\nBut now with HomeView 27.3, “conversational apps” are available too, which includes ChatGPT, Gemini, Claude, and more.\nHere’s what talking to other AI Agents in HomeView looks like! pic.twitter.com/yyUvqHSKcZ\nIf you update to HomeView 27.3 and your iPhone has iOS 27.3 installed, compatible AI apps from your iPhone will automatically be added to the HomeView Home Screen.\nThe AI apps are pretty basic in functionality, since they’re just CarPlay apps resized for the HomeView. But at a minimum they let you interact with your favorite third-party AI chatbot using Apple’s latest smart home product.\nAre you excited to see HomeView add third-party AI apps? Let us know in the comments.\nRyan got his start in journalism as an Editor at MacStories, where he worked for four years covering Apple news, writing app reviews, and more. For two years he co-hosted the Adapt podcast on Relay FM, which focused entirely on the iPad. As a result, it should come as no surprise that his favorite Apple device is the iPad Pro."
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Apple's HomeView 27.3 update adds support for third-party AI chatbots like ChatGPT, Claude, and Gemini.",
+    "threads_post": "ChatGPT, Claude, and Gemini can now run directly on Apple's HomeView.\n\nThe new HomeView 27.3 software update adds support for third-party conversational apps. If your iPhone runs iOS 27.3, supported apps on your phone automatically appear on your HomeView home screen.\n\nBecause these are resized CarPlay apps, their functionality is pretty basic for now.\n\nWould you use third-party AI chatbots on a smart home display?",
+    "x_post": "ChatGPT, Claude, and Gemini can now run on Apple’s HomeView smart display.\n\nThe HomeView 27.3 update automatically ports conversational CarPlay apps from your iPhone.\n\nWill you use third-party AI chatbots on a smart home hub?",
+    "instagram_caption": "ChatGPT, Claude, and Gemini are coming to Apple's HomeView.\n\nApple released the HomeView 27.3 update, introducing support for third-party \"conversational apps.\"\n\nHere is how it works:\n- If your iPhone runs iOS 27.3, supported CarPlay conversational apps automatically sync to the HomeView home screen.\n- Functionality is currently basic because the apps are resized CarPlay interfaces.\n- It gives users direct access to third-party AI chatbots on Apple's latest smart home product.\n\nWould you use ChatGPT or Claude on a smart home display?\n\n#apple #chatgpt #gemini #claude #smarthome",
+    "question": "Would you use ChatGPT or Claude on a smart home display?",
+    "topic_tag": "Apple",
+    "footage_query": "Apple HomeView 27.3 AI apps demo",
+    "broll_query": "smart home display interface",
+    "facts": [
+      "HomeView 27.3 adds third-party AI chatbot apps like ChatGPT, Claude, and Gemini.",
+      "Apps sync automatically from iPhones running iOS 27.3 if they support CarPlay.",
+      "The AI apps operate as resized CarPlay apps with basic initial functionality."
+    ],
+    "slides": [
+      {
+        "title": "AI chatbots arrive on HomeView",
+        "text": "Apple released HomeView 27.3, bringing third-party AI apps like ChatGPT, Claude, and Gemini to its smart home product."
+      },
+      {
+        "title": "How app syncing works",
+        "text": "HomeView automatically adds supported CarPlay conversational apps from your iPhone if it is running iOS 27.3."
+      },
+      {
+        "title": "Basic CarPlay interface",
+        "text": "Because these are resized CarPlay apps, features are fairly basic, but they let you talk directly to third-party AI chatbots."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Fully grounded in facts reported by 9to5Mac.",
+    "facts_used": [
+      "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more.",
+      "If you update to HomeView 27.3 and your iPhone has iOS 27.3 installed, compatible AI apps from your iPhone will automatically be added to the HomeView Home Screen.",
+      "The AI apps are pretty basic in functionality, since they’re just CarPlay apps resized for the HomeView."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify if HomeView and iOS version numbers (27.3) are standard in context or part of future release naming in source text.",
+    "card": {
+      "category": "Tools",
+      "headline": "Apple HomeView 27.3 adds ChatGPT, Claude, and Gemini",
+      "highlight": "ChatGPT, Claude, and Gemini",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&strip=all&resize=1200,628",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/0c5f3f469565a325-apple-releases-homeview-27-3-adding-support-for-th-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

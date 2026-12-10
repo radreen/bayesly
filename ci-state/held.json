@@ -1516,7 +1516,7 @@
     "message_id": 491
   },
   "a53e8e7f73d08fa6": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/a53e8e7f73d08fa6-gemini-notebook-upgrade-promises-93-fewer-hallucin.json",
     "reasons": [
       "image: card.number '93%' not found in the source text; number slide dropped."
