@@ -1,0 +1,112 @@
+{
+  "id": "b4c36f67de46a0c0",
+  "status": "pending_review",
+  "created_at": "2026-12-10T18:03:41+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
+    "title": "YouTube launches a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Audible (Ashley Carman/Bloomberg)",
+    "published": "2026-12-10T16:45:58+00:00",
+    "text": "Ashley Carman / Bloomberg : YouTube launches a books landing page with free audiobooks, “BookTube” content, and direct sales via YouTube Shopping, competing with Spotify and Audible — - YouTube viewers can begin streaming audiobooks for free — Biggest audiobook publishers have yet to opt into the offering"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "YouTube is letting viewers stream audiobooks for free on its new books landing page.",
+    "threads_post": "YouTube is now giving away audiobooks for free on a new dedicated books page. \n\nIt puts Google in direct competition with Spotify and Audible for your ears. \n\nBloomberg notes that the biggest audiobook publishers haven't signed on yet.\n\nWould you switch from Audible to YouTube if the books were free?",
+    "x_post": "YouTube viewers can now stream audiobooks for free.\n\nThe new landing page.\n\nWould you drop Spotify or Audible for a free YouTube alternative?",
+    "instagram_caption": "YouTube just launched a dedicated books landing page where you can stream audiobooks for free.\n\nIt’s a clear move to take on Spotify and Audible. \n\nOne catch: Bloomberg reports the biggest audiobook publishers have not opted in yet.\n\nWould you switch to YouTube if it meant getting your audiobooks for free?\n\n#youtube #audiobooks #google #tech #books",
+    "question": "Would you switch to YouTube if it meant getting your audiobooks for free?",
+    "topic_tag": "YouTube",
+    "footage_query": "YouTube Books landing page demo",
+    "broll_query": "listening to audiobooks",
+    "facts": [
+      "YouTube launched a landing page with free streaming audiobooks.",
+      "The biggest audiobook publishers have yet to opt into the offering."
+    ],
+    "slides": [
+      {
+        "title": "YouTube goes after audiobooks",
+        "text": "A new landing page lets viewers stream audiobooks for free, putting YouTube in direct competition with Audible and Spotify."
+      },
+      {
+        "title": "Buy while you watch",
+        "text": ""
+      },
+      {
+        "title": "The big catch",
+        "text": "Bloomberg reports that the largest audiobook publishers have not signed on to the new offering yet."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly lists the features and the competitive landscape.",
+    "facts_used": [
+      "YouTube viewers can begin streaming audiobooks for free",
+      "YouTube launches a books landing page with free audiobooks, 'BookTube' content, and direct sales via YouTube Shopping",
+      "competing with Spotify and Audible",
+      "Biggest audiobook publishers have yet to opt into the offering"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions the biggest publishers haven't opted in, which is a crucial detail for users expecting bestsellers.",
+    "card": {
+      "category": "Tools",
+      "headline": "YouTube viewers can now stream audiobooks for free",
+      "highlight": "stream audiobooks for free",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Google is in direct competition (Threads post mentions Google instead of YouTube/parent company relation context not explicitly stated as 'Google is in competition' in source)",
+      "Drop Spotify or Audible for a free YouTube alternative (X post frames it as dropping the others)",
+      "Buy while you watch (Slide text implies a buy-while-watching feature not explicitly detailed as simultaneous in source text)"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Google is in direct competition (Threads post mentions Google instead of YouTube/parent company relation context not explicitly stated as 'Google is in competition' in source)",
+    "Fact-check: not in the source: Drop Spotify or Audible for a free YouTube alternative (X post frames it as dropping the others)",
+    "Fact-check: not in the source: Buy while you watch (Slide text implies a buy-while-watching feature not explicitly detailed as simultaneous in source text)"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/b4c36f67de46a0c0-youtube-launches-a-books-landing-page-with-free-au-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
