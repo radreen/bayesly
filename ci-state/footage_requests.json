@@ -33,5 +33,10 @@
     "query": "Instinct AI app demo",
     "subject": "AI agent Instinct is launching a standalone app, expanding to Android, and taking up to 30% on transaction deals.",
     "at": "2026-12-10T22:03:47+00:00"
+  },
+  "b276a875d4d0c0e5": {
+    "query": "Stable Diffusion generating photos",
+    "subject": "A UK court ruled that AI model weights are not copyright violations, even if trained on protected images.",
+    "at": "2026-12-10T22:18:02+00:00"
   }
 }

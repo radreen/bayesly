@@ -4242,5 +4242,51 @@
       "attempts": 1,
       "at": "2026-12-10T22:05:33+00:00"
     }
+  },
+  "24b8c0919877ca77": {
+    "threads": {
+      "platform": "threads",
+      "ok": false,
+      "skipped": "daily cap 12",
+      "attempts": 3,
+      "at": "2026-12-10T22:17:50+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-10T22:17:50+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": false,
+      "skipped": "daily cap 12",
+      "attempts": 3,
+      "at": "2026-12-10T22:17:50+00:00"
+    }
+  },
+  "5197fd6c4cc8a4ce": {
+    "threads": {
+      "platform": "threads",
+      "ok": false,
+      "skipped": "daily cap 8",
+      "attempts": 3,
+      "at": "2026-12-10T22:18:19+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-10T22:18:19+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": false,
+      "skipped": "daily cap 8",
+      "attempts": 3,
+      "at": "2026-12-10T22:18:19+00:00"
+    }
   }
 }

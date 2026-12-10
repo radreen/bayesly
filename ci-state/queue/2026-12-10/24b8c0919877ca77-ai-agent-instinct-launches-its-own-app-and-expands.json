@@ -1,6 +1,6 @@
 {
   "id": "24b8c0919877ca77",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-10T21:17:19+00:00",
   "model": "gemini-3.5-flash",
   "source": {
@@ -71,16 +71,29 @@
   "raw_model_output": null,
   "lint_warnings": [],
   "cover_image": null,
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77.phone0.mp4",
+      "credit": "Charlie Chang",
+      "duration": 9.0,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: Charlie Chang",
   "article_images": [],
   "page_shot": null,
   "slide_media": [
-    null,
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77.phone0.mp4",
+      "credit": "Video: Charlie Chang"
+    },
     null,
     null
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-02.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/24b8c0919877ca77-ai-agent-instinct-launches-its-own-app-and-expands-02.png",

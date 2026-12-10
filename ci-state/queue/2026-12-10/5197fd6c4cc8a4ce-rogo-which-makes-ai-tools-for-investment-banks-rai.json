@@ -1,0 +1,135 @@
+{
+  "id": "5197fd6c4cc8a4ce",
+  "status": "published",
+  "created_at": "2026-12-10T22:17:06+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
+    "published": "2026-12-10T22:10:00+00:00",
+    "text": "Rogo , which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, it says , co-led by Bessemer Venture Partners and General Catalyst.\nThis round follows the startup’s $160 million Series C announced in April that reportedly valued it at $2 billion.\nTrue, that’s not the fastest back-to-back raise , nor the biggest jump in valuation among AI startups selling to enterprises during these bullish days. But Rogo backer Keith Rabois says one major thing stands out: Its revenue trajectory is real. Rogo says that it has now surpassed $100 million in annual recurring revenue (ARR).\n“29/30 of the world’s top banks are customers. And this is real ARR:),” Rabois posted on X.\nHe means that this is a measurement of actual revenue under contract, not the other, more popular ARR these days: annualized run rate. Run rate is a metric that projects how much revenue would roll in if a current period’s success (typically a month or quarter, but it has been used sometimes even for a single day ) were to continue for a year.\nRogo tells TechCrunch that ARR has grown nearly 6x since January, and it counts more than 500 firms as customers, including big names like Rothschild & Co, Jefferies, Lazard, Moelis and Nomura.\nInvestors who participated in the round included Sapphire Ventures, Pershing Square, Hedosophia, and existing investors Sequoia, Khosla Ventures, Thrive Capital, Kleiner Perkins, J.P. Morgan Equity Growth Partners, and others.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\nTechCrunch Mobility is your destination for transportation news and insight.\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\nProvides movers and shakers with the info they need to start their day.\nBy submitting your email, you agree to our Terms and Privacy Notice ."
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Rogo’s revenue grew 6x since January to pass $100 million.",
+    "threads_post": "Rogo has grown its revenue by nearly 6x since January to pass $100 million.\n\nThe AI startup just raised $400 million at a $3.75 billion valuation. It builds financial analysis tools used by 500 firms, including 29 of the world’s top 30 banks. Big names like Jefferies, Lazard, and Nomura are already customers.\n\nIs $3.75B too high for $100M in revenue, or is the 6x growth worth it?",
+    "x_post": "Rogo’s revenue grew 6x since January to top $100 million.\n\nThe startup just raised $400M at a $3.75B valuation. 29 of the top 30 global banks now use its AI tools for financial analysis.\n\nIs $3.75B too high for $100M in revenue, or is the growth worth it?",
+    "instagram_caption": "Rogo’s revenue grew nearly 6x since January to top $100 million.\n\nThe startup just raised a $400 million Series E at a $3.75 billion valuation. It builds AI-powered financial analysis tools for investment banks and money managers.\n\nThe company claims 29 of the world’s top 30 banks are already customers, including Rothschild & Co, Jefferies, Lazard, Moelis, and Nomura. This funding round was co-led by Bessemer Venture Partners and General Catalyst.\n\nIs $3.75B too high for $100M in revenue, or is the 6x growth worth it?\n\n#ai #fintech #rogo #banking #investment",
+    "question": "Is $3.75B too high for $100M in revenue, or is the 6x growth worth it?",
+    "topic_tag": "AI fintech",
+    "footage_query": "Rogo AI financial analysis tool",
+    "broll_query": "investment banker trading floor",
+    "facts": [
+      "Revenue grew nearly 6x since January to pass $100 million.",
+      "Raised $400 million Series E at a $3.75 billion valuation.",
+      "29 out of the world’s 30 top banks are already customers.",
+      "The startup says this is revenue under contract, not a projected run rate."
+    ],
+    "slides": [
+      {
+        "title": "AI banking revenue grows 6x",
+        "text": "Rogo just passed $100M in annual recurring revenue after growing nearly 6x since January."
+      },
+      {
+        "title": "$400 million Series E",
+        "text": "The startup raised a $400 million Series E at a $3.75 billion valuation."
+      },
+      {
+        "title": "29 of the top 30 banks",
+        "text": "Customers include Jefferies, Lazard, and Nomura. More than 500 firms now use the AI analysis tools."
+      },
+      {
+        "title": "Actual revenue vs. projections",
+        "text": "Investor Keith Rabois says this is real revenue under contract, not just a projected run rate."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All numbers, valuations, and customer names are directly from the source.",
+    "facts_used": [
+      "raised a $400 million Series E at a $3.75 billion valuation",
+      "ARR has grown nearly 6x since January",
+      "surpassed $100 million in annual recurring revenue (ARR)",
+      "29/30 of the world’s top banks are customers",
+      "counts more than 500 firms as customers, including big names like Rothschild & Co, Jefferies, Lazard, Moelis and Nomura",
+      "measurement of actual revenue under contract, not... annualized run rate",
+      "follows the startup’s $160 million Series C announced in April that reportedly valued it at $2 billion"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the distinction between real ARR (contracted) and run rate as highlighted by the source.",
+    "card": {
+      "category": "Business",
+      "headline": "Rogo hits $100M revenue with 29 of the top 30 banks as customers",
+      "highlight": "29 of the top 30 banks",
+      "number": {
+        "value": "6x",
+        "caption": "revenue growth since January",
+        "footnote": "Company-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-10/5197fd6c4cc8a4ce-rogo-which-makes-ai-tools-for-investment-banks-rai-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
