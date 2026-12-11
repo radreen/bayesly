@@ -1,0 +1,133 @@
+{
+  "id": "fabb765862b5c5f2",
+  "status": "published",
+  "created_at": "2026-12-11T19:47:22+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)",
+    "published": "2026-12-11T19:25:01+00:00",
+    "text": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below.\nOpenAI introduced GPT-6 Astra in September , then followed up with GPT-6.2 Astra and Sol in November . Now it’s time for another Astra upgrade: GPT-6.3 Astra .\n“We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator,” OpenAI says.\n“GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.”\nNext, OpenAI says it’s increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2, and it can perceive motion and sound directly:\n“We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work,” OpenAI says.\n“And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.”\nOpenAI also says GPT-6.3 Astra is better at following a project’s existing code and testing conventions. If a test won’t run, the model is more likely to investigate and fix the issue itself.\nAn early tester used a single prompt to build a tool that translates shaders from DirectX and Vulkan to Metal, Apple’s graphics API. Shaders provide visual effects such as reflections on water, so translating them is part of the work involved in bringing games to Apple devices.\nFor website design, OpenAI says reviewers preferred GPT-6.3 Astra’s results over GPT-6.2 Astra’s in nearly four out of five comparisons across 855 prompts.\nThe company’s Terminal-Bench 4.1 comparison also puts Astra ahead of Claude Fable 5.2 and Gemini 4 Neon on coding tasks. OpenAI reports a cost of $4.40 per task for Astra versus $49.98 for Fable in that evaluation.\nGPT-6.3 Astra introduces persistent mode in Codex and the Responses API. The setting lets the model spend longer on one request than it normally would, even at maximum reasoning effort.\nHow much longer? OpenAI says Astra can work independently for hours, sometimes more than a day, revisiting its assumptions and using each attempt to improve the next.\nExamples include building a custom renderer and refining an animation’s lighting, or simulating thousands of game play throughs to find and fix difficulty spikes.\nGPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users.\nPlus, Pro, and Business subscribers get three times the Astra usage compared with GPT-6.2 Astra. OpenAI is also increasing API serving speeds by 25% in both standard and fast modes.\nDevelopers can access the model as gpt-6.3-astra . Standard API pricing is unchanged from GPT-6.2 Astra at $8 for input, $0.40 for cached input, and $40 for output per million tokens. Audio and video understanding is also available through the Responses API and Agents API.\nGPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs… pic.twitter.com/HaLQeKcltK\nApple AirTag 2 | Add Find My tracking to keys, bags, bikes, more\nZac Hall is a Senior Editor, covering Apple, apps, and AI. He joined 9to5Mac in 2013."
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI introduced GPT-6.3 Astra with a persistent mode that lets it code independently for more than a day.",
+    "threads_post": "OpenAI says its new GPT-6.3 Astra model can run independently for over a day on a single request.\n\nA persistent mode in Codex lets the model test code and fix errors on its own for hours. For the first time, OpenAI says Astra can perceive motion and sound directly. It also claims Astra runs coding tasks on Terminal-Bench 4.1 for $4.40 per task, compared to $49.98 for Claude Fable 5.2.\n\nWould you let an AI agent run on your code overnight?",
+    "x_post": "OpenAI says its new GPT-6.3 Astra can code independently for more than a day.\n\nIt directly perceives motion and sound, with 3x higher usage limits for paid users.\n\nWould you let an AI agent run on your codebase overnight?",
+    "instagram_caption": "OpenAI says its new GPT-6.3 Astra model can work independently for hours, or even over a day.\n\nA new persistent mode in Codex and the Responses API allows the model to test code, investigate errors, and retry on its own. OpenAI says Astra can also perceive video motion and sound directly for the first time.\n\nOn coding benchmark Terminal-Bench 4.1, OpenAI claims Astra beat Claude Fable 5.2 while costing $4.40 per task versus Fable's $49.98. Plus, Pro, and Business users get 3x higher usage limits compared to GPT-6.2 Astra.\n\nWould you trust an AI agent to work on your projects overnight?\n\n#ai #openai #coding #tech #software",
+    "question": "Would you trust an AI agent to work on your projects overnight?",
+    "topic_tag": "OpenAI",
+    "footage_query": "GPT-6.3 Astra persistent mode coding demo",
+    "broll_query": "developer writing code screen",
+    "facts": [
+      "OpenAI says GPT-6.3 Astra can work independently for hours or over a day.",
+      "The model perceives motion and sound directly for the first time, per OpenAI.",
+      "OpenAI reports Astra costs $4.40 per task on Terminal-Bench 4.1 vs $49.98 for Fable 5.2.",
+      "ChatGPT Plus, Pro, and Business users get 3x higher Astra usage limits."
+    ],
+    "slides": [
+      {
+        "title": "24-Hour Autonomous Coding",
+        "text": "OpenAI says GPT-6.3 Astra can work independently for hours or over a day using a new persistent mode."
+      },
+      {
+        "title": "Sensing Motion and Sound",
+        "text": "For the first time, OpenAI says Astra can perceive motion and sound directly, picking up on details that a transcript or still frames would miss."
+      },
+      {
+        "title": "10x Lower Benchmark Cost",
+        "text": "OpenAI reports Astra costs $4.40 per task on Terminal-Bench 4.1, compared to $49.98 for Claude Fable 5.2."
+      },
+      {
+        "title": "3x More Usage Limits",
+        "text": "Plus, Pro, and Business users get triple the usage limits compared to GPT-6.2 Astra, with API speeds up 25%."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly extracted from source announcement details.",
+    "facts_used": [
+      "OpenAI says Astra can work independently for hours, sometimes more than a day",
+      "for the first time, Astra can perceive motion and sound directly",
+      "OpenAI reports a cost of $4.40 per task for Astra versus $49.98 for Fable in that evaluation",
+      "increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Check details on Terminal-Bench 4.1 pricing comparison and model rollout tiers if needed.",
+    "card": {
+      "category": "Models",
+      "headline": "OpenAI launches GPT-6.3 Astra with 24-hour independent execution",
+      "highlight": "24-hour independent execution",
+      "number": {
+        "value": "$4.40",
+        "caption": "Cost per task on Terminal-Bench 4.1 vs $49.98 for Claude Fable 5.2",
+        "footnote": "OpenAI-reported benchmark evaluation data"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://9to5mac.com/wp-content/client-mu-plugins/9to5-core/includes/obfuscate-images/images/9to5mac-default.jpg?quality=82&#038;strip=all&#038;w=140"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://9to5mac.com/wp-content/client-mu-plugins/9to5-core/includes/obfuscate-images/images/9to5mac-default.jpg?quality=82&#038;strip=all&#038;w=140",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

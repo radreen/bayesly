@@ -1418,5 +1418,13 @@
   "8452712ab3f1ec00": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/8452712ab3f1ec00-openai-releases-gpt-6-3-astra-which-it-says-meets.json",
     "drafted_at": "2026-12-11T19:17:10+00:00"
+  },
+  "1df67bcd67c3034a": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-11T19:46:45+00:00"
+  },
+  "fabb765862b5c5f2": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/fabb765862b5c5f2-gpt-6-3-astra-introduces-a-persistent-mode-in-code.json",
+    "drafted_at": "2026-12-11T19:47:22+00:00"
   }
 }
