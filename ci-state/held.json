@@ -1585,5 +1585,14 @@
     ],
     "held_at": "2026-12-11T02:03:50+00:00",
     "message_id": 508
+  },
+  "97e3b186177b2f3a": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/97e3b186177b2f3a-i-wore-google-s-trendy-new-ai-glasses-for-a-week.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Google's Android XR glasses feature frames from brands like Gentle Monster (the source mentions 'the Gentle Monsters' and 'Android XR glasses', but does not state that the glasses feature frames *from"
+    ],
+    "held_at": "2026-12-11T03:17:35+00:00",
+    "message_id": 510
   }
 }
