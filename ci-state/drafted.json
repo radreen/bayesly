@@ -1390,5 +1390,13 @@
   "716e5c513e038ca6": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/716e5c513e038ca6-anthropic-raises-automated-ai-research-risk-to-unc.json",
     "drafted_at": "2026-12-11T12:40:48+00:00"
+  },
+  "53dcdd769bcd6b03": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-11T17:46:42+00:00"
+  },
+  "b7e864da934bfd7d": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b7e864da934bfd7d-openai-s-first-usage-figures-show-that-a-tiny-slic.json",
+    "drafted_at": "2026-12-11T17:48:37+00:00"
   }
 }
