@@ -1430,5 +1430,13 @@
   "891a234f842e927b": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end.json",
     "drafted_at": "2026-12-11T20:15:10+00:00"
+  },
+  "034d249c0836a239": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-11T21:02:37+00:00"
+  },
+  "8176e92ea46f9b60": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/8176e92ea46f9b60-artificial-analysis-says-gpt-6-3-astra-ranks-secon.json",
+    "drafted_at": "2026-12-11T21:03:04+00:00"
   }
 }
