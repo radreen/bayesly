@@ -1,6 +1,6 @@
 # REVIEW: Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 - Published: 2026-12-11T20:51:02+00:00
