@@ -1,0 +1,99 @@
+{
+  "id": "63b017ffdf1e0877",
+  "status": "published",
+  "created_at": "2026-12-11T11:17:39+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+    "title": "The UK is investigating a passport data breach after flaws in international immigration systems exposed records linked to Prince Harry, Sam Altman, and more (Reuters)",
+    "published": "2026-12-11T11:15:00+00:00",
+    "text": "Reuters : The UK is investigating a passport data breach after flaws in international immigration systems exposed records linked to Prince Harry, Sam Altman, and more — Britain said on Friday it was urgently investigating a potential breach of British nationals' data after security flaws …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Flaws in international immigration systems exposed passport records linked to Sam Altman and Prince Harry.",
+    "threads_post": "Passport records linked to Sam Altman and Prince Harry were exposed after security flaws hit international immigration systems.\n\nBritain says it is urgently investigating the potential breach affecting British nationals' data. The exposure stems from security flaws discovered across international border infrastructure.\n\nCan global immigration systems ever keep high-profile personal data secure?",
+    "x_post": "Passport records for Sam Altman and Prince Harry were exposed in a security breach.\n\nBritain says flaws in international immigration systems exposed the data and triggered an urgent probe.\n\nCan border systems ever be fully secure?",
+    "instagram_caption": "Passport records linked to Sam Altman, Prince Harry, and others were exposed following security flaws in international immigration systems.\n\nBritain confirmed it is urgently investigating the potential breach involving British nationals' data. The incident highlights vulnerability in international border infrastructure.\n\nCan global border systems ever be fully secure against data leaks?\n\n#cybersecurity #tech #databreach #privacy #uknews",
+    "question": "Can global border systems ever be fully secure against data leaks?",
+    "topic_tag": "Cybersecurity",
+    "footage_query": "",
+    "broll_query": "passport security airport control",
+    "facts": [
+      "Flaws in international immigration systems exposed high-profile passport data.",
+      "Exposed records include data linked to Sam Altman and Prince Harry.",
+      "Britain is urgently investigating the potential breach of its nationals' data."
+    ],
+    "slides": [
+      {
+        "title": "Passport data exposed",
+        "text": "Flaws in international immigration systems exposed passport records linked to Prince Harry and Sam Altman."
+      },
+      {
+        "title": "UK opens urgent probe",
+        "text": "Britain announced it is urgently investigating the potential breach involving British nationals' data."
+      },
+      {
+        "title": "Border flaws identified",
+        "text": "The exposure stems from security flaws discovered within shared international immigration infrastructure."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source snippet is short but contains clear core facts about the probe.",
+    "facts_used": [
+      "The UK is investigating a passport data breach after flaws in international immigration systems exposed records linked to Prince Harry, Sam Altman, and more.",
+      "Britain said on Friday it was urgently investigating a potential breach of British nationals' data."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a brief Reuters report excerpt. Do not add specifics about how the flaw was found or total count of victims.",
+    "card": {
+      "category": "Safety",
+      "headline": "Immigration system flaws expose Prince Harry and Sam Altman passport data",
+      "highlight": "Prince Harry and Sam Altman",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/63b017ffdf1e0877-the-uk-is-investigating-a-passport-data-breach-aft-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
