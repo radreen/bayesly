@@ -1604,5 +1604,14 @@
     "held_at": "2026-12-11T17:49:27+00:00",
     "message_id": 522,
     "decided_at": "2026-12-11T18:03:44+00:00"
+  },
+  "8452712ab3f1ec00": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/8452712ab3f1ec00-openai-releases-gpt-6-3-astra-which-it-says-meets.json",
+    "reasons": [
+      "image: card.number '90%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-11T19:17:34+00:00",
+    "message_id": 526
   }
 }

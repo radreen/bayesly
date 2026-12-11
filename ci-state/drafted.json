@@ -1414,5 +1414,9 @@
   "b38dd6483ed8f93e": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands.json",
     "drafted_at": "2026-12-11T19:03:43+00:00"
+  },
+  "8452712ab3f1ec00": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/8452712ab3f1ec00-openai-releases-gpt-6-3-astra-which-it-says-meets.json",
+    "drafted_at": "2026-12-11T19:17:10+00:00"
   }
 }
