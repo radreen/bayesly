@@ -1574,5 +1574,16 @@
     ],
     "held_at": "2026-12-10T22:33:14+00:00",
     "message_id": 505
+  },
+  "c789f31e04e27c02": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/c789f31e04e27c02-research-shaping-the-future-of-ai-microsoft-at-neu.json",
+    "reasons": [
+      "lint: Threads post is 523 chars (> 500).",
+      "lint: Fact-check: not in the source: Numerical visual chain-of-thought lets models use coordinates to point at precise pixels.",
+      "lint: Fact-check: not in the source: Using precise coordinates improved object location and answer accuracy while speeding up training across 11 established methods."
+    ],
+    "held_at": "2026-12-11T02:03:50+00:00",
+    "message_id": 508
   }
 }
