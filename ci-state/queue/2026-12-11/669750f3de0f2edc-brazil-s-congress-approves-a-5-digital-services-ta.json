@@ -1,0 +1,113 @@
+{
+  "id": "669750f3de0f2edc",
+  "status": "pending_review",
+  "created_at": "2026-12-11T18:18:00+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6",
+    "title": "Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats (Financial Times)",
+    "published": "2026-12-11T17:45:01+00:00",
+    "text": "Financial Times : Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats — More than a dozen tech titans including Meta and Google are likely to be hit with the levy — Brazil's Congress has voted …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Brazil's Congress approved a 5% digital services tax on tech giants with over €750M in global turnover.",
+    "threads_post": "Brazil's Congress just approved a 5% digital services tax on tech giants.\n\nThe levy applies to companies with more than €750M in global turnover, likely hitting over a dozen major tech firms including Meta and Google.\n\nLawmakers voted the measure through despite threats of US tariffs.\n\nWill other countries follow Brazil's move, or will US tariff threats stop them?",
+    "x_post": "Brazil's Congress just approved a 5% tax on major tech platforms.\n\nIt hits companies with €750M+ in global revenue, including Meta and Google, despite US tariff threats.\n\nWill other countries follow Brazil or back down?",
+    "instagram_caption": "Brazil's Congress just approved a 5% digital services tax on tech giants.\n\nThe new tax targets companies with more than €750M in global turnover. More than a dozen tech titans, including Meta and Google, are likely to be hit with the levy.\n\nLawmakers pushed the measure through despite threats of US tariffs.\n\nWill other countries follow Brazil's lead, or will US tariff threats stop them?\n\n#techpolicy #meta #google #brazil",
+    "question": "Will other countries follow Brazil's lead, or will US tariff threats stop them?",
+    "topic_tag": "Tech Policy",
+    "footage_query": "",
+    "broll_query": "brazil congress building",
+    "facts": [
+      "Brazil's Congress approved a 5% digital services tax on large tech firms.",
+      "The tax targets companies with over €750M in global turnover.",
+      "More than a dozen tech giants, including Meta and Google, are likely to be hit.",
+      "Lawmakers passed the measure despite US tariff threats."
+    ],
+    "slides": [
+      {
+        "title": "Brazil passes 5% digital tax",
+        "text": "Brazil's Congress voted to approve a 5% digital services tax aimed at major multinational tech companies."
+      },
+      {
+        "title": "Who gets hit",
+        "text": "The levy applies to companies with over €750M in global turnover, likely affecting more than a dozen tech titans."
+      },
+      {
+        "title": "Meta and Google targeted",
+        "text": "Industry giants like Meta and Google are among the companies expected to face the new levy."
+      },
+      {
+        "title": "Defying US tariff threats",
+        "text": "Lawmakers approved the measure despite warnings and tariff threats from the US."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source snippet contains clear figures, targets, and context.",
+    "facts_used": [
+      "Brazil's Congress approves a 5% digital services tax",
+      "companies with €750M+ in global turnover",
+      "likely hitting Meta and Google",
+      "despite US tariff threats",
+      "More than a dozen tech titans including Meta and Google are likely to be hit"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a short snippet from the Financial Times via Techmeme, but key numbers (5%, €750M) and company targets are explicitly stated.",
+    "card": {
+      "category": "Policy",
+      "headline": "Brazil approves a 5% digital tax on tech giants",
+      "highlight": "5% digital tax",
+      "number": {
+        "value": "5%",
+        "caption": "Digital services tax approved by Brazil's Congress",
+        "footnote": "Financial Times report"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/669750f3de0f2edc-brazil-s-congress-approves-a-5-digital-services-ta-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

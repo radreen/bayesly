@@ -1,6 +1,6 @@
 {
   "id": "b7e864da934bfd7d",
-  "status": "held",
+  "status": "published",
   "created_at": "2026-12-11T17:48:37+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -127,5 +127,6 @@
     "card.number '500x' not found in the source text; number slide dropped."
   ],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }

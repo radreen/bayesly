@@ -1596,7 +1596,7 @@
     "message_id": 510
   },
   "b7e864da934bfd7d": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b7e864da934bfd7d-openai-s-first-usage-figures-show-that-a-tiny-slic.json",
     "reasons": [
       "image: card.number '500x' not found in the source text; number slide dropped."

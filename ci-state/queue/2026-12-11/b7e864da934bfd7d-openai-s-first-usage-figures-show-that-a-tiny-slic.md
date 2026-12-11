@@ -1,6 +1,6 @@
 # REVIEW: OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Decoder (press, reliability 0.75)
 - Link: https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/
 - Published: 2026-12-11T16:19:10+00:00
