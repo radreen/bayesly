@@ -1,0 +1,122 @@
+{
+  "id": "891a234f842e927b",
+  "status": "held",
+  "created_at": "2026-12-11T20:15:10+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+    "published": "2026-12-11T19:28:21+00:00",
+    "text": "In a study published on Anthropic's website, nearly every scenario points to a dramatic acceleration in AI capabilities by 2028 or 2029. But Anthropic distances itself from the findings before the first paragraph.\nAll 219 scenarios point in the same direction: AI systems improve faster over the next two years than they did in 2026. In most, they reach a level the six authors describe as potentially beyond the best human experts by late 2028 or early 2029.\nStill, a disclaimer above the first paragraph says the views are the authors' alone and do \"not necessarily represent the views of Anthropic or The Anthropic Institute.\" The paper itself is full of methodological caveats.\nSo, why would an AI company give such consequential scenarios so much attention when, by its own account, the uncertainty is enormous? After all, these developments could change the course of human history. Perhaps that's the reason: even if the odds of such a turning point are slim, it's worth raising the possibility as early as possible.\nThen again, the paper could help Anthropic make its case for slowing AI progress , a position that may also have financial motivations. It also casts the company as capable and responsible. All of that can be true at once: the warning can be sincere and still serve Anthropic's interests.\nThe paper asks whether the world is approaching recursive self-improvement, the point at which AI models can develop more capable successors on their own. The authors measure progress using the Anthropic Epoch Capabilities Index (AECI), an in-house version of a performance index from the nonprofit research institute Epoch AI.\nThe historical data tracks Anthropic's Claude models from 2024 through the end of 2026, starting with Opus 3 and extending to current internal systems. The authors say all 219 simulated paths fit that data. They fall into three groups:\nAcross all 219 scenarios, most cross the 300-point threshold by the end of 2028. That's a gain of more than 110 points from today's level, twice the average pace of the past two years. None shows a lasting slowdown.\nThe authors offer two comparisons to put that score in perspective. First, a model scoring 300 points would be at least as far ahead of today's leading models as they are ahead of GPT-2, the 2019 model that could barely string sentences together.\nSecond, on software tasks, every five-point gain has roughly doubled the length of the task a model can complete with a 50 percent success rate. At 300 points, models would jump from tasks requiring about a week of human work today to ones requiring more than 100,000 years.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nThe authors acknowledge that this figure goes so far beyond what existing tests can measure that it's \"almost meaningless.\" Yet they see that as evidence of a level of intelligence that's nearly impossible to grasp. The same tension runs through the study. \"All our numbers are uncertain and […] our model could be wrong in various ways,\" they write.\nFor one thing, it's not clear that individual tests can meaningfully be combined into a single score. Whether leaps in coding or math carry over to other fields remains an open question. Even rapid gains in AI capabilities don't automatically translate into higher productivity or longer lives, and social factors could slow development. It's also unclear whether AI labs can earn enough to pay for the computing power the fastest gains would require.\nStill, even a complete freeze on computing power and researcher headcount buys only a little over a year in the median scenario, according to the authors. In scenarios without an explosion in capabilities, a freeze delays progress by 5.6 years. In explosive scenarios, it buys 3.4 months because the feedback loop sustains itself without additional resources.\nTo stop an explosion through resource limits alone, labs would have to cut computing power and staffing at an exponential rate. One-time cuts wouldn't be enough. The authors say a more effective approach would be to make labs wait before using newly developed frontier models for further in-house AI research. Even those waiting periods, though, shift the timeline by only a few months in every scenario.\nThe model extrapolates from abstract index scores. Only in a separate section do the six authors offer a forecast they explicitly call a \"subjective assessment.\" Without measures to slow progress , they think it's more likely than not that AI will far surpass the best humans at most cognitive tasks by the end of 2028. Those tasks include biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics, as well as entertainment, business consulting, financial management, mental health, tutoring, and life advice.\nIn the same breath, the researchers warn of enormous risks: in the wrong hands, those same capabilities could be used for cyberattacks, bioweapons, autonomous drone attacks, and social manipulation. That makes it critical, they argue, for society to have a say in how AI develops.\nAlongside the study, Anthropic announced that the capabilities of an internal system called \"Model 7\" had prompted it to postpone pretraining its next frontier model until at least January. The company also raised its risk rating for automated AI research from \"low\" to \"uncertain.\"\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "All 219 scenarios in a new study by Anthropic researchers point to accelerated AI progress by 2029",
+    "threads_post": "All 219 scenarios in a new Anthropic paper show AI progress accelerating over two years.\n\nKey findings:\n- Models surpass top human experts in cognitive tasks by late 2028.\n- Reaching 300 points on the capability index jumps solvable task length from 1 week of human work to over 100,000 years.\n- Anthropic postponed pretraining its next frontier model until January after testing 'Model 7.'\n\nCan safety limits actually slow down AI development?",
+    "x_post": "All 219 scenarios in a new study by Anthropic authors show AI accelerating by 2028.\n\nMost paths end with models outperforming human experts in cognitive tasks. Anthropic also postponed pretraining its next model until January.\n\nShould AI labs slow down research?",
+    "instagram_caption": "All 219 scenarios simulated in a new paper by Anthropic researchers show AI progress accelerating over the next two years, with most leading to superhuman capabilities by 2029.\n\nKey details from the paper:\n- In most scenarios, AI models surpass top human experts at most cognitive tasks by late 2028 or early 2029.\n- Crossing the study's 300-point threshold would increase solvable task length from 1 week of human work to over 100,000 years.\n- The authors note that stopping an AI explosion through resource limits alone would require exponential cuts to compute and staffing.\n- Anthropic announced it postponed pretraining its next frontier model until at least January after capabilities prompted Anthropic to postpone pretraining an internal system \"Model 7\" .\n\nDisclaimer: Anthropic added a note stating the study reflects the authors' personal views, not necessarily the company's official position.\n\nCan self-regulation by AI labs successfully slow down progress?\n\n#ai #anthropic #airesearch #tech #artificialintelligence",
+    "question": "Can self-regulation by AI labs successfully slow down progress?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "All 219 scenarios in the Anthropic study show AI capabilities accelerating by 2028.",
+      "Most paths show models surpassing human experts in cognitive tasks by late 2028.",
+      "Anthropic postponed pretraining its next model until January over Model 7 concerns."
+    ],
+    "slides": [
+      {
+        "title": "AI capabilities could explode by 2029",
+        "text": "A new study published on Anthropic's site evaluated 219 scenarios of AI progress. All 219 show AI improving faster over the next two years."
+      },
+      {
+        "title": "Surpassing human experts by late 2028",
+        "text": "In most scenarios, AI reaches capabilities beyond the best human experts in fields like science and economics by late 2028 or early 2029."
+      },
+      {
+        "title": "Model 7 prompts Anthropic delay",
+        "text": "Anthropic postponed pretraining its next frontier model until January after testing internal system 'Model 7' and raising its risk rating."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides detailed facts on the paper and Anthropic announcement.",
+    "facts_used": [
+      "All 219 scenarios point in the same direction: AI systems improve faster over the next two years than they did in 2026.",
+      "In most, they reach a level the six authors describe as potentially beyond the best human experts by late 2028 or early 2029.",
+      "Anthropic announced that the capabilities of an internal system called 'Model 7' had prompted it to postpone pretraining its next frontier model until at least January."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify disclaimer nuance: paper disclaimer notes views are the authors' alone, not necessarily Anthropic's. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Research",
+      "headline": "Anthropic study: all 219 scenarios show AI accelerating by 2029",
+      "highlight": "all 219 scenarios show",
+      "number": {
+        "value": "219",
+        "caption": "scenarios simulated in Anthropic research paper",
+        "footnote": "Anthropic study authors"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Anthropic announced it postponed pretraining its next frontier model until at least January after capabilities prompted Anthropic to postpone pretraining an internal system Model 7 (Source states Mode"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Anthropic announced it postponed pretraining its next frontier model until at least January after capabilities prompted Anthropic to postpone pretraining an internal system Model 7 (Source states Mode"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/891a234f842e927b-nearly-every-scenario-in-anthropic-s-new-paper-end-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

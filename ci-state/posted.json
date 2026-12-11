@@ -4559,5 +4559,28 @@
       "attempts": 1,
       "at": "2026-12-11T19:49:51+00:00"
     }
+  },
+  "0f232f84c1e33cc5": {
+    "threads": {
+      "platform": "threads",
+      "ok": false,
+      "skipped": "daily cap 8",
+      "attempts": 3,
+      "at": "2026-12-11T20:16:36+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-11T20:16:36+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": false,
+      "skipped": "daily cap 8",
+      "attempts": 3,
+      "at": "2026-12-11T20:16:36+00:00"
+    }
   }
 }
