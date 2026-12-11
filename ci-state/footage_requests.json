@@ -1,9 +1,4 @@
 {
-  "eed9115bfa1f2165": {
-    "query": "Google Gemini agent Workspace demo",
-    "subject": "Google is rolling out its Gemini work agent globally.",
-    "at": "2026-12-09T14:34:12+00:00"
-  },
   "0ad5d1d7b14a5266": {
     "query": "OpenAI Dots AI agent phone call",
     "subject": "OpenAI is testing an outbound phone calling feature for its Dots AI agents",
@@ -38,5 +33,15 @@
     "query": "Stable Diffusion generating photos",
     "subject": "A UK court ruled that AI model weights are not copyright violations, even if trained on protected images.",
     "at": "2026-12-10T22:18:02+00:00"
+  },
+  "b7e864da934bfd7d": {
+    "query": "ChatGPT user typing prompts",
+    "subject": "A heavy AI request uses 500 times more water than a typical ChatGPT prompt.",
+    "at": "2026-12-11T18:03:46+00:00"
+  },
+  "ab338dccaee20eb2": {
+    "query": "Qwen SVG AI model demo",
+    "subject": "Alibaba's Qwen team built an AI model that generates cartoon scenes with animation and sound entirely in code.",
+    "at": "2026-12-11T18:03:47+00:00"
   }
 }

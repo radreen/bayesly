@@ -1,0 +1,128 @@
+{
+  "id": "ab338dccaee20eb2",
+  "status": "pending_review",
+  "created_at": "2026-12-11T18:03:18+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+    "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+    "published": "2026-12-11T17:47:29+00:00",
+    "text": "Images, animation, subtitles, and a voice, all in one file that plays in any browser: Alibaba's Qwen team has an AI model writing short cartoon scenes entirely in code.\nMultimodal AI models typically map images and audio into latent spaces—internal numerical representations that are hard to interpret. With Qwen-SVG, Alibaba's Qwen-Image team instead uses code to represent text, images, video, and sound. Each element in the code specifies what gets rendered and can be edited directly. That lets Qwen-SVG treat generating all of these media as a single programming task.\nIn its blog post , the team shows examples ranging from a photo turned into a vector graphic to an animated butterfly and a cartoon scene with movement, subtitles, and a voice. Every example is available to download as an SVG file.\nQwen-SVG draws objects with paths and basic shapes, using gradients for light, shadows, and materials. Named groups keep objects and their parts together, making it easy to find a guitar's strings or a sliced orange in the code. The team says previous SVG approaches were largely limited to simple icons. Qwen-SVG, by contrast, draws interiors, street scenes, and still lifes, and converts photos into vector graphics.\nFor motion, the model uses SVG animations or CSS keyframes to move, rotate, and scale objects. For gestures, it also swaps between different drawings of the same body part—two arm positions, for instance.\nQwen-SVG handles text in two ways. For standard typesetting, a text element stores the characters along with the font, position, and spacing, keeping the words and layout editable.\nFor calligraphy, the model traces character outlines as SVG paths. Adjusting their control points changes the shape of the characters.\nFor sound, the team built a format called CodeAudio. It breaks speech, sound effects, or music into short, overlapping time windows and represents each as a sum of cosine waves. The method relies on the modified discrete cosine transform (MDCT), a technique also used by audio codecs like AAC.\nFor each window, the code specifies when it starts, how much each frequency contributes, and how loud it is. Qwen-SVG describes background noise separately across 11 frequency bands, and a JavaScript decoder reconstructs the waveform during playback.\nThe team compares the approach to the Bézier curves that give vector graphics their rounded shapes. Move a control point, and the curve changes shape. In CodeAudio, tweaking a single coefficient adjusts a specific wave: in the team's example, changing a value from -3 to -6 quadruples the amplitude of the tone at 429.7 hertz. A speech clip with just over 73,000 samples takes 107 lines of code.\nThe report covers nine tasks. Qwen-SVG generates calligraphy, images, animation, and sound from text descriptions, turns photos and videos into animated vector graphics, and combines animation and sound in a single scene. In one example, the model takes a photo and a prompt and produces an animation of a girl lowering a book into a box with a dull thud. Audio examples range from English and Chinese speech to cartoon sound effects, flute, and clarinet.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nThe team has yet to publish benchmarks or performance comparisons with other models. It hasn't released the model weights either, and it's unclear whether Alibaba plans an open-weight release at all. The report also omits details on the base model, training data, and model size. The authors see code as a possible foundation for a new paradigm in multimodal understanding and generation.\nJust under a year ago, Alibaba introduced Qwen-Image-Layered , which splits images into individually editable layers. Qwen-Image-3.0 , by contrast, still generates infographics and newspaper pages as raster images. Earlier this week, Google released Nano Banana 3 , which can split an image into up to six layers and export it as an SVG.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.09,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Alibaba's Qwen team built an AI model that generates cartoon scenes with animation and sound entirely in code.",
+    "threads_post": "Alibaba's Qwen team built an AI model that generates complete cartoon scenes—with movement and sound—entirely in code.\n\nInstead of pixel images, Qwen-SVG outputs editable code and sound equations. Alibaba says a speech clip with over 73,000 samples takes just 107 lines of code. Everything plays in a browser and stays editable.\n\nAlibaba hasn't released weights or benchmarks yet.\n\nWould you choose editable AI code over standard pixel images?",
+    "x_post": "Alibaba built an AI model that generates animated scenes with sound entirely in code.\n\nA speech clip with 73,000+ samples takes 107 lines of code, keeping every object fully editable. Weights aren't released yet.\n\nEditable code or standard pixels?",
+    "instagram_caption": "Alibaba's Qwen team built an AI model that generates complete cartoon scenes with animation and sound entirely in code.\n\nInstead of standard pixels, Qwen-SVG outputs SVG code, CSS motion, and mathematical sound equations. Alibaba says a speech clip with over 73,000 samples takes just 107 lines of code. Every path, character outline, and background noise frequency remains fully editable.\n\nThe team showed examples across nine tasks, including turning photos into animated vector graphics. However, Alibaba has not released model weights, benchmarks, or training data details yet.\n\nWould you rather have AI media generated as editable code or standard pixels?\n\n#ai #alibaba #coding #vector #svg",
+    "question": "Would you rather have AI media generated as editable code or standard pixels?",
+    "topic_tag": "AI",
+    "footage_query": "Qwen SVG AI model demo",
+    "broll_query": "vector graphics visual code",
+    "facts": [
+      "Qwen-SVG generates cartoon scenes, animation, and sound entirely in code.",
+      "A speech clip with over 73,000 samples takes 107 lines of code.",
+      "Alibaba has not released model weights, benchmarks, or training details yet."
+    ],
+    "slides": [
+      {
+        "title": "Full scenes generated in code",
+        "text": "Alibaba's Qwen-SVG generates images, animation, text, and sound as editable code in standard browser-ready SVG files."
+      },
+      {
+        "title": "Audio written as math",
+        "text": "The model turns sound into CodeAudio, where a 73,000-sample voice clip fits into just 107 lines of code."
+      },
+      {
+        "title": "Everything stays editable",
+        "text": "Creators can edit shapes, text fonts, and sound frequencies directly in the code."
+      },
+      {
+        "title": "No model weights released",
+        "text": "Alibaba showed nine tasks in a report, but hasn't published weights, benchmarks, or training data details."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Fully grounded in facts provided in the source report.",
+    "facts_used": [
+      "Alibaba's Qwen team has an AI model writing short cartoon scenes entirely in code.",
+      "Qwen-SVG, Alibaba's Qwen-Image team instead uses code to represent text, images, video, and sound.",
+      "A speech clip with just over 73,000 samples takes 107 lines of code.",
+      "The team has yet to publish benchmarks or performance comparisons with other models. It hasn't released the model weights either"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify if Alibaba releases open-weights or code repositories in subsequent updates.",
+    "card": {
+      "category": "Research",
+      "headline": "Alibaba's AI model generates full cartoon scenes entirely in code",
+      "highlight": "entirely in code",
+      "number": {
+        "value": "107",
+        "caption": "lines of code used to generate a 73,000-sample audio clip",
+        "footnote": "Source: Alibaba Qwen team report"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/ab338dccaee20eb2-alibaba-s-qwen-team-unveils-qwen-svg-an-ai-model-t-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

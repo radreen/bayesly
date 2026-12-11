@@ -1596,12 +1596,13 @@
     "message_id": 510
   },
   "b7e864da934bfd7d": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b7e864da934bfd7d-openai-s-first-usage-figures-show-that-a-tiny-slic.json",
     "reasons": [
       "image: card.number '500x' not found in the source text; number slide dropped."
     ],
     "held_at": "2026-12-11T17:49:27+00:00",
-    "message_id": 522
+    "message_id": 522,
+    "decided_at": "2026-12-11T18:03:44+00:00"
   }
 }
