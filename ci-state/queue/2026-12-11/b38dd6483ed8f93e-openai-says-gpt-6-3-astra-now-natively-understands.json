@@ -1,0 +1,114 @@
+{
+  "id": "b38dd6483ed8f93e",
+  "status": "pending_review",
+  "created_at": "2026-12-11T19:03:43+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "published": "2026-12-11T19:00:00+00:00",
+    "text": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI says GPT-6.3 Astra processes audio and video natively without splitting them into frames and transcripts.",
+    "threads_post": "OpenAI says its new GPT-6.3 Astra model perceives audio and video natively for the first time.\n\nInstead of splitting files into still images and text transcripts, it analyzes motion and sound together. OpenAI claims the model can detect tone-of-voice changes and map sounds directly to action, demonstrating it on a reconstructed tennis rally.\n\nWould you rely on native multimodal AI for video work, or stick to separate specialized tools?",
+    "x_post": "OpenAI says GPT-6.3 Astra perceives audio and video natively for the first time.\n\nIt skips splitting clips into still images and text, reading sound and motion together. OpenAI demoed it on a tennis rally.\n\nWill native video AI change how you edit?",
+    "instagram_caption": "OpenAI says its new GPT-6.3 Astra model perceives audio and video natively for the first time.\n\nInstead of breaking motion and sound into still frames and text transcripts first, the model processes video and sound directly.\n\nOpenAI claims this direct processing improves performance on creative tasks. It can detect changes in a speaker's tone of voice and better match sounds to on-screen action. In a demo video, OpenAI showed Astra reconstructing a tennis rally by tracking player and ball movements.\n\nWould you prefer native multimodal AI, or separate specialized tools for audio and video?\n\n#openai #ai #gpt #multimodal #tech",
+    "question": "Would you prefer native multimodal AI, or separate tools for audio and video?",
+    "topic_tag": "OpenAI",
+    "footage_query": "GPT-6.3 Astra tennis rally demo",
+    "broll_query": "tennis rally match",
+    "facts": [
+      "OpenAI says GPT-6.3 Astra perceives audio and video natively for the first time.",
+      "It processes video directly without converting to still images or text transcripts first.",
+      "OpenAI claims it detects speaker tone changes and aligns sound with visual action.",
+      "A demo video showed Astra reconstructing a tennis rally from player and ball movement."
+    ],
+    "slides": [
+      {
+        "title": "Native audio and video parsing",
+        "text": "OpenAI says GPT-6.3 Astra perceives audio and video natively for the first time, skipping text transcripts and still frames."
+      },
+      {
+        "title": "How direct processing works",
+        "text": "Instead of splitting files into images and text, the model reads motion and sound together to better match actions with sound."
+      },
+      {
+        "title": "Tone detection and tennis demo",
+        "text": "OpenAI claims Astra detects tone changes and showed it reconstructing a tennis rally by tracking players and ball motion."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text explicitly details model capabilities and company claims.",
+    "facts_used": [
+      "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model",
+      "can perceive audio and video natively for the first time",
+      "instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly",
+      "detect changes in a speaker's tone of voice while better understanding how sounds align with action",
+      "reconstructed a tennis rally by watching the movement of players and the ball"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet ends abruptly at 'ball and …', but core facts about native video/audio processing and the tennis rally demo are clear.",
+    "card": {
+      "category": "Models",
+      "headline": "OpenAI says GPT-6.3 Astra processes video and audio natively",
+      "highlight": "processes video and audio",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

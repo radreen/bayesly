@@ -43,5 +43,10 @@
     "query": "Qwen SVG AI model demo",
     "subject": "Alibaba's Qwen team built an AI model that generates cartoon scenes with animation and sound entirely in code.",
     "at": "2026-12-11T18:03:47+00:00"
+  },
+  "b38dd6483ed8f93e": {
+    "query": "GPT-6.3 Astra tennis rally demo",
+    "subject": "OpenAI says GPT-6.3 Astra processes audio and video natively without splitting them into frames and transcripts.",
+    "at": "2026-12-11T19:04:08+00:00"
   }
 }

@@ -1410,5 +1410,9 @@
   "0f232f84c1e33cc5": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with.json",
     "drafted_at": "2026-12-11T18:32:54+00:00"
+  },
+  "b38dd6483ed8f93e": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/b38dd6483ed8f93e-openai-says-gpt-6-3-astra-now-natively-understands.json",
+    "drafted_at": "2026-12-11T19:03:43+00:00"
   }
 }
