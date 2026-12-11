@@ -1,0 +1,117 @@
+{
+  "id": "0f232f84c1e33cc5",
+  "status": "pending_review",
+  "created_at": "2026-12-11T18:32:54+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+    "title": "Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register)",
+    "published": "2026-12-11T16:00:14+00:00",
+    "text": "In case you need someone to call it: PyTorch just won the decade-long competitive battle with TensorFlow for the future of AI development.\nWednesday's release of Google TensorFlow 2.22 came with the news that the math library will go into maintenance mode — meaning Google won't add new features.\n“For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies,” Google Product Solutions Engineer Rodney Witcher wrote in the post announcing version 2.22.\nWith Google winding down feature development, TensorFlow will join an infamously long list of projects sidelined or discontinued by the Chocolate Factory, including Google Reader (RIP), Chromecast, Picasa, Google Glass, Stadia, Google+, Google Wave, and many others.\nThe bits are housed here if anyone cares to squirrel them away for safekeeping.\nGoing forward, Google will keep TensorFlow alive to provide stability for instances currently running in production. This includes shipping critical bug and security fixes from Google and contributors in minor or patch releases.\nThe software will also be refreshed as its dependencies are updated, most notably Python.\nKeeping to Google’s proclamation, this new release features minor, expected updates. The updated TensorFlow library now supports the second-to-latest version of Python, v3.14 (a tradition to give time for Python’s C extensions to catch up). The default package supports Nvidia’s CUDA 12.5 toolkit and cuDNN 9.10 deep learning library, while a separate package supports CUDA 13.0 and cuDNN 9.12.\nGoogle did not disclose how long it will keep the library updated.\nTo write generative AI applications, users can code against the Keras API , which can distribute the work to JAX ’s array operations and transformations—or even use the Linux Foundation’s PyTorch as an underlying backend.\nOr — no hard feelings — they can run PyTorch workloads on Google's Tensor Processing Units using TorchTPU .\nTensorFlow Lite users should migrate to LiteRT , Google’s cross-platform inference runtime, the company advised.\nOriginally an internal project to replace an earlier-generation ML library, TensorFlow was unveiled in November 2015 in a white paper by Martín Abadi, Jeff Dean, and Google colleagues. The paper laid out a unified architecture for running machine learning training and inference across distributed systems.\nWith TensorFlow, data is represented as tensors (including scalars, vectors, matrices, and higher-dimensional arrays) that flow between operations in a portable computation graph, which Google designed to scale machine learning workloads across everything from mobile phones to entire datacenters.\nGoogle also developed its own custom-built hardware accelerators, the Tensor Processing Units (TPUs), to speed up neural network computations.\nThe following year, Facebook (now Meta) began developing its own ML library, PyTorch, which was publicly released in early 2017. Many data scientists and researchers gravitated toward it, thanks to its Pythonic orientation and the fact that it didn’t peskily demand entire computation graphs be defined up front (“ dynamic graphs ”).\nIn 2019, Google overhauled TensorFlow, making eager execution the default, but by then PyTorch had already gained considerable traction among AI researchers. A Google Trends query roughly depicts how TensorFlow gained interest through the early 2020s, after which it leveled off while curiosity about PyTorch continued to grow.\nIn January, Hugging Face dropped support for TensorFlow in its Transformers framework of pre-trained models. As a result, AI research company Elyadata moved TensorFlow from its “trial” to “hold” category, advising interested parties that “a migration to PyTorch should be costed and scheduled rather than deferred indefinitely.”\nSeeing the writing on the wall in 2025, Nanyang Technological University Assistant Professor Pan Xinghan wrote on Medium that “The future of deep learning is being written in PyTorch. TensorFlow isn’t the standard anymore. It’s the past.\" ®\nA rounding error for Microsoft. A big deal for open source developers\nSPONSORED FEATURE: After AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster\nPARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications\nJamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct\nGigabit networks seemed impractical, and buffer sizing debates raged for ages\nResearcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals\nBiotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies\nAcademic researchers say the prevalence of benchmark gag clauses has surged\nAI agent helps intruder raid a logistics firm and two insurers in 5 days\nAnother competing standard? More like the IEEE of agentic AI\nRepo slinger softens prompt language but leaves admins without an opt-out\nJamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct\nResearcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals\nEurope's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way\nMaybe threats, tariffs, and capricious policies aren't great for business\nCreator turns to coding assistants as AI-generated bug reports swamp small team\nClaude and kin lend a hand to computing's more unconventional projects\nNew contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban\nCommercial reality pushes for signed, sealed kernels and more\nScott Hanselman's open source Calendar and People alternatives offer somewhere to go after December 16 retirement\nThe Next Platform DevClass Blocks and Files Situation Publishing\nCookies Policy Privacy Policy Ts & Cs Do not share my personal information Your Consent Options"
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Google has put TensorFlow into maintenance mode with version 2.22, ending active feature development.",
+    "threads_post": "Google has officially put TensorFlow into maintenance mode with version 2.22.\n\nGoogle confirmed it will no longer add new features, limiting future work strictly to critical bug fixes and dependency updates. For new generative AI projects, Google now recommends JAX, Keras, or running PyTorch on TPUs via TorchTPU.\n\nAre you still running TensorFlow in production, or did you already move to PyTorch?",
+    "x_post": "Google has put TensorFlow into maintenance mode with version 2.22.\n\nNo new features will be added. Google now points developers to JAX, Keras, or PyTorch for new AI work.\n\nDid your team already move to PyTorch?",
+    "instagram_caption": "Google has put TensorFlow into maintenance mode with the release of version 2.22.\n\nGoogle confirmed it will no longer develop new features for the machine learning library, focusing resources solely on critical bug fixes, security patches, and dependency updates.\n\nFor developers building new generative AI workloads, Google now recommends using JAX, Keras, or running PyTorch directly on TPUs with TorchTPU.\n\nOriginally unveiled in 2015, TensorFlow once led machine learning workflows before PyTorch gained widespread adoption across AI research and open source tooling.\n\nAre you still running TensorFlow in production, or did you already move to PyTorch?\n\n#ai #tensorflow #pytorch #machinelearning #google",
+    "question": "Are you still running TensorFlow in production, or did you already move to PyTorch?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "machine learning code screen",
+    "facts": [
+      "Google put TensorFlow into maintenance mode with version 2.22, ending new feature work.",
+      "Future updates will focus strictly on critical bug fixes and dependency updates.",
+      "Google now recommends JAX, Keras, or PyTorch on TPUs via TorchTPU for new AI projects."
+    ],
+    "slides": [
+      {
+        "title": "TensorFlow in maintenance mode",
+        "text": "With version 2.22, Google confirmed it will stop adding new features to its decade-old machine learning library."
+      },
+      {
+        "title": "Only bug fixes from here on",
+        "text": "Google says future updates will focus exclusively on critical security fixes, bug patches, and dependency updates like Python."
+      },
+      {
+        "title": "What Google recommends now",
+        "text": "Google is directing generative AI developers toward JAX, Keras, or running PyTorch on TPUs via TorchTPU."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Directly based on Google 2.22 release notes and article details",
+    "facts_used": [
+      "Wednesday's release of Google TensorFlow 2.22 came with the news that the math library will go into maintenance mode — meaning Google won't add new features.",
+      "Google Product Solutions Engineer Rodney Witcher wrote that resources will focus exclusively on fixing critical bugs and updating dependencies.",
+      "Google recommends Keras, JAX, or TorchTPU (running PyTorch on TPUs) for generative AI work.",
+      "TensorFlow Lite users should migrate to LiteRT."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "TensorFlow 2.22 release notes confirm maintenance status; no end-of-life date was specified by Google.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google puts TensorFlow into maintenance mode",
+      "highlight": "maintenance mode",
+      "number": {
+        "value": "2.22",
+        "caption": "TensorFlow release that freezes feature development",
+        "footnote": "Announced by Google"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://image.theregister.com/5315946.jpg?imageId=5315946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-11/0f232f84c1e33cc5-google-puts-tensorflow-into-maintenance-mode-with-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
