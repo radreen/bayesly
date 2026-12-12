@@ -1,9 +1,4 @@
 {
-  "0ad5d1d7b14a5266": {
-    "query": "OpenAI Dots AI agent phone call",
-    "subject": "OpenAI is testing an outbound phone calling feature for its Dots AI agents",
-    "at": "2026-12-09T23:33:33+00:00"
-  },
   "6236e90595116915": {
     "query": "Meta Edits app video editing demo",
     "subject": "Meta is charging $4.99 a month to help video creators clear space on their phones.",
@@ -48,5 +43,10 @@
     "query": "GPT-6.3 Astra tennis rally demo",
     "subject": "OpenAI says GPT-6.3 Astra processes audio and video natively without splitting them into frames and transcripts.",
     "at": "2026-12-11T19:04:08+00:00"
+  },
+  "5500ca9b28f65598": {
+    "query": "Midjourney V9 live preview demo",
+    "subject": "Midjourney V9 can now render entire paragraphs of text and simple diagrams.",
+    "at": "2026-12-12T07:49:10+00:00"
   }
 }
