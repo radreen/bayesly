@@ -1,0 +1,110 @@
+{
+  "id": "01f5e819e21ceddc",
+  "status": "held",
+  "created_at": "2026-12-12T08:02:58+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+    "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+    "published": "2026-12-12T06:20:01+00:00",
+    "text": "Bloomberg : Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations — Huawei Technologies Co.'s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating expectations …"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Huawei says its Ascend AI chip shipments topped 1M this year, beating expectations.",
+    "threads_post": "Huawei says its Ascend AI chip shipments topped 1 million this year, beating expectations.\n\nThe company also expects its overall business scale for 2026 to pass a record $150 billion.\n\nCan Huawei's Ascend chips compete with global hardware giants?",
+    "x_post": "Huawei says its Ascend AI chip shipments topped 1M this year, beating expectations.\n\nThe company expects total 2026 business scale to top a record $150 billion.\n\nCan Ascend chips challenge Nvidia long term?",
+    "instagram_caption": "Huawei says its Ascend AI chip shipments topped 1 million this year, beating expectations.\n\nThe company says its total 2026 business scale is on track to pass a record $150 billion.\n\nCan Huawei's AI silicon compete globally in the long run?\n\n#huawei #aichips #semiconductors #ai #tech",
+    "question": "Can Ascend chips challenge global AI giants long term?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "Huawei shipped over 1M Ascend AI products in 2026",
+      "Ascend AI chip shipments beat expectations this year",
+      "Huawei expects 2026 business scale to exceed $150B"
+    ],
+    "slides": [
+      {
+        "title": "1M Ascend AI Chips",
+        "text": "Huawei says shipments of its Ascend AI computing products topped 1 million this year, beating expectations."
+      },
+      {
+        "title": "Record $150B Forecast",
+        "text": "The company expects its total business scale to pass a record $150 billion in 2026."
+      },
+      {
+        "title": "Milestone for Hardware",
+        "text": "Huawei expects its 2026 business scale to exceed a record ~$150B."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly states shipment numbers and revenue targets.",
+    "facts_used": [
+      "Huawei Technologies Co.'s shipments of its Ascend AI computing products exceeded 1 million in 2026",
+      "Ascend AI chip shipments beat expectations",
+      "Huawei expects its 2026 business scale to exceed a record ~$150B"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the numbers are company claims reported via Bloomberg.",
+    "card": {
+      "category": "Chips",
+      "headline": "Huawei shipped over 1M Ascend AI chips in 2026",
+      "highlight": "1M Ascend AI chips",
+      "number": {
+        "value": "1M",
+        "caption": "Ascend AI products shipped in 2026",
+        "footnote": "Huawei-reported via Bloomberg"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Huawei shipped over 1M Ascend AI products in 2026",
+      "Huawei expects 2026 business scale to exceed $150B"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Huawei shipped over 1M Ascend AI products in 2026",
+    "Fact-check: not in the source: Huawei expects 2026 business scale to exceed $150B"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

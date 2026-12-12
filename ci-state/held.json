@@ -1642,5 +1642,15 @@
     ],
     "held_at": "2026-12-12T07:48:57+00:00",
     "message_id": 540
+  },
+  "01f5e819e21ceddc": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/01f5e819e21ceddc-huawei-expects-its-2026-business-scale-to-exceed-a.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Huawei shipped over 1M Ascend AI products in 2026",
+      "lint: Fact-check: not in the source: Huawei expects 2026 business scale to exceed $150B"
+    ],
+    "held_at": "2026-12-12T08:03:07+00:00",
+    "message_id": 541
   }
 }
