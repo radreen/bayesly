@@ -1662,5 +1662,17 @@
     ],
     "held_at": "2026-12-12T12:17:45+00:00",
     "message_id": 543
+  },
+  "23d460a4f02acbc1": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/23d460a4f02acbc1-molmo-3-brings-open-source-3d-spatial-understandin.json",
+    "reasons": [
+      "lint: X post is 284 chars (> 280).",
+      "lint: Fact-check: not in the source: X post claim: guides robot arms",
+      "lint: Fact-check: not in the source: Slides claim: Molmo 3 picked up and placed objects more reliably than the previous version (Source says a version of Ai2's MolmoBot built on Molmo 3 picked up and placed objects more reliably than the",
+      "image: card.number '83%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-12T12:47:50+00:00",
+    "message_id": 545
   }
 }
