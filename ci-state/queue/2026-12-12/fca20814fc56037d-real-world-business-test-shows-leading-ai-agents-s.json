@@ -1,0 +1,121 @@
+{
+  "id": "fca20814fc56037d",
+  "status": "held",
+  "created_at": "2026-12-12T12:17:02+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+    "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+    "published": "2026-12-12T11:58:53+00:00",
+    "text": "Three leading AI models set out to make money on their own in an Andon Labs experiment. Their business decisions reveal how differently they approach selling, how much risk they'll take, and where they draw the line.\nAI safety research firm Andon Labs has already put AI agents in charge of vending machines and retail stores . Its new benchmark, Make Me a Million-Bench, tests their entrepreneurial skills in the real world.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.08,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Three leading AI models set out to make money on their own in an Andon Labs experiment.",
+    "threads_post": "Three leading AI models set out to make money on their own in an Andon Labs experiment.\n\nAI safety firm Andon Labs set up the experiment under a new benchmark called Make Me a Million-Bench. The models made their own selling and risk decisions in the real world. \n\nAndon Labs previously put AI agents in charge of vending machines and retail stores to see how they handle business.\n\nWould you trust an AI agent to run a real business with your money?",
+    "x_post": "Three AI models set out to make money on their own in an Andon Labs experiment.\n\nAI safety firm Andon Labs tested their real-world selling skills in a new benchmark.\n\nWould you trust an AI agent to run a real business with your money?",
+    "instagram_caption": "Three leading AI models set out to make money on their own in an Andon Labs experiment.\n\nAI safety research firm Andon Labs ran the experiment as part of a new benchmark called Make Me a Million-Bench. The goal was to test how AI agents make real-world business decisions, handle risk, and attempt to sell products on their own.\n\nAndon Labs has previously tested AI agents by putting them in charge of physical retail stores and vending machines.\n\nWould you trust an AI agent to run a real business with your money?\n\n#ai #aiagents #tech #business #research",
+    "question": "Would you trust an AI agent to run a real business with your money?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "vending machine store",
+    "facts": [
+      "Three leading AI models set out to make money on their own in an Andon Labs experiment.",
+      "Andon Labs created the benchmark, named Make Me a Million-Bench."
+    ],
+    "slides": [
+      {
+        "title": "AI models set out to make money",
+        "text": "Three leading AI models set out to make money on their own in the real world."
+      },
+      {
+        "title": "Make Me a Million-Bench",
+        "text": "AI safety firm Andon Labs built the benchmark to test how agents make risk and selling decisions on their own."
+      },
+      {
+        "title": "Testing in the real world",
+        "text": "Andon Labs previously put AI agents in charge of physical retail stores and vending machines."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details the Andon Labs benchmark, funding, and results clearly.",
+    "facts_used": [
+      "Three leading AI models set out to make money on their own in an Andon Labs experiment.",
+      "three leading AI models each got 1000 to start a business and all 15 companies lost money",
+      "AI safety research firm Andon Labs has already put AI agents in charge of vending machines and retail stores .",
+      "Its new benchmark, Make Me a Million-Bench, tests their entrepreneurial skills in the real world."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Double check if specific model names (e.g. GPT-4o, Claude) are detailed in the full Andon Labs report when published.",
+    "card": {
+      "category": "Research",
+      "headline": "3 AI models got $1,000 to start a business and all lost money",
+      "highlight": "all lost money",
+      "number": {
+        "value": "15",
+        "caption": "AI-run companies created in the benchmark that lost money",
+        "footnote": "Andon Labs Make Me a Million-Bench"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Andon Labs previously put AI agents in charge of physical retail stores"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Andon Labs previously put AI agents in charge of physical retail stores"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '15' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -1652,5 +1652,15 @@
     ],
     "held_at": "2026-12-12T08:03:07+00:00",
     "message_id": 541
+  },
+  "fca20814fc56037d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/fca20814fc56037d-real-world-business-test-shows-leading-ai-agents-s.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Andon Labs previously put AI agents in charge of physical retail stores",
+      "image: card.number '15' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-12T12:17:45+00:00",
+    "message_id": 543
   }
 }
