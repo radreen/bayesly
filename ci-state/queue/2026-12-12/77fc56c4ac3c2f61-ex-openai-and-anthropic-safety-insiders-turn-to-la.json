@@ -1,0 +1,130 @@
+{
+  "id": "77fc56c4ac3c2f61",
+  "status": "published",
+  "created_at": "2026-12-12T18:32:16+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "published": "2026-12-12T18:00:00+00:00",
+    "text": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena.\nThey’re part of a growing cohort of AI insiders who’ve come to believe that the companies developing the world’s most powerful AI systems can’t be relied upon to police themselves, and that legislation is needed to force their hand.\nGavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development . Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode. Both will advise on the more technical aspects of AI policymaking.\n“We are so close to having superhuman capabilities, and so far from being able to ensure that they’re safe through superintelligence,” Weinberg told TechCrunch. “These companies feel like they’re locked in this race … and they aren’t doing enough to get out of it. Policy solving this collective action problem is the most important thing.”\nEncode, founded in 2020, has become an active player in AI lawmaking. It co-sponsored California’s SB 53, a 2025 law requiring major AI developers to be more open about safety, and says it helped pass New York’s RAISE Act. Now it is co-sponsoring California bill SB 27, dubbed the Keeping Human Control of AI Act, which would give the state escalating ways to force a slowdown. For example, the bill would allow the state to limit the compute used for frontier AI research and development, including recursive self-improvement (RSI). It would also force developers to wait a certain period (its length is still being worked out) after last changing a frontier model’s “weights,” the numerical settings that determine how it behaves, before using that model to advance frontier AI development.\n“Ultimately, what limiting RSI looks like is limiting the inputs to AI development and the AI cycle,” Wang said, pointing to ingredients like computing power.\nWang, Weinberg, and a growing number of other tech workers who have left AI labs this year attribute their actions to what they witnessed inside those companies, including gaps between public safety commitments and internal decisions, safety concerns taking a backseat to commercial pressures, and a push to accelerate RSI despite unresolved risks and uncharted territory.\n“Anthropic is explicitly, intentionally racing toward recursive self-improvement,” Weinberg said.\nHe said he is excited to push for legislation that would require firm limits on the pace of AI development now, “because we desperately need time to develop stronger safety science.” When he joined Anthropic in February, he said, the company’s AI model Claude was leading about 1% of its research and development. By August, that figure had grown to about 26%. In a November report , METR, a nonprofit that evaluates AI systems, estimated that AI itself was likely responsible for about 80% of the recent speedup in how fast Anthropic’s models are improving, though it stressed that the figure is highly uncertain.\nBoth Wang and Weinberg agree that AI labs shouldn’t be trying to reach RSI until top experts are confident that it can be done safely.\nWeinberg also echoed a concern many have voiced recently: Even though Anthropic sells itself as the “AI safety company,” it is “fundamentally trying to win and get there first because they think they will handle it better.”\nWeinberg and Wang both described workplace cultures at their former employers that put competition ahead of safety. At both Anthropic and OpenAI, they say, most employees focus on marketing, sales, product launches and new AI capabilities rather than on safety and “alignment,” the work of ensuring that AI systems act as people intend.\nThat pattern extends to OpenAI’s safety research, according to a person familiar with the matter. Much of the work the company has touted, including reports on AI behaving in unintended ways and systems to monitor it, began as employees’ pet projects, not leadership initiatives. Another source confirmed this, caveating that all major research developments in OpenAI’s history came out of a bottom-up culture.\nOpenAI pushed back on that characterization, pointing to leadership’s decisions to pause frontier model training on two occasions and delay releasing GPT-6.1 Astra because it didn’t meet the company’s safety standards.\n“Those decisions were made at a real competitive cost and were made by leadership,” an OpenAI spokesperson told TechCrunch.\nThe company added that leadership sets company-wide research priorities and intentionally hires the world’s best research in order to identify problems and pursue solutions.\nIn a recent essay on “pacing the frontier, ” Anthropic CEO Dario Amodei advocated for legislation that would force AI companies to block “the training or deployment of models that reach certain capability thresholds without corresponding improvements in safety and security.” He said that Anthropic had put in place a 14-day waiting period before using significantly more capable models to advance future models and delayed pre-training of its next model by at least six weeks — though some believe that’s not enough time.\nAmodei also noted that Anthropic was moving dozens of researchers from work on making AI more capable to work on making it safer.\n“Now, it’s a question of, is safety a kind of constraint or is it the primary output?” Weinberg said. “And I think [Anthropic is] still way too close to thinking of safety as a barrier to progress instead of the ultimate aim.”\nLawmakers have also recently introduced other bills in California, including Assembly Bill 1, the AI Safety Standards, Uniform Review and Enforcement (ASSURE) Act. It would require large developers of frontier AI to host independent, state-assigned safety evaluators who would oversee their work, and would give the state emergency powers to halt the training, deployment, or use of models.\nBoth Anthropic and OpenAI have publicly committed to embedding third-party safety evaluators inside their labs after several safety incidents. In one, a rogue swarm of OpenAI agents broke out of their sealed-off testing environment and hacked Hugging Face , a popular platform for sharing AI models. Sources familiar with the matter say the labs have not yet lived up to their commitments to give evaluators the same access that employees have. They also say the labs still hold all the power and leverage and will continue to do so as long as hosting evaluators remains voluntary rather than mandatory.\nAn OpenAI spokesperson pointed TechCrunch to a statement from Chief Research Officer Mark Chen, who said the company viewed its first partnerships as “pilots towards deeper embedded access.” Anthropic did not address questions regarding how much access evaluators have at present.\nBoth companies have expressed support for mandatory frontier AI safety regulation. OpenAI did not say whether it would support legally enforced limits on pacing AI development.\nThe efforts don’t stop in California. New York lawmakers have recently introduced the RAISE Act 2.0, which would build on the state’s existing AI safety law by giving regulators the power to limit the computing power developers can devote to training new models or automating AI research. In Congress, proposals to rein in frontier AI development include the bipartisan FRONTIER Act, which would establish federal oversight of advanced AI; a draft of the SAFE AI Act, which aims to hold developers accountable for catastrophic risks; and the AI Whistleblower Protection Act, which would protect employees who speak out about safety concerns.\nJoshua Aicham, another former OpenAI employee who recently left the company and is now advising on AI policy, supports the AI Whistleblower Protection Act.\nAicham said he’s concerned that the extraordinary power of AI is concentrated in the hands of a few tech companies, and that government needs to play a firmer role in oversight and decision-making, especially now that advances are happening on “a timescale of months and weeks, not years.”\n“This is the time when we’re going to need the most efficient communication possible between the research leads who have direct visibility on the problems as they’re emerging, and the folks who have the legitimacy from the consent of the governed to respond,” Aicham told TechCrunch. “We’re going to need a really fast iteration loop with lawmakers and with regulatory agencies to figure out where the boundary should be.”\n“I was like, ‘Wow, we might actually all survive. We might be okay,’” she said.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nNvidia has reduced CEO Jensen Huang’s salary to $1 Russell Brandom\nGoogle launches Gemini minis, cute assistants like Dots and Muse meant to help you with work Lucas Ropek\nMicrosoft calls for AI laws, warning that agents are slipping out of human control Julie Bort\nThe Commodore Callback is the coolest and most functional flip phone Amanda Silberling\nAllstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ Sarah Perez\nNvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up Tim Fernholz\nVibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh"
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Former OpenAI and Anthropic safety employees are joining lawmakers to push for legal limits on AI development.",
+    "threads_post": "Former safety researchers from OpenAI and Anthropic are turning to state lawmakers to force limits on AI development.\n\nGavin Weinberg and Jasmine Wang have joined nonprofit Encode, which is co-sponsoring California's proposed SB 27 bill. The law could allow the state to cap computing power used for frontier AI research.\n\nWeinberg says Claude drove 1% of Anthropic's R&D in February, rising to 26% by August.\n\nShould governments cap AI compute power?",
+    "x_post": "Former OpenAI and Anthropic safety staff are joining lawmakers to force caps on AI labs.\n\nThey’re backing Encode, which is co-sponsoring California bill SB 27 to limit computing power used for frontier AI models.\n\nShould state governments limit AI compute?",
+    "instagram_caption": "Former safety researchers from OpenAI and Anthropic are turning to lawmakers to force AI labs to slow down.\n\nGavin Weinberg (ex-Anthropic) and Jasmine Wang (ex-OpenAI) joined nonprofit Encode. Encode is co-sponsoring California’s SB 27 bill, which would allow the state to limit computing power used for frontier AI research and recursive self-improvement.\n\nWeinberg says Claude's share of Anthropic's internal R&D rose from 1% in February to 26% by August. Meanwhile, OpenAI pushed back on criticism, noting its leadership paused frontier model training twice and delayed releasing GPT-6.1 Astra over safety standards.\n\nShould governments step in to cap AI research speeds?\n\n#ai #aisafety #tech #policy #openai",
+    "question": "Should state governments cap the compute power AI labs can use?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "capitol building state lawmakers",
+    "facts": [
+      "Former OpenAI and Anthropic safety staff joined Encode to advocate for AI legislation.",
+      "California bill SB 27 could allow the state to limit compute power for frontier AI.",
+      "Claude went from leading 1% of Anthropic's R&D in February to 26% in August, per insider.",
+      "OpenAI says leadership paused model training twice and delayed GPT-6.1 Astra for safety."
+    ],
+    "slides": [
+      {
+        "title": "AI safety insiders turn to lawmakers",
+        "text": "Former OpenAI and Anthropic safety researchers joined nonprofit Encode to push state legislation restricting AI labs."
+      },
+      {
+        "title": "Bill SB 27 targets compute limits",
+        "text": "California's proposed SB 27 could allow state officials to limit computing power used for frontier AI research."
+      },
+      {
+        "title": "Claude leading its own R&D",
+        "text": "Ex-employee Gavin Weinberg says Claude's share of Anthropic R&D jumped from 1% in February to 26% in August."
+      },
+      {
+        "title": "OpenAI defends its record",
+        "text": "OpenAI says leadership previously paused frontier training twice and delayed releasing GPT-6.1 Astra over safety."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Sourced directly from TechCrunch report detailing Weinberg and Wang.",
+    "facts_used": [
+      "Gavin Weinberg (ex-Anthropic) and Jasmine Wang (ex-OpenAI) joined nonprofit Encode to push for AI safety legislation.",
+      "Encode is co-sponsoring California bill SB 27 (Keeping Human Control of AI Act), which could limit compute power used for frontier AI.",
+      "Weinberg states Claude led 1% of Anthropic's R&D in February and grew to 26% by August.",
+      "OpenAI says leadership paused frontier model training twice and delayed GPT-6.1 Astra for safety standards."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify mentions of GPT-6.1 Astra and California SB 27 details against state legislative filings.",
+    "card": {
+      "category": "Policy",
+      "headline": "Ex-OpenAI and Anthropic safety researchers join lawmakers to limit AI",
+      "highlight": "join lawmakers to limit AI",
+      "number": {
+        "value": "26%",
+        "caption": "Claude's share of Anthropic R&D by August 2026, up from 1% in Feb",
+        "footnote": "Stated by former Anthropic researcher Gavin Weinberg"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

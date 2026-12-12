@@ -1466,5 +1466,9 @@
   "f8f29f089046b119": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/f8f29f089046b119-openai-google-and-anthropic-rely-on-the-same-small.json",
     "drafted_at": "2026-12-12T13:16:57+00:00"
+  },
+  "77fc56c4ac3c2f61": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-12/77fc56c4ac3c2f61-ex-openai-and-anthropic-safety-insiders-turn-to-la.json",
+    "drafted_at": "2026-12-12T18:32:16+00:00"
   }
 }
