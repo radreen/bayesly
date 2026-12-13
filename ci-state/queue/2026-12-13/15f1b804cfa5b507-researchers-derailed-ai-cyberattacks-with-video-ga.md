@@ -1,6 +1,6 @@
 # REVIEW: Researchers derailed AI cyberattacks with video games
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Verge AI (press, reliability 0.75)
 - Link: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
 - Published: 2026-12-12T19:13:02+00:00

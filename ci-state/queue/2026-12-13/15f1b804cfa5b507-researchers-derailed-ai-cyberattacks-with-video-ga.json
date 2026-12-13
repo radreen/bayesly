@@ -1,6 +1,6 @@
 {
   "id": "15f1b804cfa5b507",
-  "status": "held",
+  "status": "published",
   "created_at": "2026-12-13T15:04:22+00:00",
   "model": "gemini-3.8-flash",
   "source": {
@@ -81,33 +81,56 @@
     "Fact-check: not in the source: The slides claim that interactive games proved capable of exhausting the operating time of attacking bots (not stated in the source text)."
   ],
   "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507.phone0.mp4",
+      "credit": "DFHack Replay Depository",
+      "duration": 9.033333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507.phone1.mp4",
+      "credit": "DFHack Replay Depository",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507.phone2.mp4",
+      "credit": "DFHack Replay Depository",
+      "duration": 9.033333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: DFHack Replay Depository",
   "article_images": [],
-  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+  "page_shot": null,
   "slide_media": [
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507.phone0.mp4",
+      "credit": "Video: DFHack Replay Depository"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507.phone1.mp4",
+      "credit": "Video: DFHack Replay Depository"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
-      "credit": ""
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507.phone2.mp4",
+      "credit": "Video: DFHack Replay Depository"
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
       "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-04.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-02.png",

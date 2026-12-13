@@ -1,0 +1,125 @@
+{
+  "id": "644278471c36e875",
+  "status": "pending_review",
+  "created_at": "2026-12-13T18:17:30+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "published": "2026-12-13T15:46:31+00:00",
+    "text": "Anthropic CEO Dario Amodei said some chip and software executives underestimate how unpredictable artificial intelligence systems can be, according to a preview of CBS' \"60 Minutes\" interview.\n\"This is a more complex and unpredictable technology,\" he said in a taped interview that is set to air Sunday night. \"I have tried to get across to these people who come from the traditional technology world that this technology is different in kind.\"\nTech industry leaders, such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg , need to develop an ethos of deep concern for safety and a commitment to doing things the right way in the world of AI, he said.\nAnthropic and other AI companies have been under pressure to address safety concerns in recent months, particularly as researchers warn of the technology's potential to cause catastrophic harm .\nLast week, Anthropic said it expanded its cyber safeguards to restrict the use of its Claude AI models to \"break widely used cryptography deployed in real-world systems\" and added safeguards to select models.\nOn Nov. 30, Amodei published an essay outlining five principles that could help shape future AI legislation, including risk assessment requirements for all commercially released models, and embedded evaluators from outside the company to assess whether safety practices and risk controls are adequate and operate as described.\nWhen asked if he thinks President Donald Trump fully understands the concerns about AI safety, Amodei said, \"Something he said I thought was very right was, he said, 'super Intelligence is going to be really super.'\" Amodei then added, \"I think it's a little too super.\"\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Anthropic CEO Dario Amodei says AI technology is unpredictable and traditional tech leaders underestimate the risks.",
+    "threads_post": "Anthropic CEO Dario Amodei says tech executives underestimate how unpredictable AI systems really are.\n\nIn a 60 Minutes preview, Amodei called on Meta CEO Mark Zuckerberg and Nvidia CEO Jensen Huang to prioritize safety, arguing AI is \"different in kind\" from traditional software.\n\nAnthropic recently expanded safeguards to restrict Claude models from breaking real-world cryptography.\n\nDo traditional tech leaders take AI risks seriously enough?",
+    "x_post": "Anthropic CEO Dario Amodei says tech leaders underestimate how unpredictable AI is.\n\nIn a 60 Minutes preview, he urged Nvidia’s Jensen Huang and Meta’s Mark Zuckerberg to prioritize safety.\n\nAre tech leaders underestimating AI risks?",
+    "instagram_caption": "Anthropic CEO Dario Amodei says traditional tech leaders underestimate how unpredictable AI technology can be.\n\nIn a preview of a CBS 60 Minutes interview, Amodei specifically called on Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg to develop a deep commitment to AI safety. He stressed that AI is different in kind from traditional tech.\n\nThe warning comes as Anthropic expanded cyber safeguards to stop its Claude models from breaking real-world cryptography. Amodei also published five principles for future AI legislation, calling for risk assessments and external evaluators on commercial models.\n\nDo tech executives underestimate AI risks, or are safety warnings overblown?\n\n#ai #anthropic #aisafety #tech #nvidia",
+    "question": "Do tech leaders underestimate AI risks, or are safety warnings overblown?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Anthropic CEO Dario Amodei says AI is far more unpredictable than traditional tech.",
+      "Amodei called on Meta CEO Mark Zuckerberg and Nvidia CEO Jensen Huang to focus on safety.",
+      "Anthropic restricted Claude models from breaking real-world cryptography systems."
+    ],
+    "slides": [
+      {
+        "title": "AI is unpredictable",
+        "text": "Anthropic CEO Dario Amodei warns tech executives underestimate how unpredictable AI systems can be."
+      },
+      {
+        "title": "Calling out tech CEOs",
+        "text": "Amodei called on Meta CEO Mark Zuckerberg and Nvidia CEO Jensen Huang to focus on safety."
+      },
+      {
+        "title": "Claude safeguards expanded",
+        "text": "Anthropic restricted Claude models from breaking real-world cryptography systems."
+      },
+      {
+        "title": "Push for AI legislation",
+        "text": "Amodei proposed five principles for AI policy, including external evaluators for commercial models."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts drawn directly from the provided CNBC source text.",
+    "facts_used": [
+      "Anthropic CEO Dario Amodei said some chip and software executives underestimate how unpredictable artificial intelligence systems can be",
+      "CBS 60 Minutes interview set to air Sunday night",
+      "Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg need to develop an ethos of deep concern for safety",
+      "Anthropic expanded its cyber safeguards to restrict Claude AI models from breaking widely used cryptography",
+      "Amodei published an essay outlining five principles for future AI legislation"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a preview of a 60 Minutes interview. Quotes attributed directly to Amodei's CBS interview preview and essay.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic CEO warns tech leaders underestimate AI risks",
+      "highlight": "underestimate AI risks",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108269268-1771956503109-gettyimages-2261589230-INDIA_ANTHROPIC.jpeg?v=1778093790&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/644278471c36e875-anthropic-ceo-amodei-says-ai-technology-is-unpredi-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
