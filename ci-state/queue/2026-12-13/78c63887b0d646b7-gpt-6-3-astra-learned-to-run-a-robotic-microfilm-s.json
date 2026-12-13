@@ -1,0 +1,131 @@
+{
+  "id": "78c63887b0d646b7",
+  "status": "pending_review",
+  "created_at": "2026-12-13T14:47:02+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+    "published": "2026-12-13T14:35:39+00:00",
+    "text": "OpenAI's GPT-6.3 Astra can operate a ScanPro 3000 robotic microfilm scanner on its own.\nHistorian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use. It could wind the film forward and backward and adjust the focus, zoom, brightness, and contrast.\nThe model wrote its own script to optimize how it controlled the scanner, then created a reusable \"skill\" so it could skip the learning process on future runs, Humphries writes .\nThe system took about 3.7 seconds per page, making it considerably faster than a human. It scanned a typical reel in under two hours. Humphries says the results were error-free: every image was properly focused and adjusted, and Astra gave the files meaningful names and organized them into folders that reflected the contents of the reel. At the end of a reel, Astra followed exactly the right procedure: it asked Humphries to pull back the film carrier so the film could be rewound safely.\nThe cost is low under OpenAI's subsidized subscription. According to Humphries' Codex logs, scanning one reel used about 5 million tokens, the equivalent of roughly 50 cents. At that rate, the $100 monthly plan could cover about 200 reels, or 200,000 images, per month.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nBetween 2014 and 2017, Humphries had students at the Laurier Centre for the Study of Canada manually scan 10 million pages of Canadian pension records from World War I. He'd rather have students analyze the documents than do the repetitive work of scanning them.\nHumphries sees the test as a first step toward using AI agents for hands-on work in archives. That shift, he says, could make many digitization projects financially feasible for the first time. But he stresses that human historians will still play the most important role in interpreting the past.\nOpenAI rival Anthropic and the HHMI Janelia Research Campus recently unveiled a research preview of the Model Hardware Standard (MHS). The standard works across models and uses common drivers, natural-language device descriptions, and interfaces such as MCP to let AI agents control microscopes, liquid handlers, and robotic arms in parallel .\nMHS requires programmable device interfaces. Humphries, by contrast, used the \"universal interface\" of Computer Use to operate his scanner: he simply let the system control the computer. That approach is working increasingly well and applies to a much wider range of situations than conventional interfaces, which may need to be set up and configured first. But it also raises new privacy and cybersecurity concerns.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "GPT-6.3 Astra learned to operate a robotic microfilm scanner in 20 minutes via Computer Use.",
+    "threads_post": "OpenAI's GPT-6.3 Astra learned to operate a robotic microfilm scanner on its own in about 20 minutes.\n\nHistorian Mark Humphries tested the model via Computer Use. Astra adjusted focus, zoom, and contrast, wrote its own script to speed up controls, and processed pages at 3.7 seconds each. Humphries says scanning a full reel took under two hours and cost roughly 50 cents in tokens.\n\nWould you trust an AI agent to run your desktop, or is the risk too high?",
+    "x_post": "OpenAI's GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes.\n\nIt scanned pages at 3.7 seconds each, wrote its own control script, and cost about 50 cents a reel.\n\nWould you trust an AI agent with full computer access?",
+    "instagram_caption": "OpenAI's GPT-6.3 Astra learned to operate a robotic microfilm scanner on its own in about 20 minutes.\n\nHistorian Mark Humphries tested the model on difficult microfilm reels. Using Computer Use, Astra adjusted focus, zoom, and brightness, then wrote its own script to optimize scanner controls.\n\nHumphries says the run was error-free, scanning a full reel in under two hours at 3.7 seconds per page. The run used about 5 million tokens, costing roughly 50 cents on a subsidized plan.\n\nUnlike hardware standards that require programmable device interfaces, Astra operated standard desktop software directly—though Humphries notes that universal computer access raises new privacy and cybersecurity questions.\n\nWould you trust an AI agent to run your desktop, or is the security risk too high?\n\n#ai #openai #gpt #automation #robotics",
+    "question": "Would you trust an AI agent to run your desktop, or is the security risk too high?",
+    "topic_tag": "OpenAI",
+    "footage_query": "ScanPro 3000 microfilm scanner demo",
+    "broll_query": "microfilm scanner reel",
+    "facts": [
+      "Astra learned to control a ScanPro 3000 microfilm scanner in about 20 minutes.",
+      "The model scanned pages at 3.7 seconds each, finishing a reel in under two hours.",
+      "Scanning one reel used about 5 million tokens, costing roughly 50 cents."
+    ],
+    "slides": [
+      {
+        "title": "AI runs microfilm hardware",
+        "text": "OpenAI's GPT-6.3 Astra learned to operate a ScanPro 3000 robotic scanner in about 20 minutes using Computer Use."
+      },
+      {
+        "title": "Self-optimized controls",
+        "text": "The model wrote its own script to optimize scanner controls and built a reusable skill for future runs."
+      },
+      {
+        "title": "3.7 seconds per page",
+        "text": "Astra scanned reels in under two hours error-free, adjusting focus, zoom, and brightness on every frame."
+      },
+      {
+        "title": "50 cents per reel",
+        "text": "At roughly 5 million tokens per reel, a $100 monthly plan could cover around 200 reels or 200,000 images."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Detailed report citing testing data from historian Mark Humphries.",
+    "facts_used": [
+      "GPT-6.3 Astra can operate a ScanPro 3000 robotic microfilm scanner on its own",
+      "Mark Humphries tested the model and it learned in about 20 minutes via Computer Use",
+      "Astra adjusted focus, zoom, brightness, and contrast",
+      "Model wrote its own script and created a reusable skill",
+      "Took about 3.7 seconds per page and scanned a typical reel in under two hours",
+      "Scanning one reel used about 5 million tokens, roughly 50 cents",
+      "$100 monthly plan could cover about 200 reels or 200,000 images",
+      "Universal interface of Computer Use raises privacy and cybersecurity concerns"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All figures and performance metrics come directly from Mark Humphries' reported test logs in the source.",
+    "card": {
+      "category": "Models",
+      "headline": "GPT-6.3 Astra runs robotic microfilm scanner in 20 minutes",
+      "highlight": "robotic microfilm scanner",
+      "number": {
+        "value": "3.7",
+        "caption": "Seconds per page Astra took to scan microfilm",
+        "footnote": "Reported by historian Mark Humphries"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

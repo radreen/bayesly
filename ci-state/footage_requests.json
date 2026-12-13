@@ -1,34 +1,4 @@
 {
-  "6236e90595116915": {
-    "query": "Meta Edits app video editing demo",
-    "subject": "Meta is charging $4.99 a month to help video creators clear space on their phones.",
-    "at": "2026-12-10T17:49:00+00:00"
-  },
-  "943cb21e642c292e": {
-    "query": "Gemini Transcribe Live demo",
-    "subject": "Google launched Gemini Transcribe 1 and Transcribe Live 1, supporting 8-hour recordings and 1,000 custom glossary terms.",
-    "at": "2026-12-10T18:49:14+00:00"
-  },
-  "a53e8e7f73d08fa6": {
-    "query": "Gemini Notebook research tool",
-    "subject": "Google claims the latest update to Gemini Notebook reduces AI hallucinations by 93%.",
-    "at": "2026-12-10T20:33:21+00:00"
-  },
-  "d1ff52a4f4d8acc2": {
-    "query": "TESS space telescope animation",
-    "subject": "A researcher used Claude to find a dwarf planet candidate in under five hours.",
-    "at": "2026-12-10T21:17:53+00:00"
-  },
-  "24b8c0919877ca77": {
-    "query": "Instinct AI app demo",
-    "subject": "AI agent Instinct is launching a standalone app, expanding to Android, and taking up to 30% on transaction deals.",
-    "at": "2026-12-10T22:03:47+00:00"
-  },
-  "b276a875d4d0c0e5": {
-    "query": "Stable Diffusion generating photos",
-    "subject": "A UK court ruled that AI model weights are not copyright violations, even if trained on protected images.",
-    "at": "2026-12-10T22:18:02+00:00"
-  },
   "b7e864da934bfd7d": {
     "query": "ChatGPT user typing prompts",
     "subject": "A heavy AI request uses 500 times more water than a typical ChatGPT prompt.",
@@ -48,5 +18,10 @@
     "query": "Midjourney V9 live preview demo",
     "subject": "Midjourney V9 can now render entire paragraphs of text and simple diagrams.",
     "at": "2026-12-12T07:49:10+00:00"
+  },
+  "78c63887b0d646b7": {
+    "query": "ScanPro 3000 microfilm scanner demo",
+    "subject": "GPT-6.3 Astra learned to operate a robotic microfilm scanner in 20 minutes via Computer Use.",
+    "at": "2026-12-13T14:48:14+00:00"
   }
 }

@@ -1498,5 +1498,9 @@
   "e312fcc5c2ec2d03": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/e312fcc5c2ec2d03-messy-open-ended-tasks-might-not-be-the-permanent.json",
     "drafted_at": "2026-12-13T14:04:51+00:00"
+  },
+  "78c63887b0d646b7": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/78c63887b0d646b7-gpt-6-3-astra-learned-to-run-a-robotic-microfilm-s.json",
+    "drafted_at": "2026-12-13T14:47:02+00:00"
   }
 }
