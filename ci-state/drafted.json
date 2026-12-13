@@ -1490,5 +1490,13 @@
   "697858ac0b67e3aa": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/697858ac0b67e3aa-math-professor-calls-openai-s-new-extended-riemann.json",
     "drafted_at": "2026-12-13T12:05:00+00:00"
+  },
+  "weekly-2026-w50": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/weekly-2026-w50-ai-this-week-in-5-facts-2026-w50.json",
+    "drafted_at": "2026-12-13T14:03:13+00:00"
+  },
+  "e312fcc5c2ec2d03": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/e312fcc5c2ec2d03-messy-open-ended-tasks-might-not-be-the-permanent.json",
+    "drafted_at": "2026-12-13T14:04:51+00:00"
   }
 }
