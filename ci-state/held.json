@@ -1712,5 +1712,26 @@
     ],
     "held_at": "2026-12-13T14:05:18+00:00",
     "message_id": 562
+  },
+  "c2a75195b58c6bc3": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Nvidia says its new AI agents can delete up to 59% of a software project's code (the source states it cuts the amount of code by 45 to 59 percent, not that it 'deletes' up to 59%)",
+      "lint: Fact-check: not in the source: Nvidia claims its new AI agents can delete up to 59% of a codebase",
+      "lint: Fact-check: not in the source: Nvidia claims its new AI agents can delete up to 59% of a software project's code",
+      "image: card.number '59%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-13T15:32:41+00:00",
+    "message_id": 566
+  },
+  "15f1b804cfa5b507": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The slides claim that interactive games proved capable of exhausting the operating time of attacking bots (not stated in the source text)."
+    ],
+    "held_at": "2026-12-13T15:33:01+00:00",
+    "message_id": 567
   }
 }

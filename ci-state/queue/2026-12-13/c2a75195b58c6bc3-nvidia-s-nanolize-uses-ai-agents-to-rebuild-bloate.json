@@ -1,0 +1,139 @@
+{
+  "id": "c2a75195b58c6bc3",
+  "status": "held",
+  "created_at": "2026-12-13T15:32:13+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "published": "2026-12-13T15:08:42+00:00",
+    "text": "Nvidia wants coding agents to rewrite bloated software from scratch and cut the amount of code by an average of 45 to 59 percent. To do that, it keeps the agent that writes the code strictly separate from the one that designs the tests.\nMany software projects have grown over the years, accumulating optional features, compatibility layers, and helper functions scattered across the codebase. AI-generated code is speeding up that growth, a team at Nvidia Research writes.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.13,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia says its new AI agents can delete up to 59% of a software project's code by rebuilding it from scratch.",
+    "threads_post": "Nvidia says its new AI agents can delete up to 59% of a software project's code by rebuilding it from scratch.\n\nThe system targets bloated codebases filled with old compatibility layers and extra features. To do that, Nvidia keeps the agent that writes code separate from the one that designs the tests.\n\nWould you trust an AI to delete half your codebase and rewrite the rest?",
+    "x_post": "Nvidia claims its new AI agents can delete up to 59% of a codebase by rewriting it from scratch.\n\nThe system uses one AI to write code and a separate one to design tests.\n\nIs cutting bloat worth the risk of a full rewrite?",
+    "instagram_caption": "Nvidia claims its new AI agents can delete up to 59% of a software project's code by rebuilding it from scratch.\n\nThe tool targets \"bloated\" software that has grown too large with extra features and old compatibility layers. Nvidia Research notes that AI-generated code is actually making this growth faster.\n\nThey use two separate agents: one to write the code and a different one to design the tests.\n\nWould you trust an AI to delete half your codebase?\n\n#nvidia #ai #softwareengineering #coding",
+    "question": "Would you trust an AI to delete half your codebase and rewrite the rest?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Nvidia Nanolize AI agents coding",
+    "broll_query": "scrolling computer code",
+    "facts": [
+      "Nvidia says AI agents can cut code volume by 45% to 59% on average.",
+      "The system rebuilds bloated software from scratch using AI agents.",
+      "It keeps the coding agent and the testing agent strictly separate."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia AI Coding Agents",
+        "text": "Nvidia wants AI agents to rewrite bloated software from scratch."
+      },
+      {
+        "title": "The Bloat Problem",
+        "text": "Projects accumulate extra features and compatibility layers over time. Nvidia says AI-generated code is making this growth faster."
+      },
+      {
+        "title": "59% Less Code",
+        "text": "Nvidia claims the system can cut the total amount of code by an average of 45 to 59 percent."
+      },
+      {
+        "title": "How it works",
+        "text": "The system keeps the agent writing the code separate from the one designing the tests."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source is concise and all claims are directly supported by the text.",
+    "facts_used": [
+      "cut the amount of code by an average of 45 to 59 percent",
+      "keeps the agent that writes the code strictly separate from the one that designs the tests",
+      "AI-generated code is speeding up that growth",
+      "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is short but contains specific percentages and a named project (Nanolize).",
+    "card": {
+      "category": "Research",
+      "headline": "Nvidia Nanolize can delete 59% of a project's code",
+      "highlight": "delete 59% of",
+      "number": {
+        "value": "59%",
+        "caption": "maximum average code reduction",
+        "footnote": "Nvidia Research"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Nvidia says its new AI agents can delete up to 59% of a software project's code (the source states it cuts the amount of code by 45 to 59 percent, not that it 'deletes' up to 59%)",
+      "Nvidia claims its new AI agents can delete up to 59% of a codebase",
+      "Nvidia claims its new AI agents can delete up to 59% of a software project's code"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Nvidia says its new AI agents can delete up to 59% of a software project's code (the source states it cuts the amount of code by 45 to 59 percent, not that it 'deletes' up to 59%)",
+    "Fact-check: not in the source: Nvidia claims its new AI agents can delete up to 59% of a codebase",
+    "Fact-check: not in the source: Nvidia claims its new AI agents can delete up to 59% of a software project's code"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '59%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
