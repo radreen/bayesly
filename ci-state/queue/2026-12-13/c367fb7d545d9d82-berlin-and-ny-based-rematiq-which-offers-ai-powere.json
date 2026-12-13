@@ -1,0 +1,133 @@
+{
+  "id": "c367fb7d545d9d82",
+  "status": "published",
+  "created_at": "2026-12-13T06:47:23+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
+    "title": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
+    "published": "2026-12-13T06:40:02+00:00",
+    "text": "(function(){window.mc4wp=window.mc4wp||{listeners:[],forms:{on:function(evt,cb){window.mc4wp.listeners.push({event:evt,callback:cb})}}}})() Email address:\nBy clicking submit, you agree to share your email address with TFN to receive marketing, updates, and other emails from the site owner. Use the unsubscribe link in the emails to opt out at any time.\nBy clicking submit, you agree to share your email address with TFN to receive marketing, updates, and other emails from the site owner. Use the unsubscribe link in the emails to opt out at any time.\nBerlin-based REMATIQ , an AI-native product compliance platform, has raised $23 million in Series A financing, co-led by Acton Capital and Karma Ventures, with participation from existing investors Project A, Amino Collective and HelloWorld. It follows a €5.4 million seed round led by Project A in April 2025.\nThe company plans to use the capital to expand in the United States, grow its commercial and technical teams, and accelerate development of its AI platform. It also intends to extend its technology beyond regulatory documentation into manufacturing, quality management and post-market activities.\nAccording to REMATIQ, life sciences companies spend an estimated $300 billion annually on documentation and related compliance activities. Many still depend on fragmented enterprise systems and manual processes to manage regulatory requirements.\nThe complexity is clearest in medical technology. A single implantable device, such as a pacemaker, can involve up to 15,000 requirements and thousands of pages of supporting documentation. Engineers and researchers can spend as much as half their time on documentation instead of developing products.\nA missed regulatory requirement can also be costly. For REMATIQ co-founder and CEO David Boutellier , the problem is personal.\n“I started my first medtech company in 2015 and saw firsthand how a single missed regulatory requirement could delay a product launch by more than nine months. We founded REMATIQ because we believe regulatory complexity should never stand in the way of medical innovation,” said Boutellier.\nFounded in 2023, REMATIQ was established by entrepreneurs with experience in medical technology and enterprise AI. It is headquartered in Berlin and New York. The company describes its product as a system for certainty in life sciences, connecting regulatory, product and quality information across the development process.\nIts platform combines AI agents with a proprietary knowledge graph, a life sciences ontology, a traceability engine and governance infrastructure. The agents interpret structured product information, evaluate regulatory requirements, automate documentation and support compliance decisions, with audit trails and controls built for regulated environments.\nThe platform follows a GxP-validated approach, meeting the accuracy, reproducibility, explainability and change-control requirements of pharmaceutical and medical technology operations.\nAccording to the company, customers have reported efficiency improvements of up to 93% in regulatory intelligence workflows, while AI accuracy has exceeded 98%. These are company-reported figures.\n“AI models are now powerful enough to transform these processes, but the challenge has been deploying them safely and reliably in highly regulated environments,” said Florian Scherer , co-founder and CTO of REMATIQ.\nLess than three years after its founding, REMATIQ counts Novartis, Johnson & Johnson, B. Braun, Philips and Siemens Healthineers as customers. The platform is deployed across regulatory affairs, research and development, manufacturing and quality management. Companies can start with individual use cases and expand across departments.\n“Regulatory complexity continues to grow, driven by new regulatory frameworks, increasingly detailed documentation requirements, and diverging regulations across the globe. This places a significant burden on quality professionals and engineers who must identify applicable requirements and ensure their implementation in products, quality management systems, and documentation. Overlooking critical requirements can significantly delay product launches and patient access to innovations. At Siemens Healthineers, we have been pioneering the use of AI since the technology first emerged, whether through in-house development or external partners, and we believe that AI solutions like REMATIQ’s are effective tools to address this challenge,” said Holger Schmidt , Chief Quality Officer of Siemens Healthineers.\nSpecialist startups are also using AI to ease the regulatory burden in medical technology. Vienna- and Cambridge-based Ketryx raised a $39 million Series B led by Transformation Capital in September 2025 for AI compliance agents that automate regulatory documentation and track traceability. FormlyAI raised a $2 million seed round led by Heal Capital in September 2025 to combine compliance software with expert consulting. London-based Assuric raised £2 million, led by Eka Ventures, in December 2026 to apply AI agents to clinical safety and data protection for healthtech companies.\nThe new investment will help REMATIQ strengthen its commercial and technical operations in the United States, where it sees an opportunity to serve more pharmaceutical and medical technology companies.\n“We’re in the middle of the biggest adoption waves of AI agents in life sciences. What we’ve seen in industries such as legal services and customer support is now beginning to happen in healthcare and life sciences. The leaders will be those who can deploy these systems in complex enterprise environments. After seeing REMATIQ’s technology and enterprise deployments, we were convinced of its potential to transform the industry,” said Julius Lühr , Partner at Acton Capital.\nThe longer-term ambition goes beyond regulatory documentation: an integrated compliance platform that covers every stage of a medical product’s lifecycle, from first requirements through manufacturing, quality management and post-market activities.\nBy clicking submit, you agree to share your email address with TFN to receive marketing, updates, and other emails from the site owner. Use the unsubscribe link in the emails to opt out at any time."
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A single pacemaker requires up to 15,000 regulatory requirements, and Rematiq just raised $23M to automate that paperwork with AI.",
+    "threads_post": "Building a single pacemaker can require up to 15,000 regulatory requirements, eating up half of an engineer's work hours.\n\nRematiq just raised $23M to tackle life sciences compliance with AI agents. The startup claims it cuts regulatory workflow times by up to 93%, with clients like Johnson & Johnson, Siemens Healthineers, and Novartis already on board.\n\nWould you trust AI agents to handle critical medical compliance?",
+    "x_post": "A single pacemaker can require up to 15,000 regulatory rules.\n\nRematiq just raised $23M to automate that paperwork with AI, signing clients like Siemens and J&J.\n\nWould you trust AI with medical compliance?",
+    "instagram_caption": "Building a single pacemaker can require up to 15,000 regulatory requirements and thousands of pages of paperwork.\n\nEngineers in medical technology often spend up to half their working hours on documentation rather than developing products. According to Rematiq's CEO, missing just one requirement can delay a product launch by more than nine months.\n\nRematiq just raised a $23 million Series A to automate that process using AI agents. The company claims its platform improves workflow efficiency by up to 93% with over 98% accuracy. Its customer roster already includes Johnson & Johnson, Novartis, Philips, and Siemens Healthineers.\n\nWould you trust AI agents to manage life sciences compliance, or is the risk of error too high?\n\n#ai #medtech #healthtech #venturecapital",
+    "question": "Would you trust AI agents to manage life sciences compliance?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "medical device laboratory",
+    "facts": [
+      "A single pacemaker can involve up to 15,000 regulatory requirements.",
+      "Medtech engineers can spend as much as half their time on documentation.",
+      "Rematiq raised $23M to automate compliance for clients like J&J and Novartis.",
+      "Rematiq claims its AI cuts regulatory intelligence workflow time by up to 93%."
+    ],
+    "slides": [
+      {
+        "title": "15,000 rules for one device",
+        "text": "A single pacemaker requires up to 15,000 regulatory requirements, consuming half of an engineer's time on paperwork."
+      },
+      {
+        "title": "The $300B compliance burden",
+        "text": "Rematiq estimates life sciences firms spend $300B annually on compliance documentation, where one error can delay launches by 9 months."
+      },
+      {
+        "title": "$23M to deploy AI agents",
+        "text": "Berlin and NY startup Rematiq raised $23M in Series A funding to expand its AI platform across the US and into manufacturing."
+      },
+      {
+        "title": "Big pharma is already buying",
+        "text": "Siemens Healthineers, Johnson & Johnson, and Novartis are already using Rematiq, which claims up to 93% workflow efficiency gains."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear funding announcement with detailed customer and operational metrics.",
+    "facts_used": [
+      "A single implantable device, such as a pacemaker, can involve up to 15,000 requirements and thousands of pages of supporting documentation.",
+      "Engineers and researchers can spend as much as half their time on documentation instead of developing products.",
+      "REMATIQ has raised $23 million in Series A financing, co-led by Acton Capital and Karma Ventures.",
+      "CEO David Boutellier said a single missed regulatory requirement could delay a product launch by more than nine months.",
+      "Rematiq counts Novartis, Johnson & Johnson, B. Braun, Philips and Siemens Healthineers as customers.",
+      "Customers have reported efficiency improvements of up to 93% in regulatory intelligence workflows (company-reported)."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All efficiency numbers (93% efficiency, 98% accuracy) are company-reported and attributed as such.",
+    "card": {
+      "category": "Business",
+      "headline": "Pacemakers require 15,000 compliance rules. AI is stepping in.",
+      "highlight": "15,000 compliance rules",
+      "number": {
+        "value": "15,000",
+        "caption": "regulatory requirements for a single pacemaker",
+        "footnote": "Source: Rematiq"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techfundingnews.com/wp-content/uploads/2026/12/REMATIQ-founders.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://techfundingnews.com/wp-content/uploads/2026/12/REMATIQ-founders.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://techfundingnews.com/wp-content/uploads/2026/12/REMATIQ-founders.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://techfundingnews.com/wp-content/uploads/2026/12/REMATIQ-founders.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://techfundingnews.com/wp-content/uploads/2026/12/REMATIQ-founders.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c367fb7d545d9d82-berlin-and-ny-based-rematiq-which-offers-ai-powere-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
