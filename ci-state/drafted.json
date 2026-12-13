@@ -1514,5 +1514,13 @@
   "f729cb1d57d6a070": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of.json",
     "drafted_at": "2026-12-13T17:49:10+00:00"
+  },
+  "9b3dc7516fcc3d9c": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-13T18:02:29+00:00"
+  },
+  "25fe70726068bc21": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m.json",
+    "drafted_at": "2026-12-13T18:03:38+00:00"
   }
 }

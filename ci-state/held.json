@@ -1714,7 +1714,7 @@
     "message_id": 562
   },
   "c2a75195b58c6bc3": {
-    "status": "approved",
+    "status": "published",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.json",
     "reasons": [
       "lint: Fact-check: not in the source: Nvidia says its new AI agents can delete up to 59% of a software project's code (the source states it cuts the amount of code by 45 to 59 percent, not that it 'deletes' up to 59%)",

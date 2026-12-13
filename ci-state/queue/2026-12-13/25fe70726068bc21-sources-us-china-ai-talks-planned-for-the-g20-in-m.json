@@ -1,0 +1,99 @@
+{
+  "id": "25fe70726068bc21",
+  "status": "pending_review",
+  "created_at": "2026-12-13T18:03:38+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+    "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+    "published": "2026-12-13T17:30:01+00:00",
+    "text": "Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules — Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the US and China over AI …"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "US-China AI talks planned for the Miami have stalled after Washington issued new remote chip access rules without notice.",
+    "threads_post": "US-China AI talks planned for Miami have stalled.\n\nBeijing is questioning the value of the meetings after Washington introduced new remote chip access rules with no advance notice. New US chip rules and an Nvidia scandal are complicating negotiations between the two countries.\n\nCan international AI agreements succeed while chip restrictions keep expanding?",
+    "x_post": "US-China AI talks planned for Miami have stalled.\n\nBeijing is questioning their value after Washington dropped new remote chip access rules with zero notice. An Nvidia scandal is also complicating negotiations.\n\nCan AI diplomacy work alongside chip bans?",
+    "instagram_caption": "US-China AI talks planned for Miami have stalled.\n\nBeijing is questioning the value of the discussions after Washington issued new rules on remote chip access without giving notice. Washington's chip access rules and an Nvidia scandal are complicating negotiations over AI.\n\nCan international AI agreements succeed while chip restrictions keep expanding?\n\n#ai #aipolicy #chips #uschina",
+    "question": "Can international AI agreements succeed while chip restrictions keep expanding?",
+    "topic_tag": "AI Policy",
+    "footage_query": "",
+    "broll_query": "g20 summit flags",
+    "facts": [
+      "US-China AI talks planned for Miami have stalled.",
+      "Beijing questioned the talks after the US issued remote chip rules without notice.",
+      "Washington chip access rules and an Nvidia scandal are complicating negotiations."
+    ],
+    "slides": [
+      {
+        "title": "US-China AI talks stall",
+        "text": "Planned AI talks between the US and China in Miami have hit a wall."
+      },
+      {
+        "title": "No notice on chip rules",
+        "text": "Beijing is questioning the value of talks after Washington introduced new remote chip access rules without advance notice."
+      },
+      {
+        "title": "Tensions complicating talks",
+        "text": "New Washington rules on remote chip access and an Nvidia scandal are currently complicating negotiations."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is a short snippet of an FT report with key facts clear.",
+    "facts_used": [
+      "US-China AI talks planned for the G20 in Miami stall",
+      "Beijing questions their value after the US gave it no notice of new remote chip access rules",
+      "Rules from Washington on access to chips and Nvidia scandal are complicating talks"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source snippet is short; verify full FT article for specific details on the Nvidia scandal if needed.",
+    "card": {
+      "category": "Policy",
+      "headline": "US-China AI talks stall over remote chip access rules",
+      "highlight": "remote chip access rules",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/25fe70726068bc21-sources-us-china-ai-talks-planned-for-the-g20-in-m-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

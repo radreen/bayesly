@@ -1,6 +1,6 @@
 # REVIEW: Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: The Decoder (press, reliability 0.75)
 - Link: https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/
 - Published: 2026-12-13T15:08:42+00:00
