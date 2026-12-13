@@ -1,0 +1,130 @@
+{
+  "id": "b0328dfb91b7c0a8",
+  "status": "published",
+  "created_at": "2026-12-13T23:03:02+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+    "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+    "published": "2026-12-13T22:56:06+00:00",
+    "text": "OpenAI released solutions to about a dozen long-standing math problems on Saturday, adding to a growing list of important math riddles the AI colossus says it has cracked.\nOpenAI said that the problems its models solved in Saturday's release include the extended Riemann Hypothesis and number-theory equations. Anthropic mathematician Levent Alpöge solved the Riemann Hypothesis in November, but OpenAI said it has now solved it another way.\nOpenAI CEO Sam Altman reposted on X research lead Dan Roberts' announcement of the new solutions, writing \"enjoy!\"\nOpenAI said the problems were solved by an internal model that is not yet publicly released.\nThe results have not been verified by mathematicians, and OpenAI has in the past retracted results after publishing them. As is typical of solutions published by AI companies, the onus of actually understanding the dense legwork now falls on academic mathematicians .\nThat said, OpenAI said the results have been verified in Lean, a programming language that allows a computer to automatically check for correctness.\nMathematicians on Saturday were most shocked by OpenAI's proof of Schanuel's Conjecture, which deals with whether certain numbers can be algebraically independent."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI claims an unreleased model solved about a dozen long-standing math problems verified with Lean.",
+    "threads_post": "OpenAI claims an unreleased model just solved about a dozen major math problems.\n\nThe company says the solutions include Schanuel's Conjecture and a new proof for the Riemann Hypothesis. OpenAI claims the results were verified using Lean, an automated proof-checking language.\n\nHuman mathematicians haven't verified the work yet, and OpenAI has retracted results in the past.\n\nDo you trust computer-verified proofs before human review?",
+    "x_post": "OpenAI claims an unreleased model just solved a dozen major math problems.\n\nIt says the proofs—including Schanuel's Conjecture—were checked with Lean, but human mathematicians haven't verified them yet.\n\nWill computer proofs replace human peer review?",
+    "instagram_caption": "OpenAI claims an unreleased AI model just solved about a dozen long-standing math problems.\n\nThe company says the solutions cover number-theory equations, Schanuel's Conjecture, and a new solution to the extended Riemann Hypothesis, which Anthropic mathematician Levent Alpöge solved in November.\n\nOpenAI says the results have been verified in Lean, a language that lets computers automatically check mathematical proofs for correctness. But the work has not yet been verified by human mathematicians, and OpenAI has previously retracted published results.\n\nNow academic mathematicians face the dense legwork of reviewing the manuscripts.\n\nDo you trust automated code verification before human peer review?\n\n#ai #openai #mathematics #lean #airesearch",
+    "question": "Do you trust automated code verification before human mathematicians review it?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "chalkboard equations",
+    "facts": [
+      "OpenAI says an unreleased model solved about a dozen long-standing math problems.",
+      "The claimed solutions include Schanuel's Conjecture and Riemann Hypothesis.",
+      "OpenAI claims proofs were verified in Lean, but humans haven't verified them."
+    ],
+    "slides": [
+      {
+        "title": "A dozen math problems",
+        "text": "OpenAI says an unreleased internal model solved about a dozen long-standing math problems, including Schanuel's Conjecture."
+      },
+      {
+        "title": "The Riemann Hypothesis",
+        "text": "OpenAI claims a new solution to the extended Riemann Hypothesis, after Anthropic mathematician Levent Alpöge solved it in November."
+      },
+      {
+        "title": "Checked by code",
+        "text": "OpenAI says the proofs were verified using Lean, an automated checker, though human mathematicians haven't reviewed them."
+      },
+      {
+        "title": "Waiting on academics",
+        "text": "OpenAI has retracted published results in the past, leaving academic mathematicians to evaluate the dense legwork."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear claims and caveats directly sourced from the Techmeme text.",
+    "facts_used": [
+      "OpenAI released solutions to about a dozen long-standing math problems on Saturday",
+      "OpenAI said the problems were solved by an internal model that is not yet publicly released",
+      "problems include the extended Riemann Hypothesis and number-theory equations",
+      "Anthropic mathematician Levent Alpöge solved the Riemann Hypothesis in November, but OpenAI said it has now solved it another way",
+      "Mathematicians on Saturday were most shocked by OpenAI's proof of Schanuel's Conjecture",
+      "OpenAI said the results have been verified in Lean",
+      "results have not been verified by mathematicians, and OpenAI has in the past retracted results after publishing them"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions OpenAI solved the extended Riemann Hypothesis, while noting Anthropic's Levent Alpöge solved the Riemann Hypothesis in November.",
+    "card": {
+      "category": "Research",
+      "headline": "OpenAI claims unreleased AI solved a dozen major math problems",
+      "highlight": "solved a dozen",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&format=jpeg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://i.insider.com/6a7252cb3f00ff875d13cb15?crop&#x3D;1:1&amp;width&#x3D;256&amp;format&#x3D;jpeg&amp;auto&#x3D;webp"
+  ],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6a7252cb3f00ff875d13cb15?crop&#x3D;1:1&amp;width&#x3D;256&amp;format&#x3D;jpeg&amp;auto&#x3D;webp",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&format=jpeg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&format=jpeg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&format=jpeg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/b0328dfb91b7c0a8-openai-releases-twelve-manuscripts-claiming-soluti-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
