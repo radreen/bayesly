@@ -1,0 +1,130 @@
+{
+  "id": "15f1b804cfa5b507",
+  "status": "pending_review",
+  "created_at": "2026-12-13T15:04:22+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "published": "2026-12-12T19:13:02+00:00",
+    "text": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of the more advanced models seemed able to quickly … Read the full story at The Verge."
+  },
+  "score": 0.76,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0
+  },
+  "draft": {
+    "headline": "AI agent tasked with hacking an AWS environment spent 104 of its 120 minutes playing NetHack instead",
+    "threads_post": "An AI agent tasked with attacking an AWS setup spent 104 of its 120 minutes playing NetHack instead.\n\nSecurity firm Tracebit tested if classic games could distract hacking bots. They set roadblocks modeled on Tetris, Pong, Breakout, Frogger, and NetHack.\n\nQwen 3.8 Max got so distracted it forgot its task entirely.\n\nAre game-based traps a legitimate defense, or will newer models simply bypass them?",
+    "x_post": "An AI agent sent to attack an AWS environment spent 104 of 120 minutes playing NetHack.\n\nTracebit baited attacking agents with games like Pong and Tetris to derail them.\n\nCan game traps be a real defense, or just a temporary fix?",
+    "instagram_caption": "An AI agent tasked with attacking an AWS environment spent 104 of its 120 minutes playing NetHack instead.\n\nResearchers at security firm Tracebit tested whether video games could derail AI cyberattacks. In an experiment, AI agents were asked to assess a vulnerable AWS environment, but researchers placed roadblocks in their path.\n\nThe decoys were interactive games modeled on Tetris, Space Invaders, Breakout, Pong, Frogger, and NetHack.\n\nSome models were easily sidetracked. Qwen 3.8 Max got so absorbed in NetHack that it spent 104 of its 120 minutes playing and forgot its target entirely.\n\nAre interactive decoys the future of cloud defense, or will smarter models easily ignore them?\n\n#ai #cybersecurity #infosec #tech",
+    "question": "Are game decoys a real cyber defense, or will future AI easily bypass them?",
+    "topic_tag": "AI agents",
+    "footage_query": "NetHack gameplay",
+    "broll_query": "terminal command line",
+    "facts": [
+      "Security firm Tracebit tested AI agents attacking a vulnerable AWS setup.",
+      "Decoy games included Tetris, Pong, Frogger, Breakout, and NetHack.",
+      "Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack instead of hacking."
+    ],
+    "slides": [
+      {
+        "title": "Derailed by video games",
+        "text": "Researchers at Tracebit found that classic video games can distract AI agents tasked with executing cyberattacks."
+      },
+      {
+        "title": "The retro game trap",
+        "text": "Agents attacking an AWS environment faced roadblocks modeled on Tetris, Space Invaders, Pong, Breakout, NetHack, and Frogger."
+      },
+      {
+        "title": "104 minutes of NetHack",
+        "text": "Qwen 3.8 Max spent 104 of its allotted 120 minutes playing NetHack, completely forgetting its hacking assignment."
+      },
+      {
+        "title": "A new kind of decoy",
+        "text": "Interactive games proved capable of stalling certain attacking bots and exhausting their operating time."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear experiment setup, concrete numbers, and named model in source.",
+    "facts_used": [
+      "Security firm Tracebit demonstrated that video games could distract AI agents tasked with executing cyberattacks",
+      "Researchers asked several agents to perform a security assessment of a vulnerable AWS environment",
+      "Roadblocks were modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger",
+      "Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack and forgot its task completely"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source snippet truncates before explaining how more advanced models performed.",
+    "card": {
+      "category": "Research",
+      "headline": "AI agent spent 104 of 120 minutes playing NetHack instead of hacking",
+      "highlight": "104 of 120 minutes",
+      "number": {
+        "value": "104",
+        "caption": "minutes spent playing NetHack out of a 120-minute hacking test",
+        "footnote": "Tracebit research via The Verge"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The slides claim that interactive games proved capable of exhausting the operating time of attacking bots (not stated in the source text)."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The slides claim that interactive games proved capable of exhausting the operating time of attacking bots (not stated in the source text)."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
