@@ -1,0 +1,130 @@
+{
+  "id": "3891db7fb44a2756",
+  "status": "published",
+  "created_at": "2026-12-13T22:02:52+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+    "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)",
+    "published": "2026-12-13T21:50:02+00:00",
+    "text": "This will let Google show Yonhap news articles that match or are related to your search\nSEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc., an unlisted South Korean fabless company, market sources said Sunday.\nThe South Korean chipmaker is seeking to make the investment through its U.S.-based subsidiary, the sources said, although details, including the structure of the investment, are yet to be finalized.\nThe investment is expected to raise Rebellions' valuation to around 5 trillion won, the sources said.\nRebellions has been producing artificial intelligence (AI) chips for data centers through Samsung Electronics' foundry business.\nRebellions, founded in 2020, is a fabless company specializing in designing neural processing units for AI inference.\nFabless firms design semiconductors without owning fabrication facilities, while foundries manufacture chips designed by such companies.\nThis file photo taken Oct. 29, 2026, shows Samsung Electronics Co.'s sign at its building in southern Seoul. (Yonhap)"
+  },
+  "score": 1.05,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Samsung is considering a $225.9M investment in South Korean AI chip startup Rebellions.",
+    "threads_post": "Samsung is considering a 300 billion won ($225.9 million) investment in South Korean AI chip startup Rebellions.\n\nMarket sources say Samsung plans to invest through its US subsidiary. The deal could raise Rebellions' valuation to 5 trillion won.\n\nFounded in 2020, Rebellions designs neural processing units for AI inference and has been producing AI chips for data centers via Samsung's foundry business.\n\nShould tech giants back chip startups or build in-house?",
+    "x_post": "Samsung is considering a $225.9M investment in AI chip startup Rebellions.\n\nMarket sources say the deal could lift Rebellions' valuation to 5 trillion won. The startup designs AI inference chips.\n\nShould tech giants build AI chips or back startups?",
+    "instagram_caption": "Samsung is considering a 300 billion won ($225.9 million) investment in South Korean AI chip startup Rebellions.\n\nMarket sources say Samsung is seeking to make the deal through its US-based subsidiary, though investment details are not yet finalized. The round is expected to raise Rebellions' valuation to around 5 trillion won.\n\nFounded in 2020, Rebellions specializes in designing neural processing units (NPUs) for AI inference. The company has been producing AI chips for data centers through Samsung's foundry business.\n\nShould tech giants build AI chips in-house or invest in external startups?\n\n#ai #semiconductors #samsung #chips #tech",
+    "question": "Should tech giants build AI chips in-house or invest in external startups?",
+    "topic_tag": "Chips",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "Samsung considers a $225.9M investment in AI chip startup Rebellions.",
+      "The deal could lift Rebellions' valuation to around 5 trillion won.",
+      "Rebellions designs neural processing units (NPUs) for AI inference.",
+      "Rebellions has been producing AI chips for data centers through Samsung's foundry."
+    ],
+    "slides": [
+      {
+        "title": "Samsung's $225.9M chip deal",
+        "text": "Samsung is considering a 300 billion won ($225.9M) equity investment in AI startup Rebellions through its US subsidiary."
+      },
+      {
+        "title": "Valuation approaching 5T won",
+        "text": "Market sources say the investment is expected to raise Rebellions' valuation to around 5 trillion won."
+      },
+      {
+        "title": "Who is Rebellions?",
+        "text": "Founded in 2020, Rebellions is a South Korean fabless company that designs NPUs for AI inference."
+      },
+      {
+        "title": "Foundry partnership",
+        "text": "Rebellions has been producing AI chips for data centers through Samsung Electronics' foundry business."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct report from Yonhap News Agency citing market sources.",
+    "facts_used": [
+      "Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc.",
+      "The South Korean chipmaker is seeking to make the investment through its U.S.-based subsidiary",
+      "The investment is expected to raise Rebellions' valuation to around 5 trillion won",
+      "Rebellions, founded in 2020, is a fabless company specializing in designing neural processing units for AI inference.",
+      "Rebellions has been producing artificial intelligence (AI) chips for data centers through Samsung Electronics' foundry business."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Investment structure and details are not yet finalized according to the sources. Ensure post attributes investment numbers to market sources.",
+    "card": {
+      "category": "Chips",
+      "headline": "Samsung considers $225.9M investment in AI chip startup Rebellions",
+      "highlight": "$225.9M investment in",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/3891db7fb44a2756-sources-samsung-is-considering-a-226m-investment-i-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
