@@ -1714,7 +1714,7 @@
     "message_id": 562
   },
   "c2a75195b58c6bc3": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/c2a75195b58c6bc3-nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloate.json",
     "reasons": [
       "lint: Fact-check: not in the source: Nvidia says its new AI agents can delete up to 59% of a software project's code (the source states it cuts the amount of code by 45 to 59 percent, not that it 'deletes' up to 59%)",
@@ -1723,15 +1723,30 @@
       "image: card.number '59%' not found in the source text; number slide dropped."
     ],
     "held_at": "2026-12-13T15:32:41+00:00",
-    "message_id": 566
+    "message_id": 566,
+    "decided_at": "2026-12-13T17:45:52+00:00"
   },
   "15f1b804cfa5b507": {
-    "status": "pending",
+    "status": "approved",
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/15f1b804cfa5b507-researchers-derailed-ai-cyberattacks-with-video-ga.json",
     "reasons": [
       "lint: Fact-check: not in the source: The slides claim that interactive games proved capable of exhausting the operating time of attacking bots (not stated in the source text)."
     ],
     "held_at": "2026-12-13T15:33:01+00:00",
-    "message_id": 567
+    "message_id": 567,
+    "decided_at": "2026-12-13T17:45:53+00:00"
+  },
+  "f729cb1d57d6a070": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Apple is preparing its biggest-ever product cycle in 2027 (Posts state the product cycle is in 2027, but the source text states it is 'next year' timed to the 20th anniversary, while the source's auth",
+      "lint: Fact-check: not in the source: Apple is planning its biggest-ever new product cycle for 2027 (Instagram caption - same issue with 2027 vs 'next year')",
+      "lint: Fact-check: not in the source: Apple is planning its biggest-ever product cycle next year... reports Bloomberg (Slides - source says Mark Gurman / Bloomberg, but source text says 'A look at Apple's 2027 roadmap' by Mark Gurman / Bl",
+      "lint: Fact-check: not in the source: Apple is planning its biggest-ever product cycle next year, timed to the iPhone's 20th anniversary, reports Bloomberg (Facts slide - same attribution issue)",
+      "lint: Fact-check: not in the source: Apple plans its biggest-ever new product cycle in 2027 (Facts list - states 2027 explicitly instead of 'next year')"
+    ],
+    "held_at": "2026-12-13T17:49:41+00:00",
+    "message_id": 570
   }
 }

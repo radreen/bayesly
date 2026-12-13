@@ -1,0 +1,128 @@
+{
+  "id": "f729cb1d57d6a070",
+  "status": "held",
+  "created_at": "2026-12-13T17:49:10+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
+    "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
+    "published": "2026-12-13T16:20:01+00:00",
+    "text": "Mark Gurman / Bloomberg : A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more — Also: The company is working on a multitasking rethink for iOS 28. … Apple is planning its biggest-ever new product cycle next year, timed to the iPhone's 20th anniversary."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Apple is planning its biggest-ever new product cycle in 2027 for the iPhone's 20th anniversary.",
+    "threads_post": "Apple is preparing its biggest-ever product cycle in 2027 to mark the iPhone's 20th anniversary, according to Bloomberg's Mark Gurman.\n\nThe roadmap includes a record number of new devices, an expansion for Siri AI, and major redesigns for the Apple Watch and watchOS.\n\nApple is also working on a multitasking rethink for iOS 28.\n\nWhich needs the upgrade more: Siri or iOS multitasking?",
+    "x_post": "Apple is prepping its biggest-ever product cycle in 2027.\n\nTimed to the iPhone's 20th anniversary: a Siri AI expansion, big Watch redesigns, and an iOS 28 multitasking rethink, per Bloomberg.\n\nWhat needs fixing first: Siri or iOS multitasking?",
+    "instagram_caption": "Apple is planning its biggest-ever new product cycle for 2027, according to Bloomberg's Mark Gurman.\n\nThe push is timed for the iPhone's 20th anniversary and includes a record slate of updates:\n\n• A major expansion for Siri AI\n• Big redesigns for Apple Watch and watchOS\n• A rethink of multitasking in iOS 28\n\nWhich update matters more to you: smarter Siri or better multitasking?\n\n#apple #iphone #ios #tech #siri",
+    "question": "What needs fixing first: Siri or iOS multitasking?",
+    "topic_tag": "Apple",
+    "footage_query": "",
+    "broll_query": "smartphone screen scrolling",
+    "facts": [
+      "Apple plans its biggest-ever new product cycle in 2027.",
+      "The rollout is timed around the iPhone's 20th anniversary.",
+      "The roadmap includes a Siri AI expansion and Watch redesigns.",
+      "Apple is working on a multitasking rethink for iOS 28."
+    ],
+    "slides": [
+      {
+        "title": "Apple's 2027 roadmap",
+        "text": "Apple is planning its biggest-ever product cycle next year, timed to the iPhone's 20th anniversary, reports Bloomberg."
+      },
+      {
+        "title": "Siri AI expansion",
+        "text": "The planned slate features a major expansion for Siri AI alongside a record number of new devices."
+      },
+      {
+        "title": "Watch redesigns",
+        "text": "Bloomberg reports major redesigns are in the works for both the Apple Watch hardware and watchOS."
+      },
+      {
+        "title": "iOS 28 multitasking rethink",
+        "text": "Apple is also working on an overhaul of how multitasking works on iOS 28."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Short newsletter snippet from Bloomberg via Techmeme",
+    "facts_used": [
+      "Apple is planning its biggest-ever new product cycle next year",
+      "timed to the iPhone's 20th anniversary",
+      "A look at Apple's 2027 roadmap: a record number of new products",
+      "Siri AI expansion",
+      "major Watch and watchOS redesigns",
+      "multitasking rethink for iOS 28"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a brief Techmeme summary snippet of Mark Gurman's Bloomberg newsletter.",
+    "card": {
+      "category": "Business",
+      "headline": "Apple plans biggest-ever product cycle for 2027",
+      "highlight": "biggest-ever product cycle",
+      "number": {
+        "value": "20th",
+        "caption": "anniversary of iPhone that the 2027 cycle is timed for",
+        "footnote": "Bloomberg reporting"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Apple is preparing its biggest-ever product cycle in 2027 (Posts state the product cycle is in 2027, but the source text states it is 'next year' timed to the 20th anniversary, while the source's auth",
+      "Apple is planning its biggest-ever new product cycle for 2027 (Instagram caption - same issue with 2027 vs 'next year')",
+      "Apple is planning its biggest-ever product cycle next year... reports Bloomberg (Slides - source says Mark Gurman / Bloomberg, but source text says 'A look at Apple's 2027 roadmap' by Mark Gurman / Bl",
+      "Apple is planning its biggest-ever product cycle next year, timed to the iPhone's 20th anniversary, reports Bloomberg (Facts slide - same attribution issue)",
+      "Apple plans its biggest-ever new product cycle in 2027 (Facts list - states 2027 explicitly instead of 'next year')"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Apple is preparing its biggest-ever product cycle in 2027 (Posts state the product cycle is in 2027, but the source text states it is 'next year' timed to the 20th anniversary, while the source's auth",
+    "Fact-check: not in the source: Apple is planning its biggest-ever new product cycle for 2027 (Instagram caption - same issue with 2027 vs 'next year')",
+    "Fact-check: not in the source: Apple is planning its biggest-ever product cycle next year... reports Bloomberg (Slides - source says Mark Gurman / Bloomberg, but source text says 'A look at Apple's 2027 roadmap' by Mark Gurman / Bl",
+    "Fact-check: not in the source: Apple is planning its biggest-ever product cycle next year, timed to the iPhone's 20th anniversary, reports Bloomberg (Facts slide - same attribution issue)",
+    "Fact-check: not in the source: Apple plans its biggest-ever new product cycle in 2027 (Facts list - states 2027 explicitly instead of 'next year')"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/f729cb1d57d6a070-a-look-at-apple-s-2027-roadmap-a-record-number-of-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

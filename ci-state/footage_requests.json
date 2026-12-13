@@ -23,5 +23,15 @@
     "query": "ScanPro 3000 microfilm scanner demo",
     "subject": "GPT-6.3 Astra learned to operate a robotic microfilm scanner in 20 minutes via Computer Use.",
     "at": "2026-12-13T14:48:14+00:00"
+  },
+  "c2a75195b58c6bc3": {
+    "query": "Nvidia Nanolize AI agents coding",
+    "subject": "Nvidia says its new AI agents can delete up to 59% of a software project's code by rebuilding it from scratch.",
+    "at": "2026-12-13T17:49:41+00:00"
+  },
+  "15f1b804cfa5b507": {
+    "query": "NetHack gameplay",
+    "subject": "AI agent tasked with hacking an AWS environment spent 104 of its 120 minutes playing NetHack instead",
+    "at": "2026-12-13T17:49:41+00:00"
   }
 }
