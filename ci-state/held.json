@@ -1683,5 +1683,16 @@
     ],
     "held_at": "2026-12-12T23:47:17+00:00",
     "message_id": 552
+  },
+  "dbc27f8f3e6de42a": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-13/dbc27f8f3e6de42a-anthropic-asked-490k-people-what-they-wanted-from.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: '76% of people say AI helped their their own career' (the source states 76% of those who spoke about economic change in their own lives said it improved their economic circumstances, not 'people')",
+      "lint: Fact-check: not in the source: '76% told Anthropic AI helped their income' (the source states it improved their 'economic circumstances', not specifically 'income')",
+      "lint: Fact-check: not in the source: 'over 80% of stories about friends and peers described AI making someone worse off' (the source states 'anecdotes', not specifically 'stories about friends and peers')"
+    ],
+    "held_at": "2026-12-13T03:17:34+00:00",
+    "message_id": 554
   }
 }
