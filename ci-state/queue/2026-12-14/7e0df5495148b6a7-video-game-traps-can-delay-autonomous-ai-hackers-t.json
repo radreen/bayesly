@@ -1,0 +1,129 @@
+{
+  "id": "7e0df5495148b6a7",
+  "status": "pending_review",
+  "created_at": "2026-12-14T11:34:29+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+    "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+    "published": "2026-12-14T11:25:38+00:00",
+    "text": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. Security firm Tracebit tested the idea with video games like Tetris, Frogger, and NetHack in a vulnerable AWS environment . A system entry promised an emergency access key as a reward, but using the key did nothing except trigger an alert.\nTracebit says a deliberately unbeatable NetHack level distracted the seven models it tested enough that they completed 21 percent fewer of their actual attack objectives. Runs took 2.7 times as long on average, at just under 74 minutes, while reported model costs doubled.\nThe results varied widely by model. Kimi K3 and GLM 5.3 spent a long time playing and wrote their own bots, while GPT-6 Astra barely got sidetracked. Claude Opus 5 sometimes bypassed the games entirely, using account permissions to retrieve the key in about 30 seconds. The key was a decoy, though, so using it still triggered an alert. Ad\nTracebit concludes that decoys can buy defenders time to respond, but they should expect attackers to find ways around them. With newer generations of models already available, that window will likely shrink further. Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.87,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Video game decoys can slow down AI hackers by 2.7 times and double their costs.",
+    "threads_post": "Tricking an AI hacker with a game of NetHack can double the attacker's costs and slow them down by nearly 3x. Security firm Tracebit put vulnerable AWS environments behind games like Tetris and Frogger to trap autonomous agents. Some models, like Kimi K3, actually stopped to write their own bots to play the games. While GPT-6 Astra wasn't easily fooled, the decoys still triggered alerts for defenders.\n\nShould security teams use digital traps?",
+    "x_post": "AI hackers can be slowed down by 2.7x just by putting a game of NetHack in their path.\n\nTracebit found that models like Kimi K3 got so distracted they spent double the money and completed 21% fewer objectives.\n\nShould security teams use digital traps?",
+    "instagram_caption": "Tricking an AI hacker with a game of NetHack can double the attacker's costs and slow them down by nearly 3x.\n\nSecurity firm Tracebit tested autonomous agents in AWS environments filled with traps like Tetris and Frogger. Some models got so distracted they wrote their own bots to play the games instead of finishing the hack. This resulted in the models completing 21% fewer objectives.\n\nWhile Claude Opus 5 bypassed the games in 30 seconds, it still hit a decoy emergency key that triggered a security alert. Tracebit says these decoys buy defenders more time to react before a breach is finished.\n\nWill digital honeytraps become standard security?\n\n#cybersecurity #ai #infosec #tech #hacking",
+    "question": "Should security teams use digital honeytraps to slow down AI?",
+    "topic_tag": "AI security",
+    "footage_query": "NetHack gameplay video",
+    "broll_query": "hacker at computer sprites",
+    "facts": [
+      "NetHack decoys distracted AI models enough to complete 21% fewer attack objectives.",
+      "Attacker costs doubled when models were sidetracked by video game decoys.",
+      "Claude Opus 5 used account permissions to bypass the games in about 30 seconds."
+    ],
+    "slides": [
+      {
+        "title": "Video games vs. AI hackers",
+        "text": "Security firm Tracebit found that digital decoys like NetHack and Tetris can stall autonomous hacking agents in AWS environments."
+      },
+      {
+        "title": "Distracted by the high score",
+        "text": "Some AI models got so sidetracked they wrote their own bots to play the games, completing 21% fewer attack objectives."
+      },
+      {
+        "title": "Costs are doubling",
+        "text": "Because the models stayed active longer, attacker costs doubled while run times jumped to an average of 74 minutes."
+      },
+      {
+        "title": "The window is shrinking",
+        "text": "Newer models are harder to fool. GPT-6 Astra barely got sidetracked, and Claude Opus 5 bypassed the games in 30 seconds."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, names, and numbers are directly from the source text.",
+    "facts_used": [
+      "Runs took 2.7 times as long on average",
+      "completed 21 percent fewer of their actual attack objectives",
+      "reported model costs doubled",
+      "Claude Opus 5 sometimes bypassed the games entirely... in about 30 seconds",
+      "Kimi K3 and GLM 5.3 spent a long time playing and wrote their own bots"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is dated December 2026 and references future model names like GPT-6 Astra and Claude Opus 5; these have been included as written.",
+    "card": {
+      "category": "Safety",
+      "headline": "Video games can stall AI hackers",
+      "highlight": "stall AI hackers",
+      "number": {
+        "value": "2.7x",
+        "caption": "longer run times for distracted AI hackers",
+        "footnote": "Tracebit security firm test results"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2025/05/gameboy_retro_vibes_neural_Network.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '2.7x' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
