@@ -1,0 +1,108 @@
+{
+  "id": "f9799e3a7ed2d50b",
+  "status": "pending_review",
+  "created_at": "2026-12-14T04:47:00+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+    "title": "Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue (Lucinda Shen/Axios)",
+    "published": "2026-12-14T04:35:00+00:00",
+    "text": "Lucinda Shen / Axios : Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue — LiteLLM, which is developing an open-source routing service, raised $24.7 million in seed and Series A funding, CEO Krrish Dholakia tells Axios exclusively."
+  },
+  "score": 1.1,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Open-source AI routing service LiteLLM raised $24.7M and says it reached $25M in annual recurring revenue.",
+    "threads_post": "Open-source AI routing service LiteLLM says it hit $25 million in annual recurring revenue.\n\nThe startup just raised $24.7 million across seed and Series A funding, CEO Krrish Dholakia told Axios. Venture firm Kleiner Perkins led the investment round. LiteLLM builds open-source software to route requests between AI models.\n\nWould you pay for managed AI routing, or host open-source tools yourself?",
+    "x_post": "Open-source AI routing service LiteLLM says it hit $25M in annual recurring revenue.\n\nThe startup raised $24.7M in seed and Series A funding led by Kleiner Perkins.\n\nWould you pay for managed AI routing or host it yourself?",
+    "instagram_caption": "Open-source AI routing service LiteLLM says it hit $25 million in annual recurring revenue.\n\nThe startup raised $24.7 million across its seed and Series A funding rounds, CEO Krrish Dholakia told Axios. The investment was led by venture firm Kleiner Perkins.\n\nLiteLLM develops open-source software designed to route requests across AI models.\n\nWould you pay for managed AI routing, or host open-source tools yourself?\n\n#ai #opensource #litellm #tech #venturecapital",
+    "question": "Would you pay for managed AI routing, or host open-source tools yourself?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "LiteLLM says it reached $25M in annual recurring revenue.",
+      "The startup raised $24.7M across seed and Series A funding rounds.",
+      "Venture firm Kleiner Perkins led the investment round.",
+      "CEO Krrish Dholakia confirmed the details exclusively to Axios."
+    ],
+    "slides": [
+      {
+        "title": "LiteLLM hits $25M ARR",
+        "text": "Open-source AI routing service LiteLLM says it reached $25 million in annual recurring revenue."
+      },
+      {
+        "title": "$24.7M funding round",
+        "text": "The startup raised $24.7 million across seed and Series A funding, CEO Krrish Dholakia told Axios."
+      },
+      {
+        "title": "Led by Kleiner Perkins",
+        "text": "Venture firm Kleiner Perkins led the funding round for the open-source model routing platform."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly provides funding details, ARR, investor, and CEO name.",
+    "facts_used": [
+      "LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins",
+      "says it hit $25M in annual recurring revenue",
+      "LiteLLM, which is developing an open-source routing service",
+      "CEO Krrish Dholakia tells Axios exclusively"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief but clear on all core numbers and entity names.",
+    "card": {
+      "category": "Business",
+      "headline": "LiteLLM hits $25M annual recurring revenue",
+      "highlight": "$25M annual recurring revenue",
+      "number": {
+        "value": "$25M",
+        "caption": "annual recurring revenue reported by LiteLLM",
+        "footnote": "Company-reported to Axios"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

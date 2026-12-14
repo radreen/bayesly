@@ -1542,5 +1542,9 @@
   "f9f669e415129594": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9f669e415129594-an-interview-with-dario-amodei-on-ai-s-existential.json",
     "drafted_at": "2026-12-14T04:18:06+00:00"
+  },
+  "f9799e3a7ed2d50b": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise.json",
+    "drafted_at": "2026-12-14T04:47:00+00:00"
   }
 }
