@@ -1798,5 +1798,14 @@
     ],
     "held_at": "2026-12-14T17:49:55+00:00",
     "message_id": 604
+  },
+  "a168e4567312fb08": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram facts: Google Messages support is coming next in beta to pull details and draft replies"
+    ],
+    "held_at": "2026-12-14T18:05:07+00:00",
+    "message_id": 605
   }
 }

@@ -1,0 +1,145 @@
+{
+  "id": "a168e4567312fb08",
+  "status": "held",
+  "created_at": "2026-12-14T18:03:39+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+    "title": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (Abner Li/9to5Google)",
+    "published": "2026-12-14T17:35:00+00:00",
+    "text": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today.\nYou can now start Gemini Live and “hand off tasks that keep working after you hang up.” As you “rattle off several errands in one breath,” Gemini “works in parallel across Gmail, Calendar, Drive, Docs, Sheets, and the web.”\nBeyond voice, this applies to visual input from your camera or screen (sharing): “…turn what’s in front of you into organized action, whether scanning items in a store into a holiday wishlist, scanning a shelf of storage bins to inventory what’s inside a Google Sheet, or comparing products online and saving them to a Google Doc.”\nGemini keeps working after you end the Live session, with a notification “when your Doc, Sheet, draft email, or research is ready to review.”\nThis agentic Gemini Live is rolling out globally (70+ languages) to all users at no cost today.\nThe Gemini agent will soon be able to “pull details from your texts, catch you up on chats, and help draft and send replies.” Gemini can already access your emails, but personal messages — like casual plans made with friends — have been a knowledge gap.\nYou have to manually connect Google Messages, with this first rolling out as a beta on Android. Google says your “full message history continues to be private to you.”\nEditor-in-chief. Interested in the minutiae of Google and Alphabet. Tips/talk: abner@9to5g.com"
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Gemini Live can now keep working in the background after you hang up",
+    "threads_post": "You can now give Gemini Live a list of errands and hang up while it keeps working in the background.\n\nGoogle says the assistant works across Gmail, Docs, Sheets, Calendar, and the web, notifying you when drafts or research are ready. It also handles camera input, like scanning items directly into a spreadsheet.\n\nIt is rolling out globally in 70+ languages at no cost.\n\nWould you trust an AI agent running errands across your apps after you hang up?",
+    "x_post": "Gemini Live can now keep working on errands after you hang up.\n\nIt handles tasks across Gmail, Docs, Sheets, and the web, then pings you when ready. Free in 70+ languages.\n\nWould you let an AI run tasks after hanging up?",
+    "instagram_caption": "You can now hand off tasks to Gemini Live and hang up while it keeps working.\n\nGoogle rolled out agentic features to Android and iOS today at no cost. You can give it errands in one breath, and it works in parallel across Gmail, Calendar, Docs, Sheets, and the web. It also works with your camera or screen, letting you scan shelves into a spreadsheet or build wishlists.\n\nOnce the task is finished, it sends a notification that your draft, sheet, or research is ready.\n\nWould you trust an AI agent running errands across your apps after you hang up?\n\n#gemini #googleai #aiagents #tech #android",
+    "question": "Would you trust an AI agent running errands across your apps after you hang up?",
+    "topic_tag": "Google Gemini",
+    "footage_query": "Gemini Live agent demo",
+    "broll_query": "smartphone multitasking app",
+    "facts": [
+      "Gemini Live keeps working in the background across Google apps after you hang up",
+      "Works with camera and screen sharing to add scanned items to Docs and Sheets",
+      "Rolling out globally today to Android and iOS in 70+ languages at no cost",
+      "Google Messages support is coming next in beta to pull details and draft replies"
+    ],
+    "slides": [
+      {
+        "title": "Keep working after you hang up",
+        "text": "Gemini Live now lets you hand off multiple errands in one breath and close the session while it works in the background."
+      },
+      {
+        "title": "Runs across your apps",
+        "text": "Google says the agent operates in parallel across Gmail, Calendar, Docs, Sheets, and the web, then notifies you when tasks finish."
+      },
+      {
+        "title": "Visual scanning to Sheets",
+        "text": "You can point your camera or share your screen to log inventory directly into a Sheet or save product comparisons into a Doc."
+      },
+      {
+        "title": "Free rollout today",
+        "text": "The update is launching globally across Android and iOS in more than 70 languages at no cost, with Google Messages beta coming soon."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Full details on features, pricing, and platforms in source",
+    "facts_used": [
+      "Gemini Live lets you 'hand off tasks that keep working after you hang up'",
+      "Gemini 'works in parallel across Gmail, Calendar, Drive, Docs, Sheets, and the web'",
+      "Visual input from camera or screen sharing can inventory items into a Google Sheet or save comparisons to a Doc",
+      "Sends a notification 'when your Doc, Sheet, draft email, or research is ready to review'",
+      "Rolling out globally (70+ languages) to all users at no cost today on Android and iOS",
+      "Google Messages integration coming in beta on Android"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions title powered by 'Gemini 4 Live model' but body text focuses on agentic Gemini Live features and Google Messages beta.",
+    "card": {
+      "category": "Tools",
+      "headline": "Gemini Live keeps working after you hang up",
+      "highlight": "keeps working after",
+      "number": {
+        "value": "70+",
+        "caption": "languages rolling out globally at no cost",
+        "footnote": "Company-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Instagram facts: Google Messages support is coming next in beta to pull details and draft replies"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram facts: Google Messages support is coming next in beta to pull details and draft replies"
+  ],
+  "cover_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&strip=all&resize=1200,628",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.src0.mp4",
+      "credit": "9to5google.com",
+      "duration": 13.033333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: 9to5google.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.src0.mp4",
+      "credit": "Video: 9to5google.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a168e4567312fb08-google-announces-new-agentic-capabilities-for-gemi-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
