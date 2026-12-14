@@ -1,0 +1,130 @@
+{
+  "id": "a143445f674dfe79",
+  "status": "published",
+  "created_at": "2026-12-14T18:32:50+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
+    "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
+    "published": "2026-12-14T18:30:01+00:00",
+    "text": "Apple has released iOS 27.3 for iPhone. Alongside the redesigned Health app and new Siri AI features, the update brings smaller changes that could make everyday use easier, including more reachable Calendar controls and a handy new setting for iPhone Duo. Here’s what’s new.\nApple’s redesigned Health app arrives after appearing in earlier iOS 27.2 betas, then being removed before release.\nThe new experience includes Insights, Longevity, and Browse tabs. Insights brings together personalized health trends, while Longevity includes Health Age, which uses Apple Watch measurements to show how your metrics compare with your actual age.\nThere’s a hardware requirement to keep in mind: the redesigned experience requires an Apple Intelligence-compatible iPhone with Apple Intelligence enabled. More on the Health app requirements .\nSiri AI gains more actions across Apple’s apps. You can ask Siri to schedule, edit, or unsend a message, flag emails from a particular sender, organize files, or add text at a specific point within a note.\nSiri AI also expands to four more languages: Traditional Chinese, Norwegian, Turkish, and Vietnamese.\nApple is also previewing broader third-party app integrations for Siri AI, although those are due to reach customers later .\niPhone Duo gains Unlock with Front Camera, which recognizes your face using the camera on the outer display. It works when the device is folded, but payments, passwords, and app authentication still require Touch ID or your passcode.\nReachability also comes to iPhone Duo, shifting the outer display’s interface sideways to make the far corners easier to reach with one hand.\nA new Lock When Closed setting lets you lock your iPhone Duo by folding it, instead of moving content to the outer display. More on the iPhone Duo additions .\nSafari adds Adaptive Dark Mode, which can apply a dark appearance to websites that don’t offer one themselves. iPhone Duo users also gain Vertical Tabs on the inner display. More on Safari’s new features .\nCalendar moves its search and new-event buttons to the bottom of the screen for easier access. The Today button also displays the current date. More on the Calendar changes .\niOS 27.3 also introduces usage limits for certain advanced Siri AI and Apple Intelligence features. Eligible iCloud+ plans provide additional capacity in supported regions. Basic Siri requests, including setting timers and alarms, continue working after you reach your limit. More on the usage limits .\nYou can install iOS 27.3 by opening Settings > General > Software Update on your iPhone.\nHave you installed iOS 27.3 yet? Which new features are you trying first? Let us know in the comments.\nApple AirTag 2 | Add Find My tracking to keys, bags, bikes, more\nZac Hall is a Senior Editor, covering Apple, apps, and AI. He joined 9to5Mac in 2013."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Apple’s new Health Age feature uses Apple Watch data to show how your metrics compare to your actual age.",
+    "threads_post": "Apple’s new Health Age feature uses Apple Watch measurements to show how your body metrics compare to your actual age.\n\nThe iOS 27.3 update also adds usage limits for advanced Siri AI features, though Apple says iCloud+ subscribers get more capacity. iPhone Duo users can now unlock the device using the outer camera while it is folded.\n\nAre AI usage limits on a phone dealbreakers or expected?",
+    "x_post": "iOS 27.3 adds a Health Age metric that compares your body data to your actual age.\n\nApple is also introducing usage limits for advanced Siri AI features, with extra capacity for iCloud+ users.\n\nAre usage limits on phone AI acceptable?",
+    "instagram_caption": "Apple’s new Health Age feature uses Apple Watch measurements to show how your body metrics compare to your actual age.\n\nThe iOS 27.3 update brings a redesigned Health app with new Insights and Longevity tabs. Note that this requires an Apple Intelligence-compatible iPhone with the feature enabled.\n\nWhat else is new:\n- Siri can now schedule, edit, or unsend messages.\n- iPhone Duo gets face unlock via the outer camera while folded.\n- Safari adds Adaptive Dark Mode for sites without one.\n- Advanced AI features now have usage limits, though iCloud+ plans add capacity.\n\nAre AI usage limits on a phone dealbreakers or expected?\n\n#apple #ios #iphone #ai #tech",
+    "question": "Are AI usage limits on a phone dealbreakers or expected?",
+    "topic_tag": "Apple",
+    "footage_query": "iPhone Duo face unlock demo",
+    "broll_query": "heart rate monitor app",
+    "facts": [
+      "Health Age compares body metrics to your actual age using Apple Watch data.",
+      "Siri can now schedule, edit, or unsend messages and flag specific emails.",
+      "iPhone Duo users can unlock their device using the outer camera while it is folded."
+    ],
+    "slides": [
+      {
+        "title": "Meet your Health Age",
+        "text": "Apple’s new tool uses Apple Watch data to show how your body metrics compare to your actual age. It lives in the new Longevity tab in Health."
+      },
+      {
+        "title": "Siri gets more powerful",
+        "text": "You can now ask Siri to schedule, edit, or unsend messages. It can also flag emails from specific senders and organize files across your apps."
+      },
+      {
+        "title": "Folded Face Unlock",
+        "text": "iPhone Duo users can now unlock their device using the outer camera while it is folded."
+      },
+      {
+        "title": "New AI usage limits",
+        "text": "Advanced Siri AI features now have usage limits. Apple says users on eligible iCloud+ plans will get additional capacity for these tools."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly pulled from the provided source text.",
+    "facts_used": [
+      "Longevity includes Health Age, which uses Apple Watch measurements to show how your metrics compare with your actual age.",
+      "redesigned experience requires an Apple Intelligence-compatible iPhone",
+      "ask Siri to schedule, edit, or unsend a message",
+      "recognizes your face using the camera on the outer display. It works when the device is folded",
+      "iOS 27.3 also introduces usage limits for certain advanced Siri AI and Apple Intelligence features",
+      "Eligible iCloud+ plans provide additional capacity"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions iOS 27.3 and a device called iPhone Duo; ensure these align with the user's expected '2026' timeline context.",
+    "card": {
+      "category": "Other",
+      "headline": "Apple adds Health Age to iPhone",
+      "highlight": "Health Age",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&resize=1200,628",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://9to5mac.com/wp-content/client-mu-plugins/9to5-core/includes/obfuscate-images/images/9to5mac-default.jpg?quality=82&#038;strip=all&#038;w=140"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://9to5mac.com/wp-content/client-mu-plugins/9to5-core/includes/obfuscate-images/images/9to5mac-default.jpg?quality=82&#038;strip=all&#038;w=140",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
