@@ -1,24 +1,4 @@
 {
-  "b7e864da934bfd7d": {
-    "query": "ChatGPT user typing prompts",
-    "subject": "A heavy AI request uses 500 times more water than a typical ChatGPT prompt.",
-    "at": "2026-12-11T18:03:46+00:00"
-  },
-  "ab338dccaee20eb2": {
-    "query": "Qwen SVG AI model demo",
-    "subject": "Alibaba's Qwen team built an AI model that generates cartoon scenes with animation and sound entirely in code.",
-    "at": "2026-12-11T18:03:47+00:00"
-  },
-  "b38dd6483ed8f93e": {
-    "query": "GPT-6.3 Astra tennis rally demo",
-    "subject": "OpenAI says GPT-6.3 Astra processes audio and video natively without splitting them into frames and transcripts.",
-    "at": "2026-12-11T19:04:08+00:00"
-  },
-  "5500ca9b28f65598": {
-    "query": "Midjourney V9 live preview demo",
-    "subject": "Midjourney V9 can now render entire paragraphs of text and simple diagrams.",
-    "at": "2026-12-12T07:49:10+00:00"
-  },
   "78c63887b0d646b7": {
     "query": "ScanPro 3000 microfilm scanner demo",
     "subject": "GPT-6.3 Astra learned to operate a robotic microfilm scanner in 20 minutes via Computer Use.",
@@ -33,5 +13,10 @@
     "query": "NetHack gameplay",
     "subject": "AI agent tasked with hacking an AWS environment spent 104 of its 120 minutes playing NetHack instead",
     "at": "2026-12-13T17:49:41+00:00"
+  },
+  "3d3a6ede6b87b33d": {
+    "query": "DeepSeek V4.1-Flash-1214 AI model",
+    "subject": "DeepSeek says its newest model was trained using a mix of Nvidia and Huawei chips.",
+    "at": "2026-12-14T16:21:12+00:00"
   }
 }

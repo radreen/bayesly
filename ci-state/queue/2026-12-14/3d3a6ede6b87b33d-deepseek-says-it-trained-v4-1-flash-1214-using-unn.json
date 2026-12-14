@@ -1,0 +1,108 @@
+{
+  "id": "3d3a6ede6b87b33d",
+  "status": "pending_review",
+  "created_at": "2026-12-14T16:20:55+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+    "title": "DeepSeek says it trained V4.1-Flash-1214 using unnamed Nvidia chips and Huawei Ascend 950DT GPUs, as the US works to limit China's access to its top AI chips (Saritha Rai/Bloomberg)",
+    "published": "2026-12-14T14:10:08+00:00",
+    "text": "Saritha Rai / Bloomberg : DeepSeek says it trained V4.1-Flash-1214 using unnamed Nvidia chips and Huawei Ascend 950DT GPUs, as the US works to limit China's access to its top AI chips — Chinese artificial intelligence firm DeepSeek has upgraded its most advanced model using Nvidia Corp. and Huawei Technologies Co. chips …"
+  },
+  "score": 0.89,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "DeepSeek says its newest model was trained using a mix of Nvidia and Huawei chips.",
+    "threads_post": "DeepSeek just upgraded its most advanced model using a mix of hardware. The firm says V4.1-Flash-1214 was trained using unnamed Nvidia chips and Huawei Ascend 950DT GPUs. This move comes while the US works to limit China's access to top-tier AI processors. DeepSeek is navigating these export limits by combining domestic and foreign tech.\n\nCan Huawei hardware eventually replace Nvidia in Chinese AI labs?",
+    "x_post": "DeepSeek says it trained its new model on both Nvidia and Huawei chips.\n\nThe firm used unnamed Nvidia hardware and Huawei Ascend 950DT GPUs for V4.1-Flash-1214.\n\nCan Huawei's chips eventually replace Nvidia?",
+    "instagram_caption": "DeepSeek just upgraded its most advanced model using a mix of domestic and foreign hardware.\n\nThe firm says its V4.1-Flash-1214 model was trained using unnamed Nvidia chips alongside Huawei Ascend 950DT GPUs. This strategy helps the company navigate US efforts to limit China’s access to the world’s most powerful AI processors.\n\nCan Huawei's hardware eventually replace Nvidia for AI training?\n\n#deepseek #nvidia #huawei #ai #chips",
+    "question": "Can Huawei's hardware eventually replace Nvidia for AI training?",
+    "topic_tag": "DeepSeek",
+    "footage_query": "DeepSeek V4.1-Flash-1214 AI model",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "DeepSeek says it used both Nvidia and Huawei chips for its latest AI upgrade.",
+      "The model, V4.1-Flash-1214, was trained using Huawei Ascend 950DT GPUs.",
+      "The firm is using a mix of hardware as the US limits China's access to top chips."
+    ],
+    "slides": [
+      {
+        "title": "DeepSeek's dual-chip strategy",
+        "text": "The firm trained its new V4.1-Flash-1214 model using a mix of Nvidia and Huawei chips."
+      },
+      {
+        "title": "Mixing hardware",
+        "text": "DeepSeek says it used unnamed Nvidia chips alongside Huawei Ascend 950DT GPUs for the upgrade."
+      },
+      {
+        "title": "Navigating trade limits",
+        "text": "The move comes as the US works to restrict China's access to high-end AI hardware."
+      },
+      {
+        "title": "A new AI upgrade",
+        "text": "DeepSeek claims this setup was used to upgrade its most advanced AI model."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly names the model and the specific chip brands used.",
+    "facts_used": [
+      "DeepSeek says it trained V4.1-Flash-1214 using unnamed Nvidia chips and Huawei Ascend 950DT GPUs",
+      "US works to limit China's access to its top AI chips",
+      "DeepSeek has upgraded its most advanced model using Nvidia Corp. and Huawei Technologies Co. chips"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 950DT is a specific Huawei GPU model mentioned in the text; ensured the attribution 'DeepSeek says' is used for the chip claims.",
+    "card": {
+      "category": "Chips",
+      "headline": "DeepSeek trains V4.1-Flash-1214 on Nvidia and Huawei chips",
+      "highlight": "Nvidia and Huawei chips",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

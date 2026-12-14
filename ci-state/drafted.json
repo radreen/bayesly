@@ -1570,5 +1570,13 @@
   "1e8c4f7edf8b4780": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/1e8c4f7edf8b4780-publishers-say-meta-planned-book-scanning-operatio.json",
     "drafted_at": "2026-12-14T15:32:25+00:00"
+  },
+  "2f4a40380fef5974": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-14T16:16:44+00:00"
+  },
+  "3d3a6ede6b87b33d": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn.json",
+    "drafted_at": "2026-12-14T16:20:55+00:00"
   }
 }
