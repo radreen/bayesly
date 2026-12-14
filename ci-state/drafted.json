@@ -1590,5 +1590,9 @@
   "66e80d2f5af105af": {
     "path": "skipped: duplicate of a recent story",
     "drafted_at": "2026-12-14T17:32:19+00:00"
+  },
+  "1337d9e9ba801914": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/1337d9e9ba801914-small-model-edits-can-remove-ai-refusal-behavior-b.json",
+    "drafted_at": "2026-12-14T17:49:05+00:00"
   }
 }
