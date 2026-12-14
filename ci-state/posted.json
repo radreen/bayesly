@@ -4962,10 +4962,10 @@
       "dry_run": false,
       "post_id": null,
       "url": null,
-      "error": "POST https://graph.threads.com/v1.0/29331122679840419/threads failed after 3 attempts: HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AYazq9triy5F_z8jt_1ImRw\"}}",
+      "error": "POST https://graph.threads.com/v1.0/29331122679840419/threads failed after 3 attempts: HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AtXvGd-B3HK7NF0qY3ORU9b\"}}",
       "detail": null,
-      "attempts": 2,
-      "at": "2026-12-14T04:49:03+00:00"
+      "attempts": 3,
+      "at": "2026-12-14T05:05:08+00:00"
     },
     "instagram": {
       "platform": "instagram",

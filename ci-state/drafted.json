@@ -1546,5 +1546,9 @@
   "f9799e3a7ed2d50b": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f9799e3a7ed2d50b-open-source-ai-model-routing-service-litellm-raise.json",
     "drafted_at": "2026-12-14T04:47:00+00:00"
+  },
+  "a54aa55d81b97347": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs.json",
+    "drafted_at": "2026-12-14T05:02:35+00:00"
   }
 }

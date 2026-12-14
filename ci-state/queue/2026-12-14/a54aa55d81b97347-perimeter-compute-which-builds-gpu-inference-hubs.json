@@ -1,0 +1,128 @@
+{
+  "id": "a54aa55d81b97347",
+  "status": "pending_review",
+  "created_at": "2026-12-14T05:02:35+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
+    "title": "Perimeter Compute, which builds GPU inference hubs in metro-area buildings for low-latency access to frontier models, raised a $41M seed led by Prelude Ventures (Ventureburn)",
+    "published": "2026-12-14T04:55:00+00:00",
+    "text": "Perimeter Compute raised $41 million in an oversubscribed seed round led by Prelude Ventures.\nThe company converts underused commercial buildings into GPU-powered facilities for AI inference.\nFunding will accelerate deployments across major US and international cities.\nPerimeter Compute raises $41m in an oversubscribed seed round. Prelude Ventures led the round to help Perimeter compute its AI infrastructure, with Jane Street, Castle Island Ventures and Constellation Technology Ventures in the round.\nRound joiner Stephen Balaban, co-founder and chief technology officer at Lambda, also took part. The firm previously supported the group through Montauk Capital, which assisted in incubating and launching Perimeter earlier this year in 2026.\nThe company plans to use its new funding to open more Inference Hubs, with new locations planned for numerous US and international metro areas, as well as building out more of its own construction pipeline. It will also hire more engineers and site operations personnel to facilitate the expansion.\nPerimeter builds GPU infrastructure in the shell of existing commercial buildings. These are called Inference Hubs and contain data-centre grade graphics processing units (GPUs) that are networked together. The capacity is made available to hyperscalers, AI labs and enterprises.\nIts model responds to increasing constraints on traditional data-centre expansion. Large scale sites are subject to regulatory and supply chain issues, and a prolonged process of connection to the grid, with a new site sometimes taking several years to be powered and built.\nRather than build a new data centre, Perimeter looks at commercial buildings where, due to improvements in the efficiency of equipment over decades, the power installed in a building is not fully utilised. Perimeter brings this spare power together with unused floor and cooling capacity. The company claims this can get inference computing up and running in a matter of weeks. David Hall, CEO, said AI’s power challenge may have its answer in old buildings.\nPerimeter develops distributed GPU inference hubs designed to bring AI computing closer to users and support latency-sensitive applications across major cities. Source: Created by Ventureburn\nPerimeter is solely for inference. Inference is the act of running AI models that have already been trained, for the purpose of fulfilling queries or producing some kind of output. This could reduce the need to use remote facilities, and enable low-latency use cases.\nSome potential markets are transportation, robotics, translation services, video and surveillance. Such services increasingly require compute resources close to the end user. Perimeter links its distributed GPU clusters to end customers within each metro area.\nDedicated clusters in a choice of locations could be made available to AI labs and inference providers. The hubs, in turn, are meant to support inference of frontier-class models at the edge, and, in particular, for low-latency use cases. Commercial property owners maintain control of their buildings.\nMore News: Arondite Raises $30M to Expand AI Defence Platform Across Europe\nPerimeter’s plans also hinge on commercial real estate partnerships. The company would lease back-of-house space for its GPU infrastructure in commercial buildings. Perimeter says the model involves almost zero capital expenditure for property owners.\nPerimeter pays market rate rent and also pays for the electricity and heat rejection associated with its data hubs. The arrangement offers commercial property a potential revenue stream for otherwise idle space. Its data hubs utilise electrical capacity available at the utility level inside existing commercial properties.\nThe company has recruited personnel from technology and commercial real estate organisations such as Lambda, HPE, IBM, SubQuadratic, CBRE and Tishman Speyer. Team members also have experience with Trane and Equity Residential.\nTo stay updated on crypto venture capital funding and market trends, visit our venture capital news section for more insights.\nClinton Nwachukwu is a crypto and finance writer with an MBA in Artificial Intelligence and 6+ years of experience creating content for leading global brands. He turns complex topics into clear, actionable insights for readers worldwide.\nVentureBurn is a media platform covering the latest in cryptocurrency, artificial intelligence, venture capital, and the startup ecosystem. Opinions expressed on VentureBurn are for informational purposes only and do not constitute investment advice. Before making any high-risk investments in digital assets or emerging technologies, readers should conduct their own due diligence. All transactions and financial decisions are made at your own risk, and any losses incurred are solely your responsibility. VentureBurn does not endorse or recommend the buying or selling of any digital assets and is not a licensed investment advisor. Please note that VentureBurn may participate in affiliate marketing programs.\nReflexivity Raises $52 Million Series C Led by LSEG to Scale AI Investment Research\nArondite Raises $30M to Expand AI Defence Platform Across Europe\nHow AI and Data Analytics Are Driving Payout Optimization Across Platforms\nKairos Materials Raises $100 Million Pre-Series A to Take AI Materials R&D to Factories\n#ezw_tco-2 .ez-toc-title{ font-size: 120%; font-weight: 500; color: #000; } #ezw_tco-2 .ez-toc-widget-container ul.ez-toc-list li a{ font-size: 120%; font-weight: 500; color: #000; } #ezw_tco-2 .ez-toc-widget-container ul.ez-toc-list li.active{ background-color: #ededed; } Table of Contents\nLatentWorlds Raises $31M to Build Physical AI Data Infrastructure\nValkai Raises $250M to Accelerate AI-Powered Drug Development\nKarta Raises $50M to Expand Cross-Border Credit and AI Services\nBitcoin’s large transfers more than tripled to $13.6bn a day as the price crashed\nLimaca Medical Raises $400K SAFE Investment from Librae Holdings\n20,200 bitcoin mined in 2009 and 2010 moved in a week as the price crashed\nYouxin Raises $2M in Equity Placement as Cashless Warrants Threaten Dilution\nA wallet redeeming Forward Industries’ staked SOL token unstaked 3.15m SOL in a week\nClear Blue Seeks $521K in Private Placement Amid Off-Grid Order Wins\nSurzen Biotherapeutics Raises $2.48M Seed to Optimise Opioid Painkillers\nStock Market Sell-Off Wipes $1 Trillion Off Wall Street as NVIDIA Slides Again\nOolka Raises $45 Million To Build an AI Finance Agent That Acts for You\nVentureBurn is a global news and insights platform covering the latest trends and developments across the technology landscape – including cryptocurrency, artificial intelligence, venture capital, and startups. Our mission is to empower entrepreneurs, investors, and tech enthusiasts with high-quality journalism, practical guides, and expert analysis to navigate and thrive in the rapidly evolving innovation economy.\nTop tech news & guides in crypto, AI, VC, and startups — weekly in your inbox."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Perimeter Compute raised $41 million to convert underused commercial buildings into GPU hubs for AI inference.",
+    "threads_post": "Instead of waiting years for new data centers to connect to the grid, Perimeter Compute is putting GPU hubs inside underused commercial buildings.\n\nThe startup raised $41 million in seed funding led by Prelude Ventures. Perimeter leases idle space, using spare power and cooling. The company claims this gets AI inference hardware running in weeks, with almost zero capital expenditure for property owners.\n\nWould you trust distributed building hubs over massive central data centers?",
+    "x_post": "Perimeter Compute puts GPU hubs inside underused commercial buildings.\n\nThe startup raised $41M to expand across US and global cities. It claims hubs launch in weeks instead of years.\n\nWould you trust local building hubs over big data centers?",
+    "instagram_caption": "Instead of waiting years for new data centers to connect to the power grid, Perimeter Compute is building GPU hubs inside underused commercial office buildings.\n\nThe startup just raised $41 million in seed funding led by Prelude Ventures, with backing from Lambda co-founder Stephen Balaban.\n\nHere is how it works:\n• Perimeter leases idle space in existing commercial properties to install networked GPUs.\n• It uses unused electrical and cooling capacity already in the building.\n• The company claims hubs can launch in weeks, while traditional data centers face multi-year grid delays.\n• The model involves almost zero capital expenditure for property owners, while Perimeter pays market rent.\n\nThe hubs run inference for low-latency tasks like robotics, video, and transportation.\n\nWould you trust distributed urban hubs over central data centers?\n\n#ai #tech #infrastructure #gpus #realestate",
+    "question": "Would you trust distributed urban hubs over central data centers?",
+    "topic_tag": "AI infrastructure",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Perimeter Compute raised a $41M seed round led by Prelude Ventures.",
+      "The startup installs networked GPU hubs inside underused commercial buildings.",
+      "Perimeter claims hubs launch in weeks, bypassing multi-year data center grid delays."
+    ],
+    "slides": [
+      {
+        "title": "GPUs inside office buildings",
+        "text": "Perimeter Compute converts underused commercial space into AI inference hubs, bypassing multi-year data center grid delays."
+      },
+      {
+        "title": "Up in weeks, not years",
+        "text": "Traditional data centers face long power delays. Perimeter taps spare power inside existing buildings and claims it can launch in weeks."
+      },
+      {
+        "title": "$41M seed round",
+        "text": "Prelude Ventures led the $41 million round, joined by Jane Street, Castle Island, and Lambda CTO Stephen Balaban."
+      },
+      {
+        "title": "Almost zero cap-ex for owners",
+        "text": "The model involves almost zero capital expenditure for property owners, while Perimeter pays market rent and covers power and cooling costs."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Fully supported by the source text details.",
+    "facts_used": [
+      "Perimeter Compute raised a $41 million seed round led by Prelude Ventures.",
+      "The company converts underused commercial buildings into GPU-powered facilities for AI inference.",
+      "Perimeter claims this can get inference computing up and running in a matter of weeks compared to years for traditional data centres.",
+      "Perimeter says the model involves almost zero capital expenditure for property owners and pays market rate rent."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details sourced directly from the article. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Infra",
+      "headline": "Perimeter Compute raises $41M to build GPU hubs inside office buildings",
+      "highlight": "$41M to build GPU hubs",
+      "number": {
+        "value": "$41M",
+        "caption": "raised in seed round led by Prelude Ventures",
+        "footnote": "Perimeter Compute announcement"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://ventureburn.com/wp-content/uploads/2026/12/Perimeter.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a54aa55d81b97347-perimeter-compute-which-builds-gpu-inference-hubs-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
