@@ -1618,5 +1618,13 @@
   "8cb2d53dbaef0faf": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live.json",
     "drafted_at": "2026-12-14T19:18:52+00:00"
+  },
+  "51ca8739f8bad0b3": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-14T20:16:49+00:00"
+  },
+  "7c95c58bcfac6737": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7c95c58bcfac6737-openai-is-folding-chatgpt-s-work-agent-mode-into-r.json",
+    "drafted_at": "2026-12-14T20:17:07+00:00"
   }
 }

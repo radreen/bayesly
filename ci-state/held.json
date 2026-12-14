@@ -1825,5 +1825,14 @@
     ],
     "held_at": "2026-12-14T19:19:19+00:00",
     "message_id": 608
+  },
+  "7c95c58bcfac6737": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7c95c58bcfac6737-openai-is-folding-chatgpt-s-work-agent-mode-into-r.json",
+    "reasons": [
+      "lint: X post is 286 chars (> 280)."
+    ],
+    "held_at": "2026-12-14T20:17:42+00:00",
+    "message_id": 609
   }
 }
