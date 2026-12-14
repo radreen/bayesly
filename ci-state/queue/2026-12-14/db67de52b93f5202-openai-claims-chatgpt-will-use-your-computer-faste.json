@@ -1,0 +1,119 @@
+{
+  "id": "db67de52b93f5202",
+  "status": "held",
+  "created_at": "2026-12-14T19:02:44+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "published": "2026-12-14T19:00:00+00:00",
+    "text": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI claims its new Skydive interface can control your computer 17x faster than its previous tech.",
+    "threads_post": "OpenAI says its new Skydive interface can control your computer at 17x the speed of its previous tech. It runs on the new GPT-6.1 Terra model to click through apps, edit files, and use your browser. OpenAI claims it works in a fraction of the time a human would take. \n\nWould you let an AI take over your mouse and keyboard?",
+    "x_post": "ChatGPT can now control your Mac 17x faster than before.\n\nOpenAI says its new Skydive interface uses the GPT-6.1 Terra model to click apps and edit files in a fraction of the time a human takes.\n\nWill you let an AI take over your mouse?",
+    "instagram_caption": "OpenAI says ChatGPT can now control your computer 17 times faster than its previous capabilities.\n\nThe new interface, called Skydive, uses the GPT-6.1 Terra model to navigate apps, edit files, and browse the web. OpenAI claims it can complete these tasks in a fraction of the time it takes a human.\n\nWould you let an AI take over your mouse and keyboard?\n\n#ai #openai #macos #chatgpt #productivity",
+    "question": "Would you let an AI take over your mouse and keyboard?",
+    "topic_tag": "OpenAI",
+    "footage_query": "ChatGPT Skydive macOS demo",
+    "broll_query": "person using macOS laptop",
+    "facts": [
+      "Skydive controls the ChatGPT macOS app to edit files and browse the web.",
+      "OpenAI says it works 17 times faster than its previous computer-use capabilities.",
+      "The feature is powered by OpenAI's new GPT-6.1 Terra model."
+    ],
+    "slides": [
+      {
+        "title": "ChatGPT now controls your Mac",
+        "text": "OpenAI is rolling out Skydive, a speedier interface that lets ChatGPT click through apps and edit files for you."
+      },
+      {
+        "title": "17x speed boost",
+        "text": "OpenAI claims the new GPT-6.1 Terra model allows Skydive to work 17 times faster than its previous computer-use capabilities."
+      },
+      {
+        "title": "Faster than a human",
+        "text": "The company says Skydive can handle browser tasks and file edits in a fraction of the time it takes a person to do them."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The post uses specific model names and speed metrics from the text.",
+    "facts_used": [
+      "rolling out a big upgrade to ChatGPT's macOS desktop app",
+      "control your computer... in a fraction of the time it would take a human",
+      "calling the speedier interface Skydive",
+      "operates using OpenAI's new GPT-6.1 Terra model",
+      "work in your browser at 17 times the speed of its previous capabilities"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the specific model name GPT-6.1 Terra mentioned in the source for 2026.",
+    "card": {
+      "category": "Tools",
+      "headline": "ChatGPT now controls your Mac 17x faster",
+      "highlight": "17x faster",
+      "number": {
+        "value": "17x",
+        "caption": "Faster than previous computer-use capabilities",
+        "footnote": "OpenAI claim"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '17x' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

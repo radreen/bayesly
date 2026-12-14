@@ -1606,5 +1606,13 @@
   "a143445f674dfe79": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/a143445f674dfe79-apple-releases-ios-27-3-featuring-a-redesigned-hea.json",
     "drafted_at": "2026-12-14T18:32:50+00:00"
+  },
+  "2986c5693b3c18e3": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-14T19:02:27+00:00"
+  },
+  "db67de52b93f5202": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste.json",
+    "drafted_at": "2026-12-14T19:02:44+00:00"
   }
 }

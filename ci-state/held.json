@@ -1807,5 +1807,14 @@
     ],
     "held_at": "2026-12-14T18:05:07+00:00",
     "message_id": 605
+  },
+  "db67de52b93f5202": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/db67de52b93f5202-openai-claims-chatgpt-will-use-your-computer-faste.json",
+    "reasons": [
+      "image: card.number '17x' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-14T19:03:25+00:00",
+    "message_id": 607
   }
 }
