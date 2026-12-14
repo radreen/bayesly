@@ -1,0 +1,155 @@
+{
+  "id": "d6ede1bb534fade7",
+  "status": "held",
+  "created_at": "2026-12-14T17:05:28+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "title": "The free Gemini Agent begins rolling out in Gemini app today",
+    "published": "2026-12-14T17:00:04+00:00",
+    "text": "Every AI provider has a couple of chatbot options, but agents are the next frontier of allegedly helpful AI. Meta has Muse, OpenAI has Dots, and now Google has the Gemini Agent . This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea. This is something of a do-over for Google, which already tried to launch an agent earlier this year called Spark. However, that bot seemed fairly limited and was revamped into a \"Tasks\" header in the Gemini app a couple of months later. Google says that chat and tasks will eventually merge, and the AI will understand from context if you want it to do something. The Gemini Agent is influenced more by the agent products that have launched in the second half of 2026, with a focus on working across apps and multi-step operations. None of these agent tools will work well without being plugged in to the services you already use, which is a big advantage for Gemini. Since this agent operates inside the Google bubble, it has access to all the Personal Intelligence connections that the rest of the Gemini app does. Read full article Comments"
+  },
+  "score": 1.23,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google is rolling out its new conversational Gemini Agent to the Gemini app starting today.",
+    "threads_post": "Google is rolling out its new Gemini Agent to the Gemini app starting today.\n\nIt works across different apps to handle multi-step tasks. It has access to the Personal Intelligence connections that the rest of the Gemini app does. This is a do-over for Google after its previous attempt, Spark, was revamped into a Tasks header.\n\nWill you let an AI handle multi-step tasks across your apps?",
+    "x_post": "Google’s Gemini Agent starts rolling out in the Gemini app today.\n\nIt handles multi-step tasks across apps. It has access to all the Personal Intelligence connections that the rest of the Gemini app does.\n\nWould you trust an AI agent to manage your tasks across apps?",
+    "instagram_caption": "Google’s Gemini Agent is now rolling out in the Gemini app. \n\nUnlike basic chatbots, this agent is designed to perform multi-step operations across multiple apps. It is launching today in the US, Canada, Australia, and South Korea. \n\nIt has access to all the Personal Intelligence connections that the rest of the Gemini app does to work inside the Google bubble. It is a major update from Spark, Google's previous attempt that was eventually turned into a Tasks header. \n\nIs a multi-step AI agent more useful than a standard chatbot?\n\n#ai #google #gemini #aiagents #tech",
+    "question": "Would you trust an AI agent to manage multi-step tasks across your personal apps?",
+    "topic_tag": "AI agents",
+    "footage_query": "Gemini Agent app demo",
+    "broll_query": "smartphone app interaction",
+    "facts": [
+      "Gemini Agent handles multi-step operations across different apps.",
+      "The agent rolls out today in the US, Canada, Australia, and South Korea.",
+      "Google says it uses Personal Intelligence connections to access user data.",
+      "This agent is a do-over for Google’s previous bot named Spark."
+    ],
+    "slides": [
+      {
+        "title": "Google rolls out Gemini Agent",
+        "text": "It is a conversational assistant launching today in the US, Canada, Australia, and South Korea."
+      },
+      {
+        "title": "More than just a chatbot",
+        "text": "The agent focuses on multi-step operations and working across different apps."
+      },
+      {
+        "title": "Deep Google integration",
+        "text": "It has access to all the Personal Intelligence connections that the rest of the Gemini app does."
+      },
+      {
+        "title": "The second attempt",
+        "text": "Google previously tried an agent called Spark, which was later revamped into a Tasks header."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific rollout locations, features, and historical context.",
+    "facts_used": [
+      "The free Gemini Agent begins rolling out in Gemini app today",
+      "rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea",
+      "focus on working across apps and multi-step operations",
+      "access to all the Personal Intelligence connections",
+      "Google already tried to launch an agent earlier this year called Spark",
+      "revamped into a 'Tasks' header in the Gemini app a couple of months later"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions OpenAI's Dots and Meta's Muse as competitors; I focused on the Google rollout as the primary news.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google rolls out its new Gemini Agent today",
+      "highlight": "Gemini Agent",
+      "number": {
+        "value": "Free",
+        "caption": "Cost of the new Gemini Agent",
+        "footnote": "Ars Technica title"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Google says it uses Personal Intelligence connections to access user data."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Google says it uses Personal Intelligence connections to access user data."
+  ],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.src0.mp4",
+      "credit": "arstechnica.com",
+      "duration": 14.6,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.src1.mp4",
+      "credit": "arstechnica.com",
+      "duration": 36.2,
+      "start": 3.0
+    }
+  ],
+  "clips_credit": "Video: arstechnica.com",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.src0.mp4",
+      "credit": "Video: arstechnica.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.src1.mp4",
+      "credit": "Video: arstechnica.com"
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-03.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'Free' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 81 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

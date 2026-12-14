@@ -1779,5 +1779,15 @@
     ],
     "held_at": "2026-12-14T14:51:06+00:00",
     "message_id": 600
+  },
+  "d6ede1bb534fade7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Google says it uses Personal Intelligence connections to access user data.",
+      "image: card.number 'Free' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-14T17:06:25+00:00",
+    "message_id": 603
   }
 }

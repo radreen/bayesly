@@ -1578,5 +1578,9 @@
   "3d3a6ede6b87b33d": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn.json",
     "drafted_at": "2026-12-14T16:20:55+00:00"
+  },
+  "d6ede1bb534fade7": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.json",
+    "drafted_at": "2026-12-14T17:05:28+00:00"
   }
 }
