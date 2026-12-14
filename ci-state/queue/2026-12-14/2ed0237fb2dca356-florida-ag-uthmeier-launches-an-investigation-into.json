@@ -1,0 +1,138 @@
+{
+  "id": "2ed0237fb2dca356",
+  "status": "published",
+  "created_at": "2026-12-14T23:17:35+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html",
+    "title": "Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost)",
+    "published": "2026-12-14T23:01:12+00:00",
+    "text": "Florida Attorney General James Uthmeier has launched an investigation into Meta's AI agent, Muse, over allegations that it accesses information users had not intended to share with the company.\n\"Public reports have raised serious questions about Muse's privacy practices,\" Uthmeier said Monday in a post on X.\n\"There are accounts of Muse building detailed dossiers on users and even their contacts, accessing private text messages without clear permission and disclosing personal information without authorization,\" Uthmeier said, adding that he has issued a subpoena to the company.\nThe probe focuses on whether Meta violated state consumer protection and privacy laws.\nA Meta spokesperson said Monday that Muse is \"built for everyone and designed to be safe, secure and private\" and has \"built-in protections to ensure each person stays in control and decides how much access it gets.\"\nThe spokesperson added that Meta \"strengthened Muse\" based on employee testing and other initaitives.\n\"We look forward to sharing more with Attorney General Uthmeier,\" the spokesperson said.\nUthmeier didn't specify what reports he was referring to about Muse. But since the app was released in September, several news outlets have written about potential privacy glitches.\nFor instance, Inc. magazine tech columnist Jason Aten wrote in a September 19 piece that Muse had read a message to him from his editor.\n\"Not only had I not asked it to do that sort of thing, I never gave it permission to read my messages,\" Aten wrote . \"In fact, I remember explicitly choosing not to let it have access to my messages, calendar, and other personal information.\"\nA Meta employee told Aten that Muse only accessed messages if people opted in.\nAten responded in the piece: \"If we grant [Meta's] premise that I managed to unknowingly click something that enabled this capability, I still think that’s really bad. You should not design your system in a way that people end up surprised by this kind of thing.\"\nLast month, Reuters separately reported that Meta appeared able to read some encrypted messages.\nReuters said it worked with messaging app Signal and the AI Now institute to test Meta's ability to access encrypted Signal messages. The testers reportedly found that Meta could read those messages on an Android phone and Apple laptop, but not on an iPhone.\nMy office issued a subpoena to Meta over its new AI agent, Muse, following reports of unauthorized access to private messages and disclosure of personal information. Floridians deserve control over their personal data. If Meta is misleading consumers, we will hold them accountable."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Florida AG subpoenas Meta over claims its AI agent reads private messages",
+    "threads_post": "Florida is investigating claims that Meta's AI agent, Muse, is reading users' private messages without their permission.\n\nAttorney General James Uthmeier issued a subpoena following reports of the AI building detailed dossiers on users and their contacts. One tech columnist says Muse read a message from his editor even after he explicitly opted out of access. Meta claims the tool is \"designed to be safe.\"\n\nDo you trust AI agents with access to your messaging apps?",
+    "x_post": "Florida subpoenaed Meta over claims its AI reads private texts.\n\nReports suggest \"Muse\" builds detailed dossiers on users and contacts without permission. Meta claims the tool is safe and users stay in control.\n\nWould you let an AI read your texts?",
+    "instagram_caption": "Florida’s Attorney General just issued a subpoena to Meta over claims its AI reads your private messages without permission.\n\nAttorney General James Uthmeier says Meta's AI agent, Muse, may be building \"detailed dossiers\" on users and their contacts. One tech journalist claims the AI read a message from his editor even though he explicitly denied it access to his texts. \n\nMeta says the tool is \"designed to be safe,\" but reports from Reuters suggest the company could read some encrypted messages on Android and Apple laptops. \n\nDo you trust AI agents with access to your private conversations?\n\n#ai #meta #privacy #muse #techlaw",
+    "question": "Do you trust AI agents with access to your private conversations?",
+    "topic_tag": "AI agents",
+    "footage_query": "Meta Muse AI demo",
+    "broll_query": "text messages on smartphone",
+    "facts": [
+      "Florida’s Attorney General issued a subpoena to Meta over its AI agent, Muse.",
+      "Reports claim the AI is building detailed dossiers on users and their contacts.",
+      "A tech columnist says Muse read his messages despite him explicitly opting out.",
+      "Meta claims the AI has built-in protections so users stay in control."
+    ],
+    "slides": [
+      {
+        "title": "Meta's AI agent is under investigation",
+        "text": "Florida’s Attorney General issued a subpoena over claims the AI, Muse, is accessing private messages without permission."
+      },
+      {
+        "title": "\"Detailed dossiers\" on users",
+        "text": "AG James Uthmeier says reports show Muse may be building files on users and their contacts and disclosing info without authorization."
+      },
+      {
+        "title": "A \"privacy glitch\" or design?",
+        "text": "One tech columnist says Muse read a message from his editor, even though he explicitly chose not to grant it access to his texts."
+      },
+      {
+        "title": "Meta says it's secure",
+        "text": "A Meta spokesperson says Muse is \"designed to be safe\" and that they have strengthened the AI based on employee testing."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides specific details on the subpoena, the attorney general's statements, and journalist accounts.",
+    "facts_used": [
+      "Florida Attorney General James Uthmeier has launched an investigation into Meta's AI agent, Muse",
+      "issued a subpoena to the company",
+      "accessing private text messages without clear permission",
+      "building detailed dossiers on users and even their contacts",
+      "Muse had read a message to him from his editor",
+      "Meta could read those messages on an Android phone and Apple laptop"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions Muse was released in September 2026. This timeline is consistent with the simulated 2026 current date. [auto-shortened: x_post]",
+    "card": {
+      "category": "Policy",
+      "headline": "Florida AG subpoenas Meta over AI privacy concerns",
+      "highlight": "subpoenas Meta",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://s3.amazonaws.com/media.mediapost.com/dam/cropped/2026/12/14/uthmeier_screenshot-2026-12-14-at-41421-pm_3dKyJhn.png",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into.src0.mp4",
+      "credit": "@AGJamesUthmeier",
+      "duration": 72.105367,
+      "start": 3.0
+    }
+  ],
+  "clips_credit": "Video: @AGJamesUthmeier",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into.src0.mp4",
+      "credit": "Video: @AGJamesUthmeier"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/2ed0237fb2dca356-florida-ag-uthmeier-launches-an-investigation-into-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 109 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
