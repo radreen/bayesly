@@ -1,6 +1,6 @@
 {
   "id": "3d3a6ede6b87b33d",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-14T16:20:55+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -73,17 +73,52 @@
   "raw_model_output": null,
   "lint_warnings": [],
   "cover_image": null,
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d.phone0.mp4",
+      "credit": "AI随风",
+      "duration": 9.033333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d.phone1.mp4",
+      "credit": "AI随风",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d.phone2.mp4",
+      "credit": "AI随风",
+      "duration": 9.0,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: AI随风",
   "article_images": [],
   "page_shot": null,
   "slide_media": [
-    null,
-    null,
-    null,
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d.phone0.mp4",
+      "credit": "Video: AI随风"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d.phone1.mp4",
+      "credit": "Video: AI随风"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d.phone2.mp4",
+      "credit": "Video: AI随风"
+    },
     null
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-04.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/3d3a6ede6b87b33d-deepseek-says-it-trained-v4-1-flash-1214-using-unn-02.png",
