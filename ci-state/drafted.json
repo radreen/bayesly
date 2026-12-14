@@ -1582,5 +1582,9 @@
   "d6ede1bb534fade7": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/d6ede1bb534fade7-the-free-gemini-agent-begins-rolling-out-in-gemini.json",
     "drafted_at": "2026-12-14T17:05:28+00:00"
+  },
+  "fa07d9e7251555b9": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-14T17:16:49+00:00"
   }
 }
