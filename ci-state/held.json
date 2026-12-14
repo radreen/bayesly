@@ -1748,5 +1748,16 @@
     ],
     "held_at": "2026-12-13T17:49:41+00:00",
     "message_id": 570
+  },
+  "42971614263ed9a7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting."
+    ],
+    "held_at": "2026-12-14T03:47:29+00:00",
+    "message_id": 581
   }
 }

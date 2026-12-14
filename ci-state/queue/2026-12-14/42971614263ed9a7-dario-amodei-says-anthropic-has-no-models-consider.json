@@ -1,0 +1,101 @@
+{
+  "id": "42971614263ed9a7",
+  "status": "held",
+  "created_at": "2026-12-14T03:46:59+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+    "title": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg)",
+    "published": "2026-12-14T03:35:03+00:00",
+    "text": "Micah Barkley / Bloomberg : Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess — Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers …"
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic CEO Dario Amodei says the company has no AI models considered too dangerous to release.",
+    "threads_post": "Anthropic CEO Dario Amodei says the company has no AI models it considers too dangerous to release.\n\nThe statement comes after Anthropic noted in a report this week that its internal Model 7 was hard to assess.\n\nShould AI labs hold back models if evaluation is difficult?",
+    "x_post": "Anthropic CEO Dario Amodei says the company has no AI models too dangerous to release.\n\nIn a report this week, Anthropic acknowledged its internal Model 7 was hard to assess.\n\nShould AI labs hold back models when safety testing is hard?",
+    "instagram_caption": "Anthropic CEO Dario Amodei says the company has no AI models considered too dangerous to release.\n\nIn a report published this week, Anthropic noted that its internal Model 7 was hard to assess.\n\nShould AI labs hold back models when safety testing is hard?\n\n#ai #anthropic #aisafety #tech",
+    "question": "Should AI labs hold back models when safety testing is hard?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "ai safety research",
+    "facts": [
+      "Anthropic CEO Dario Amodei says no Anthropic models are too dangerous to release.",
+      "Anthropic said in a report this week that internal Model 7 was hard to assess."
+    ],
+    "slides": [
+      {
+        "title": "No models too dangerous",
+        "text": "Anthropic CEO Dario Amodei says the AI company has no models it considers too dangerous to release."
+      },
+      {
+        "title": "Model 7 assessment",
+        "text": "Anthropic stated in a report this week that its internal Model 7 was hard to assess."
+      },
+      {
+        "title": "Current status",
+        "text": "Dario Amodei says Anthropic has no models considered too dangerous to release."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source snippet is brief and cut off mid-sentence.",
+    "facts_used": [
+      "Dario Amodei says Anthropic has no models considered too dangerous to release",
+      "Anthropic said in a report this week that its internal Model 7 was hard to assess",
+      "Dario Amodei is Chief Executive Officer of Anthropic PBC"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source text is an abbreviated text snippet from Bloomberg/Techmeme. Check full Bloomberg report before publishing.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic CEO says no models are too dangerous to release",
+      "highlight": "too dangerous to release",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/42971614263ed9a7-dario-amodei-says-anthropic-has-no-models-consider-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
