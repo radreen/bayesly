@@ -1,0 +1,142 @@
+{
+  "id": "f07c8424be37b803",
+  "status": "held",
+  "created_at": "2026-12-14T14:50:24+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+    "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+    "published": "2026-12-14T14:31:53+00:00",
+    "text": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The science ministry unveiled \"AI for All\" alongside SK Telecom, KT, and Kakao, according to Reuters . The service runs exclusively on homegrown models and launches Tuesday through apps and websites, with some access by phone, by text message, through messaging apps, and on TVs.\nScience Minister Bae Kyung-hoon said the assistants are meant to help people at every stage of life with tasks such as making reservations, handling bookings, or applying for public benefits. South Korea is one of the largest markets for paid AI services: 24.7 million people used the ChatGPT app in September, nearly half the population, according to WiseApp Retail. Bae said the service performs nearly 90 percent as well as paid foreign services but didn't say how he measured it.\nIn its latest ratings, Artificial Analysis gave the models behind the service just 8 to 11 points on its Intelligence Index, compared with 65 for Anthropic's leading model. Still, what makes the nationwide rollout unique is that it relies entirely on homegrown models. The government plans to spend about $189 million in 2027, mostly on computing resources such as GPUs. A public test running from December 15 to 30 aims to gather feedback on accuracy, bias, and safety. Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.1,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "South Korea is launching a free, government-backed AI service to compete with ChatGPT.",
+    "threads_post": "South Korea is launching its own free, government-backed AI service. \n\nCalled \"AI for All,\" it runs exclusively on homegrown models from companies like SK Telecom and Kakao. The service launches Tuesday and works through apps, text messages, and even on TVs. The science minister says it performs at nearly 90% of the level of paid foreign services. \n\nWould you trust a government-run AI with your personal data?",
+    "x_post": "South Korea is launching its own free, government-backed AI service.\n\nIt runs on homegrown models and works via text, phone, and TVs. Science Minister Bae Kyung-hoon claims it hits 90% of the performance of paid rivals.\n\nWould you use a state-run AI over ChatGPT?",
+    "instagram_caption": "South Korea is launching a free, government-backed AI service as an alternative to ChatGPT. \n\nNamed \"AI for All,\" the service launches Tuesday and is accessible via apps, text messages, and even TVs. It relies entirely on homegrown models from local companies like SK Telecom, KT, and Kakao. \n\nThe Science Ministry claims the assistants can handle bookings and public benefit applications at nearly 90% of the performance of paid foreign services. To support it, the government plans to spend $189 million on computing resources like GPUs by 2027. \n\nWould you choose a free national AI over a paid private model?\n\n#ai #southkorea #chatgpt #tech #generativeai",
+    "question": "Would you choose a free national AI over a paid private model?",
+    "topic_tag": "South Korea AI",
+    "footage_query": "AI for All South Korea app",
+    "broll_query": "seoul digital skyline",
+    "facts": [
+      "South Korea is launching a free, government-backed AI service named \"AI for All.\"",
+      "The service runs exclusively on homegrown models from SK Telecom, KT, and Kakao.",
+      "Users can access the AI through phone calls, text messages, and smart TVs.",
+      "The government plans to spend $189 million on GPU computing resources by 2027."
+    ],
+    "slides": [
+      {
+        "title": "A national alternative to ChatGPT",
+        "text": "South Korea is launching a free, government-backed AI service called \"AI for All\" to compete with foreign rivals."
+      },
+      {
+        "title": "Homegrown models only",
+        "text": "The system runs entirely on local models built by SK Telecom, KT, and Kakao instead of using external technology."
+      },
+      {
+        "title": "Available on your TV",
+        "text": "Starting Tuesday, people can use the service via apps, text messages, phone calls, and even through their televisions."
+      },
+      {
+        "title": "The $189 million plan",
+        "text": "The government plans to spend $189 million by 2027, mostly on computing resources like GPUs to power the national service."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly sourced from the provided text including names and numbers.",
+    "facts_used": [
+      "South Korea is launching a free, government-backed AI service",
+      "unveiled \"AI for All\" alongside SK Telecom, KT, and Kakao",
+      "runs exclusively on homegrown models",
+      "launches Tuesday through apps and websites, with some access by phone, by text message, through messaging apps, and on TVs",
+      "Bae said the service performs nearly 90 percent as well as paid foreign services",
+      "government plans to spend about $189 million in 2027, mostly on computing resources such as GPUs"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 90% performance claim is a government quote; I have attributed it as a claim in the posts as per the guide.",
+    "card": {
+      "category": "Policy",
+      "headline": "South Korea launches free government-backed AI",
+      "highlight": "government-backed AI",
+      "number": {
+        "value": "90%",
+        "caption": "Claimed performance vs paid foreign services",
+        "footnote": "Science Minister Bae Kyung-hoon"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The Instagram caption claims that 'The Science Ministry claims the assistants can handle bookings and public benefit applications at nearly 90% of the performance of paid foreign services,' whereas th",
+      "The slide titled 'A national alternative to ChatGPT' states the service is 'to compete with foreign rivals,' while the source text states it is 'as an alternative to foreign offerings like ChatGPT.'"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The Instagram caption claims that 'The Science Ministry claims the assistants can handle bookings and public benefit applications at nearly 90% of the performance of paid foreign services,' whereas th",
+    "Fact-check: not in the source: The slide titled 'A national alternative to ChatGPT' states the service is 'to compete with foreign rivals,' while the source text states it is 'as an alternative to foreign offerings like ChatGPT.'"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '90%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 82 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -1759,5 +1759,25 @@
     ],
     "held_at": "2026-12-14T03:47:29+00:00",
     "message_id": 581
+  },
+  "f07c8424be37b803": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/f07c8424be37b803-south-korea-launches-free-government-backed-ai-ser.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The Instagram caption claims that 'The Science Ministry claims the assistants can handle bookings and public benefit applications at nearly 90% of the performance of paid foreign services,' whereas th",
+      "lint: Fact-check: not in the source: The slide titled 'A national alternative to ChatGPT' states the service is 'to compete with foreign rivals,' while the source text states it is 'as an alternative to foreign offerings like ChatGPT.'",
+      "image: card.number '90%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-14T14:50:56+00:00",
+    "message_id": 599
+  },
+  "7e0df5495148b6a7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/7e0df5495148b6a7-video-game-traps-can-delay-autonomous-ai-hackers-t.json",
+    "reasons": [
+      "image: card.number '2.7x' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-14T14:51:06+00:00",
+    "message_id": 600
   }
 }
