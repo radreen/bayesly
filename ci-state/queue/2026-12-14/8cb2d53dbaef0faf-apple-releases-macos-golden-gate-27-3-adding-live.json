@@ -1,0 +1,150 @@
+{
+  "id": "8cb2d53dbaef0faf",
+  "status": "held",
+  "created_at": "2026-12-14T19:18:52+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+    "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
+    "published": "2026-12-14T18:55:01+00:00",
+    "text": "Apple today released macOS Golden Gate 27.3, an update for the macOS 27.3 operating system that came out in September. macOS 27.3 comes a little over a month after Apple released macOS 27.2 .\n‌macOS Golden Gate‌ 27.3 adds Vertical Tabs and an Adaptive Dark Mode to Safari. Vertical Tabs offer more display space by moving tabs to the left, while Adaptive ‌Dark Mode‌ automatically darkens light-colored websites that haven't added native ‌Dark Mode‌ support.\nSiri AI can complete actions in Apple apps, plus developers can now add support for ‌Siri‌ AI actions thanks to a new ‌Siri‌ API. Apple is adding ‌Siri‌ AI and Apple Intelligence usage limits with this update, and expanded access is tied to iCloud + plans.\nNative Live Activities are available on Macs without a Dynamic Island , showing up in the menu bar.\nApple is giving users more control over the data they share and the access they give to apps, including apps that use AI agents. There are stronger Full Disk Access warnings and an option to give apps access to specific folders instead of the entire system. Apple's release notes for the update are below.\nThis update provides enhancements to Siri AI, including the ability to find and take action on large quantities of emails, messages, photos, and files in a single request and search your Photos library for videos by describing them. Siri AI also gains deeper capabilities in apps like Messages, Mail, and Safari, so it can take more action. This release also includes Vertical Tabs and Adaptive Dark Mode in Safari, and Live Activities, which show real-time updates from Now Playing, FaceTime, AirDrop, and Timers, along with other features, bug fixes, and security updates for your Mac.\n‌macOS Golden Gate‌ 27.3 is available for free on all Macs that support ‌macOS Golden Gate‌. It can be downloaded through the Software Update section in the System Settings app.\nOur comprehensive guide highlighting every major new addition in iOS 27, plus how-tos that walk you through using the new features.\nNew features and lesser-known changes to check out if you're upgrading.\nSiri AI improvements, Suggestions in Messages, Apple Music rebrand, and more.\nApple's iPhone Duo is in customers' hands, and our dedicated how-to series explains the new features worth trying first.\nApple's cheapest flagship model could get an A20 chip, more RAM, and display improvements.\nA20 chip, 9GB RAM, and perhaps some display-related upgrades including a Dynamic Island.\nA19 chip, 8GB RAM for Apple Intelligence, N1 networking chip, and C1X modem for cellular models expected.\nMacRumors attracts a broad audience of both consumers and professionals interested in the latest technologies and products. We also boast an active community focused on purchasing decisions and technical aspects of the iPhone, iPad, Mac, and other Apple platforms."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Apple is tying expanded Siri AI access on the Mac to paid iCloud+ plans.",
+    "threads_post": "Apple just tied expanded Siri AI access on the Mac to paid iCloud+ plans.\n\nmacOS 27.3 brings Live Activities to the menu bar and an \"Adaptive Dark Mode\" to Safari that automatically darkens light-colored websites that haven't added native Dark Mode support. You can now ask Siri to search your photo library for videos by describing them or process large batches of emails in one request.\n\nShould advanced AI features be included for free or locked behind paid tiers?",
+    "x_post": "Apple is tying expanded Siri AI usage to paid iCloud+ plans.\n\nmacOS 27.3 also puts Live Activities in the menu bar and adds an 'Adaptive Dark Mode' to Safari that automatically darkens light-colored websites that haven't added native Dark Mode support. Siri can now search for videos by description.\n\nPay for AI or keep it free?",
+    "instagram_caption": "Apple’s new macOS update adds usage limits to Siri AI, requiring an iCloud+ subscription for expanded access.\n\nmacOS Golden Gate 27.3 brings Live Activities to your menu bar—no Dynamic Island required. Safari adds vertical tabs and an Adaptive Dark Mode that automatically darkens light-colored websites that haven't added native Dark Mode support. Plus, you can now ask Siri to find and take action on large quantities of emails, photos, or files in a single request.\n\nPrivacy also gets a boost: you can now grant AI agents access to specific folders instead of your whole disk.\n\nIs an iCloud+ subscription worth it for expanded Siri features?\n\n#apple #macos #ai #siri #safari",
+    "question": "Should advanced AI features be included for free or locked behind paid tiers?",
+    "topic_tag": "Apple",
+    "footage_query": "macOS Golden Gate Safari vertical tabs",
+    "broll_query": "person using macbook",
+    "facts": [
+      "Expanded Siri AI usage is now tied to paid iCloud+ plans.",
+      "Live Activities appear in the menu bar for Macs without a Dynamic Island.",
+      "Safari's Adaptive Dark Mode automatically darkens light-colored websites.",
+      "Siri can find and act on batches of emails, photos, and files in one request."
+    ],
+    "slides": [
+      {
+        "title": "macOS Golden Gate 27.3 is here",
+        "text": "Apple's latest update adds Live Activities to the menu bar and major upgrades to Safari and Siri."
+      },
+      {
+        "title": "Siri AI gets a paywall",
+        "text": "Apple is adding usage limits for Siri AI. Expanded access is now tied to paid iCloud+ plans."
+      },
+      {
+        "title": "Dark Mode for every site",
+        "text": "Safari’s new Adaptive Dark Mode automatically darkens light-colored websites that haven't added native Dark Mode support."
+      },
+      {
+        "title": "Smarter file management",
+        "text": "Ask Siri to find and take action on large quantities of emails, photos, or files in a single request."
+      },
+      {
+        "title": "Better privacy for AI agents",
+        "text": "New controls let you give apps and AI agents access to specific folders instead of your entire disk."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text provides specific version numbers and feature descriptions.",
+    "facts_used": [
+      "Apple is adding Siri AI and Apple Intelligence usage limits with this update, and expanded access is tied to iCloud + plans.",
+      "Native Live Activities are available on Macs without a Dynamic Island, showing up in the menu bar.",
+      "Adaptive Dark Mode automatically darkens light-colored websites that haven't added native Dark Mode support.",
+      "Vertical Tabs offer more display space by moving tabs to the left.",
+      "Siri AI... including the ability to find and take action on large quantities of emails, messages, photos, and files in a single request",
+      "option to give apps access to specific folders instead of the entire system"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The move to tie expanded Siri access to iCloud+ is the most significant user-facing change and likely to spark the most discussion.",
+    "card": {
+      "category": "Tools",
+      "headline": "macOS 27.3 ties expanded AI to iCloud+",
+      "highlight": "AI to iCloud+",
+      "number": {
+        "value": "27.3",
+        "caption": "Latest macOS Golden Gate version",
+        "footnote": "Apple-reported version"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "X post is 328 chars (> 280)."
+  ],
+  "cover_image": "https://images.macrumors.com/t/jY2B60TcXjktT6Ak7DYGNSkzllo=/2065x/article-new/2026/06/macOS-27-next-to-MacBook-Pro-Running-macOS-27.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://images.macrumors.com/t/CslFV3c4gRzhqYXB0tDHJMBrmAU=/2500x0/filters:no_upscale()/article-new/2026/06/macOS-27-next-to-MacBook-Pro-Running-macOS-27.jpg?lossy",
+    "https://i.ytimg.com/vi/N8xwDZKc-qM/maxresdefault.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://images.macrumors.com/t/CslFV3c4gRzhqYXB0tDHJMBrmAU=/2500x0/filters:no_upscale()/article-new/2026/06/macOS-27-next-to-MacBook-Pro-Running-macOS-27.jpg?lossy",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.ytimg.com/vi/N8xwDZKc-qM/maxresdefault.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-14/8cb2d53dbaef0faf-apple-releases-macos-golden-gate-27-3-adding-live-07.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
