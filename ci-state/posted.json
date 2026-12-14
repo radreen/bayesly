@@ -4954,5 +4954,36 @@
       "attempts": 1,
       "at": "2026-12-13T23:04:41+00:00"
     }
+  },
+  "f9f669e415129594": {
+    "threads": {
+      "platform": "threads",
+      "ok": false,
+      "dry_run": false,
+      "post_id": null,
+      "url": null,
+      "error": "POST https://graph.threads.com/v1.0/29331122679840419/threads failed after 3 attempts: ReadTimeout: HTTPSConnectionPool(host='graph.threads.com', port=443): Read timed out. (read timeout=30)",
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-14T04:20:50+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-14T04:20:50+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2132329950967484475",
+      "url": "https://x.com/bayesly_ai/status/2132329950967484475",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-14T04:20:52+00:00"
+    }
   }
 }
