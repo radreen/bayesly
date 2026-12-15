@@ -1,0 +1,109 @@
+{
+  "id": "79bc55933d912781",
+  "status": "published",
+  "created_at": "2026-12-15T05:02:49+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX",
+    "title": "Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree \"without learning a single thing\" (Riley Walz/New York Times)",
+    "published": "2026-12-15T05:00:49+00:00",
+    "text": "Riley Walz / New York Times : Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree “without learning a single thing” — Mr. Walz is a software engineer at an A.I. company in San Francisco. — I dropped out of college in 2022 …"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A software engineer earned an associate degree using an AI agent without learning a single thing.",
+    "threads_post": "A software engineer just earned an associate degree using an AI agent without learning a single thing.\n\nRiley Walz enrolled the agent in an accredited online college to handle the coursework. Walz is a software engineer at a San Francisco AI company who originally dropped out of college in 2022.\n\nShould a degree be revoked if an AI agent completes all the work?",
+    "x_post": "Riley Walz earned an associate degree using an AI agent and says he didn't learn a single thing.\n\nThe SF software engineer used the agent at an accredited online college.\n\nIs an AI-earned degree valid or is the accreditation system broken?",
+    "instagram_caption": "Riley Walz earned an accredited associate degree without learning a single thing.\n\nThe San Francisco software engineer used an AI agent to complete the entire program at an online college. Walz, who dropped out of school in 2022, works at an AI company.\n\nIs an AI-earned degree a valid credential or does it prove the system is broken?\n\n#ai #education #onlinelearning #aiagents #tech",
+    "question": "Is an AI-earned degree a valid credential or does it prove the system is broken?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "online college dashboard",
+    "facts": [
+      "Riley Walz used an AI agent to earn an accredited associate degree.",
+      "Walz claims he earned the degree without learning a single thing.",
+      "The student is a software engineer at an AI company in San Francisco.",
+      "Walz originally dropped out of college in 2022."
+    ],
+    "slides": [
+      {
+        "title": "AI earns a college degree",
+        "text": "Software engineer Riley Walz used an AI agent to complete an associate degree at an accredited online college."
+      },
+      {
+        "title": "\"Without learning a single thing\"",
+        "text": "Walz says he finished the entire program through automation without learning a single thing."
+      },
+      {
+        "title": "The person behind the agent",
+        "text": "Walz is a San Francisco-based software engineer who had previously dropped out of college in 2022."
+      },
+      {
+        "title": "What happens next?",
+        "text": "The experiment raises questions about the value of accredited online degrees in the age of AI agents."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly states the name, credentials, and the result.",
+    "facts_used": [
+      "enrolling an AI agent at an accredited online college and earning an associate degree",
+      "without learning a single thing",
+      "Mr. Walz is a software engineer at an A.I. company in San Francisco",
+      "I dropped out of college in 2022"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet confirms the core facts. Ensure the question stays focused on the validity of the degree as the source is an opinion piece reflecting on the experience.",
+    "card": {
+      "category": "Other",
+      "headline": "Engineer earns college degree using an AI agent",
+      "highlight": "degree using",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/79bc55933d912781-software-engineer-riley-walz-reflects-on-enrolling-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
