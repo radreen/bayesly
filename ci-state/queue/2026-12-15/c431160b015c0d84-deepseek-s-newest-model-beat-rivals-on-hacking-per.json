@@ -1,0 +1,135 @@
+{
+  "id": "c431160b015c0d84",
+  "status": "published",
+  "created_at": "2026-12-15T19:03:44+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+    "title": "Deepseek's newest model beat rivals on hacking performance and price",
+    "published": "2026-12-15T18:47:30+00:00",
+    "text": "Deepseek's new model is a good hacker. The new open-weights model, Deepseek V4.1 Flash 1214 , ranks first among the 20 configurations Blackbox Arena tested . The model solved 37 of 100 tasks in a neutral test environment, including 28 on its first try. At $1.08 per solution, Flash-1214 also had the lowest cost. It didn't refuse any requests on safety grounds. Its strongest results were in access control and in authentication and session management.\nThose results put Flash-1214 ahead of models like K3.1 Pro, GLM 5.4, and MiniMax M4 on most cybersecurity tests. It's also significantly faster and cheaper to run, and it runs on less powerful hardware than those models.\nThe big question: Who benefits more, attackers or defenders? Probably attackers. They can put a model like this to work immediately, while defenders first have to find and fix known vulnerabilities, a process that takes much longer. Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.21,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "DeepSeek's new open-weights model took top spot on Blackbox Arena's cybersecurity benchmark.",
+    "threads_post": "DeepSeek's new open-weights model just took first place in Blackbox Arena's hacking tests.\n\nV4.1 Flash 1214 solved 37 of 100 cybersecurity tasks, with 28 on its first attempt. It had the lowest cost at $1.08 per solution and refused zero requests on safety grounds. It also runs faster and on less powerful hardware than rivals like GLM 5.4 and MiniMax M4.\n\nWill open cybersecurity models help attackers or defenders more?",
+    "x_post": "DeepSeek's open model took 1st place in Blackbox Arena's cybersecurity benchmark.\n\nV4.1 Flash 1214 solved 37 of 100 tasks at $1.08 per solution, with zero safety refusals and lower hardware needs than rivals.\n\nWill open hacking models favor attackers or defenders?",
+    "instagram_caption": "DeepSeek's new open-weights model just ranked first on Blackbox Arena's cybersecurity benchmark.\n\nDeepseek V4.1 Flash 1214 solved 37 out of 100 tasks in a neutral test environment, with 28 solved on its first attempt. It had the lowest cost at $1.08 per solution and refused zero requests on safety grounds.\n\nThe model showed its strongest results in access control along with authentication and session management. It outperformed models like K3.1 Pro, GLM 5.4, and MiniMax M4 while running faster, cheaper, and on less powerful hardware.\n\nWill open cybersecurity models help attackers or defenders more?\n\n#ai #cybersecurity #deepseek #llm #tech",
+    "question": "Will open cybersecurity models help attackers or defenders more?",
+    "topic_tag": "DeepSeek",
+    "footage_query": "",
+    "broll_query": "cybersecurity terminal hacking code",
+    "facts": [
+      "DeepSeek V4.1 Flash 1214 ranked 1st out of 20 model setups in Blackbox Arena hacking tests",
+      "It solved 37 of 100 cybersecurity tasks at $1.08 per solution",
+      "The model refused zero requests on safety grounds during Blackbox Arena testing"
+    ],
+    "slides": [
+      {
+        "title": "DeepSeek's new top hacker model",
+        "text": "DeepSeek V4.1 Flash 1214 ranked first among 20 configurations tested in Blackbox Arena's cybersecurity benchmark."
+      },
+      {
+        "title": "37 solved tasks at $1.08 each",
+        "text": "The open-weights model solved 37 of 100 tasks in neutral testing, with 28 on the first attempt, at the lowest cost tested."
+      },
+      {
+        "title": "Zero safety refusals",
+        "text": "It didn't refuse any requests on safety grounds, excelling in access control and session management."
+      },
+      {
+        "title": "Cheaper and runs on weaker tech",
+        "text": "It beat rivals like GLM 5.4 and MiniMax M4 on cybersecurity while running faster and on less powerful hardware."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source gives specific benchmark numbers, model names, costs, and results.",
+    "facts_used": [
+      "Deepseek V4.1 Flash 1214 ranks first among the 20 configurations Blackbox Arena tested",
+      "The model solved 37 of 100 tasks in a neutral test environment, including 28 on its first try",
+      "At $1.08 per solution, Flash-1214 also had the lowest cost",
+      "It didn't refuse any requests on safety grounds",
+      "Strongest results were in access control and in authentication and session management",
+      "Ahead of models like K3.1 Pro, GLM 5.4, and MiniMax M4 on most cybersecurity tests",
+      "Significantly faster and cheaper to run, and it runs on less powerful hardware"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that Blackbox Arena is the benchmark testing entity mentioned in the article.",
+    "card": {
+      "category": "Models",
+      "headline": "DeepSeek V4.1 Flash 1214 tops Blackbox Arena cybersecurity tests",
+      "highlight": "tops Blackbox Arena",
+      "number": {
+        "value": "$1.08",
+        "caption": "cost per solution in Blackbox Arena cybersecurity testing",
+        "footnote": "Tested by Blackbox Arena"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber-1200x678.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/c431160b015c0d84-deepseek-s-newest-model-beat-rivals-on-hacking-per-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
