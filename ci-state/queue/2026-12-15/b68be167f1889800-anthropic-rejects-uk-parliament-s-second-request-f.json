@@ -1,0 +1,128 @@
+{
+  "id": "b68be167f1889800",
+  "status": "published",
+  "created_at": "2026-12-15T20:26:05+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+    "published": "2026-12-15T19:56:35+00:00",
+    "text": "Anthropic has again refused to share METR's unredacted safety report with the UK Parliament, even in confidence. In a December 11, 2026, letter to committee chair Liam Byrne, Anthropic said the redacted material could help other AI developers move faster. The company said that posed both a safety risk and a business risk. Instead, Anthropic offered Byrne and the committee clerk a confidential briefing to discuss the published report and explain the redactions. The company said its general aim, in line with its Responsible Scaling Policy , is to keep redactions to a minimum.\nThe letter followed a series of exchanges. In late November, the UK Parliament requested a full copy of the report after METR found that the pace of development at Anthropic had nearly doubled , but the company had redacted key evidence. Anthropic declined to hand over the report on December 4. That same day, Byrne asked to review it in confidence. METR said the redacted passages contain its most important findings about how much progress the world's leading AI lab has actually made.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic has rejected the UK Parliament's request for an unredacted AI safety report.",
+    "threads_post": "Anthropic just turned down the UK Parliament's request for an unredacted AI safety report, even in confidence.\n\nThe company says sharing the hidden data could help rivals move faster, posing safety and business risks. Testing firm METR says the redacted parts contain its main findings on Anthropic's progress, which has nearly doubled. Anthropic offered a private briefing instead.\n\nShould AI labs keep safety findings private from governments?",
+    "x_post": "Anthropic rejected the UK Parliament's request for a full AI safety report.\n\nAnthropic says hidden details could help rivals move faster. METR says they hold key evidence of its rapid progress.\n\nShould labs share secret safety data with lawmakers?",
+    "instagram_caption": "Anthropic just turned down the UK Parliament's request to see an unredacted AI safety report, even in confidence.\n\nIn a letter to committee chair Liam Byrne, Anthropic said releasing the redacted material could help rival AI developers move faster. The company claims that creates both a safety risk and a business risk.\n\nThe UK Parliament requested the full report after testing org METR found Anthropic's pace of development had nearly doubled. METR stated the redacted passages contain its most important findings on Anthropic's actual progress.\n\nAnthropic offered committee leaders a confidential briefing instead of handing over the document.\n\nShould AI companies be allowed to keep safety reports secret from governments?\n\n#ai #anthropic #aisafety #tech",
+    "question": "Should AI labs keep safety findings private from governments?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "parliament building hall",
+    "facts": [
+      "Anthropic rejected UK Parliament's request for an unredacted AI safety report.",
+      "Anthropic says sharing redacted text could help rivals move faster.",
+      "METR found Anthropic's pace of development nearly doubled."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic denies UK Parliament",
+        "text": "Anthropic rejected a request from the UK Parliament for an unredacted AI safety report, even under confidential terms."
+      },
+      {
+        "title": "Why Anthropic said no",
+        "text": "The company says revealing redacted sections could help competitor AI labs move faster, posing safety and commercial risks."
+      },
+      {
+        "title": "What METR found",
+        "text": "METR found Anthropic's pace of AI progress nearly doubled, but key evidence showing actual progress was redacted."
+      },
+      {
+        "title": "The alternative offer",
+        "text": "Anthropic offered UK committee leaders a confidential briefing to explain redactions rather than providing the full report."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details Anthropic's refusal letter, reasoning, and METR findings clearly.",
+    "facts_used": [
+      "Anthropic has again refused to share METR's unredacted safety report with the UK Parliament, even in confidence.",
+      "Anthropic said the redacted material could help other AI developers move faster.",
+      "METR found that the pace of development at Anthropic had nearly doubled",
+      "METR said the redacted passages contain its most important findings about how much progress the world's leading AI lab has actually made.",
+      "Anthropic offered Byrne and the committee clerk a confidential briefing"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic rejects UK Parliament request for unredacted safety report",
+      "highlight": "rejects UK Parliament request",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 80 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

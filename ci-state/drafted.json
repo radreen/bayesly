@@ -1706,5 +1706,13 @@
   "dae9f540119a6a4c": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/dae9f540119a6a4c-ai-is-getting-smarter-and-better-at-hiding-what-it.json",
     "drafted_at": "2026-12-15T19:47:42+00:00"
+  },
+  "6b619ddc782c4b89": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-15T20:25:29+00:00"
+  },
+  "b68be167f1889800": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/b68be167f1889800-anthropic-rejects-uk-parliament-s-second-request-f.json",
+    "drafted_at": "2026-12-15T20:26:05+00:00"
   }
 }
