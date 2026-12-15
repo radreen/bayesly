@@ -1,0 +1,131 @@
+{
+  "id": "734dbc9df24e5aac",
+  "status": "held",
+  "created_at": "2026-12-15T18:19:07+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "published": "2026-12-15T18:00:31+00:00",
+    "text": "Google's spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4. The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model . Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs. This model purportedly \"understands\" the structure of a song, planning out beats, verses, instrumentation, and styling before it generates a single note. Lyria 4 produces high-quality audio outputs suitable for music production, and the company promises improved lyrics when the AI generates them. You can also provide your own lyrics. While you can name an artist in your prompt, Google stresses that Lyria 4 will only take that as broad inspiration and will not try to imitate anyone. There are also filters in place to prevent duplicating copyrighted content. Read full article Comments"
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google announced Lyria 4, a music-generation AI model that can create up to five minutes of audio.",
+    "threads_post": "Google’s new Lyria 4 model can generate up to five minutes of audio.\n\nDeepMind compares it to its Nano Banana 3 image model, adding file uploads and iterative editing. Google says Lyria 4 plans song beats, verses, and instrumentation before generating notes. Prompting artist names offers broad inspiration without exact imitation.\n\nWould you use AI tools to produce music, or stick to real instruments?",
+    "x_post": "Google says its new Lyria 4 model can generate up to five minutes of audio.\n\nDeepMind says it plans beats, verses, and styling before generating notes.\n\nWould you use AI tools in your music workflow?",
+    "instagram_caption": "Google says its new Lyria 4 model can generate up to five minutes of audio.\n\nDeepMind compares the tool to its Nano Banana 3 image model, adding features like iterative editing and file uploads. The company claims Lyria 4 plans out song structures—including beats, verses, and styling—before generating notes. Users can supply custom lyrics or use generated ones. Google stresses that naming artists in prompts offers broad inspiration rather than direct imitation, and filters prevent duplicating copyrighted content.\n\nWould you use AI generators in your music process or avoid them?\n\n#ai #google #tech #music #deepmind",
+    "question": "Would you use AI tools in your music process or avoid them?",
+    "topic_tag": "Google AI",
+    "footage_query": "Google Lyria AI demo",
+    "broll_query": "music studio mixing desk",
+    "facts": [
+      "Google announced Lyria 4, a model creating up to five minutes of music audio.",
+      "DeepMind says the model plans beats, verses, and styling before generating notes.",
+      "Users can upload files, edit iteratively, and supply custom lyrics.",
+      "Google says artist names act as inspiration only, with copyright filters active."
+    ],
+    "slides": [
+      {
+        "title": "Google launches Lyria 4 music AI",
+        "text": "Google's new music generator can create up to five minutes of audio."
+      },
+      {
+        "title": "How DeepMind built the model",
+        "text": "The model plans song structure, beats, verses, and styling before generating a single note."
+      },
+      {
+        "title": "Editing and artist prompts",
+        "text": "Users can upload files for editing. Artist prompts serve as broad inspiration without exact imitation."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides specific facts on features, capabilities, and rules.",
+    "facts_used": [
+      "Google announced Lyria 4, a music-generation model that can create up to five minutes of audio.",
+      "DeepMind team compares Lyria 4 to the Nano Banana 3 image model.",
+      "Offers better instruction following, iterative editing, and accepts file uploads.",
+      "Plans out beats, verses, instrumentation, and styling before generating notes.",
+      "Prompting an artist name acts only as broad inspiration without direct imitation, with filters against copyright duplication."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims sourced directly from Ars Technica article.",
+    "card": {
+      "category": "Models",
+      "headline": "Google Lyria 4 generates up to 5 minutes of music",
+      "highlight": "5 minutes of music",
+      "number": {
+        "value": "5 min",
+        "caption": "Maximum audio duration generated per track by Lyria 4",
+        "footnote": "Company-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati.src0.webm",
+      "credit": "arstechnica.com",
+      "duration": 16.447,
+      "start": 1.6447
+    }
+  ],
+  "clips_credit": "Video: arstechnica.com",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati.src0.webm",
+      "credit": "Video: arstechnica.com"
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/734dbc9df24e5aac-google-announces-lyria-4-music-ai-with-more-creati-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '5 min' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
