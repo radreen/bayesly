@@ -1,0 +1,120 @@
+{
+  "id": "091c2302d0b92c17",
+  "status": "published",
+  "created_at": "2026-12-15T23:17:23+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/semianalysis_/status/2132922319513239687",
+    "title": "SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_)",
+    "published": "2026-12-15T23:05:10+00:00",
+    "text": "@semianalysis_ : SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark — BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 To prove that it is a general-purpose chip, OpenAI submitted it on Meta's Muse Spar..."
+  },
+  "score": 1.19,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI's Jalapeño chip achieves up to 17x better performance per watt than Nvidia's Vera Rubin NVL72, according to SemiAnalysis.",
+    "threads_post": "OpenAI's first in-house AI chip beats Nvidia on energy efficiency by up to 17x, according to SemiAnalysis.\n\nOpenAI submitted its Jalapeño chip to the AgentX agentic inference benchmark running Meta's Muse Spark Open model. SemiAnalysis reports it reached up to 17x better performance per watt than Nvidia's Vera Rubin NVL72.\n\nWill custom in-house chips end Nvidia's dominance in AI hardware?",
+    "x_post": "OpenAI's Jalapeño chip gets up to 17x better performance per watt than Nvidia's Vera Rubin NVL72.\n\nSemiAnalysis says OpenAI tested its first in-house silicon on the AgentX benchmark with Meta's model.\n\nCan custom chips beat Nvidia long term?",
+    "instagram_caption": "OpenAI's first in-house AI chip delivers up to 17x better performance per watt than Nvidia's Vera Rubin NVL72, according to SemiAnalysis.\n\nOpenAI submitted the chip, named Jalapeño, to the AgentX agentic inference benchmark. To show it functions as a general-purpose processor, OpenAI ran Meta's Muse Spark Open model during testing. SemiAnalysis reports the chip outperformed Nvidia's Vera Rubin NVL72 in energy efficiency.\n\nWill in-house chips replace Nvidia?\n\n#ai #openai #nvidia #chips #tech",
+    "question": "Will in-house chips replace Nvidia?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer data center",
+    "facts": [
+      "OpenAI submitted its first in-house Jalapeño AI chip to the AgentX benchmark.",
+      "SemiAnalysis reports up to 17x better performance per watt than Nvidia's Vera Rubin NVL72.",
+      "The chip ran Meta's Muse Spark Open model to show general-purpose performance."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI's First Chip",
+        "text": "OpenAI submitted its in-house Jalapeño AI chip to the AgentX inference benchmark."
+      },
+      {
+        "title": "17x Energy Efficiency",
+        "text": "SemiAnalysis reports Jalapeño achieved up to 17x better performance per watt than Nvidia Vera Rubin NVL72."
+      },
+      {
+        "title": "General-Purpose Test",
+        "text": "OpenAI tested the chip using Meta's Muse Spark Open model to show broad benchmark performance."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly details benchmark metrics from SemiAnalysis report.",
+    "facts_used": [
+      "OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX)",
+      "gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72",
+      "OpenAI submitted it on Meta's Muse Spark Open"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Benchmark source is a SemiAnalysis social post on X; monitor for full paper release.",
+    "card": {
+      "category": "Chips",
+      "headline": "OpenAI's Jalapeño chip gets 17x better perf per watt than Nvidia",
+      "highlight": "17x better perf per watt",
+      "number": {
+        "value": "17x",
+        "caption": "better performance per watt than Nvidia Vera Rubin NVL72",
+        "footnote": "Reported by SemiAnalysis on AgentX benchmark"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://pbs.twimg.com/media/HZmpi-3WMAAtHw_?format=webp&name=large",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://pbs.twimg.com/card_img/2131568261074468864/vRE9Daaj?format=jpg&amp;name=medium"
+  ],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/card_img/2131568261074468864/vRE9Daaj?format=jpg&amp;name=medium",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/media/HZmpi-3WMAAtHw_?format=webp&name=large",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://pbs.twimg.com/media/HZmpi-3WMAAtHw_?format=webp&name=large",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/091c2302d0b92c17-semianalysis-openai-s-jalape-o-chip-beats-nvidia-s-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
