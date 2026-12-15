@@ -1,0 +1,140 @@
+{
+  "id": "d1a6ba441762211c",
+  "status": "held",
+  "created_at": "2026-12-15T21:17:11+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "published": "2026-12-15T21:09:49+00:00",
+    "text": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap . This marks the second AI licensing agreement for the NYT , which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft , Perplexity , and SpaceX , claiming the companies' AI models produce \"verbatim\" copies of the NYT 's work. In October, Google announced that its News AI pilot pr … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google just signed a multiyear deal to train its AI models on The New York Times.",
+    "threads_post": "Google can now train its AI models on The New York Times’ articles.\n\nUnder a new multiyear deal, Google gets the rights to include summaries and excerpts of the reporting across its AI products. This is the second such deal for the Times, which partnered with Amazon last year.\n\nMeanwhile, the publisher is still suing OpenAI and SpaceX for using its work without permission.\n\nShould news sites partner with AI or keep fighting in court?",
+    "x_post": "Google just signed a multiyear deal to train its AI models on The New York Times.\n\nThe agreement lets Google use article summaries and excerpts across its AI products. It is the NYT's second AI deal following Amazon.\n\nShould news outlets license or sue?",
+    "instagram_caption": "Google can now train its AI models on The New York Times’ archive.\n\nA new multiyear licensing deal allows Google to include summaries and excerpts of NYT articles across its AI products. This marks the second partnership for the Times, following a similar deal with Amazon last year.\n\nDespite the new deal, the publisher is still moving forward with copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX. The Times claims those models produce \"verbatim\" copies of its work.\n\nShould news outlets follow suit, or is it better to sue?\n\n#ai #google #nytimes #journalism #techlaw",
+    "question": "Should news outlets license their work to AI companies or fight them in court?",
+    "topic_tag": "Google",
+    "footage_query": "Google Gemini AI interface",
+    "broll_query": "newspaper printing press",
+    "facts": [
+      "Google signed a multiyear deal to train AI on The New York Times articles.",
+      "The deal allows Google to use article summaries across its AI products.",
+      "This is the second AI licensing deal for the NYT, following a deal with Amazon.",
+      "The NYT is still suing OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies' AI models produce verbatim copies."
+    ],
+    "slides": [
+      {
+        "title": "Google gets the Times",
+        "text": "The New York Times just signed a multiyear deal to let Google train its AI models on their articles."
+      },
+      {
+        "title": "Summaries and excerpts",
+        "text": "Google can now use pieces of NYT stories across its AI products."
+      },
+      {
+        "title": "The legal split",
+        "text": "While partnering with Google and Amazon, the Times is still suing OpenAI and SpaceX for copyright."
+      },
+      {
+        "title": "Verbatim copies",
+        "text": "The publisher claims those companies used its work without permission to produce nearly identical text."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides clear details on the agreement and the context.",
+    "facts_used": [
+      "The New York Times has struck an AI content licensing deal with Google",
+      "Google can train its AI models on the NYT's articles",
+      "include summaries and excerpts of them across its AI products",
+      "second AI licensing agreement for the NYT",
+      "reached an AI content and training deal with Amazon last year",
+      "still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX",
+      "claiming the companies' AI models produce 'verbatim' copies"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions TheWrap as the original reporter for specific details of the deal; facts are cited correctly from the provided text.",
+    "card": {
+      "category": "Business",
+      "headline": "Google to train AI on New York Times articles",
+      "highlight": "train AI on",
+      "number": {
+        "value": "2nd",
+        "caption": "AI licensing deal signed by the NYT",
+        "footnote": "The New York Times"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Instagram caption: Google can now train its AI models on The New York Times' archive. (Source states articles, not archive)",
+      "Slides: The publisher claims those companies used its work without permission to produce nearly identical text. (Source states they produce \"verbatim\" copies, not \"nearly identical text\")."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption: Google can now train its AI models on The New York Times' archive. (Source states articles, not archive)",
+    "Fact-check: not in the source: Slides: The publisher claims those companies used its work without permission to produce nearly identical text. (Source states they produce \"verbatim\" copies, not \"nearly identical text\")."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '2nd' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

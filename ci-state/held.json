@@ -1898,5 +1898,16 @@
     ],
     "held_at": "2026-12-15T19:34:27+00:00",
     "message_id": 635
+  },
+  "d1a6ba441762211c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d1a6ba441762211c-the-new-york-times-reaches-ai-licensing-deal-with.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption: Google can now train its AI models on The New York Times' archive. (Source states articles, not archive)",
+      "lint: Fact-check: not in the source: Slides: The publisher claims those companies used its work without permission to produce nearly identical text. (Source states they produce \"verbatim\" copies, not \"nearly identical text\").",
+      "image: card.number '2nd' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-15T21:17:51+00:00",
+    "message_id": 638
   }
 }
