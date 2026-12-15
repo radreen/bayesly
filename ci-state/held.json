@@ -1834,5 +1834,15 @@
     ],
     "held_at": "2026-12-14T20:17:42+00:00",
     "message_id": 609
+  },
+  "7b716b1d146e1894": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: NVIDIA says internal workflows are now more valuable than base models.",
+      "lint: Fact-check: not in the source: NVIDIA says company data is now more valuable than the base models."
+    ],
+    "held_at": "2026-12-15T04:33:05+00:00",
+    "message_id": 614
   }
 }

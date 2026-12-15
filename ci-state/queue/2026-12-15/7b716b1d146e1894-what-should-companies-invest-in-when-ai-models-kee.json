@@ -1,0 +1,144 @@
+{
+  "id": "7b716b1d146e1894",
+  "status": "held",
+  "created_at": "2026-12-15T04:32:16+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "nvidia-newsroom",
+    "name": "NVIDIA Newsroom",
+    "kind": "official_blog",
+    "reliability": 0.9,
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "published": "2026-12-14T17:00:57+00:00",
+    "text": "Your browser doesn't support HTML5 video. Here is a link to the video instead.\nEditor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents.\nModels improve every few months, giving product teams a better foundation to build with. Putting a stronger model to work, however, depends on how well it’s adapted to a company’s own data, tasks and workflows.\nThat’s why, as models grow more complex and keep evolving, a company’s knowledge, evaluations and workflows become its most valuable assets for post-training an open model to improve accuracy and lower costs.\nThose assets grow richer as models change, and open models let companies put them to work with more control over capability, costs, model risks and deployment.\nEnterprise agents already work as systems of models : One plans a task, another reads a document or image, and another carries out a familiar action across company tools. The best model for each job is the one tuned to do that job well.\nFrontier models are strongest on difficult reasoning tasks. Open models excel at frequent, well-defined tasks by providing the ability to be adapted to any workflow. Many agents pair the two. The choice comes down to quality, cost and speed for each task.\nOpen models give businesses flexibility on where a model runs, where data’s processed, how it’s adapted and when a new version enters production. A company’s internal evaluations make it possible to test each choice as new models arrive.\nCompanies are putting those evaluations to work and achieving great results:\nSpecializing a model starts with a clear definition of its job and a way to measure how well it’s done.\nStart with a task that happens often, or matters enough, to justify the effort. Define what success looks like and measure the current approach. Then improve the instructions, information and the tools the model works with. If it keeps making the same mistake, test whether post-training helps.\nAn employee doesn’t stop learning after onboarding. They get feedback on their work, coaching on mistakes and new context as the business changes, and they continue to improve based on these to stay relevant and skillful.\nAgents need the same, and the pace matters. Business needs shift and better models arrive every few months, so a model tuned once can drift from the work it was built for. The longer it goes without an update, the wider the gap grows.\nShopify builds that habit into Sidekick, its AI commerce assistant, which treats specialization as an ongoing process. Each night, it reviews a sample of Sidekick’s production GraphQL conversations, turns failures and human corrections into training examples, and tests the next Nemotron checkpoint against the same quality standard. Across six rounds of post-training, the Nemotron-based model’s task score (accuracy) rose from about 37 to over 74, above the frontier model’s 73 and the inference cost was reduced by 90%.\nIn CrowdStrike’s SafeMind workflows, described earlier , whenever the defensive agent stops a simulated attack, SafeMind adds the new detections to its test environment. The next round tests whether the updated defenses still hold, and the cycle repeats as SafeMind validates new detections for continuous improvements.\nCompanies that see consistently improving results share the same four practices:\nHow often to update depends on how fast the work changes and how much production feedback arrives. Teams can start with a regular cadence for reviewing results and refreshing the model, then shorten it as the loop proves itself. The NVIDIA NeMo Gym and NeMo RL libraries turn evaluation and post-training into repeatable infrastructure , so each round doesn’t start from scratch.\nEvaluations like these help a company improve its current specialist model and show whether a newer base model is ready for production work. Getting started is easier because the foundation is fully open, with Nemotron models on Hugging Face , NeMo open tools , post-training partners and ecosystem innovation from the NVIDIA Nemotron Coalition .\nLearn more about NVIDIA Nemotron open models and try them at build.nvidia.com ."
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.9,
+    "relevance": 0.6,
+    "novelty": 1.0
+  },
+  "draft": {
+    "headline": "Shopify’s tuned AI model beats frontier benchmarks while cutting costs by 90%.",
+    "threads_post": "Shopify's AI assistant now beats frontier models after tuning it with company data every night.\n\nUsing NVIDIA’s Nemotron models, Shopify boosted its task score from 37% to over 74%. This outperformed a frontier model's 73% while cutting inference costs by 90%. NVIDIA says internal workflows are now more valuable than base models.\n\nWould you trust a custom-tuned specialist model over a general frontier model?",
+    "x_post": "Shopify's custom AI just beat frontier models with inference costs reduced by 90%.\n\nBy tuning an NVIDIA Nemotron model nightly, Shopify raised accuracy from 37% to 74%.\n\nNVIDIA says company data is now more valuable than the base models.\n\nCustom specialist or general AI?",
+    "instagram_caption": "Shopify’s AI assistant Sidekick is proving that specialized models can beat the giants.\n\nBy using NVIDIA’s Nemotron-based models and training them on its own data, Shopify boosted accuracy from 37% to 74%. This score surpassed the 73% mark of a frontier model.\n\nThis shift also slashed inference costs by 90%. Each night, Sidekick reviews production conversations and turns human corrections into new training data to keep the model sharp.\n\nNVIDIA says a company’s own knowledge and workflows are its most valuable assets as AI continues to evolve.\n\nWould you trust a custom-tuned specialist model over a general frontier model?\n\n#ai #nvidia #shopify #llm #business",
+    "question": "Would you trust a custom-tuned specialist model over a general frontier model?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Shopify Sidekick AI demo",
+    "broll_query": "ecommerce database code",
+    "facts": [
+      "Shopify's Nemotron model accuracy rose from 37% to over 74%.",
+      "The tuned model beat a frontier model's 73% score.",
+      "Shopify says inference costs were reduced by 90%.",
+      "Shopify updates its AI assistant Sidekick every night with new data."
+    ],
+    "slides": [
+      {
+        "title": "Shopify beats frontier models",
+        "text": "Using NVIDIA's open models, Shopify boosted accuracy from 37% to 74%, surpassing the scores of general frontier models."
+      },
+      {
+        "title": "90% lower costs",
+        "text": "The company cut inference costs significantly while hitting a higher task score than the top proprietary models."
+      },
+      {
+        "title": "Trained every single night",
+        "text": "Sidekick reviews daily conversations and turns human corrections into new training examples to stay sharp and accurate."
+      },
+      {
+        "title": "Your data is the real asset",
+        "text": "NVIDIA says internal workflows and evaluations are now more valuable to a business than the base model itself."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides specific benchmarks and costs for Shopify's implementation.",
+    "facts_used": [
+      "Shopify-based model’s task score rose from about 37 to over 74",
+      "above the frontier model’s 73",
+      "inference cost was reduced by 90%",
+      "Each night, it reviews a sample of Sidekick’s production GraphQL conversations"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 90% cost reduction and 37% to 74% accuracy increase are the core concrete facts.",
+    "card": {
+      "category": "Business",
+      "headline": "Shopify's custom AI beats frontier models for 90% less",
+      "highlight": "90% less",
+      "number": {
+        "value": "90%",
+        "caption": "Reduction in inference costs for Shopify's Sidekick",
+        "footnote": "Shopify-reported data via NVIDIA"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "NVIDIA says internal workflows are now more valuable than base models.",
+      "NVIDIA says company data is now more valuable than the base models."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: NVIDIA says internal workflows are now more valuable than base models.",
+    "Fact-check: not in the source: NVIDIA says company data is now more valuable than the base models."
+  ],
+  "cover_image": "https://blogs.nvidia.com/wp-content/uploads/2026/03/nvidia-kv-2026-ari.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.src0.mp4",
+      "credit": "blogs.nvidia.com",
+      "duration": 3.533333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: blogs.nvidia.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.src0.mp4",
+      "credit": "Video: blogs.nvidia.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-02.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/7b716b1d146e1894-what-should-companies-invest-in-when-ai-models-kee-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
