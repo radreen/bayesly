@@ -1844,5 +1844,14 @@
     ],
     "held_at": "2026-12-15T04:33:05+00:00",
     "message_id": 614
+  },
+  "1a4019df5835c416": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/1a4019df5835c416-ai-taught-robots-to-think-now-they-need-to-learn-t.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Google model named 'Gemini 4 Argon'"
+    ],
+    "held_at": "2026-12-15T10:18:11+00:00",
+    "message_id": 623
   }
 }
