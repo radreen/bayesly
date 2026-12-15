@@ -1,0 +1,128 @@
+{
+  "id": "66781cce4e0274b1",
+  "status": "pending_review",
+  "created_at": "2026-12-15T12:17:52+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+    "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+    "published": "2026-12-15T12:10:55+00:00",
+    "text": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The halt affects four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, Reuters reports, citing two people familiar with the matter.\nChinese companies use these less powerful chips mainly to run AI models and, in some cases, to train smaller ones. Nvidia also canceled planned December shipments of the new RTX Pro 5500 and scrapped plans for rack systems with 256 of the cards, whose combined computing power would have exceeded US limits.\nByteDance, Alibaba and Tencent had ordered more than 3 million of these cards in total, worth more than $35 billion. The move comes amid bipartisan US investigations into Nvidia and its CEO Jensen Huang over business practices and the alleged diversion of high-performance chips to China. The sources didn't say why Nvidia suspended shipments or how long the halt would last. Ad\nNvidia has halted shipments of four AI chips to China even though they comply with US export rules. It has also canceled shipments of the new RTX Pro 5500. ByteDance, Alibaba and Tencent had ordered more than 3 million cards worth more than $35 billion. Ad\nThe move comes amid US investigations into the alleged diversion of high-performance chips.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia halts shipments of four US-compliant AI chips to China amid US investigations.",
+    "threads_post": "Nvidia has halted shipments of four AI chips to China—even though the hardware complies with US export rules.\n\nReuters reports that ByteDance, Alibaba, and Tencent had ordered over 3 million of these cards, worth more than $35 billion. The halt affects the L20, RTX Pro 5000, RTX Pro 6000D, and new RTX Pro 5500.\n\nThe pause comes amid bipartisan US investigations into Nvidia and CEO Jensen Huang over alleged chip diversion.\n\nWill Nvidia be forced out of China entirely?",
+    "x_post": "Nvidia just halted shipments of four US-compliant AI chips to China.\n\nByteDance, Alibaba, and Tencent ordered 3M+ cards worth over $35B. The pause comes amid US investigations into Nvidia.\n\nWill Nvidia lose the Chinese AI market for good?",
+    "instagram_caption": "Nvidia has halted shipments of four AI chips to China—even though they fully comply with US export rules.\n\nKey facts from the report:\n- ByteDance, Alibaba, and Tencent ordered over 3 million of these cards, worth more than $35 billion.\n- The halt affects the L20, RTX Pro 5000, RTX Pro 6000D, and upcoming RTX Pro 5500.\n- Nvidia also scrapped plans for rack systems with 256 cards whose power exceeded US limits.\n- Reuters reports the move comes amid bipartisan US investigations into Nvidia and CEO Jensen Huang over alleged chip diversion.\n\nWill US regulatory pressure force Nvidia out of the Chinese market entirely?\n\n#nvidia #aichips #technews #china #ai",
+    "question": "Will US regulatory pressure force Nvidia out of the Chinese AI market entirely?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer chip production",
+    "facts": [
+      "Nvidia halted shipments of 4 US-compliant AI chips to China.",
+      "ByteDance, Alibaba, and Tencent ordered 3M+ cards worth over $35B.",
+      "Affected chips include the L20, RTX Pro 5000, and RTX Pro 6000D.",
+      "The move comes amid US investigations into Nvidia and CEO Jensen Huang."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia freezes China shipments",
+        "text": "Nvidia halted deliveries of four AI chips to China, even though the hardware complies with US export rules."
+      },
+      {
+        "title": "$35 billion in orders paused",
+        "text": "ByteDance, Alibaba, and Tencent ordered over 3 million cards, including the L20 and RTX Pro 6000D."
+      },
+      {
+        "title": "Scrapped rack systems",
+        "text": "Nvidia canceled December RTX Pro 5500 shipments and scrapped 256-card rack systems that exceeded US limits."
+      },
+      {
+        "title": "Under US investigation",
+        "text": "Sources told Reuters the halt comes amid bipartisan US probes into Nvidia and CEO Jensen Huang over chip diversion."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from Reuters report details in the text.",
+    "facts_used": [
+      "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules.",
+      "The halt affects four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, Reuters reports, citing two people familiar with the matter.",
+      "ByteDance, Alibaba and Tencent had ordered more than 3 million of these cards in total, worth more than $35 billion.",
+      "The move comes amid bipartisan US investigations into Nvidia and its CEO Jensen Huang over business practices and the alleged diversion of high-performance chips to China."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims are attributed to Reuters sources as specified in the article.",
+    "card": {
+      "category": "Chips",
+      "headline": "Nvidia halts 4 US-compliant AI chip shipments to China",
+      "highlight": "halts 4 US-compliant",
+      "number": {
+        "value": "$35B",
+        "caption": "Worth of orders placed by ByteDance, Alibaba, and Tencent",
+        "footnote": "Reuters report citing sources"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
