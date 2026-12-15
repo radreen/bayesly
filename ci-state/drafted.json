@@ -1654,5 +1654,13 @@
   "ecb980cb1fb07f13": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d.json",
     "drafted_at": "2026-12-15T10:47:29+00:00"
+  },
+  "a7d9bfa1d0c275db": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-15T12:02:29+00:00"
+  },
+  "d9f2167cd0eb43d0": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/d9f2167cd0eb43d0-perplexity-says-pairing-a-strong-ai-with-a-cheap-o.json",
+    "drafted_at": "2026-12-15T12:04:32+00:00"
   }
 }

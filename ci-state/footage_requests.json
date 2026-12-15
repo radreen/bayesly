@@ -18,5 +18,10 @@
     "query": "DeepSeek V4.1-Flash-1214 AI model",
     "subject": "DeepSeek says its newest model was trained using a mix of Nvidia and Huawei chips.",
     "at": "2026-12-14T16:21:12+00:00"
+  },
+  "d9f2167cd0eb43d0": {
+    "query": "Perplexity AI interface demo",
+    "subject": "Pairing a strong AI model with a cheaper one beats automatic model routers on agent tasks for half the cost, according to Perplexity.",
+    "at": "2026-12-15T12:05:08+00:00"
   }
 }
