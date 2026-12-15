@@ -1,0 +1,127 @@
+{
+  "id": "704b1c557e92c0b8",
+  "status": "pending_review",
+  "created_at": "2026-12-15T22:02:44+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "zdnet-ai",
+    "name": "ZDNet AI",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+    "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+    "published": "2026-12-15T21:23:38+00:00",
+    "text": "Our gifting experts are obsessively searching for holiday gifts that are unique, thoughtful and suitable for any budget.\nThe new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here's how.\nGoogle has launched a new free Gemini AI agent that can read your emails, manage your schedule, make purchases, and even handle basic errands. The agent is rolling out to US users on Android, iOS, the web, MacOS, and Windows, though usage limits apply.\nAlso: I tried OpenAI’s Skydive agent – it’s fast, eager, and expensive\nThe upgrade, which lives in its own tab and can connect to Google Docs, Sheets, Calendar, and Gmail, essentially moves Gemini from a series of isolated chats (you can still access your old chats at any time) into one connected conversation that follows you throughout your day, making changes on the fly as things shift.\nInstead of just knowing, like answering a query of “Find me three plumbers nearby,” Gemini’s agent is now capable of taking action, like answering a query of “Find me three plumbers nearby and tell me each one’s service charge.”\nThe agent can also draft emails, make calendar updates based on emails, and proactively watch for problems like appointment clashes. You can even ask the AI to call a business to find its hours, to ask about an item’s availability, or to find an available appointment.\nAlso: Google Workspace has ‘mini’ coworker agents – with corporate identities\nGemini’s agentic tasks keep running even if you move to another app or lock your phone, and you’ll get a notification when the finished product is ready. Google explains that Gemini will never send a message, edit your calendar, make a call, or pay without your confirmation, and you can take over any process at any time.\nGemini Live is also getting some new agentic tricks, as you can now have AI take action on what’s being shown on screen. For example, you might ask Gemini to add items on a shelf to a spreadsheet while you scan with your camera, to add items that you show to a holiday wish list document, or to compare local prices on an item, set up alerts if the price drops, or make a purchase if the price hits a certain point (checkout is handled through Google Pay).\nGoogle unveiled a similar feature last week for Workspace accounts, but that was tailored more for business contexts.\nThe new Gemini agent functions much like other agentic AIs, including Meta Muse, Anthropic’s Claude Duet, and OpenAI Dots, but it has a few key differences.\nAlso: I gave Gemini access to my Wallet, and it started saving me money\nFor one, other AIs can connect to Gmail and Calendar to send messages and emails, but Gemini now connects to those services natively instead of relying on plugins or connectors. If you live firmly in the Google ecosystem, this makes things a lot easier.\nYou get most of the Gemini agent’s functionality for free. OpenAI Dots and Claude Duet are reserved for paying users, while Gemini, like Meta Muse, gives you most functionality at no charge, but there are usage limits. If you’re a heavy AI user, Muse gets a slight edge on this front, as it has a dedicated pool of tokens just for Muse, while Gemini pulls from the same pool you’re using for image or video generation, Deep Research, and regular Gemini chats.\nAlso: I checked Gemini’s new Memory summary to see what it knew about me\nGoogle said the new Gemini agent is currently rolling out to US users on Android, iOS, the web, MacOS, and Windows. You can find it by opening the Gemini app and selecting “Agent” from the left menu (you may also see a prompt you can choose). If you don’t see the feature now, you should over the next few days.\nIf you already rely on Google’s apps, Gemini’s free agent could save you time by automating everyday tasks without third-party connectors, though shared usage limits could be a drawback for heavy AI users.\nPlease accept cookies to view the comments powered by Disqus."
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google released a free Gemini AI agent that can call local businesses and manage calendars for you",
+    "threads_post": "Google just launched a free Gemini AI agent that can call businesses to check their hours or find open appointments for you.\n\nIt connects natively to Gmail, Google Docs, and Calendar without third-party plugins. It runs tasks in the background even when your phone is locked, but Google says it will always ask for your confirmation before sending emails, placing calls, or making purchases.\n\nWould you trust an AI agent to call businesses for you?",
+    "x_post": "Google just released a free Gemini AI agent that can call businesses to check hours for you.\n\nIt handles Gmail, Calendar, and purchases in the background, but requires confirmation before sending messages or paying.\n\nWould you let an AI call businesses for you?",
+    "instagram_caption": "Google just launched a free Gemini AI agent that can call businesses to ask about hours, stock, or open appointments.\n\nHere is what it can do:\n- Connects natively to Gmail, Docs, Sheets, and Calendar without plugins.\n- Runs tasks in the background even if you switch apps or lock your phone.\n- Requires your confirmation before sending messages, editing calendars, calling, or making purchases via Google Pay.\n- Rolling out for free to US users on Android, iOS, web, Mac, and Windows (with usage limits).\n\nWhile OpenAI Dots and Claude Duet require paid subscriptions, Google offers most functionality at no charge.\n\nWould you trust an AI agent to call businesses and draft emails for you?\n\n#ai #google #gemini #aiagents #tech",
+    "question": "Would you trust an AI agent to call businesses and draft emails for you?",
+    "topic_tag": "Google Gemini",
+    "footage_query": "Google Gemini AI agent demo",
+    "broll_query": "person holding smartphone",
+    "facts": [
+      "Google's free Gemini agent can call businesses to check hours and appointments.",
+      "It connects natively to Gmail, Docs, and Calendar without extra plugins.",
+      "Tasks run in the background even if you lock your phone or switch apps.",
+      "Google says it requires user confirmation before sending messages or paying."
+    ],
+    "slides": [
+      {
+        "title": "Google launches free AI agent",
+        "text": "Google rolled out a new Gemini agent that can handle errands, manage calendars, and call businesses for you."
+      },
+      {
+        "title": "Native Google app support",
+        "text": "The agent connects directly to Gmail, Docs, Sheets, and Calendar without using third-party plugins."
+      },
+      {
+        "title": "Runs tasks with built-in checks",
+        "text": "Tasks keep running when your phone is locked, but Google says it requires confirmation before making calls or payments."
+      },
+      {
+        "title": "Free versus paid rivals",
+        "text": "OpenAI Dots and Claude Duet require paid plans, while Google offers Gemini's agent functionality at no cost with usage limits."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from the ZDNet launch report.",
+    "facts_used": [
+      "Google has launched a new free Gemini AI agent that can read your emails, manage your schedule, make purchases, and even handle basic errands.",
+      "You can even ask the AI to call a business to find its hours, to ask about an item’s availability, or to find an available appointment.",
+      "Gemini’s agentic tasks keep running even if you move to another app or lock your phone...",
+      "Google explains that Gemini will never send a message, edit your calendar, make a call, or pay without your confirmation...",
+      "OpenAI Dots and Claude Duet are reserved for paying users, while Gemini, like Meta Muse, gives you most functionality at no charge..."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that roll out is currently specified for US users across Android, iOS, web, MacOS, and Windows.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google launches a free Gemini agent that can call businesses for you",
+      "highlight": "call businesses for you",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/704b1c557e92c0b8-google-s-answer-to-meta-muse-and-openai-dots-is-he-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

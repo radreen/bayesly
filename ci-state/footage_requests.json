@@ -1,19 +1,4 @@
 {
-  "78c63887b0d646b7": {
-    "query": "ScanPro 3000 microfilm scanner demo",
-    "subject": "GPT-6.3 Astra learned to operate a robotic microfilm scanner in 20 minutes via Computer Use.",
-    "at": "2026-12-13T14:48:14+00:00"
-  },
-  "c2a75195b58c6bc3": {
-    "query": "Nvidia Nanolize AI agents coding",
-    "subject": "Nvidia says its new AI agents can delete up to 59% of a software project's code by rebuilding it from scratch.",
-    "at": "2026-12-13T17:49:41+00:00"
-  },
-  "15f1b804cfa5b507": {
-    "query": "NetHack gameplay",
-    "subject": "AI agent tasked with hacking an AWS environment spent 104 of its 120 minutes playing NetHack instead",
-    "at": "2026-12-13T17:49:41+00:00"
-  },
   "3d3a6ede6b87b33d": {
     "query": "DeepSeek V4.1-Flash-1214 AI model",
     "subject": "DeepSeek says its newest model was trained using a mix of Nvidia and Huawei chips.",
@@ -23,5 +8,10 @@
     "query": "Perplexity AI interface demo",
     "subject": "Pairing a strong AI model with a cheaper one beats automatic model routers on agent tasks for half the cost, according to Perplexity.",
     "at": "2026-12-15T12:05:08+00:00"
+  },
+  "704b1c557e92c0b8": {
+    "query": "Google Gemini AI agent demo",
+    "subject": "Google released a free Gemini AI agent that can call local businesses and manage calendars for you",
+    "at": "2026-12-15T22:03:42+00:00"
   }
 }
