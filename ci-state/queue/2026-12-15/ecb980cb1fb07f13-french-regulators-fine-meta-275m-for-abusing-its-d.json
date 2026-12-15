@@ -1,0 +1,104 @@
+{
+  "id": "ecb980cb1fb07f13",
+  "status": "published",
+  "created_at": "2026-12-15T10:47:29+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+    "title": "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022 (Benoit Berthelot/Bloomberg)",
+    "published": "2026-12-15T10:40:02+00:00",
+    "text": "Benoit Berthelot / Bloomberg : French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022 — French regulators have fined Meta Platforms Inc. €275 million ($295 million) for abusing its dominant position in the local advertising market on social media."
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "French regulators fine Meta €275 million for abusing its dominant position in the local social media ad market.",
+    "threads_post": "French regulators just fined Meta €275 million ($295 million).\n\nThe watchdog says Meta abused its dominant position in the local social media ad market to impose unfair conditions. The ruling follows a regulatory complaint first filed back in 2022.\n\nAre big antitrust fines enough to change tech giant behavior, or just a cost of doing business?",
+    "x_post": "French regulators just fined Meta €275M ($295M) over ad market abuse.\n\nWatchdogs say Meta abused its dominant position in local social ads to impose unfair conditions. The case stems from a 2022 complaint.\n\nDo fines like this change tech behavior?",
+    "instagram_caption": "French regulators just fined Meta €275 million ($295 million).\n\nWatchdogs say the company abused its dominant position in the local social media ad market to impose unfair conditions. The decision follows a regulatory complaint first filed in 2022.\n\nAre antitrust fines like this enough to change giant tech platforms, or just a cost of doing business?\n\n#meta #frenchtech #techlaw #adtech #regulation",
+    "question": "Are antitrust fines like this enough to change giant tech platforms?",
+    "topic_tag": "Meta",
+    "footage_query": "",
+    "broll_query": "gavel legal judgment",
+    "facts": [
+      "French regulators fined Meta €275M ($295M) for social media ad market abuse.",
+      "Regulators say Meta abused its dominant position to impose unfair ad conditions.",
+      "The fine follows an antitrust complaint first filed in 2022."
+    ],
+    "slides": [
+      {
+        "title": "Meta Fined €275M",
+        "text": "French regulators hit Meta Platforms Inc. with a €275 million ($295 million) penalty."
+      },
+      {
+        "title": "Ad Market Abuse",
+        "text": "Watchdogs found Meta abused its dominant position in the local social media ad market to impose unfair conditions."
+      },
+      {
+        "title": "2022 Complaint",
+        "text": "The decision resolves a regulatory case triggered by a complaint filed in 2022."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text explicitly details fine, amount, cause, and origin.",
+    "facts_used": [
+      "French regulators have fined Meta Platforms Inc. €275 million ($295 million)",
+      "Abusing its dominant position in the local social media ad market to impose unfair conditions",
+      "after a complaint in 2022"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details directly supported by the short Bloomberg snippet.",
+    "card": {
+      "category": "Policy",
+      "headline": "French regulators fine Meta €275M for ad market abuse",
+      "highlight": "fine Meta €275M",
+      "number": {
+        "value": "€275M",
+        "caption": "Fine imposed on Meta by French regulators",
+        "footnote": "Reported by Bloomberg / Techmeme"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/ecb980cb1fb07f13-french-regulators-fine-meta-275m-for-abusing-its-d-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
