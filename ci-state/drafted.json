@@ -1666,5 +1666,9 @@
   "66781cce4e0274b1": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/66781cce4e0274b1-nvidia-halts-shipments-of-four-us-compliant-ai-chi.json",
     "drafted_at": "2026-12-15T12:17:52+00:00"
+  },
+  "33e0a72ef86d4fe2": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/33e0a72ef86d4fe2-ai-testing-startup-linked-to-openai-anthropic-rogu.json",
+    "drafted_at": "2026-12-15T14:04:58+00:00"
   }
 }
