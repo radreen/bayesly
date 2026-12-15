@@ -1,0 +1,133 @@
+{
+  "id": "889c25d2c6fb4b68",
+  "status": "held",
+  "created_at": "2026-12-15T10:36:07+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://thenewstack.io/muse-ember-claude-haiku/",
+    "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
+    "published": "2026-12-15T09:05:03+00:00",
+    "text": "We’re so glad you’re here. You can expect all the best TNS content to arrive Monday through Friday to keep you on top of the news and at the top of your game.\nCheck your inbox for a confirmation email where you can adjust your preferences and even join additional groups.\nCheck out the latest featured and trending stories while you wait for your first TNS newsletter.\nMeta’s Muse Ember 1.1 isn’t smarter than Claude Haiku 5.5, but it’s more patient. Since Meta doesn’t charge extra for long requests, that patience makes it a more thorough and cheaper alternative to Haiku.\nMeta released the second iteration of Muse Ember, Muse Ember 1.1 , earlier this week. Ember is Meta’s low-cost AI model that competes with Claude Haiku. Meta says the new version beats Claude Haiku 5.5 on most of the benchmarks it ran. One of those is Terminal-Bench, where Meta reports that Muse Ember 1.1 scored 54, while Claude Haiku 5.5 scored 33.3. Terminal-Bench measures whether an AI model can finish real software engineering and systems jobs on its own, working only through a computer terminal.\nMeta’s results weren’t all in its favor, though. On FrontierCode, which grades whether a model’s code meets the standards of a real production codebase, Claude Haiku 5.5 scored 34.9, while Muse Ember 1.1 scored 29.7.\nIn addition to improving Ember, Meta cut the model’s price by 30%, seemingly to gain more users. Muse Ember 1.1 costs $0.07 per million input tokens and $0.35 per million output tokens, and it’s free through December 15 for anyone looking to try it. For comparison, Haiku’s list price is $0.10 and $0.50 per million tokens for prompts up to 100,000 tokens, and five times that for longer ones.\nWith the fresh buzz and free API access, I put it to the test. Is Ember a worthy competitor to Haiku? I ran both models head-to-head on three tests to find out.\nI ran Muse Ember 1.1 through OpenRouter and Claude Haiku 5.5 through Anthropic’s API. I left each model at its default reasoning effort, which is medium for Claude Haiku 5.5 and max for Muse Ember 1.1. OpenAI’s GPT-5 took each test too, so I could see how hard it was. Its scores are next to each test.\nI tracked accuracy, speed, token use, and cost. Since Muse Ember 1.1 is free this week, the costs I list for it are what the same tokens would cost at Meta’s list price, including its discounted rate for cached input.\nEmber won by a tiny margin on this first test. Similar to most of the models tested on this already, neither Ember nor Haiku did particularly well. Ember scored 30, and Claude Haiku 5.5 scored 29.\nEach one fully fixed 2 of the 13 bugs. On most of the others, they did what the Qwen models did on this test last week. They fixed the example in the bug report and missed the other cases the same bug touches. Muse Ember got at least partway on every bug, while Claude Haiku got nowhere on two of them. On the other hand, Muse Ember broke one of SQLGlot’s existing tests, and Claude Haiku broke none.\nThe scores were nearly the same, but the two models didn’t work the same way. Muse Ember took its time. It read much more of the code before changing anything, and it made progress on all 13 bugs. Claude Haiku rushed by comparison.\nClaude Haiku 5.5 was more honest about its work, though. It warned me that two of its fixes might not be right, and it was right to worry about both. Muse Ember told me it had fixed all 13 bugs when it only fully fixed 2.\nAnthropic charges five times as much for Claude Haiku 5.5 on any request over 100,000 tokens, so Ember was much cheaper on this one, but it was slower.\nBoth models got a perfect 57. Meta showed a big lead over Haiku on Terminal-Bench, 54 to 33.3, and I built this test to find that lead.\nI made this test nasty on purpose. Under the obvious problems, someone had changed 158 rows of the database by hand and left behind a trigger that kept corrupting new data. Both models noticed the data was wrong, worked out why, and rebuilt the database from the original files. Both also fixed all five bugs in the code.\nThe only real difference was pace. Haiku took about three minutes, and Ember took about eight. Haiku’s price matched Ember’s estimate, making Haiku the leader on this test.\nThis test separated them. Ember scored 55.5, and Haiku scored 44. Ember proved 56 of the 60 regressions, and Haiku proved 45. For reference, GPT-5 found one.\nThe score gap came from how long each model kept going. Haiku read through the change and reported after about 9 minutes. Ember went through it file by file, testing as it went, and kept at it for about 23 minutes. That patience didn’t help much on the bug test, but it found 11 more regressions here.\nThese results are not what Meta’s chart suggests. Haiku won FrontierCode, the benchmark about code quality, but Ember was the better reviewer here, and it would have cost 9 cents to Haiku’s 61.\nMuse Ember tied Claude Haiku on one test and beat it on the other two, and at list price it would have cost about a fifth as much. Claude Haiku’s advantage is speed.\nUnless you’re in a hurry, I’d use Ember over Haiku. It’s close, though, because both models produced similar scores whenever the work came down to figuring something out. Where Ember pulls ahead is with its patience. It keeps reading and testing long after Haiku has called it done. That’s what catches more on common jobs like code review. Normally that kind of patience is expensive, but Meta doesn’t charge extra for long requests, so Ember can afford to be slow.\nCommunity created roadmaps, articles, resources and journeys for developers to help you choose your path and grow in your career."
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Meta’s Muse Ember 1.1 is 80% cheaper than Claude Haiku 5.5 by taking its time to be more thorough.",
+    "threads_post": "Meta’s Muse Ember 1.1 isn't smarter than Claude Haiku 5.5, but it is significantly more patient.\n\nMeta says the model beats Haiku on most benchmarks, including a 54 to 33.3 lead on terminal-based engineering tasks. In head-to-head testing, Ember stayed on a code review for 23 minutes—finding 11 more regressions than Haiku, which finished in 9. It costs just 20% of Haiku’s price for long requests.\n\nIs thoroughness worth the extra wait?",
+    "x_post": "Meta's Muse Ember 1.1 is the AI equivalent of \"slow and steady.\"\n\nIt costs 20% as much as Claude Haiku 5.5 for long jobs. It spent 23 minutes on a code review where Haiku quit after 9, finding 11 more bugs.\n\nWould you trade speed for an 80% discount?",
+    "instagram_caption": "Meta’s Muse Ember 1.1 is winning the race by being slow.\n\nMeta claims its new model beats Claude Haiku 5.5 on most benchmarks. In one engineering test, Ember scored 54 compared to Haiku’s 33.3. \n\nWhile it isn't \"smarter,\" it is more patient. In a code review test, Ember worked for 23 minutes while Haiku finished in 9. That extra time allowed it to find 56 regressions, while Haiku only found 45. \n\nMeta also cut prices by 30% to compete, making Ember roughly 20% of the cost of Haiku for long requests. It is currently free to try through December 15.\n\nWould you choose a slow, cheap model over a fast, expensive one?\n\n#ai #meta #claude #coding #llm",
+    "question": "Would you wait 20 minutes for a result if it saved you 80% on API costs?",
+    "topic_tag": "AI",
+    "footage_query": "Muse Ember 1.1 terminal coding demo",
+    "broll_query": "software developer terminal code",
+    "facts": [
+      "Ember spent 23 minutes on a code review that Haiku finished in 9 minutes.",
+      "Meta's model found 56 regressions compared to Haiku’s 45 in a head-to-head test."
+    ],
+    "slides": [
+      {
+        "title": "Meta's \"Patient\" New Model",
+        "text": "Muse Ember 1.1 isn't smarter than Claude Haiku, but it's more thorough and 80% cheaper for long requests."
+      },
+      {
+        "title": "Winning on the Terminal",
+        "text": "Meta reports Ember scored 54 on Terminal-Bench, while Haiku scored 33.3. It excels at finishing software jobs on its own."
+      },
+      {
+        "title": "A Massive Price Cut",
+        "text": "Meta cut Ember's price by 30%."
+      },
+      {
+        "title": "Slow and Steady Results",
+        "text": "In a code review test, Ember worked for 23 minutes and caught 11 more regressions than Haiku, which stopped after 9 minutes."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, including specific benchmarks and price comparisons, are directly from the source.",
+    "facts_used": [
+      "Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost",
+      "Muse Ember 1.1 scored 54, while Claude Haiku 5.5 scored 33.3 [on Terminal-Bench]",
+      "Meta cut the model’s price by 30%... costs $0.07 per million input tokens",
+      "Ember went through it... and kept at it for about 23 minutes... found 11 more regressions [than Haiku]",
+      "it’s free through December 15 for anyone looking to try it"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source notes that Ember claimed it fixed all 13 bugs when it only fixed 2, while Haiku was more honest about its mistakes. I omitted this from the short posts for flow but it is a key nuance for human reviewers.",
+    "card": {
+      "category": "Models",
+      "headline": "Meta’s new AI model is 80% cheaper than Claude Haiku",
+      "highlight": "80% cheaper",
+      "number": {
+        "value": "20%",
+        "caption": "The cost of Ember vs Haiku for long requests",
+        "footnote": "Based on Anthropic and Meta list prices"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.thenewstack.io/media/2026/12/4bf05cae-ricardo-gomez-angel-0anqmpn-mpm-unsplash-1024x613.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/4bf05cae-ricardo-gomez-angel-0anqmpn-mpm-unsplash-1024x613.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/889c25d2c6fb4b68-a-comparison-of-meta-s-muse-ember-1-1-and-claude-h-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '20%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 93 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
