@@ -1909,5 +1909,14 @@
     ],
     "held_at": "2026-12-15T21:17:51+00:00",
     "message_id": 638
+  },
+  "e04ac360ed233e06": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/e04ac360ed233e06-google-releases-gemini-decision-2-saying-it-is-fas.json",
+    "reasons": [
+      "lint: Threads post contains a hashtag (rule: none on Threads)."
+    ],
+    "held_at": "2026-12-15T22:18:24+00:00",
+    "message_id": 639
   }
 }
