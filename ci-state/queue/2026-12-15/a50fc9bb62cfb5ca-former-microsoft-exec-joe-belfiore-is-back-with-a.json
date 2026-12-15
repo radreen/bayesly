@@ -1,0 +1,134 @@
+{
+  "id": "a50fc9bb62cfb5ca",
+  "status": "held",
+  "created_at": "2026-12-15T16:36:07+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "published": "2026-12-15T16:30:00+00:00",
+    "text": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Former Windows lead Joe Belfiore is back with an AI app that syncs scattered chats.",
+    "threads_post": "Former Windows lead Joe Belfiore is back with a new AI app called Galileo.\n\nBuilt with his son Alexander in under a year, it connects chats from different platforms into one searchable database. Instead of replacing ChatGPT, it helps you ask questions about conversations you've already had across the web. \n\nIt is launching now in public beta.\n\nIs a searchable database of your chats a privacy risk or a productivity win?",
+    "x_post": "Former Windows lead Joe Belfiore is back with Galileo. It syncs scattered chats into one searchable database.\n\nHe built it with his son in under a year using Claude Code and Codex. Now in public beta.\n\nPrivacy risk or productivity win?",
+    "instagram_caption": "Former Windows lead Joe Belfiore is back with an AI app that syncs your scattered chats. \n\nHe built the app, called Galileo, with his son Alexander in less than a year using Claude Code and OpenAI's Codex. It isn't trying to replace ChatGPT. Instead, it creates a searchable database of your conversations from multiple platforms so you can find or ask about things you've already discussed.\n\nGalileo is now launching to the public in beta.\n\nIs a searchable database of your chats a privacy risk or a productivity win?\n\n#ai #productivity #software #tech #windows",
+    "question": "Is a searchable database of your chats a privacy risk or a productivity win?",
+    "topic_tag": "AI apps",
+    "footage_query": "Galileo AI app interface",
+    "broll_query": "digital chat bubbles",
+    "facts": [
+      "Joe Belfiore and his son built Galileo to sync chats from multiple platforms.",
+      "The app creates a searchable database of your existing conversations.",
+      "It was developed in under a year using Claude Code and OpenAI's Codex.",
+      "Galileo is now launching to the public in beta."
+    ],
+    "slides": [
+      {
+        "title": "Joe Belfiore’s new AI app",
+        "text": "The former Windows lead and his son Alexander built Galileo to sync chats from multiple platforms into one searchable database."
+      },
+      {
+        "title": "A memory for your chats",
+        "text": "Instead of replacing ChatGPT, Galileo creates a database of your conversations so you can ask questions about things you've already discussed."
+      },
+      {
+        "title": "Built with AI tools",
+        "text": "The duo developed the app in less than a year using coding tools like Claude Code and OpenAI's Codex."
+      },
+      {
+        "title": "Now in beta",
+        "text": "After nearly a year of development, Galileo is now launching to the public in beta as an experimental app."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides clear names, tools used, and the primary function of the app.",
+    "facts_used": [
+      "Joe Belfiore... and his son Alexander... built the app in less than a year",
+      "Galileo... aims to connect chats scattered across platforms",
+      "creating a database of information that you can draw from or ask about",
+      "built the app... using Claude Code and OpenAI's Codex",
+      "Joe, who led Windows Phone and Windows 10 user experience at Microsoft",
+      "launching to the public in beta"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions the app was built in 'less than a year'—ensure the '1 year' highlight in the card is acceptable shorthand or use ' <1 yr'.",
+    "card": {
+      "category": "Tools",
+      "headline": "Former Windows lead Joe Belfiore's new AI app syncs your chats",
+      "highlight": "syncs your chats",
+      "number": {
+        "value": "1 year",
+        "caption": "Time taken to build the app using AI coding tools",
+        "footnote": "Source: The Verge"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-15/a50fc9bb62cfb5ca-former-microsoft-exec-joe-belfiore-is-back-with-a-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '1 year' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 81 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
