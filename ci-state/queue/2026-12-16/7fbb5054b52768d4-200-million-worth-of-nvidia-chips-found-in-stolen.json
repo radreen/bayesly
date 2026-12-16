@@ -1,0 +1,120 @@
+{
+  "id": "7fbb5054b52768d4",
+  "status": "pending_review",
+  "created_at": "2026-12-16T18:32:35+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+    "published": "2026-12-16T17:52:01+00:00",
+    "text": "Southern California police have recovered more than $200 million worth of Nvidia chips from two stolen tractor-trailers, authorities announced Tuesday.\nPolice in the city of Ontario, which is east of Los Angeles, pulled over a fleeing tractor-trailer last week and arrested Amrinder Singh, 25, the Fontana Police Department said in a post on X.\nInvestigators later identified a second stolen trailer, which was recovered in Palmdale, a city north of Los Angeles. Partap Rana Bhanu, 36, was also arrested in connection with the stolen trailers, and police said the investigation remains ongoing.\nFontana Police Department Sgt. Nathan Weiske told ABC7 on Tuesday that the heist appeared to be the work of a \"sophisticated criminal syndicate.\"\nNvidia did not immediately respond to a request for comment.\nThe U.S. chip giant is facing serious questions about national security and customer vetting in the wake of the scandal surrounding CEO Jensen Huang . Though the inquiries have been focused on smuggled chips and sales into China, the discovery of a domestic haul of the company's goods will only add to the scrutiny on how it controls the distribution of its advanced artificial intelligence chips.\nThe exposure of Huang's affair with Megaspeed executive Alice Huang , a Chinese businesswoman who is believed to be a spy for Beijing, ultimately led to his exit as CEO. Megaspeed is at the center of a U.S. investigation into chip diversion to China.\nHuang also had relationships with two employees at his company, Reuters and The New York Times reported ahead of his resignation on Nov. 12.\nSince being reinstated as CEO with the help of the Trump administration, Huang has faced multiple grillings from Congress. During one of those sessions, Huang admitted to having sex with other foreign nationals , CNBC reported Tuesday.\nIn a closed-door hearing with the House Intelligence Committee last week, Huang said he had a sexual relationship with at least one woman from Taiwan and one from Slovenia, people familiar with his testimony said.\nLawmakers have been critical of Huang's answers during each of his sessions, and the revelation of additional relationships is likely to spur further investigations into the CEO and his company.\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Police in Southern California recovered more than $200 million worth of Nvidia chips from two stolen tractor-trailers.",
+    "threads_post": "A \"sophisticated\" heist just ended with police finding $200 million in Nvidia chips inside two stolen trailers.\n\nOne fleeing truck was pulled over in Ontario, California, while a second trailer was found in Palmdale. Police arrested two men in connection with the thefts. The discovery comes as Nvidia faces ongoing scrutiny over how it controls and tracks its advanced AI hardware.\n\nShould high-end AI chips require armored transport?",
+    "x_post": "Police just found $200 million of Nvidia chips in two stolen tractor-trailers.\n\nOfficers in Ontario caught one fleeing truck; another was found in Palmdale. Police say it’s a \"sophisticated criminal syndicate.\"\n\nShould AI chips get armored security?",
+    "instagram_caption": "Police just recovered $200 million worth of Nvidia chips from two stolen tractor-trailers in California.\n\nThe investigation started when officers in Ontario pulled over a fleeing truck, leading to the arrest of a 25-year-old. A second stolen trailer was later found in Palmdale. Fontana Police Sgt. Nathan Weiske says the operation appears to be the work of a \"sophisticated criminal syndicate.\"\n\nThe bust adds new pressure on Nvidia regarding its vetting of customers and how it monitors the distribution of its advanced AI hardware.\n\nShould high-end AI chips be guarded like cash or gold?\n\n#nvidia #aichips #tech #california #supplychain",
+    "question": "Should high-end AI chips require armored transport security?",
+    "topic_tag": "Nvidia",
+    "footage_query": "semi-truck trailer highway",
+    "broll_query": "police car lights",
+    "facts": [
+      "Police recovered more than $200 million worth of Nvidia chips.",
+      "The chips were found in two stolen tractor-trailers in Southern California.",
+      "Authorities say the heist was the work of a sophisticated criminal syndicate."
+    ],
+    "slides": [
+      {
+        "title": "$200M of Nvidia chips found in trucks",
+        "text": "Police in Southern California recovered two stolen tractor-trailers packed with more than $200 million in advanced AI hardware."
+      },
+      {
+        "title": "A \"sophisticated\" heist",
+        "text": "One truck was caught after a chase in Ontario; the other was found in Palmdale. Fontana Police say a criminal syndicate is behind it."
+      },
+      {
+        "title": "Scrutiny on Nvidia distribution",
+        "text": "The discovery adds to national security concerns about how Nvidia tracks its hardware after CEO Jensen Huang’s recent resignation and return."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts including values, names, and locations are from the source.",
+    "facts_used": [
+      "recovered more than $200 million worth of Nvidia chips from two stolen tractor-trailers",
+      "heist appeared to be the work of a 'sophisticated criminal syndicate'",
+      "pulled over a fleeing tractor-trailer last week and arrested Amrinder Singh, 25",
+      "identifed a second stolen trailer, which was recovered in Palmdale"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions Jensen Huang admitted to several affairs during Congressional hearings, which provides context for the 'scrutiny' mentioned in the posts.",
+    "card": {
+      "category": "Chips",
+      "headline": "$200 million of stolen Nvidia chips recovered in CA",
+      "highlight": "$200 million",
+      "number": {
+        "value": "$200M",
+        "caption": "Value of Nvidia chips recovered by police",
+        "footnote": "Fontana Police Department"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108571909-17974191831797419180-50277010613-1080pnbcnews.jpg?v=1797419182&amp;w=750&amp;h=422&amp;vtcrop=y"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108571909-17974191831797419180-50277010613-1080pnbcnews.jpg?v=1797419182&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fbb5054b52768d4-200-million-worth-of-nvidia-chips-found-in-stolen-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
