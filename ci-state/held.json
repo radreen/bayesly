@@ -1959,5 +1959,25 @@
     "held_at": "2026-12-16T16:27:22+00:00",
     "message_id": 664,
     "decided_at": "2026-12-16T17:04:58+00:00"
+  },
+  "d352cf00588bfca7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a.json",
+    "reasons": [
+      "lint: Threads post is 505 chars (> 500).",
+      "lint: X post is 341 chars (> 280).",
+      "image: card.number '100+' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-16T18:18:08+00:00",
+    "message_id": 669
+  },
+  "8173df42b08e210b": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/8173df42b08e210b-ai-isn-t-killing-us-jobs-yet-anthropic-says.json",
+    "reasons": [
+      "image: card.number '20%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-16T18:18:20+00:00",
+    "message_id": 670
   }
 }
