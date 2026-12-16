@@ -1,0 +1,102 @@
+{
+  "id": "f2ed856374e3d48e",
+  "status": "pending_review",
+  "created_at": "2026-12-16T16:56:26+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzNzc0NiwiZXhwIjoxNzk4MDQyNTQ2LCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.eOFJ1J69aX13-n-L82dJdSKSPxbAZworhAMEuTdqlhg",
+    "title": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (Shirin Ghaffary/Bloomberg)",
+    "published": "2026-12-16T16:35:00+00:00",
+    "text": "Shirin Ghaffary / Bloomberg : Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely — Anthropic PBC is partnering with Arm Holdings Plc on a software standard that allows artificial intelligence tools like Claude to work better …"
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic and Arm are building a safety standard for AI to control physical hardware.",
+    "threads_post": "Anthropic and Arm have co-developed the Model Hardware Standard to help AI agents operate physical equipment safely.\n\nThe software standard is designed to help tools like Claude work better with machines.\n\nWould you trust an AI agent to operate your physical devices?",
+    "x_post": "Anthropic and Arm are building a safety standard for AI to control hardware.\n\nThe Model Hardware Standard allows agents like Claude to operate equipment safely.\n\nWould you trust an AI to run your physical devices?",
+    "instagram_caption": "Anthropic and Arm are building a new manual for AI to control the physical world.\n\nThe two companies co-developed the Model Hardware Standard. This software standard gives AI agents like Claude a way to operate physical equipment safely.\n\nWould you trust an AI agent to operate your physical devices?\n\n#ai #anthropic #arm #tech #robotics",
+    "question": "Would you trust an AI agent to operate your physical devices?",
+    "topic_tag": "AI agents",
+    "footage_query": "robotic arm operating equipment",
+    "broll_query": "robotic arm circuit board",
+    "facts": [
+      "Anthropic and Arm co-developed the Model Hardware Standard.",
+      "The standard gives AI agents a way to operate physical equipment safely.",
+      "The software standard allows tools like Claude to work better with hardware."
+    ],
+    "slides": [
+      {
+        "title": "AI gets a manual for hardware",
+        "text": "Anthropic and Arm co-developed a new standard for AI agents to control physical equipment."
+      },
+      {
+        "title": "The Model Hardware Standard",
+        "text": "This software standard lets tools like Claude work better with physical machines."
+      },
+      {
+        "title": "Built for safety",
+        "text": ""
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source identifies the specific partnership, companies, and product.",
+    "facts_used": [
+      "Anthropic and Arm announce they have been co-developing the Model Hardware Standard",
+      "gives AI agents a way to operate physical equipment safely",
+      "allows artificial intelligence tools like Claude to work better"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a brief summary of a Bloomberg article; the 'Model Hardware Standard' is the central factual claim.",
+    "card": {
+      "category": "Tools",
+      "headline": "Anthropic and Arm launch hardware standard for AI agents",
+      "highlight": "hardware standard",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f2ed856374e3d48e-anthropic-and-arm-announce-they-have-been-co-devel-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
