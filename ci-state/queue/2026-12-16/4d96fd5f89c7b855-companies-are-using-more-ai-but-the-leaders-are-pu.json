@@ -1,0 +1,130 @@
+{
+  "id": "4d96fd5f89c7b855",
+  "status": "pending_review",
+  "created_at": "2026-12-16T11:17:19+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+    "published": "2026-12-15T19:27:47+00:00",
+    "text": "Companies are using more AI, but the gaps between AI labs, leading companies, and the middle of the pack are widening sharply.\nTypical companies more than doubled their AI use in 2026, according to an OpenAI analysis. Even so, the top 10 percent widened their lead: in November 2026, they generated 8.1 times as many output tokens per active user as companies in the middle of the pack, up from 4.9 times as many in May. AI agents like ChatGPT Work, Codex, and Dots are driving much of that growth because they use far more tokens. Their share of all enterprise AI output rose from 38 percent to 76 percent in six months, OpenAI says.\nEven leading companies still make limited use of existing features, according to OpenAI. More than 75 percent of OpenAI employees regularly use browser or computer tools, compared with just 15 percent of users at leading companies.\nIn 2027, OpenAI expects a shift toward agentic companies, where employees set the direction and always-on agents handle ongoing tasks on their own. Business customers can use Enterprise Signals to compare their metrics with those of leading companies.\nOpenAI naturally has an interest in framing the data as a widening gap between leaders and laggards, though slower adoption may also reflect companies' difficulty translating AI into clear business results and caution about spending when ROI is hard to measure .\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Top enterprise AI users now generate 8.1 times as many output tokens per user as average companies, OpenAI says.",
+    "threads_post": "Top enterprise AI users now generate 8.1 times as many output tokens per user as average companies, according to OpenAI. Six months prior, that gap was 4.9 times.\n\nOpenAI says AI agents like ChatGPT Work and Codex drove much of this push. Their share of enterprise AI output jumped from 38% to 76% in half a year. But feature use lags: over 75% of OpenAI staff regularly use browser tools, compared to 15% at leading client companies.\n\nIs the AI gap caused by fast adopters or poor ROI for the rest?",
+    "x_post": "Top AI users generate 8.1x more output tokens per user than average companies, OpenAI says.\n\nAI agents doubled their share of enterprise output from 38% to 76% in six months.\n\nIs the AI gap driven by fast movers or unclear ROI?",
+    "instagram_caption": "Top enterprise AI users now generate 8.1 times as many output tokens per user as average companies, OpenAI says. In May 2026, that ratio was 4.9 times.\n\nKey details from OpenAI's analysis:\n- AI agents like ChatGPT Work and Codex drove the growth, with agent output rising from 38% to 76% of enterprise totals in six months.\n- Even top client companies use automation features slowly: 15% of their users use browser or computer tools, versus 75% of OpenAI employees.\n- Typical companies still doubled their total AI usage in 2026.\n\nIs the growing adoption gap caused by fast movers or hard-to-measure ROI?\n\n#ai #openai #aiagents #enterpriseai",
+    "question": "Is the enterprise AI gap driven by fast adopters or hard-to-measure ROI?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "office workers on computers",
+    "facts": [
+      "Top AI users generate 8.1x more tokens per user than average companies, OpenAI says.",
+      "AI agents' share of enterprise output grew from 38% to 76% in six months.",
+      "75% of OpenAI staff use browser tools, compared to 15% at leading client firms.",
+      "Typical companies more than doubled their AI usage in 2026, per OpenAI's data."
+    ],
+    "slides": [
+      {
+        "title": "The AI adoption gap is widening",
+        "text": "Top enterprise AI users generate 8.1x more tokens per active user than middle-of-the-pack companies, up from 4.9x in May, OpenAI says."
+      },
+      {
+        "title": "Agents drive token growth",
+        "text": "AI agents like ChatGPT Work and Codex saw their share of enterprise AI output jump from 38% to 76% in six months."
+      },
+      {
+        "title": "Feature usage remains low",
+        "text": "Over 75% of OpenAI employees regularly use browser tools, compared with just 15% of users at leading client companies."
+      },
+      {
+        "title": "What happens next",
+        "text": "OpenAI expects a shift in 2027 toward agentic companies, where always-on agents handle ongoing tasks independently."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All numbers and claims are directly sourced from OpenAI's analysis.",
+    "facts_used": [
+      "Typical companies more than doubled their AI use in 2026",
+      "the top 10 percent... generated 8.1 times as many output tokens per active user as companies in the middle of the pack... up from 4.9 times as many in May",
+      "Their share of all enterprise AI output rose from 38 percent to 76 percent in six months",
+      "More than 75 percent of OpenAI employees regularly use browser or computer tools, compared with just 15 percent of users at leading companies",
+      "In 2027, OpenAI expects a shift toward agentic companies"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All statistics originate directly from OpenAI's report.",
+    "card": {
+      "category": "Business",
+      "headline": "Top AI users generate 8.1x more tokens than average firms",
+      "highlight": "8.1x more tokens",
+      "number": {
+        "value": "8.1x",
+        "caption": "more output tokens per active user at top 10% vs average firms",
+        "footnote": "OpenAI report (Nov 2026)"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/4d96fd5f89c7b855-companies-are-using-more-ai-but-the-leaders-are-pu-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '8.1x' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
