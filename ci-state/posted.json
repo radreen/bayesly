@@ -5819,8 +5819,8 @@
       "url": null,
       "error": "X text is 288 chars (> 280)",
       "detail": null,
-      "attempts": 2,
-      "at": "2026-12-16T17:21:42+00:00"
+      "attempts": 3,
+      "at": "2026-12-16T17:34:18+00:00"
     }
   }
 }
