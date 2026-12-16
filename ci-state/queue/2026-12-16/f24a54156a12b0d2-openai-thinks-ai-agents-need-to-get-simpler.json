@@ -1,0 +1,112 @@
+{
+  "id": "f24a54156a12b0d2",
+  "status": "pending_review",
+  "created_at": "2026-12-16T17:20:05+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "published": "2026-12-16T16:33:19+00:00",
+    "text": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI says the next phase for AI agents is streamlining them so they are as simple as possible to use.",
+    "threads_post": "OpenAI says the next big push for AI agents is making them simple to use.\n\nThibault Sottiaux, OpenAI's head of core products and platforms, frames the upcoming year around streamlining the tech. After stages of experimentation and real-world task testing, OpenAI and rival labs hope simpler tools will expand their user base in 2027.\n\nAre AI agents actually too complex today, or is reliability the real hurdle?",
+    "x_post": "OpenAI says the next phase for AI agents is making them simple to use.\n\nProduct head Thibault Sottiaux says streamlining will help labs grow their customer base in 2027.\n\nAre agents too complicated right now, or is reliability the bigger problem?",
+    "instagram_caption": "OpenAI believes AI agents need to get much simpler.\n\nAccording to Thibault Sottiaux, OpenAI's head of core products and platforms, the industry is moving past raw deployment into a phase of streamlining. The goal is to make agentic AI as easy as possible for regular people to use.\n\nOpenAI and other AI labs hope this push will broaden their customer base in 2027, even as public concerns around AI continue.\n\nAre current AI agents too complex to use, or is reliability the bigger issue?\n\n#ai #openai #chatgpt #tech",
+    "question": "Are AI agents too complex right now, or is reliability the bigger hurdle?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "typing on laptop",
+    "facts": [
+      "OpenAI plans to focus on streamlining AI agents to make them easier to use.",
+      "Thibault Sottiaux leads core products and platforms at OpenAI.",
+      "OpenAI and rival labs aim to expand their customer bases in 2027."
+    ],
+    "slides": [
+      {
+        "title": "Simplifying AI agents",
+        "text": "OpenAI says the next phase of agent development is streamlining: making tools as simple as possible for everyday use."
+      },
+      {
+        "title": "From testing to ease of use",
+        "text": "After years of ideation, testing, and real-world deployment, product head Thibault Sottiaux says simplicity is the next goal."
+      },
+      {
+        "title": "Targeting 2027 growth",
+        "text": "OpenAI and competing labs hope easier interfaces will help expand their customer bases heading into 2027."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source snippet is a truncated interview teaser with limited details.",
+    "facts_used": [
+      "Thibault Sottiaux is OpenAI's head of core products and platforms.",
+      "Sottiaux frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI.",
+      "The industry moved through ideation, experimentation, deployment, and handling real-world tasks.",
+      "OpenAI and other labs hope streamlining will expand customer bases in 2027 amid public concerns."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text ends mid-sentence ('Sottiaux says OpenAI …'). All post facts are strictly limited to the introductory teaser.",
+    "card": {
+      "category": "Tools",
+      "headline": "OpenAI wants to make AI agents much simpler to use",
+      "highlight": "much simpler to use",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/f24a54156a12b0d2-openai-thinks-ai-agents-need-to-get-simpler-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
