@@ -1,0 +1,109 @@
+{
+  "id": "70d5fdf9a99d4ca9",
+  "status": "published",
+  "created_at": "2026-12-16T11:04:51+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals",
+    "title": "Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for \"our peer companies to adopt the same rules\" (Maria Curi/Axios)",
+    "published": "2026-12-16T10:50:02+00:00",
+    "text": "Maria Curi / Axios : Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for “our peer companies to adopt the same rules” — Meta on Wednesday began implementing teen safety tools required by attorneys general and continued in its campaign to force rivals to do the same."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Meta rolls out teen safety tools required by its $18B settlement with 52 US state attorneys general.",
+    "threads_post": "Meta is rolling out new teen safety tools required by its $18B settlement with 52 US state attorneys general.\n\nThe company just started rolling out these tools as required by the deal. Meta says it now wants its competitors to adopt these same safety rules for their own platforms. The rollout officially began this Wednesday.\n\nShould every social platform have the same safety rules by law?",
+    "x_post": "Meta is rolling out teen safety tools required by its $18B settlement with 52 US state attorneys general.\n\nThe company is rolling out teen safety tools required by the deal and wants its rivals to follow suit.\n\nShould safety rules be mandatory for all social apps?",
+    "instagram_caption": "Meta is rolling out teen safety tools required by its $18B settlement with 52 US state attorneys general.\n\nNew teen safety tools are rolling out right now as part of the legal deal. Meta is publicly calling for its \"peer companies\" to adopt the exact same safety rules across the industry. The rollout officially started this Wednesday.\n\nAre these safety tools enough to change how teens use social media?\n\n#meta #socialmedia #teensafety #policy #tech",
+    "question": "Should every social platform be required to have the same safety rules by law?",
+    "topic_tag": "Meta",
+    "footage_query": "",
+    "broll_query": "teenager using smartphone",
+    "facts": [
+      "Meta is rolling out teen safety tools as part of an $18B settlement.",
+      "The legal deal involves 52 US state attorneys general.",
+      "Meta is calling for other social media companies to adopt the same rules."
+    ],
+    "slides": [
+      {
+        "title": "Meta’s $18B safety settlement",
+        "text": "Meta is rolling out tools required by a settlement with 52 US state attorneys general."
+      },
+      {
+        "title": "New teen safety tools",
+        "text": "The rollout started Wednesday to meet the requirements of the $18 billion legal deal."
+      },
+      {
+        "title": "Push for industry standards",
+        "text": "Meta says its rivals should adopt the same safety rules it is now implementing."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a specific dollar amount, the number of states involved, and the timing of the rollout.",
+    "facts_used": [
+      "Meta begins rolling out teen safety tools",
+      "required by its $18B settlement",
+      "52 US state AGs",
+      "calls for “our peer companies to adopt the same rules”",
+      "Meta on Wednesday began implementing teen safety tools"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the date is 2026 as per the source item provided.",
+    "card": {
+      "category": "Policy",
+      "headline": "Meta rolls out teen safety tools in $18B settlement",
+      "highlight": "$18B settlement",
+      "number": {
+        "value": "$18B",
+        "caption": "Settlement with 52 US state attorneys general",
+        "footnote": "Axios-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/70d5fdf9a99d4ca9-meta-begins-rolling-out-teen-safety-tools-required-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 107 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
