@@ -1,0 +1,107 @@
+{
+  "id": "5c6ada29b6ccea58",
+  "status": "pending_review",
+  "created_at": "2026-12-16T10:35:35+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china",
+    "title": "President Trump says Jensen Huang is \"10 years ahead\" of any competitor in chip development and warns that mistreating him could drive him to work for China (Rebecca Jones/Bloomberg)",
+    "published": "2026-12-16T07:35:32+00:00",
+    "text": "Rebecca Jones / Bloomberg : President Trump says Jensen Huang is “10 years ahead” of any competitor in chip development and warns that mistreating him could drive him to work for China — Donald Trump said Nvidia's Jensen Huang is “10 years ahead” of any competitor in chip development and warned that mistreating …"
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Donald Trump says Jensen Huang is 10 years ahead of any competitor in chip development.",
+    "threads_post": "Donald Trump says Nvidia’s Jensen Huang is 10 years ahead of any competitor in chip development.\n\nThe President warned that mistreating the CEO could drive him to work for China. Trump noted his lead in chips is currently massive.\n\nIs any CEO too important for a country to lose?",
+    "x_post": "Jensen Huang is \"10 years ahead\" of every chip competitor, says Donald Trump.\n\nThe President warned that mistreating the Nvidia CEO could push him to work for China. He noted his lead is essential to keep.\n\nIs any one person too vital to lose?",
+    "instagram_caption": "Donald Trump says Nvidia CEO Jensen Huang is 10 years ahead of any competitor in chip development.\n\nThe President warned that mistreating Huang could drive him to work for China. He says Nvidia's lead is currently a decade long.\n\nWould a tech leader really switch sides if pushed?\n\n#nvidia #chips #ai #jensenhuang #trump",
+    "question": "Is any tech leader too vital for a country to lose?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Jensen Huang NVIDIA",
+    "broll_query": "semiconductor chip manufacturing",
+    "facts": [
+      "Trump says Jensen Huang is 10 years ahead of any chip competitor.",
+      "The President warns mistreating Huang could drive him to work for China.",
+      "Trump notes Huang’s current status."
+    ],
+    "slides": [
+      {
+        "title": "10 years ahead of the pack",
+        "text": "Donald Trump says Nvidia’s Jensen Huang has a decade-long lead over every other chip maker in the world."
+      },
+      {
+        "title": "The China warning",
+        "text": "The President warned that mistreating Huang could drive him to work for China."
+      },
+      {
+        "title": "Protecting lead",
+        "text": "Trump says the Nvidia CEO is 10 years ahead of any competitor."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly states Trump's claims and his warning about China.",
+    "facts_used": [
+      "President Trump says Jensen Huang is “10 years ahead” of any competitor in chip development",
+      "warns that mistreating him could drive him to work for China",
+      "Donald Trump said Nvidia's Jensen Huang is “10 years ahead” of any competitor in chip development",
+      "Jensen Huang’s chip genius"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the source is a Bloomberg report quoting Trump; the '10 years' figure is his claim, not a benchmark.",
+    "card": {
+      "category": "Policy",
+      "headline": "Jensen Huang is 10 years ahead of any competitor",
+      "highlight": "10 years ahead",
+      "number": {
+        "value": "10",
+        "caption": "Years ahead of competitors",
+        "footnote": "Trump-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/5c6ada29b6ccea58-president-trump-says-jensen-huang-is-10-years-ahea-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
