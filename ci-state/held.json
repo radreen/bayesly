@@ -1946,5 +1946,17 @@
     ],
     "held_at": "2026-12-16T14:18:00+00:00",
     "message_id": 661
+  },
+  "6d1aade10c4ed9f3": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/6d1aade10c4ed9f3-google-unveils-gemini-titanium-its-new-frontier-cy.json",
+    "reasons": [
+      "lint: X post is 288 chars (> 280).",
+      "lint: Fact-check: not in the source: The slides claim researchers tested the model for 'two days', which is not a specific claim in the source text (it says '48 hours'), though synonymous, it is a slight deviation in reporting.",
+      "lint: Fact-check: not in the source: The slides claim Titanium is built for 'seven security areas', but the source lists seven 'foundational cyber defense capabilities', which are more specific than generic 'security areas'.",
+      "image: Some text was too long to fit a slide even after shrinking. Shorten it."
+    ],
+    "held_at": "2026-12-16T16:27:22+00:00",
+    "message_id": 664
   }
 }
