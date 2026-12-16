@@ -1,0 +1,136 @@
+{
+  "id": "1f1ffaa4544f6c46",
+  "status": "published",
+  "created_at": "2026-12-16T10:51:28+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
+    "title": "Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation, up from $10B after raising a $1.2B seed earlier in December (Business Insider)",
+    "published": "2026-12-16T10:41:16+00:00",
+    "text": "Jeff Dean, Google's former chief scientist, is targeting a deal that would value his AI startup, Discovery Loop, at around $22 billion pre-money, according to sources familiar with the situation.\nDean is seeking to raise billions to fund the expensive compute and talent costs building an AI lab requires. The exact amount is still being determined, and the valuation could change.\nA $22 billion valuation is steep for a startup that has yet to launch a product or generate revenue. The potential deal would continue to test how much venture investors are willing to pay for a young AI lab led by some of Google's best-known researchers.\nDean has floated a wide range of numbers in talks with investors, according to sources familiar with the situation. In September, Dean was seeking a valuation of around $50 billion, Business Insider previously reported.\nSince then, the fundraising market has cooled as investors grow more nervous about the AI trade. Worries about how the industry is financing its buildout and when that spending will pay off have weighed on AI stocks.\nDiscovery Loop said earlier this month that it had closed a $1.2 billion seed round at an undisclosed valuation led by Radical Ventures and Khosla Ventures. Lightspeed Venture Partners, Kleiner Perkins, Doerr Capital, and Alphabet also invested. Business Insider previously reported Dean was in talks for a valuation of around $10 billion for that financing.\nThe startup is building AI systems that can run thousands of experiments in parallel to accelerate research in machine learning, science, and engineering.\nDiscovery Loop describes itself as \"automating discovery to accelerate science and engineering for the world.\" Dean, who was regarded as a legend inside Google, has gotten most of the attention. But Discovery Loop's other three founders are also tech superstars and built some of Google's most important products.\nAdd BI in Google so our reporting is easier to find when you’re searching for what matters.\nSanjay Ghemawat, a longtime collaborator of Dean who joined Google in 1999, helped develop foundational distributed-computing technologies.\nQuoc Le, a founding member of Google Brain, became a prominent researcher in deep learning and large-scale neural networks, contributing to advances in language models and other foundation models. Oriol Vinyals was a leading researcher at Google DeepMind whose work spans sequence modeling and reinforcement learning.\n\"Collectively, we represent three of the most-cited researchers in artificial intelligence and two of the most-cited researchers in distributed systems,\" the company says on its website.\nDean shared a pitch deck in August that one former Google product leader called \"one of the most stacked pitch decks ever made.\"\nPlease send along your tips. Email Ben or Katie anytime , or contact them on Signal at benbergman.11 and kroof.26 . Sign up for Business Insider's weekly VC Insider newsletter here."
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Jeff Dean's AI startup Discovery Loop is seeking a $22 billion valuation without a launched product.",
+    "threads_post": "Discovery Loop is targeting a ~$22 billion valuation without a single product or dollar of revenue.\n\nFormer Google chief scientist Jeff Dean and co-founders Sanjay Ghemawat, Quoc Le, and Oriol Vinyals closed a $1.2B seed round earlier this month. They plan to build AI that runs thousands of parallel experiments to accelerate science.\n\nCan top AI talent justify a $22B valuation before shipping anything?",
+    "x_post": "Jeff Dean's new startup Discovery Loop is targeting a $22B valuation.\n\nIt has no product or revenue yet, following the earlier this month closure of a $1.2B seed round to automate scientific discovery.\n\nIs any unreleased AI project worth $22 billion?",
+    "instagram_caption": "Jeff Dean’s AI startup Discovery Loop is in talks to raise billions at a pre-money valuation of around $22 billion.\n\nThe company has yet to launch a product or generate revenue.\n\nDean, Google’s former chief scientist, teamed up with longtime collaborator Sanjay Ghemawat, Google Brain founding member Quoc Le, and DeepMind researcher Oriol Vinyals. Discovery Loop's website claims the team includes three of the most-cited AI researchers and two of the most-cited in distributed systems.\n\nEarlier this month, the startup closed a $1.2 billion seed round backed by Radical Ventures, Khosla Ventures, and Alphabet. Dean is now targeting billions more to fund expensive compute and talent costs. The goal: AI systems that run thousands of experiments in parallel to automate science and engineering.\n\nCan an AI lab justify a $22B valuation before shipping a product?\n\n#ai #artificialintelligence #venturecapital #tech",
+    "question": "Can an AI lab justify a $22B valuation before shipping a product?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation.",
+      "The startup closed a $1.2B seed round earlier this month backed by Alphabet.",
+      "The company has yet to launch a product or generate revenue.",
+      "Co-founders include Jeff Dean, Sanjay Ghemawat, Quoc Le, and Oriol Vinyals."
+    ],
+    "slides": [
+      {
+        "title": "A $22B seed-stage startup",
+        "text": "Jeff Dean's new AI startup, Discovery Loop, is seeking billions at a ~$22B valuation without a product or revenue."
+      },
+      {
+        "title": "The Google all-star team",
+        "text": "Dean co-founded the firm with Sanjay Ghemawat, Quoc Le, and Oriol Vinyals, spanning Google Brain and DeepMind."
+      },
+      {
+        "title": "Thousands of experiments",
+        "text": "Discovery Loop aims to build AI systems that run thousands of parallel experiments to automate scientific discovery."
+      },
+      {
+        "title": "Billions for compute",
+        "text": "After closing a $1.2B seed round, Dean is seeking fresh billions to cover massive computing and talent expenses."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Detailed reporting from Business Insider via Techmeme.",
+    "facts_used": [
+      "Jeff Dean's Discovery Loop is targeting a deal that would value it at around $22B pre-money",
+      "Dean is seeking to raise billions to fund compute and talent costs",
+      "The startup has yet to launch a product or generate revenue",
+      "Closed a $1.2B seed round earlier in December backed by Radical, Khosla, Alphabet, and others",
+      "Co-founders include Sanjay Ghemawat, Quoc Le, and Oriol Vinyals",
+      "Building AI systems that can run thousands of experiments in parallel to accelerate research"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Valuation and raise numbers are based on anonymous sources reported by Business Insider; exact figures are still in negotiation.",
+    "card": {
+      "category": "Business",
+      "headline": "Jeff Dean's Discovery Loop targets a $22B valuation",
+      "highlight": "$22B valuation",
+      "number": {
+        "value": "$22B",
+        "caption": "Targeted pre-money valuation for Discovery Loop",
+        "footnote": "Reported by Business Insider, citing sources"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://i.insider.com/6b2201a26a13df8526f54309?width=1200&format=jpeg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://i.insider.com/6a747b4a8fcc2e955f7ddba3?width=2000&format=jpeg&auto=webp",
+    "https://i.insider.com/6a98c5dbbe454c9d2c7ed501?crop&#x3D;1:1&amp;width&#x3D;256&amp;format&#x3D;jpeg&amp;auto&#x3D;webp&amp;saturation&#x3D;-100",
+    "https://i.insider.com/6ac04d93d15f8a572974de60?crop&#x3D;1:1&amp;width&#x3D;256&amp;format&#x3D;jpeg&amp;auto&#x3D;webp&amp;saturation&#x3D;-100"
+  ],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6a747b4a8fcc2e955f7ddba3?width=2000&format=jpeg&auto=webp",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6a98c5dbbe454c9d2c7ed501?crop&#x3D;1:1&amp;width&#x3D;256&amp;format&#x3D;jpeg&amp;auto&#x3D;webp&amp;saturation&#x3D;-100",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6ac04d93d15f8a572974de60?crop&#x3D;1:1&amp;width&#x3D;256&amp;format&#x3D;jpeg&amp;auto&#x3D;webp&amp;saturation&#x3D;-100",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://i.insider.com/6b2201a26a13df8526f54309?width=1200&format=jpeg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/1f1ffaa4544f6c46-sources-jeff-dean-s-discovery-loop-is-seeking-to-r-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
