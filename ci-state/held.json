@@ -1936,5 +1936,15 @@
     ],
     "held_at": "2026-12-16T11:49:25+00:00",
     "message_id": 659
+  },
+  "b051117816f00f27": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/b051117816f00f27-cloudflare-s-2026-review-bots-were-60-of-html-requ.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Anthropic's Claude generated the highest request volume of any AI agent on the internet (Source states Claude averaged 50% of AI agent requests in the fourth quarter after overtaking ChatGPT in Septem",
+      "image: card.number '60%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-16T14:18:00+00:00",
+    "message_id": 661
   }
 }
