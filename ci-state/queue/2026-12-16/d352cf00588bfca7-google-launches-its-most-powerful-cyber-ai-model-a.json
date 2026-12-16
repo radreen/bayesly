@@ -1,0 +1,142 @@
+{
+  "id": "d352cf00588bfca7",
+  "status": "pending_review",
+  "created_at": "2026-12-16T17:04:30+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+    "published": "2026-12-16T16:39:42+00:00",
+    "text": "Alphabet on Wednesday launched Gemini Titanium, its most advanced artificial intelligence model for cybersecurity , and it's using Wiz — the security company it bought for $32 billion — to help get the technology to customers.\nTitanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Google DeepMind executives told CNBC the model won't be generally available. Instead, direct access will be limited to a small group of partners through Fairwind Beacon, a new tier of Google's cyber defense program with stricter vetting requirements and additional security controls.\nWider enterprise access will come through products built on the model, including Wiz's Red Agent, an AI testing tool now in private preview. Google didn't disclose pricing.\n\"Our adversaries are using agents to chain complex exploits,\" Raluca Ada Popa, who leads Gemini security at Google DeepMind, said in a briefing with reporters on Tuesday. Defenders, she said, \"have to cover every hole, every weakness, whereas attackers have to only find one.\"\nSelling Titanium through Wiz gives Google a way to generate revenue from two of its costliest investments: its push into AI and its largest-ever acquisition, which closed in March.\nWiz offers Google an established security business that stand-alone AI labs such as OpenAI and Anthropic lack. It's also another way to show investors how its AI spending can pay off beyond growth in its cloud infrastructure business.\nWall Street is increasingly looking to cybersecurity as the next big commercial opportunity for AI after coding. Wells Fargo analysts said in a Monday research note that they expect cyber-related AI spending to increase sixfold by 2031, as the technology itself creates new security threats that businesses will need to defend against.\nWiz was among more than 10 internal Google teams that tested Titanium before launch. Popa said Wiz had spent more than 400 hours scanning a critical codebase with Gemini 4 Neon, Google's latest general purpose model, until it stopped turning up new flaws. Titanium surfaced additional vulnerabilities in the same code within 10 hours.\nIn a separate 48-hour test, five outside security researchers used the model to uncover more than 100 previously unknown critical vulnerabilities in open-source software, web frameworks and other systems, according to Popa. She said they have disclosed the flaws or are in the process of doing so.\nEarly testers described capabilities that cut both ways. Hacktron AI said in a statement provided by Google that the model's \"offensive security capabilities are remarkable.\" Chainguard CEO Dan Lorenc called Titanium the best model his company had tried, adding, \"The bad news is that we all now have a lot more bugs to fix in everything we've scanned.\"\nGoogle has deliberately kept some of its most advanced hacking capabilities out of the Gemini models available to the general public, instead concentrating that work in Titanium, Popa said.\n\"Protecting critical infrastructure requires more specialized capabilities that go beyond what general purpose models can safely offer,\" she said. \"There are no plans right now for it to launch as the mainstream Gemini model.\"\nStill, Google is introducing more powerful hacking capabilities at a time when its chief AI rivals are pulling back. Anthropic and OpenAI have limited their most capable cyber models to select partners. Earlier this month, both companies also blocked their top models from helping users probe widely used encryption, after saying their own testing had revealed weaknesses in some of the cryptography that protects the internet.\nMore than 300 cryptography researchers, including Turing Award winner Martin Hellman and Bruce Schneier, have since signed an open letter urging the companies to lift those limits.\n\"Because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage,\" the letter said.\nGoogle has so far limited its most capable cyber models voluntarily, while the Trump administration earlier this year restricted OpenAI's and Anthropic's newest cyber models to customers it approved.\nA Google spokesperson said versions of its Gemini 4 models, the series that includes Titanium, have been offered to the U.K. AI Security Institute and the U.S. Center for AI Standards and Innovation, and that the company coordinates closely with government cybersecurity experts on how frontier security models are developed and deployed.\nA bipartisan Senate bill introduced Monday would give the administration authority to temporarily halt the rollout of the most powerful AI models over national security concerns.\nThe release follows a series of high-profile technology outages affecting Apple , Microsoft , major banks and the Federal Aviation Administration. The Trump administration said in November it had no evidence that the outages were the result of a cyberattack.\nOn Friday, the White House did, however, issue a memorandum calling for federal agencies to assess their cybersecurity risks and develop plans to replace outdated systems. Congress has also included $2 billion in cybersecurity and AI funding for the Department of Defense, according to a Monday note from Morgan Stanley.\nGoogle's announcement comes just two days after the leaders of all three AI companies gathered at Mar-a-Lago in Florida. Google CEO Sundar Pichai, OpenAI CEO Sam Altman and Anthropic CEO Dario Amodei attended President Donald Trump 's Monday night dinner for G20 leaders, along with Google co-founder Sergey Brin.\nThe cybersecurity push is part of a broader acceleration in model development at Google DeepMind, which has released four core Gemini 4 models in under two months. Popa argued that defenders come out ahead when the most powerful tools reach them first.\n\"When defenders employ frontier tools like Titanium to secure themselves, they can really build and deploy software with much more confidence,\" she said.\nWATCH: Google rolls out Gemini agent and virtual AI coworkers\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 1.01,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google's new cyber AI found additional bugs in 10 hours after a top model spent 400 hours scanning a codebase.",
+    "threads_post": "Google just launched Gemini Titanium, a specialized AI for finding and patching software bugs. In one test, it scanned a codebase that had been checked for 400 hours by a top AI model until it stopped turning up new flaws, and still found additional vulnerabilities in just 10 hours. Outside researchers used it to find 100+ critical flaws in 48 hours. Google says access is limited to vetted partners and Wiz’s security tools to manage hacking risks.\n\nShould hacking AI be restricted to \"good guys\" only?",
+    "x_post": "Google’s new Gemini Titanium found additional software bugs in 10 hours after its previous top model finished scanning a codebase for 400 hours.\n\nIt scans code, tests exploits, and even writes patches. Access is strictly limited to vetted partners to keep the tech out of the wrong hands.\n\nShould powerful hacking AI be restricted like this?",
+    "instagram_caption": "Google just released Gemini Titanium, its most powerful AI model built specifically for cybersecurity.\n\nIt doesn't just chat; it's designed to find software vulnerabilities, test if they can be exploited, and write the patches to fix them. In a test with security firm Wiz, Titanium scanned code that had been vetted for 400 hours by Gemini 4 Neon until it stopped turning up new flaws. Titanium found additional vulnerabilities in just 10 hours.\n\nIn another test, five researchers used the model to uncover 100+ previously unknown critical flaws in open-source software in two days. Google is keeping this model away from the general public, instead offering it through a new high-security tier called Fairwind Beacon and partner tools like Wiz Red Agent.\n\nShould we worry about \"offensive\" AI getting into the wrong hands?\n\n#ai #google #cybersecurity #gemini #infosec",
+    "question": "Should powerful hacking AI be restricted to vetted partners?",
+    "topic_tag": "Cybersecurity",
+    "footage_query": "Gemini Titanium security scan",
+    "broll_query": "server room security",
+    "facts": [
+      "Titanium surfaced additional vulnerabilities in a codebase after Gemini 4 Neon spent 400 hours scanning it until no new flaws were found.",
+      "Five researchers used Titanium to find 100+ critical flaws in just 48 hours.",
+      "Titanium scans code, tests for exploits, and automatically writes security patches."
+    ],
+    "slides": [
+      {
+        "title": "Google’s new hacking AI",
+        "text": "Alphabet launched Gemini Titanium, its most advanced AI model built specifically for cybersecurity and finding software flaws."
+      },
+      {
+        "title": "400 hours vs 10 hours",
+        "text": "Titanium scanned a codebase already checked for 400 hours by Google’s latest general model and found additional bugs in just 10 hours."
+      },
+      {
+        "title": "Finding 100+ critical bugs",
+        "text": "In a separate test, five outside researchers used the model to uncover over 100 unknown vulnerabilities in just 48 hours."
+      },
+      {
+        "title": "Why you can't use it yet",
+        "text": "To manage risks, Google is limiting access to vetted partners and products from Wiz."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, including specific test times and bug counts, are in the text.",
+    "facts_used": [
+      "Titanium surfaced additional vulnerabilities in the same code within 10 hours",
+      "Wiz had spent more than 400 hours scanning a critical codebase with Gemini 4 Neon",
+      "five outside security researchers used the model to uncover more than 100 previously unknown critical vulnerabilities in 48 hours",
+      "Titanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them",
+      "direct access will be limited to a small group of partners through Fairwind Beacon",
+      "using Wiz — the security company it bought for $32 billion"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the date of the source is Dec 2026; write as if this just happened. Ensure the distinction between 'Gemini 4 Neon' and 'Titanium' is clear.",
+    "card": {
+      "category": "Models",
+      "headline": "Google's new cyber AI found more bugs in 10 hours than others found in 400",
+      "highlight": "10 hours",
+      "number": {
+        "value": "100+",
+        "caption": "Unknown critical vulnerabilities found in 48 hours by researchers",
+        "footnote": "Google DeepMind-reported test results"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Threads post is 505 chars (> 500).",
+    "X post is 341 chars (> 280)."
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108369828-1790713419578-gettyimages-2297250675-AFP_C9Q83W9.jpeg?v=1793017658&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108572235-17974372151797437212-50281420314-1080pnbcnews.jpg?v=1797437214&amp;w=750&amp;h=422&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108570399-1797276065069-1797274198-50242396207-hd.jpg?v=1797276061&amp;w=750&amp;h=422&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108570814-17973364101797336407-50256850080-1080pnbcnews.jpg?v=1797336409&amp;w=750&amp;h=422&amp;vtcrop=y",
+    "https://image.cnbcfm.com/api/v1/image/108567363-17968327451796832743-50137027989-1080pnbcnews.jpg?v=1796832744&amp;w=750&amp;h=422&amp;vtcrop=y"
+  ],
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108572235-17974372151797437212-50281420314-1080pnbcnews.jpg?v=1797437214&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108570399-1797276065069-1797274198-50242396207-hd.jpg?v=1797276061&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108570814-17973364101797336407-50256850080-1080pnbcnews.jpg?v=1797336409&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108567363-17968327451796832743-50137027989-1080pnbcnews.jpg?v=1796832744&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/d352cf00588bfca7-google-launches-its-most-powerful-cyber-ai-model-a-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '100+' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

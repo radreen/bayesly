@@ -1,6 +1,6 @@
 # REVIEW: Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program (Raluca Ada Popa/Google)
 
-- Status: **pending_review** (nothing is published automatically)
+- Status: **held** (nothing is published automatically)
 - Source: Techmeme (press, reliability 0.7)
 - Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - Published: 2026-12-16T16:10:03+00:00

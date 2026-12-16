@@ -134,5 +134,6 @@
     "Some text was too long to fit a slide even after shrinking. Shorten it."
   ],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }
