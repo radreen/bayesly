@@ -1,0 +1,103 @@
+{
+  "id": "15cabf289e8b3caa",
+  "status": "published",
+  "created_at": "2026-12-16T14:33:23+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+    "title": "Sources: Howard Lutnick intervened in November to raise cybersecurity concerns about OpenAI's GPT-6.2 models, delaying their release by roughly a week (The Information)",
+    "published": "2026-12-16T14:10:01+00:00",
+    "text": "The Information : Sources: Howard Lutnick intervened in November to raise cybersecurity concerns about OpenAI's GPT-6.2 models, delaying their release by roughly a week — In November, OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Howard Lutnick intervened regarding the GPT-6.2 launch amid cybersecurity concerns.",
+    "threads_post": "Howard Lutnick intervened regarding OpenAI’s GPT-6.2 models. The Commerce Secretary raised cybersecurity concerns in November just as the company prepared to launch. This unexpected message delayed the release of the new model family by roughly a week. \n\nShould government officials have the power regarding AI releases?",
+    "x_post": "Commerce Secretary Howard Lutnick intervened regarding OpenAI's GPT-6.2 launch.\n\nLutnick raised cybersecurity concerns in November just as the models were being prepared.\n\nIs this a necessary safety check or government overreach?",
+    "instagram_caption": "Howard Lutnick intervened regarding OpenAI's GPT-6.2 release, delaying it by roughly a week.\n\nThe Commerce Secretary raised cybersecurity concerns in November as OpenAI prepared to launch the new model family. The company received an unexpected message that delayed the rollout.\n\nDoes the government need a role regarding new AI models?\n\n#ai #openai #gpt6 #cybersecurity #policy",
+    "question": "Is a government delay for AI models a necessary safety check or overreach?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "cybersecurity digital lock",
+    "facts": [
+      "Howard Lutnick intervened regarding GPT-6.2",
+      "The intervention was based on cybersecurity concerns",
+      "Lutnick sent an unexpected message as OpenAI prepared to launch"
+    ],
+    "slides": [
+      {
+        "title": "Lutnick intervenes regarding GPT-6.2 release",
+        "text": "Commerce Secretary Howard Lutnick intervened in November to raise concerns about OpenAI's latest models."
+      },
+      {
+        "title": "A delay",
+        "text": "The unexpected message from the Commerce Department delayed the release of the GPT-6.2 family by roughly a week."
+      },
+      {
+        "title": "Cybersecurity concerns",
+        "text": "Lutnick intervened as OpenAI was preparing the models for launch, raising cybersecurity concerns."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly names the person, the models, and the duration of the delay.",
+    "facts_used": [
+      "Howard Lutnick intervened in November to raise cybersecurity concerns about OpenAI's GPT-6.2 models",
+      "delaying their release by roughly a week",
+      "OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story is based on reporting from The Information. The 'GPT-6.2' naming is specific to this leak/report.",
+    "card": {
+      "category": "Policy",
+      "headline": "Howard Lutnick delayed GPT-6.2 over cybersecurity concerns",
+      "highlight": "cybersecurity concerns",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/15cabf289e8b3caa-sources-howard-lutnick-intervened-in-november-to-r-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 82 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
