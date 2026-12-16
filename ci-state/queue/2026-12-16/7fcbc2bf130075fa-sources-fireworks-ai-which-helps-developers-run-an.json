@@ -1,0 +1,106 @@
+{
+  "id": "7fcbc2bf130075fa",
+  "status": "published",
+  "created_at": "2026-12-16T05:18:28+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor",
+    "title": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)",
+    "published": "2026-12-16T05:10:01+00:00",
+    "text": "The Information : Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July — Fireworks AI, a startup that helps developers run and train open-source models, has been in talks to raise at a roughly $32 …"
+  },
+  "score": 1.1,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Fireworks AI is reportedly in talks to raise funding at a $32B valuation.",
+    "threads_post": "$32 billion. That is the valuation Fireworks AI is reportedly discussing for its next funding round.\n\nThe startup’s value was $17.5 billion in July. They help developers run and train open-source models.\n\nIs open-source infrastructure a better investment than the models themselves?",
+    "x_post": "Fireworks AI is in talks to raise funding at a $32B valuation.\n\nThis is a major jump from its $17.5B valuation in July. They help developers run and train open-source models.\n\nIs open-source infra a better bet than the models themselves?",
+    "instagram_caption": "Fireworks AI is reportedly jumping from a $17.5 billion valuation to roughly $32 billion.\n\nThe startup helps developers run and train open-source models. This follows their previous valuation set back in July.\n\nIs the demand for open-source infrastructure growing faster than the models themselves?\n\n#ai #fireworksai #opensource #venturecapital #tech",
+    "question": "Is open-source infrastructure a better investment than the models themselves?",
+    "topic_tag": "Fireworks AI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Fireworks AI is in talks for a $32B valuation round.",
+      "The company was valued at $17.5B in July.",
+      "They help developers run and train open-source models."
+    ],
+    "slides": [
+      {
+        "title": "A $32 billion valuation",
+        "text": "Fireworks AI is reportedly in talks to raise new funding that would value the startup at roughly $32 billion."
+      },
+      {
+        "title": "Growth",
+        "text": "This new figure is a significant jump from the $17.5 billion valuation the company held in July."
+      },
+      {
+        "title": "Powering open source",
+        "text": "The company helps developers run and train open-source AI models."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The facts are clearly stated in the source text provided.",
+    "facts_used": [
+      "Fireworks AI... has been in talks to raise funding at a ~$32B valuation",
+      "up from $17.5B in July",
+      "helps developers run and train open-source models"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The valuation jump is the core story; the source specifically attributes the $32B and $17.5B figures to sources via The Information.",
+    "card": {
+      "category": "Business",
+      "headline": "Fireworks AI valuation reportedly jumps to $32B",
+      "highlight": "jumps to $32B",
+      "number": {
+        "value": "$32B",
+        "caption": "Reported new valuation for Fireworks AI",
+        "footnote": "Sources via The Information"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/7fcbc2bf130075fa-sources-fireworks-ai-which-helps-developers-run-an-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
