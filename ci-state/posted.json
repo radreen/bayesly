@@ -5543,5 +5543,36 @@
       "attempts": 1,
       "at": "2026-12-15T23:18:53+00:00"
     }
+  },
+  "559ac6bbcf75a785": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "18034977578687972",
+      "url": "https://www.threads.com/@bayesly.ai/post/Dg_Rhlakc-i",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-16T00:05:19+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-16T00:05:19+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2132990422733734325",
+      "url": "https://x.com/bayesly_ai/status/2132990422733734325",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-16T00:05:20+00:00"
+    }
   }
 }
