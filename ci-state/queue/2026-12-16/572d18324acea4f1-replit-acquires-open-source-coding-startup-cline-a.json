@@ -1,0 +1,106 @@
+{
+  "id": "572d18324acea4f1",
+  "status": "published",
+  "created_at": "2026-12-16T15:17:55+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+    "title": "Replit acquires open-source coding startup Cline, a source says for \"not too far\" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (Stephanie Palazzolo/The Information)",
+    "published": "2026-12-16T15:10:05+00:00",
+    "text": "Stephanie Palazzolo / The Information : Replit acquires open-source coding startup Cline, a source says for “not too far” from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers — A consolidation wave is still washing over the AI coding industry. — In the latest example, Replit …"
+  },
+  "score": 1.03,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Replit acquires open-source coding startup Cline in a deal worth ~$6.5M in stock per employee.",
+    "threads_post": "Replit is paying ~$6.5M in stock per employee to acquire open-source coding startup Cline.\n\nA source says the purchase price is not too far from Cline's $110M valuation. The deal brings 17 staffers to Replit as consolidation hits the AI coding space.\n\nIs $6.5M per employee worth it for AI talent?",
+    "x_post": "Replit is paying ~$6.5M in stock per employee to buy AI coding startup Cline.\n\nA source says the deal is near Cline's $110M valuation to bring over 17 staffers.\n\nIs $6.5M per employee worth it for AI talent?",
+    "instagram_caption": "Replit is spending ~$6.5M in stock per employee to acquire open-source coding startup Cline.\n\nAccording to a source reported by The Information, the deal price is not too far from Cline's $110M valuation. The acquisition brings 17 staffers to Replit amid a growing consolidation wave in the AI coding industry.\n\nIs $6.5M per employee worth it for AI talent?\n\n#ai #replit #coding #startups",
+    "question": "Is $6.5M per employee worth it for AI talent?",
+    "topic_tag": "AI coding",
+    "footage_query": "",
+    "broll_query": "programmer typing code",
+    "facts": [
+      "Replit acquired open-source coding startup Cline.",
+      "The deal pays ~$6.5M in stock per employee for 17 staffers.",
+      "A source says the price is near Cline's $110M valuation."
+    ],
+    "slides": [
+      {
+        "title": "Replit buys startup Cline",
+        "text": "Replit acquired open-source coding startup Cline to bring 17 staffers onto its team."
+      },
+      {
+        "title": "$6.5M per employee",
+        "text": "A source says the purchase price is near Cline's $110M valuation, or ~$6.5M in stock per employee."
+      },
+      {
+        "title": "AI coding consolidation",
+        "text": "The acquisition is part of a consolidation wave currently sweeping the AI coding sector."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct facts reported from The Information source.",
+    "facts_used": [
+      "Replit acquires open-source coding startup Cline",
+      "a source says for 'not too far' from its $110M valuation",
+      "~$6.5M in stock per employee to hire 17 staffers",
+      "consolidation wave is still washing over the AI coding industry"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All pricing details are attributed to an anonymous source reported by The Information.",
+    "card": {
+      "category": "Business",
+      "headline": "Replit pays ~$6.5M per employee for startup Cline",
+      "highlight": "$6.5M per employee",
+      "number": {
+        "value": "$6.5M",
+        "caption": "In stock per employee paid by Replit to acquire 17 Cline staffers",
+        "footnote": "Source reported by The Information"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-16/572d18324acea4f1-replit-acquires-open-source-coding-startup-cline-a-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
