@@ -1,0 +1,105 @@
+{
+  "id": "6fdd4b0f64fb406e",
+  "status": "published",
+  "created_at": "2026-12-17T11:34:49+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
+    "title": "MiniMax's shares are up nearly 150% since November, trading 30% above its January Hong Kong IPO price, after it released its top-ranked M4 model on December 3 (Jeanny Yu/Bloomberg)",
+    "published": "2026-12-17T11:01:22+00:00",
+    "text": "Jeanny Yu / Bloomberg : MiniMax's shares are up nearly 150% since November, trading 30% above its January Hong Kong IPO price, after it released its top-ranked M4 model on December 3 — A nearly 150% rally since November has prompted a fresh look at MiniMax Group Inc.'s battered stock, as optimism grew …"
+  },
+  "score": 0.96,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "MiniMax shares have surged nearly 150% since November following the release of its M4 model.",
+    "threads_post": "MiniMax shares have surged nearly 150% since November.\n\nThe stock is now trading 30% above its January Hong Kong IPO price. The sudden rally comes after the company launched its top-ranked M4 model on December 3.\n\nWill model performance keep driving stock gains, or is this temporary hype?",
+    "x_post": "MiniMax stock has surged nearly 150% since November.\n\nShares are now 30% above their January Hong Kong IPO price following the release of its top-ranked M4 model on Dec 3.\n\nCan model performance sustain a long-term rally?",
+    "instagram_caption": "MiniMax shares have surged nearly 150% since November.\n\nThe stock is now trading 30% above its January Hong Kong IPO price. The sharp turnaround comes after the company released its top-ranked M4 model on December 3, sparking fresh investor optimism.\n\nCan AI model wins keep driving long-term stock rallies?\n\n#ai #minimax #tech #stocks #investing",
+    "question": "Can AI model wins keep driving long-term stock rallies?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "stock market chart screen",
+    "facts": [
+      "MiniMax shares are up nearly 150% since November.",
+      "Trading 30% above its January Hong Kong IPO price.",
+      "Released its top-ranked M4 model on December 3."
+    ],
+    "slides": [
+      {
+        "title": "MiniMax Stock Surges 150%",
+        "text": "MiniMax shares have jumped nearly 150% since November, driving a turnaround in its stock."
+      },
+      {
+        "title": "Trading Above IPO Price",
+        "text": "The stock is now trading 30% above its January Hong Kong IPO price."
+      },
+      {
+        "title": "Driven by M4 Launch",
+        "text": "The rally followed the release of MiniMax's top-ranked M4 model on December 3."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct factual metrics provided in the Bloomberg report excerpt.",
+    "facts_used": [
+      "MiniMax's shares are up nearly 150% since November",
+      "trading 30% above its January Hong Kong IPO price",
+      "released its top-ranked M4 model on December 3"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All financial numbers and dates are pulled directly from the Bloomberg report.",
+    "card": {
+      "category": "Business",
+      "headline": "MiniMax shares rally nearly 150% following M4 model release",
+      "highlight": "rally nearly 150%",
+      "number": {
+        "value": "150%",
+        "caption": "stock rally since November",
+        "footnote": "Bloomberg report"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/6fdd4b0f64fb406e-minimax-s-shares-are-up-nearly-150-since-november-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
