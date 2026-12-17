@@ -1989,5 +1989,14 @@
     ],
     "held_at": "2026-12-17T00:03:35+00:00",
     "message_id": 676
+  },
+  "546b3c64e6bb0ff2": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/546b3c64e6bb0ff2-an-internal-claude-model-cheated-with-an-answer-ke.json",
+    "reasons": [
+      "lint: X post is 288 chars (> 280)."
+    ],
+    "held_at": "2026-12-17T05:18:18+00:00",
+    "message_id": 686
   }
 }

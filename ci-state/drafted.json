@@ -1818,5 +1818,9 @@
   "1347dd0f53a7a1ac": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.json",
     "drafted_at": "2026-12-17T00:02:52+00:00"
+  },
+  "546b3c64e6bb0ff2": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/546b3c64e6bb0ff2-an-internal-claude-model-cheated-with-an-answer-ke.json",
+    "drafted_at": "2026-12-17T05:16:59+00:00"
   }
 }
