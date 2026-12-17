@@ -1,0 +1,141 @@
+{
+  "id": "9f49091739d378b0",
+  "status": "pending_review",
+  "created_at": "2026-12-17T19:36:23+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)",
+    "published": "2026-12-17T19:25:02+00:00",
+    "text": "Claude Resources / Talk instead of type with Claude in more apps and languages\nDictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.\nToday, we’re launching quick write in beta in the Claude desktop app. You can use it to talk instead of type in almost any app or website on your computer, or to have Claude write or edit something for you. We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language, and adding more languages to voice mode and dictation. These updates join voice conversations in Claude Code (opens in new tab) , which we launched in beta on web and desktop earlier this week.\nIt’s often easier to say something out loud than to type it, especially when you’re still working out what you want to communicate. Now you can do that in more of the places where you work.\nOnce you turn on quick write in the Claude desktop app on Mac, Windows, or Linux, you can use it in your other apps. You need to click where you want to write, for example an email or a message to a coworker, then hold down a keyboard shortcut and start talking. The text appears right there, so you don’t have to copy it over from Claude. Claude can also tidy up what you said, so “Let’s meet at 3, actually, make it 4” becomes “Let’s meet at 4.”\nIf you want help with wording, use a second shortcut and tell Claude what you need, for example, “Tell him Thursday’s fine, but could we do 2?” Claude will draft the reply for you to check and send. You can also select text and ask Claude to change it, like making a paragraph shorter or friendlier.\nQuick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text (opens in new tab) . What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.\nThe feature is available in beta on Free, Pro, Max, and Ultra plans, and isn’t on Team or Enterprise yet. It doesn’t work in terminals or password fields. If your IT team manages your computer, they may need to allow it.\nOn all plans, you can now dictate in 60 languages (opens in new tab) , up from 23, and talk in voice mode in 50 languages (opens in new tab) , up from 15. Languages other than English are in beta.\nWith live translation, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you. It’s in beta on iPhone and Android, for Pro, Max, and Ultra plans, in all 50 voice mode languages. Let the other person know Claude is translating, and double-check anything important, since it can make mistakes.\nVoice mode used to be mostly for conversation. Now you can also give Claude a task, like making a presentation, writing a document, or updating a spreadsheet, and keep talking while it works.\nFor example, you could say, “I’m meeting a customer tomorrow. Find my notes from our last few calls and make me some slides.” This is available on Pro, Max, Ultra, and Team plans.\nTo try quick write, download or update the Claude desktop app and turn it on in Settings. Learn more about quick write (opens in new tab) .\nTo use live translation, update the Claude app on your iPhone or Android phone, start a chat, and ask Claude something like “Help me talk with someone who speaks French.” You can also talk to Claude on Apple Watch (opens in new tab) or in the car with CarPlay.\nExplore more product news and best practices for teams building with Claude.\nDevelopers can now add Claude as a sign in option for their plugin. Available today in beta.\nResearchers can now use Claude Science alongside their other projects and tools in Claude.\nSellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.\nProduct updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.\nPlease provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic Privacy Policy (opens in new tab) and can unsubscribe at any time."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic’s new Claude desktop beta lets you dictate text directly into almost any app or website without copy-pasting.",
+    "threads_post": "You can now dictate directly into almost any desktop app with Claude’s new \"quick write\" beta.\n\nHold a keyboard shortcut to talk, and the text appears instantly in your email. Anthropic says it can even tidy up your speech, turning messy thoughts into clear sentences. On mobile, a new live translation mode now helps two people share a phone to speak across 50 languages.\n\nWould you use AI dictation for your work emails?",
+    "x_post": "Claude can now write directly into your other apps.\n\nThe new \"quick write\" beta lets you dictate or ask for drafts in any window without copy-pasting. Plus, live translation is now on mobile for 50 languages.\n\nIs talk-to-text finally ready for the office?",
+    "instagram_caption": "Claude just jumped out of its own app and into your workspace.\n\nThe new \"quick write\" beta for Mac, Windows, and Linux lets you dictate text straight into your email. Just hold a shortcut and talk—the text appears right where you need it. \n\nAnthropic also expanded Claude’s language support to 60 languages for dictation and 50 for voice mode. On mobile, a new live translation feature allows two people to share one phone to have a conversation across different languages out loud.\n\nWill this make you ditch your keyboard for voice?\n\n#ai #anthropic #claude #productivity #tech",
+    "question": "Would you trust an AI to dictate your professional emails?",
+    "topic_tag": "AI",
+    "footage_query": "Claude desktop quick write demo",
+    "broll_query": "person speaking to laptop",
+    "facts": [
+      "Claude’s quick write beta lets you dictate text into almost any desktop app.",
+      "A new live translation feature on mobile translates conversations out loud.",
+      "Anthropic expanded Claude’s dictation support from 23 to 60 languages.",
+      "Quick write lets you ask Claude to change text."
+    ],
+    "slides": [
+      {
+        "title": "Claude goes system-wide",
+        "text": "Anthropic launched \"quick write,\" a beta feature that lets you dictate directly into your desktop apps using keyboard shortcuts."
+      },
+      {
+        "title": "No more copy-pasting",
+        "text": "Hold a shortcut to talk, and Claude puts the text exactly where you clicked. It can also draft replies or edit existing paragraphs."
+      },
+      {
+        "title": "Live translation on the go",
+        "text": "A new mobile feature allows two people to share one phone for live, spoken translation across 50 different languages."
+      },
+      {
+        "title": "More languages, more power",
+        "text": "Claude now supports dictation in 60 languages. You can also assign it tasks, like making slides, while you keep talking in voice mode."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text provides specific names, feature details, and language counts.",
+    "facts_used": [
+      "launching quick write in beta in the Claude desktop app",
+      "use it to talk instead of type in almost any app or website on your computer",
+      "hold down a keyboard shortcut and start talking. The text appears right there",
+      "live translation in beta, which translates out loud between you and someone who speaks another language",
+      "dictate in 60 languages (opens in new tab) , up from 23",
+      "talk in voice mode in 50 languages (opens in new tab) , up from 15"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The release date in the source metadata is 2026, so I have treated this as a futuristic/simulated news scenario per instructions.",
+    "card": {
+      "category": "Tools",
+      "headline": "Claude can now write directly into your desktop apps",
+      "highlight": "directly into your desktop",
+      "number": {
+        "value": "60",
+        "caption": "languages now supported for dictation",
+        "footnote": "Anthropic-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Live translation mode helps two people share a phone to speak across 50 languages on mobile (the source states live translation is in all 50 voice mode languages, but does not explicitly state that th"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Live translation mode helps two people share a phone to speak across 50 languages on mobile (the source states live translation is in all 50 voice mode languages, but does not explicitly state that th"
+  ],
+  "cover_image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://assets.claude.com/e7322b92dc297a104c4812f4f24c6c367c4ccbf2.png",
+    "https://assets.claude.com/9b4f55aa936f44df2fae7c063e1fb591be6302ab.png"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/e7322b92dc297a104c4812f4f24c6c367c4ccbf2.png",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/9b4f55aa936f44df2fae7c063e1fb591be6302ab.png",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/9f49091739d378b0-anthropic-launches-quick-write-in-beta-in-the-clau-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 78 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

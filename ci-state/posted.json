@@ -6256,10 +6256,10 @@
       "dry_run": false,
       "post_id": null,
       "url": null,
-      "error": "container 18039704255716392 status ERROR: {'id': '18039704255716392', 'status': 'ERROR'}",
+      "error": "container 18039704996716392 status ERROR: {'id': '18039704996716392', 'status': 'ERROR'}",
       "detail": null,
-      "attempts": 1,
-      "at": "2026-12-17T19:29:08+00:00"
+      "attempts": 2,
+      "at": "2026-12-17T19:37:26+00:00"
     },
     "instagram": {
       "platform": "instagram",
