@@ -1,0 +1,106 @@
+{
+  "id": "376bb2c0d73c5fc1",
+  "status": "pending_review",
+  "created_at": "2026-12-17T11:51:58+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html?unlocked_article_code=1.YlE.KyFK.fxN6_E-RFCyH&smid=url-share",
+    "title": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)",
+    "published": "2026-12-17T10:55:53+00:00",
+    "text": "New York Times : AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ — A pair of robot arms at the Autolab of the University of California, Berkeley, were trained on agentic A.I. to learn …"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation.",
+    "threads_post": "AI robotics startup Physical Intelligence just raised $1.5B at a $20.6B valuation.\n\nThe new round brings total funding for the company to over $3.5B. It plans to use the capital to expand its physical, real-world data collection to train smarter robots.\n\nWill gathering real-world physical data give AI robots their ChatGPT moment?",
+    "x_post": "Physical Intelligence just raised $1.5B at a $20.6B valuation.\n\nThe AI robotics startup is using the money to scale up real-world physical data collection, pushing total funding past $3.5B.\n\nIs real-world data the main bottleneck for smart robots?",
+    "instagram_caption": "AI robotics startup Physical Intelligence just raised $1.5B at a $20.6B valuation.\n\nThe new funding brings total investment in the company past $3.5B. Physical Intelligence plans to use the capital to grow its real-world physical data collection, helping train robots like the pair of robot arms at UC Berkeley's Autolab trained on agentic A.I. to learn .\n\nWill massive real-world data collection finally bring smart robots into everyday life?\n\n#ai #robotics #tech #startups #automation",
+    "question": "Will gathering real-world physical data give AI robots their ChatGPT moment?",
+    "topic_tag": "AI robotics",
+    "footage_query": "UC Berkeley Autolab robot arms",
+    "broll_query": "robotic arm collecting data",
+    "facts": [
+      "Physical Intelligence raised $1.5B in new funding.",
+      "The round values the AI robotics startup at $20.6B.",
+      "Total funding for the company has now passed $3.5B.",
+      "The new capital will expand physical real-world data collection."
+    ],
+    "slides": [
+      {
+        "title": "Physical Intelligence hits $20.6B",
+        "text": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation."
+      },
+      {
+        "title": "Scaling real-world data",
+        "text": "The company will use the new capital to expand its physical data collection, pushing its total funding past $3.5B."
+      },
+      {
+        "title": "Trained on agentic AI",
+        "text": "Research includes a pair of robot arms at the Autolab of the University of California, Berkeley, trained on agentic A.I. to learn …"
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly provides startup name, funding, valuation, and goal.",
+    "facts_used": [
+      "Physical Intelligence raised $1.5B at a $20.6B valuation",
+      "Total funding is now $3.5B+",
+      "Funding aims to grow physical real-world data collection",
+      "Robot arms at UC Berkeley's Autolab were trained on agentic A.I."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Business",
+      "headline": "Physical Intelligence hits $20.6B valuation with $1.5B raise",
+      "highlight": "$20.6B valuation",
+      "number": {
+        "value": "$1.5B",
+        "caption": "raised by Physical Intelligence to expand real-world data collection",
+        "footnote": "Reported by New York Times"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/376bb2c0d73c5fc1-ai-robotics-startup-physical-intelligence-raised-1-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
