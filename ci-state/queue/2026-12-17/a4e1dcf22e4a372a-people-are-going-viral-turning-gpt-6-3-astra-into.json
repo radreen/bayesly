@@ -1,0 +1,127 @@
+{
+  "id": "a4e1dcf22e4a372a",
+  "status": "pending_review",
+  "created_at": "2026-12-17T19:26:45+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "published": "2026-12-17T18:53:08+00:00",
+    "text": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI’s GPT-6.3 Astra can reportedly read lips and guess PINs from video footage.",
+    "threads_post": "OpenAI’s new GPT-6.3 Astra is going viral for its ability to uncover information people usually want to keep private.\n\nEarly users claim the model can read lips during sports games, guess passwords from obscured footage, and even reconstruct shredded documents. It can reportedly decipher handwriting just by tracking the movement of a pen.\n\nIs this a useful vision tool or a privacy nightmare?",
+    "x_post": "GPT-6.3 Astra can apparently guess your PIN and read your lips from video footage.\n\nUsers claim OpenAI's flagship can reconstruct shredded documents and decipher handwriting by watching pen movements.\n\nIs this a vision upgrade or a privacy nightmare?",
+    "instagram_caption": "People are turning GPT-6.3 Astra into a DIY surveillance machine.\n\nOpenAI's latest flagship model is going viral for its \"uncanny\" ability to extract private data from video. Users claim it can read lips at Indiana Pacers games, guess PINs from obscured footage, and even reconstruct shredded documents. One of the most striking claims is that it can decipher handwriting simply by watching the movement of a pen.\n\nIs this a breakthrough for vision AI or the end of privacy in public?\n\n#ai #openai #gpt6 #privacy #tech",
+    "question": "Is this a useful vision tool or a privacy nightmare?",
+    "topic_tag": "OpenAI",
+    "footage_query": "GPT-6.3 Astra lip reading",
+    "broll_query": "shredded paper reconstruction",
+    "facts": [
+      "GPT-6.3 Astra can reportedly guess PINs and read lips from video footage.",
+      "Users claim the model can reconstruct shredded documents.",
+      "The AI can decipher handwriting by watching the movement of a pen.",
+      "People are using it to lip-read arguments at Indiana Pacers and Georgia Tech games."
+    ],
+    "slides": [
+      {
+        "title": "The GPT-6.3 \"Surveillance\" Era",
+        "text": "OpenAI’s new flagship model Astra is going viral for its uncanny ability to uncover private info from video clips."
+      },
+      {
+        "title": "Lip-Reading and PIN-Guessing",
+        "text": "Viral clips show the model reading lips at sports games and guessing passwords from obscured video footage."
+      },
+      {
+        "title": "Recovering the \"Impossible\"",
+        "text": "Users claim Astra can reconstruct shredded documents and decipher handwriting just by watching a pen move."
+      },
+      {
+        "title": "The Privacy Debate",
+        "text": "While these capabilities show off Astra's vision power, they raise massive questions about privacy in public spaces."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are pulled directly from the provided Verge article text.",
+    "facts_used": [
+      "OpenAI's latest flagship model",
+      "GPT-6.3 Astra",
+      "guessing PINs and reading lips",
+      "reconstructing shredded documents",
+      "deciphering handwriting from the movement of a pen",
+      "guess passwords from obscured video footage",
+      "lip-read viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source attributes these capabilities to viral claims and user reports rather than official OpenAI documentation. I have maintained that attribution in the posts.",
+    "card": {
+      "category": "Models",
+      "headline": "GPT-6.3 Astra acts like a surveillance machine",
+      "highlight": "surveillance machine",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

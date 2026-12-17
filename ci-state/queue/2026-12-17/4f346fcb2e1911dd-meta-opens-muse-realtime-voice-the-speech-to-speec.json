@@ -82,35 +82,58 @@
   "raw_model_output": null,
   "lint_warnings": [],
   "cover_image": null,
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd.phone0.mp4",
+      "credit": "AI共創イノベーション",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd.phone1.mp4",
+      "credit": "AI共創イノベーション",
+      "duration": 9.033333,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd.phone2.mp4",
+      "credit": "AI共創イノベーション",
+      "duration": 9.0,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: AI共創イノベーション",
   "article_images": [
     "https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-1024x576.jpg"
   ],
   "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec.page.jpg",
   "slide_media": [
     {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd.phone0.mp4",
+      "credit": "Video: AI共創イノベーション"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd.phone1.mp4",
+      "credit": "Video: AI共創イノベーション"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd.phone2.mp4",
+      "credit": "Video: AI共創イノベーション"
+    },
+    {
       "kind": "image",
       "src": "https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-1024x576.jpg",
       "credit": ""
-    },
-    {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec.page.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec.page.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec.page.jpg",
-      "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec-04.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec-02.png",
@@ -131,5 +154,15 @@
     "card.confidence_reason trimmed from 72 to 70 chars."
   ],
   "palette": "lime",
-  "layout": "text"
+  "layout": "text",
+  "broll": {
+    "credit": "Video: AI共創イノベーション",
+    "page": "https://thenewstack.io/meta-muse-realtime-voice/",
+    "source_video": true
+  },
+  "video": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec.mp4",
+  "video_x": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4f346fcb2e1911dd-meta-opens-muse-realtime-voice-the-speech-to-speec.x.mp4",
+  "video_seconds": 21.5,
+  "video_voice": true,
+  "video_warnings": []
 }
