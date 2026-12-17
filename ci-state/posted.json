@@ -6252,14 +6252,14 @@
   "4f346fcb2e1911dd": {
     "threads": {
       "platform": "threads",
-      "ok": false,
+      "ok": true,
       "dry_run": false,
-      "post_id": null,
-      "url": null,
-      "error": "container 18039704996716392 status ERROR: {'id': '18039704996716392', 'status': 'ERROR'}",
+      "post_id": "17880804969584160",
+      "url": "https://www.threads.com/@bayesly.ai/post/DhD98ZnEpYz",
+      "error": null,
       "detail": null,
-      "attempts": 2,
-      "at": "2026-12-17T19:37:26+00:00"
+      "attempts": 3,
+      "at": "2026-12-17T19:50:20+00:00"
     },
     "instagram": {
       "platform": "instagram",

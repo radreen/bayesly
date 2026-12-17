@@ -1,0 +1,120 @@
+{
+  "id": "20727025ebf6ec1b",
+  "status": "pending_review",
+  "created_at": "2026-12-17T19:48:28+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "ars-ai",
+    "name": "Ars Technica AI",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "published": "2026-12-17T19:18:22+00:00",
+    "text": "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game. Today, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage. AIbyMe will be available next year on three gaming monitors: the LG UltraGear evo GX9 (45GX950C), LG UltraFine evo (40U990C), and the 44G900C (full product name not disclosed). Read full article Comments"
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "LG is building dedicated AI chatbot screens directly into its next gaming monitors.",
+    "threads_post": "LG's next monitors will feature a dedicated display zone for AI chatbots.\n\nThe new Windows 11 software, called AIbyMe, connects directly to ChatGPT or Google Gemini. Responses appear in a reserved section of the screen named SideStage, letting you query a bot while gaming or working in a spreadsheet.\n\nIt launches next year on three monitors, including the UltraGear evo GX9.\n\nWould you use a dedicated screen zone for AI, or is Alt-Tab enough?",
+    "x_post": "LG's next monitors will have a dedicated screen zone for ChatGPT and Gemini.\n\nIts new AIbyMe app puts chatbot answers into a side section called SideStage while you game or work.\n\nWould you use a built-in AI panel, or is a browser tab enough?",
+    "instagram_caption": "LG is adding a spot for AI chatbots right on your screen.\n\nThe company announced AIbyMe for Windows 11, software to connect with OpenAI's ChatGPT or Google's Gemini alongside games and spreadsheets. Chat responses show up in a reserved monitor section LG calls SideStage.\n\nIt is set to launch next year on three gaming monitors: the UltraGear evo GX9 (45GX950C), the UltraFine evo (40U990C), and the 44G900C.\n\nUseful for quick answers while playing, or unnecessary screen clutter?\n\n#monitors #artificialintelligence #gamingpc #chatgpt #gemini",
+    "question": "Would you use a dedicated screen zone for AI, or is Alt-Tab enough?",
+    "topic_tag": "Tech Hardware",
+    "footage_query": "LG UltraGear evo GX9 monitor",
+    "broll_query": "gaming monitor desk setup",
+    "facts": [
+      "LG announced AIbyMe software for Windows 11 to display ChatGPT or Gemini.",
+      "Chatbot responses appear in a dedicated monitor section called SideStage.",
+      "AIbyMe launches next year on three LG monitors, including the UltraGear evo GX9."
+    ],
+    "slides": [
+      {
+        "title": "Chatbots get their own screen space",
+        "text": "LG announced AIbyMe, a Windows 11 app that displays ChatGPT or Google Gemini directly alongside your game or spreadsheet."
+      },
+      {
+        "title": "Meet SideStage",
+        "text": "Instead of switching windows, chatbot answers live in a dedicated section of the monitor that LG calls SideStage."
+      },
+      {
+        "title": "Coming to three monitors",
+        "text": "The feature arrives next year on three displays, including the UltraGear evo GX9 and the UltraFine evo."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear facts from brief official announcement reported by Ars Technica.",
+    "facts_used": [
+      "LG announced AIbyMe for Windows 11",
+      "App connects with OpenAI's ChatGPT or Google's Gemini",
+      "Responses display in a dedicated section called SideStage",
+      "Aims to view a chatbot alongside content like a spreadsheet or game",
+      "Available next year on three gaming monitors: UltraGear evo GX9 (45GX950C), UltraFine evo (40U990C), and 44G900C"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source specifies three monitors, though one full model name is not yet disclosed.",
+    "card": {
+      "category": "Tools",
+      "headline": "LG is putting dedicated AI chatbot windows into its next monitors",
+      "highlight": "dedicated AI chatbot windows",
+      "number": {
+        "value": "3",
+        "caption": "monitors launching with LG's AIbyMe feature next year",
+        "footnote": "LG announcement"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/20727025ebf6ec1b-lg-announces-ai-sidekick-software-for-its-2027-mon-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '3' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
