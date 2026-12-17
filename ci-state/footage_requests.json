@@ -53,5 +53,10 @@
     "query": "Meta Muse app voice demo",
     "subject": "Meta opened its Muse Realtime Voice model to developers for $0.02 per minute.",
     "at": "2026-12-17T19:07:34+00:00"
+  },
+  "329aa057841bfb64": {
+    "query": "Mistral 5 Nano terminal coding demo",
+    "subject": "Mistral's new \"NemoChonks\" models claim to outperform every US-built open-weight model while running on significantly less hardware.",
+    "at": "2026-12-17T19:18:26+00:00"
   }
 }
