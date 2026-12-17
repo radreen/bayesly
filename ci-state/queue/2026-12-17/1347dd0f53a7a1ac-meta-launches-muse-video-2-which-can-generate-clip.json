@@ -1,0 +1,170 @@
+{
+  "id": "1347dd0f53a7a1ac",
+  "status": "held",
+  "created_at": "2026-12-17T00:02:52+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
+    "published": "2026-12-16T22:50:02+00:00",
+    "text": "Meta .st0{fill:#1c2b33}.st1{clip-path:url(#SVGID_1_)}.st2{clip-path:url(#SVGID_3_)}.st3{fill:url(#SVGID_6_)}\nToday, we’re introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our most capable models for creating and editing video and images.\nYou set the creative direction and Muse works as a creative partner, using advanced tools to help you create and edit. Describe what you want to create, from a meme to a longer-form narrative video. You can review its choices while Muse helps keep the details you love with each revision. Muse handles the complex work behind the scenes, working through edits with you as needed, so you can turn an idea into a finished piece even faster.\nRiff on a trend, turn a moment your friends can’t stop talking about into a video to share, or tell a story that unfolds across several scenes. If you have a style in mind, you can start with an image to show Muse the look you want. Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized to what’s happening on screen. For a longer story, Muse can turn a single request into a video by creating clips for multiple scenes and putting them together for you.\nWith Muse Video 2, you can extend a clip in Muse, generating new footage that carries forward the motion, lighting, and audio. When you ask Muse for a new scene, you can give it an image or video as a reference to help keep the same characters and style. Once your video is ready, you can share it straight to your chats and feeds across Meta’s apps.\nYou can browse the Ideas tab for presets to try, new looks to explore, or inspiration for a story, whether you’re making a quick clip or planning a longer video.\nImage generation and editing are new and improved in Muse and Meta AI, powered by Muse Image 2. Create portraits, products, posters, places, and illustrations with improved realism. As you edit your video, you can select a keyframe and tell Muse what you’d like to change at that specific timestamp. For example, “Make the lighting warmer here, then switch to a wide shot of the room.”\nCreators and small businesses can use these enhanced video and image tools to produce standout ads and content in Muse and then share across their channels. For advertisers, the models will power image generation in Meta Advantage+ creative and video generation in Ads Creative Studio , helping turn ideas and creative insights into high-quality campaigns faster.\nDevelopers can also use Muse Video 2 and Muse Image 2 through the Meta Model API and Muse Code to create and edit videos and images within their existing workflows. You can watch some of the films our early access partners created on our AI Research blog .\nMuse Video 2 and Muse Image 2 are now upgrading your creativity on Instagram, Edits, WhatsApp, and Messenger.\nSoon you’ll be able to create with our next-generation Muse video and image models in more places across our apps.\nWe’ve built safeguards into these models in line with their improved capabilities. Our approach combines safety training with checks on requests and generated media. Images and videos generated in Muse or Meta AI carry Content Seal , our invisible watermarking technology that helps label them as AI-generated when they’re shared on our apps.\nTo help personalize content, tailor and measure ads, and provide a safer experience, we use cookies. By clicking or navigating the site, you agree to allow our collection of information on and off Facebook through cookies. Learn more, including about available controls: Cookie Policy"
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Meta's Muse Video 2 can generate 30-second clips with synchronized audio.",
+    "threads_post": "Meta says Muse Video 2 can now generate 30-second clips with audio that syncs to the action on screen.\n\nYou can turn one prompt into a multi-scene story while keeping the same characters and style. It also allows timestamp-based editing, like asking to change the lighting at a specific second. The tools are rolling out to Instagram, WhatsApp, and Messenger.\n\nWould you use AI to create video stories for your personal feed?",
+    "x_post": "Meta just released Muse Video 2. It generates 30-second AI clips with audio synced to the movement on screen.\n\nMeta says you can select a keyframe and tell Muse what to change at that specific timestamp. It's coming to Instagram and WhatsApp.\n\nReady for AI in your stories?",
+    "instagram_caption": "Meta’s new Muse Video 2 can generate 30-second clips with audio synchronized to what is happening on screen.\n\nThe update includes Muse Image 2, which Meta claims offers improved realism for portraits and products. You can extend existing clips or use reference images to keep characters consistent across several scenes. For safety, Meta is using \"Content Seal\" invisible watermarks to help label them as AI-generated when they're shared on our apps.\n\nIs 30 seconds long enough for a good AI video?\n\n#ai #meta #videoai #instagram #generativeai",
+    "question": "Is 30 seconds long enough for a good AI video?",
+    "topic_tag": "Meta AI",
+    "footage_query": "Muse Video 2 AI generation",
+    "broll_query": "phone screen social media",
+    "facts": [
+      "Meta says Muse Video 2 generates clips up to 30 seconds with synced audio.",
+      "Users can edit specific timestamps to change lighting or camera shots.",
+      "The models are rolling out to Instagram, WhatsApp, and Messenger."
+    ],
+    "slides": [
+      {
+        "title": "AI video just got longer",
+        "text": "Meta says its Muse Video 2 model creates clips up to 30 seconds long with audio synchronized to the action on screen."
+      },
+      {
+        "title": "Consistent characters",
+        "text": "You can use images or videos as references to keep the same characters and style across multiple scenes or extended clips."
+      },
+      {
+        "title": "Precision editing",
+        "text": "Meta claims you can edit specific timestamps, like asking to change the lighting or switch to a wide shot at a certain second."
+      },
+      {
+        "title": "Where to find it",
+        "text": "The models are upgrading tools in Instagram, WhatsApp, and Messenger, plus the Meta Model API for developers."
+      },
+      {
+        "title": "Invisible safety labels",
+        "text": "Images and videos generated in Muse or Meta AI carry \"Content Seal,\" an invisible watermarking technology that helps label them as AI-generated when they're shared on our apps."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are taken directly from the provided Meta Newsroom text.",
+    "facts_used": [
+      "Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized to what’s happening on screen.",
+      "Muse can turn a single request into a video by creating clips for multiple scenes and putting them together for you.",
+      "select a keyframe and tell Muse what you’d like to change at that specific timestamp.",
+      "Muse Video 2 and Muse Image 2 are now upgrading your creativity on Instagram, Edits, WhatsApp, and Messenger.",
+      "Images and videos generated in Muse or Meta AI carry Content Seal , our invisible watermarking technology"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The 30-second length is the primary hook. Note that synced audio is also a significant claim from Meta.",
+    "card": {
+      "category": "Models",
+      "headline": "Muse Video 2 generates 30-second clips with synced audio",
+      "highlight": "30-second clips",
+      "number": {
+        "value": "30s",
+        "caption": "max length of individual clips",
+        "footnote": "Meta Newsroom"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The tools are rolling out to Instagram, WhatsApp, and Messenger.",
+      "The models are rolling out to Instagram, WhatsApp, and Messenger."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The tools are rolling out to Instagram, WhatsApp, and Messenger.",
+    "Fact-check: not in the source: The models are rolling out to Instagram, WhatsApp, and Messenger."
+  ],
+  "cover_image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.src0.mp4",
+      "credit": "about.fb.com",
+      "duration": 69.0,
+      "start": 3.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.src1.mp4",
+      "credit": "about.fb.com",
+      "duration": 23.210667,
+      "start": 2.3210667000000003
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.src2.mp4",
+      "credit": "about.fb.com",
+      "duration": 25.045333,
+      "start": 2.5045333000000003
+    }
+  ],
+  "clips_credit": "Video: about.fb.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.src0.mp4",
+      "credit": "Video: about.fb.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.src1.mp4",
+      "credit": "Video: about.fb.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.src2.mp4",
+      "credit": "Video: about.fb.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-04.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip-07.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

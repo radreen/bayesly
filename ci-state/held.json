@@ -1979,5 +1979,15 @@
     ],
     "held_at": "2026-12-16T18:18:20+00:00",
     "message_id": 670
+  },
+  "1347dd0f53a7a1ac": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/1347dd0f53a7a1ac-meta-launches-muse-video-2-which-can-generate-clip.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The tools are rolling out to Instagram, WhatsApp, and Messenger.",
+      "lint: Fact-check: not in the source: The models are rolling out to Instagram, WhatsApp, and Messenger."
+    ],
+    "held_at": "2026-12-17T00:03:35+00:00",
+    "message_id": 676
   }
 }
