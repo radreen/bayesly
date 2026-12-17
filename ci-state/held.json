@@ -2007,5 +2007,15 @@
     ],
     "held_at": "2026-12-17T05:47:40+00:00",
     "message_id": 687
+  },
+  "bdbbe1a1f15bb7f8": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The algorithm is classical, non-quantum (omitted in some posts/slides compared to source text)",
+      "lint: Fact-check: not in the source: The attack is on 'standard encryption' rather than 'elliptic curve encryption' in one slide"
+    ],
+    "held_at": "2026-12-17T11:18:16+00:00",
+    "message_id": 691
   }
 }

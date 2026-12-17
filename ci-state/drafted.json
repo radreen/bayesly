@@ -1846,5 +1846,13 @@
   "4a4fa36f30fba87d": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t.json",
     "drafted_at": "2026-12-17T10:49:30+00:00"
+  },
+  "205bca750f3d56ba": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-17T11:16:54+00:00"
+  },
+  "bdbbe1a1f15bb7f8": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp.json",
+    "drafted_at": "2026-12-17T11:18:02+00:00"
   }
 }

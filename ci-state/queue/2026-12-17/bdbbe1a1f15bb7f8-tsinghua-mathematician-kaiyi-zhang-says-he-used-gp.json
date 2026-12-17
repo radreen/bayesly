@@ -1,0 +1,111 @@
+{
+  "id": "bdbbe1a1f15bb7f8",
+  "status": "held",
+  "created_at": "2026-12-17T11:18:02+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
+    "title": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours (Cristina Criddle/Financial Times)",
+    "published": "2026-12-17T11:15:04+00:00",
+    "text": "Cristina Criddle / Financial Times : Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours — Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop an algorithm attacking elliptic curve encryption in 10 hours.",
+    "threads_post": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop an attack on elliptic curve encryption in just 10 hours.\n\nThe algorithm is theoretical, targeting the cryptography that underpins modern digital systems.\n\nZhang claims AI helped him find the mathematical attack path.\n\nDo theoretical AI security findings worry you, or are practical exploits still far off?",
+    "x_post": "A mathematician used GPT-6.3 Astra to design an encryption attack in 10 hours.\n\nKaiyi Zhang says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems.\n\nAre theoretical AI security threats a real concern yet?",
+    "instagram_caption": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop an attack on elliptic curve encryption in just 10 hours.\n\n\n- It targets elliptic curve encryption that underpins modern digital systems.\n- The scientist says he used AI to find a theoretical way to attack the system.\n\nDo theoretical AI security findings worry you, or are practical exploits still far off?\n\n#ai #cybersecurity #cryptography #tech",
+    "question": "Do theoretical AI security findings worry you, or are practical exploits still far off?",
+    "topic_tag": "AI security",
+    "footage_query": "",
+    "broll_query": "cybersecurity code encryption",
+    "facts": [
+      "Kaiyi Zhang says he used GPT-6.3 Astra to attack elliptic curve encryption.",
+      "The theoretical attack was developed in just 10 hours using AI.",
+      "Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems."
+    ],
+    "slides": [
+      {
+        "title": "10-Hour AI Encryption Attack",
+        "text": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to design an attack on standard encryption in 10 hours."
+      },
+      {
+        "title": "AI Attack Path",
+        "text": "Scientist says he used AI to discover a theoretical mathematical attack path."
+      },
+      {
+        "title": "Targeting Modern Systems",
+        "text": "Elliptic curve encryption underpins modern digital systems. Zhang claims AI helped find a way to attack it."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Short summary from FT reporting; key technical details are unverified claims.",
+    "facts_used": [
+      "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a classical, non-quantum algorithm to attack elliptic curve encryption in just 10 hours",
+      "Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a short news brief of an FT report. Claims are attributed to Kaiyi Zhang. Verify paper peer-review status if follow-up story is needed.",
+    "card": {
+      "category": "Research",
+      "headline": "AI helps mathematician design encryption attack in 10 hours",
+      "highlight": "encryption attack",
+      "number": {
+        "value": "10",
+        "caption": "Hours taken to develop theoretical attack using GPT-6.3 Astra",
+        "footnote": "Claimed by Kaiyi Zhang"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The algorithm is classical, non-quantum (omitted in some posts/slides compared to source text)",
+      "The attack is on 'standard encryption' rather than 'elliptic curve encryption' in one slide"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The algorithm is classical, non-quantum (omitted in some posts/slides compared to source text)",
+    "Fact-check: not in the source: The attack is on 'standard encryption' rather than 'elliptic curve encryption' in one slide"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/bdbbe1a1f15bb7f8-tsinghua-mathematician-kaiyi-zhang-says-he-used-gp-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 77 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

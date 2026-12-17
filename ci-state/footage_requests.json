@@ -33,5 +33,10 @@
     "query": "Nvidia Blackwell Ultra chip",
     "subject": "A $1.2 billion smuggling network funneled banned Nvidia Blackwell Ultra chips to China via Taiwan.",
     "at": "2026-12-17T10:33:58+00:00"
+  },
+  "4a4fa36f30fba87d": {
+    "query": "Nvidia chip production line",
+    "subject": "Howard Lutnick reportedly barred government officials from contacting Nvidia without approval.",
+    "at": "2026-12-17T11:18:21+00:00"
   }
 }
