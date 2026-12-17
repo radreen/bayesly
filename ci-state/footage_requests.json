@@ -48,5 +48,10 @@
     "query": "Physical Intelligence pi1 robot demo",
     "subject": "Physical Intelligence trained its new π1 robotic model to handle tasks for nearly seven minutes in internal tests.",
     "at": "2026-12-17T18:51:44+00:00"
+  },
+  "4f346fcb2e1911dd": {
+    "query": "Meta Muse app voice demo",
+    "subject": "Meta opened its Muse Realtime Voice model to developers for $0.02 per minute.",
+    "at": "2026-12-17T19:07:34+00:00"
   }
 }
