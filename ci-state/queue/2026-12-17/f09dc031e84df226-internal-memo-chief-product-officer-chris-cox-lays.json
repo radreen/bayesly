@@ -1,0 +1,124 @@
+{
+  "id": "f09dc031e84df226",
+  "status": "pending_review",
+  "created_at": "2026-12-17T20:06:18+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+    "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+    "published": "2026-12-17T19:45:01+00:00",
+    "text": "Jyoti Mann / The Information : Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents — Meta Platforms plans to launch a version of its Muse AI assistant for large corporations in the first half of next year …"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Meta is launching an enterprise version of its Muse AI assistant for large companies in H1.",
+    "threads_post": "Meta is bringing its Muse AI assistant to large companies in H1. \n\nAn internal memo from CPO Chris Cox outlines the AI agenda. The roadmap also includes new AI-powered devices and dedicated AI agents for WhatsApp. \n\nWould you trust Meta with your company's internal data?",
+    "x_post": "Meta plans to launch an enterprise version of its Muse AI assistant in H1.\n\nAn internal memo from CPO Chris Cox also lists new AI devices and WhatsApp agents on the roadmap.\n\nWould you use Meta AI for work?",
+    "instagram_caption": "Meta is bringing its Muse AI assistant to large corporations in H1.\n\nChief Product Officer Chris Cox shared the 2027 AI agenda in an internal memo. Beyond software, the plan includes new AI hardware and dedicated agents for WhatsApp.\n\nIs Meta the right partner for big business AI?\n\n#meta #ai #whatsapp #muse #enterpriseai",
+    "question": "Would you trust Meta with your company's internal data?",
+    "topic_tag": "Meta",
+    "footage_query": "WhatsApp AI agents demo",
+    "broll_query": "corporate boardroom meeting",
+    "facts": [
+      "Meta plans a Muse AI version for large companies in H1.",
+      "CPO Chris Cox shared the 2027 agenda in an internal memo.",
+      "The roadmap includes new AI-powered hardware devices.",
+      "WhatsApp will receive dedicated AI agents as part of the rollout."
+    ],
+    "slides": [
+      {
+        "title": "Meta's 2027 AI Roadmap",
+        "text": "Meta is launching an enterprise version of its Muse AI assistant for large companies in H1."
+      },
+      {
+        "title": "The Internal Memo",
+        "text": "Chief Product Officer Chris Cox shared the plans for new software and hardware in an internal memo."
+      },
+      {
+        "title": "New AI Devices",
+        "text": "The 2027 agenda includes new AI-powered hardware devices."
+      },
+      {
+        "title": "WhatsApp Agents",
+        "text": "WhatsApp is set to get its own AI agents as part of the broader AI expansion."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The facts are directly sourced from the reported internal memo via The Information.",
+    "facts_used": [
+      "Meta Platforms plans to launch a version of its Muse AI assistant for large corporations in the first half of next year",
+      "Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda",
+      "including Muse for large companies in H1",
+      "new AI devices",
+      "WhatsApp AI agents"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Muse is Meta's internal AI assistant; this marks their first major push to sell AI directly to large corporations.",
+    "card": {
+      "category": "Business",
+      "headline": "Meta is launching an enterprise version of Muse AI in 2027",
+      "highlight": "enterprise version of Muse",
+      "number": {
+        "value": "2027",
+        "caption": "The year Meta plans to launch Muse for large companies",
+        "footnote": "Internal memo via The Information"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The 2027 AI agenda/roadmap timeline is attributed to the internal memo/Chris Cox in several posts and slides, whereas the source text states the internal memo is by Chris Cox laying out the agenda, bu",
+      "Claims specifying 'hardware' (e.g., 'Beyond software, the plan includes new AI hardware', 'AI-powered hardware devices') because the source text only mentions 'new AI devices'.",
+      "Claims specifying 'enterprise version' or 'enterprise edition' (as opposed to 'a version... for large companies')"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The 2027 AI agenda/roadmap timeline is attributed to the internal memo/Chris Cox in several posts and slides, whereas the source text states the internal memo is by Chris Cox laying out the agenda, bu",
+    "Fact-check: not in the source: Claims specifying 'hardware' (e.g., 'Beyond software, the plan includes new AI hardware', 'AI-powered hardware devices') because the source text only mentions 'new AI devices'.",
+    "Fact-check: not in the source: Claims specifying 'enterprise version' or 'enterprise edition' (as opposed to 'a version... for large companies')"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f09dc031e84df226-internal-memo-chief-product-officer-chris-cox-lays-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
