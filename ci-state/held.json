@@ -1998,5 +1998,14 @@
     ],
     "held_at": "2026-12-17T05:18:18+00:00",
     "message_id": 686
+  },
+  "db8e0a43e7fcbfe5": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The BaLeQA benchmark tested models on real exam questions (source states questions were collected from examination materials, not that the benchmark tested models 'on real exam questions' in an applie"
+    ],
+    "held_at": "2026-12-17T05:47:40+00:00",
+    "message_id": 687
   }
 }

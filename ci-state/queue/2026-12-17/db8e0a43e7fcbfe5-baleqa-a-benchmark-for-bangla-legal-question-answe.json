@@ -1,0 +1,134 @@
+{
+  "id": "db8e0a43e7fcbfe5",
+  "status": "held",
+  "created_at": "2026-12-17T05:47:06+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL (Computation and Language)",
+    "kind": "research",
+    "reliability": 0.7,
+    "url": "https://arxiv.org/abs/2612.25477",
+    "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+    "published": "2026-12-17T05:00:00+00:00",
+    "text": "arXiv:2612.25477v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs on Bangladeshi law. BaLeQA comprises 3,717 multiple-choice questions (MCQs) and 342 open-ended questions collected from Bangladesh Bar Council and Bangladesh Judicial Service examination materials, with lawyer-authored reference answers for the written questions. Beyond providing a benchmark for Bangla legal question answering, BaLeQA introduces a comprehensive evaluation setup that examines both answer selection and open-ended legal reasoning. For MCQs, we assess option dependence, positional sensitivity and prompt effects through controlled perturbations. For open-ended questions, we introduce a human-in-the-loop evaluation framework that assesses model responses using a lawyer-validated rubric. This distinguishes BaLeQA from benchmarks that assess only closed-form legal knowledge or rely on automated evaluation alone. Experiments across diverse model families show that GPT-6-Luna and Gemini-3.1-Flash-Lite achieve the strongest overall performance, while Bangla-legal-specialized models consistently underperform stronger general-purpose systems."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18,
+    "niche_research_penalty": -0.15
+  },
+  "draft": {
+    "headline": "General AI models like GPT-6-Luna are achieving the strongest overall performance on Bangladeshi legal exams.",
+    "threads_post": "General AI models like GPT-6-Luna are achieving the strongest overall performance on Bangladeshi legal exams.\n\nResearchers built BaLeQA, a new benchmark with 3,717 multiple-choice and 342 open-ended questions. Specialized Bangla legal models actually performed worse than these general systems.\n\nShould lawyers use general AI or wait for better specialized tools?",
+    "x_post": "GPT-6-Luna and Gemini-3.1-Flash-Lite are achieving the strongest overall performance on Bangladeshi law exams.\n\nThe BaLeQA benchmark tested models on real exam questions.\n\nCan general AI handle local law better than a specialized tool?",
+    "instagram_caption": "General AI models like GPT-6-Luna are achieving the strongest overall performance on Bangladeshi law exams.\n\nThe new BaLeQA benchmark uses 3,717 multiple-choice questions and 342 open-ended questions from real Bangladesh Bar Council and Judicial Service exams. Lawyer-authored rubrics were used to grade the reasoning. \n\nSurprisingly, specialized Bangla legal models consistently underperformed compared to general systems like Gemini-3.1-Flash-Lite.\n\nWould you trust a general-purpose AI for legal advice?\n\n#ai #legaltech #bangla #llm #research",
+    "question": "Should lawyers use general AI or wait for better specialized tools?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "bangla text writing",
+    "facts": [
+      "GPT-6-Luna and Gemini-3.1-Flash-Lite achieved the strongest overall performance.",
+      "The BaLeQA benchmark contains 3,717 multiple-choice and 342 open-ended questions.",
+      "Specialized Bangla legal models underperformed compared to general-purpose systems."
+    ],
+    "slides": [
+      {
+        "title": "AI takes the Bangladesh Bar Exam",
+        "text": "Researchers just released BaLeQA, the first large-scale legal benchmark for the Bangla language."
+      },
+      {
+        "title": "Legal Questions",
+        "text": "It includes 3,717 multiple-choice and 342 open-ended questions from real bar and judicial service exams."
+      },
+      {
+        "title": "General AI Wins",
+        "text": "GPT-6-Luna and Gemini-3.1-Flash-Lite had the best scores. They beat models built specifically for Bangla law."
+      },
+      {
+        "title": "Verified by Lawyers",
+        "text": "The open-ended answers were graded using a human-in-the-loop framework and lawyer-validated rubrics."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source is a specific research paper with clear numbers and model names.",
+    "facts_used": [
+      "BaLeQA comprises 3,717 multiple-choice questions (MCQs) and 342 open-ended questions",
+      "collected from Bangladesh Bar Council and Bangladesh Judicial Service examination materials",
+      "GPT-6-Luna and Gemini-3.1-Flash-Lite achieve the strongest overall performance",
+      "Bangla-legal-specialized models consistently underperform stronger general-purpose systems"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the future context (2026). The source mentions GPT-6-Luna and Gemini-3.1-Flash-Lite as current models.",
+    "card": {
+      "category": "Research",
+      "headline": "GPT-6 beats specialized bots at Bangla law",
+      "highlight": "GPT-6 beats specialized",
+      "number": {
+        "value": "3,717",
+        "caption": "Multiple-choice questions from Bangladeshi legal exams",
+        "footnote": "BaLeQA Research Paper"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The BaLeQA benchmark tested models on real exam questions (source states questions were collected from examination materials, not that the benchmark tested models 'on real exam questions' in an applie"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The BaLeQA benchmark tested models on real exam questions (source states questions were collected from examination materials, not that the benchmark tested models 'on real exam questions' in an applie"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
