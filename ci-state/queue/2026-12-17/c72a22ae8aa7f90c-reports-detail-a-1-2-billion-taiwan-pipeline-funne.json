@@ -1,0 +1,118 @@
+{
+  "id": "c72a22ae8aa7f90c",
+  "status": "pending_review",
+  "created_at": "2026-12-17T10:33:22+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+    "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+    "published": "2026-12-17T10:27:01+00:00",
+    "text": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday. The article Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China appeared first on The Decoder ."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A $1.2 billion smuggling network funneled banned Nvidia Blackwell Ultra chips to China via Taiwan.",
+    "threads_post": "A smuggling network used Taiwan to funnel at least $1.2 billion in banned Nvidia Blackwell Ultra chips to China. \n\nInternal US documents show the Commerce Department went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday. \n\nAre export bans actually enforceable at this scale?",
+    "x_post": "Smugglers funneled $1.2B in banned Nvidia Blackwell Ultra chips to China via Taiwan.\n\nInternal US docs show the Commerce Dept went more than 13 months without adding new firms to sanctions lists.\n\nAre tech export bans even working?",
+    "instagram_caption": "A smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan. \n\nThe haul included Nvidia’s Blackwell Ultra processors, which were subject to a strict export ban. Internal documents show the Commerce Department went more than 13 months without adding a single company to its sanctions list. \n\nLutnick has called the allegations \"Fake News.\" He is due to testify before the Senate on Thursday. \n\nCan the US stop hardware smuggling when billions are on the line?\n\n#nvidia #chips #ai #china #policy",
+    "question": "Can the US stop hardware smuggling when billions are on the line?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Nvidia Blackwell Ultra chip",
+    "broll_query": "semiconductor supply chain",
+    "facts": [
+      "$1.2 billion worth of AI chips were diverted to China through Taiwan.",
+      "The smuggled hardware includes strictly banned Nvidia Blackwell Ultra processors.",
+      "The US Commerce Department went more than 13 months without adding a single company to its sanctions list."
+    ],
+    "slides": [
+      {
+        "title": "$1.2B in banned chips smuggled",
+        "text": "A massive pipeline used Taiwan to funnel Nvidia Blackwell Ultra processors to China despite a strict export ban."
+      },
+      {
+        "title": "A 13-month sanctions gap",
+        "text": "Internal US documents show the Commerce Department went more than 13 months without adding a single company to its sanctions list."
+      },
+      {
+        "title": "Lutnick calls it \"Fake News\"",
+        "text": "Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Based on specific internal documents and names cited in the report.",
+    "facts_used": [
+      "smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan",
+      "including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban",
+      "US Commerce Department... went more than 13 months without adding a single company to its sanctions list",
+      "Lutnick has called the allegations 'Fake News' and is due to testify before the Senate on Thursday"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the date of the source is 2026, consistent with the prompt context.",
+    "card": {
+      "category": "Policy",
+      "headline": "$1.2 billion in banned Nvidia Blackwell chips smuggled to China",
+      "highlight": "$1.2 billion",
+      "number": {
+        "value": "$1.2B",
+        "caption": "worth of AI chips diverted to China through Taiwan smuggling network",
+        "footnote": "Internal US documents via The Decoder"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china-1200x670.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

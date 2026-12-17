@@ -1834,5 +1834,13 @@
   "db8e0a43e7fcbfe5": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/db8e0a43e7fcbfe5-baleqa-a-benchmark-for-bangla-legal-question-answe.json",
     "drafted_at": "2026-12-17T05:47:06+00:00"
+  },
+  "668e4f8226077628": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-17T10:32:04+00:00"
+  },
+  "c72a22ae8aa7f90c": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/c72a22ae8aa7f90c-reports-detail-a-1-2-billion-taiwan-pipeline-funne.json",
+    "drafted_at": "2026-12-17T10:33:22+00:00"
   }
 }
