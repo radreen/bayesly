@@ -1,0 +1,101 @@
+{
+  "id": "4a4fa36f30fba87d",
+  "status": "pending_review",
+  "created_at": "2026-12-17T10:49:30+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?unlocked_article_code=1.YlE.3c2P.gPD_5CFoXTZg&smid=url-share",
+    "title": "Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval (Ana Swanson/New York Times)",
+    "published": "2026-12-17T10:45:00+00:00",
+    "text": "Ana Swanson / New York Times : Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval — Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Howard Lutnick reportedly barred government officials from contacting Nvidia without approval.",
+    "threads_post": "Howard Lutnick reportedly barred government officials from contacting Nvidia without approval. \n\nSources say the Commerce Secretary repeatedly slowed down actions that would have blocked Nvidia chip sales to China. While he previously seemed to ignore chip smuggling cases, he is now claiming credit for pursuing them.\n\nShould a Commerce Secretary have the power to block staff from talking to specific companies?",
+    "x_post": "Howard Lutnick reportedly barred government officials from contacting Nvidia without approval.\n\nSources say he slowed actions that would have stopped chip sales to China. He’s now claiming credit for cases he once ignored.\n\nIs this smart policy or a conflict?",
+    "instagram_caption": "Howard Lutnick reportedly barred government officials from contacting Nvidia without his approval.\n\nSources claim the Commerce Secretary repeatedly slowed down government actions that could have stopped Nvidia chip sales to China. Lutnick is now claiming credit for pursuing chip smuggling cases that he previously appeared to ignore.\n\nShould a single official have the power to block communications with tech giants?\n\n#policy #nvidia #chips #china #techlaw",
+    "question": "Should a single official have the power to block communications with tech giants?",
+    "topic_tag": "Nvidia",
+    "footage_query": "Nvidia chip production line",
+    "broll_query": "semiconductor wafer",
+    "facts": [
+      "Lutnick reportedly barred officials from contacting Nvidia without his approval.",
+      "Sources say he slowed actions that would have limited Nvidia chip sales to China.",
+      "Lutnick is now claiming credit for cases he previously seemed inclined to ignore."
+    ],
+    "slides": [
+      {
+        "title": "Lutnick's Nvidia gatekeeping",
+        "text": "Commerce Secretary Howard Lutnick reportedly barred government officials from contacting Nvidia without his approval."
+      },
+      {
+        "title": "Delayed China chip curbs",
+        "text": "Sources say Lutnick repeatedly slowed down actions that would have stopped Nvidia chip sales to China."
+      },
+      {
+        "title": "The smuggling pivot",
+        "text": "Lutnick is now claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text explicitly details the barred contact and the slowing of chip sales actions.",
+    "facts_used": [
+      "Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China",
+      "officials were barred from contacting Nvidia without approval",
+      "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is a summary of an NYT article; the facts are specific enough for the required posts.",
+    "card": {
+      "category": "Policy",
+      "headline": "Lutnick barred officials from contacting Nvidia without approval",
+      "highlight": "barred officials from contacting",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/4a4fa36f30fba87d-sources-howard-lutnick-repeatedly-slowed-actions-t-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 92 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
