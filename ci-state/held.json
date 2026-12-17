@@ -2037,5 +2037,14 @@
     ],
     "held_at": "2026-12-17T12:34:40+00:00",
     "message_id": 696
+  },
+  "f6dcb713a7b3d3ba": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f6dcb713a7b3d3ba-anthropic-publishes-hundreds-of-ai-generated-biolo.json",
+    "reasons": [
+      "image: card.number '$120k' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-17T18:51:33+00:00",
+    "message_id": 701
   }
 }
