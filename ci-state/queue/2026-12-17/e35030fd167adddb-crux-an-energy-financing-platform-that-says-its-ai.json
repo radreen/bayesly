@@ -1,0 +1,120 @@
+{
+  "id": "e35030fd167adddb",
+  "status": "published",
+  "created_at": "2026-12-17T16:18:03+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+    "title": "Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C (Tim De Chant/TechCrunch)",
+    "published": "2026-12-17T15:20:01+00:00",
+    "text": "With demand for electricity rising for the first time in a generation, it’s a good time to be in the energy business.\n“We have to build an extraordinary amount — trillions of dollars of infrastructure in order to meet rising power demand,” Alfred Johnson, co-founder and CEO of Crux , told TechCrunch.\nJohnson has something of a window into the scale of that demand. He and his co-founder, Allen Kramer, at Crux have built an energy financing platform that started dealing in transferrable tax credits but has since expanded into other parts of the capital stack.\nTo reach deeper into the capital stack, Crux has raised $100 million in a Series C, the company exclusively told TechCrunch. The round was led by G2 Venture Partners and the California State Teachers’ Retirement System (CalSTRS) with participation from Acrew Capital, Andreessen Horowitz, Ardent Venture Partners, Broadhaven Ventures, CIV, Liberty Mutual Strategic Ventures, Lowercarbon Capital, MassMutual Ventures, New System Ventures, Three Cairns Group, The Westly Group, and WovenEarth Ventures.\nThe new funding comes as tech companies fret over access to power. Demand in the U.S. was stagnant from the 2000s up until a few years ago. Then, two trends collided: the growing electrification of the economy and the AI data center construction boom.\nAs hyperscalers and other data center developers soaked up existing excess capacity, they started building their own generating sources. While much of the attention recently has focused on AI’s seemingly insatiable appetite for natural gas, plenty of wind, solar, and battery projects are being underwritten by the industry.\nJohnson doesn’t see it slowing down. If anything, carbon-free energy sources will likely diversify. “As you look out two, three, four years, categories like geothermal, nuclear, and others are going to start to come online at larger scale,” he said. “Those categories are all supported by the tax credits, all require accompanying finance.”\nCrux has built an “AI native” platform to facilitate deals between project developers and manufacturers with financiers including private lenders, later-stage venture investors, and banks. The software ingests public and proprietary data about projects, technologies, and financial instruments, and it uses agents to keep platform users up to date as they navigate deals. The company says its agents are three-times more accurate than frontier models at financial modeling and score 40% higher at diligence review.\n“We find that deals that transact on Crux close about 30% faster than industry averages,” Johnson said.\nWho transacts those deals is also changing, as is the technology that investors are backing. Technologies like geothermal have the potential to generate terawatts worth of electricity, but many investors shy away from them out of a lack of understanding. Part of Crux’s platform includes a risk score to help bring more investors to the table.\n“In terms of energy infrastructure and manufacturing, we have historically done that in the United States off of the largest balance sheets in the United States,” he said. Now, those new technologies are being kickstarted by a wider variety of financing, and investing, options.\nThose technologies have the potential to build energy infrastructure in a new, more flexible way. “We’re in a new moment,” Johnson said. “We need a system that is efficient and can allocate capital to projects and assets that are going to be foundational in order to scale the power system.”\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nTim De Chant is a senior climate reporter at TechCrunch. He has written for a wide range of publications, including Wired magazine, the Chicago Tribune, Ars Technica, The Wire China, and NOVA Next, where he was founding editor.\nDe Chant is also a lecturer in MIT’s Graduate Program in Science Writing, and he was awarded a Knight Science Journalism Fellowship at MIT in 2018, during which time he studied climate technologies and explored new business models for journalism. He received his PhD in environmental science, policy, and management from the University of California, Berkeley, and his BA degree in environmental studies, English, and biology from St. Olaf College.\nYou can contact or verify outreach from Tim by emailing [email protected] .\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\nPerplexity raises at $35B valuation with participation from Nvidia Russell Brandom\nOpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ Connie Loizos\nAI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta"
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Crux raised $100M for AI agents that it claims are 3x more accurate than frontier models at financial modeling.",
+    "threads_post": "AI agents built for energy deals are 3x more accurate at financial modeling than general frontier models, according to startup Crux.\n\nThe company just raised a $100M Series C round led by G2 Venture Partners and CalSTRS to help finance power grid projects for data centers and renewables. Crux claims its platform speeds up deal closing by 30% and scores 40% higher at diligence review.\n\nWould you trust specialized AI over frontier models for finance?",
+    "x_post": "Crux claims its AI agents are 3x more accurate at financial modeling than frontier models.\n\nThe platform just raised $100M to finance energy for data centers. It says deals on its software close 30% faster.\n\nWould you trust AI for big financial deals?",
+    "instagram_caption": "Crux claims its specialized AI agents are 3x more accurate at financial modeling than general frontier models.\n\nThe energy financing startup just raised a $100M Series C led by G2 Venture Partners and CalSTRS, with participation from Andreessen Horowitz and others.\n\nAs AI data centers drive massive new power demand, Crux provides software to connect energy developers with lenders and banks. The company says its AI agents score 40% higher at diligence review and help deals close about 30% faster than industry averages.\n\nWould you trust specialized AI agents over general frontier models for high-stakes financial deals?\n\n#ai #aiagents #energy #finance #venturecapital",
+    "question": "Would you trust specialized AI over general models for finance?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Crux claims its AI agents are 3x more accurate at financial modeling than frontier models.",
+      "Crux raised $100M in a Series C led by G2 Venture Partners and CalSTRS.",
+      "The company says deals transacting on its platform close about 30% faster than average."
+    ],
+    "slides": [
+      {
+        "title": "AI agents beat frontier models",
+        "text": "Crux claims its specialized AI agents are 3x more accurate at financial modeling than general frontier models."
+      },
+      {
+        "title": "$100M raised for energy power",
+        "text": "The startup pulled in $100M in a Series C round led by G2 Venture Partners and CalSTRS as data center power demand surges."
+      },
+      {
+        "title": "30% faster deal closing",
+        "text": "Crux says its platform ingests project data and helps energy infrastructure deals close 30% faster than industry averages."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All metrics, funding details, and claims come directly from source text.",
+    "facts_used": [
+      "Crux... says its AI agents are 3x more accurate than frontier models at financial modeling",
+      "raised a $100M Series C",
+      "round was led by G2 Venture Partners and the California State Teachers’ Retirement System (CalSTRS)",
+      "Crux says its agents score 40% higher at diligence review",
+      "deals that transact on Crux close about 30% faster than industry averages"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that accuracy and speed numbers are company claims.",
+    "card": {
+      "category": "Business",
+      "headline": "Crux raises $100M for energy financing AI agents",
+      "highlight": "$100M for energy",
+      "number": {
+        "value": "$100M",
+        "caption": "Series C raised by Crux to finance energy infrastructure",
+        "footnote": "Company-reported via TechCrunch"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/e35030fd167adddb-crux-an-energy-financing-platform-that-says-its-ai-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
