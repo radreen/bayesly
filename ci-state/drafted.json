@@ -1870,5 +1870,13 @@
   "f4ca3f8ba4774fb7": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f4ca3f8ba4774fb7-open-models-had-a-moment-this-year-here-s-what-you.json",
     "drafted_at": "2026-12-17T12:33:45+00:00"
+  },
+  "d2403e06c5c3a2af": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-17T15:03:32+00:00"
+  },
+  "2c57eeb72e342099": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2c57eeb72e342099-signal-s-meredith-whittaker-warns-ai-could-end-pri.json",
+    "drafted_at": "2026-12-17T15:08:36+00:00"
   }
 }
