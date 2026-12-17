@@ -6132,5 +6132,36 @@
       "attempts": 1,
       "at": "2026-12-17T15:21:18+00:00"
     }
+  },
+  "df0f0f3de217d295": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "18105439178381599",
+      "url": "https://www.threads.com/@bayesly.ai/post/DhDih1AmvV_",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-17T15:50:44+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "instagram action block cooldown",
+      "attempts": 3,
+      "at": "2026-12-17T15:50:44+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2133590733139710240",
+      "url": "https://x.com/bayesly_ai/status/2133590733139710240",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-17T15:50:45+00:00"
+    }
   }
 }
