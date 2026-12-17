@@ -2026,5 +2026,16 @@
     ],
     "held_at": "2026-12-17T12:04:38+00:00",
     "message_id": 694
+  },
+  "f4ca3f8ba4774fb7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/f4ca3f8ba4774fb7-open-models-had-a-moment-this-year-here-s-what-you.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claim: 'performance is almost identical'",
+      "lint: Fact-check: not in the source: Slides title 1 claim: 'Open AI models hit a tipping point'",
+      "image: Some text was too long to fit a slide even after shrinking. Shorten it."
+    ],
+    "held_at": "2026-12-17T12:34:40+00:00",
+    "message_id": 696
   }
 }
