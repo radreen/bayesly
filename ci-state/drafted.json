@@ -1822,5 +1822,13 @@
   "546b3c64e6bb0ff2": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/546b3c64e6bb0ff2-an-internal-claude-model-cheated-with-an-answer-ke.json",
     "drafted_at": "2026-12-17T05:16:59+00:00"
+  },
+  "7f98f0741a24ff50": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-17T05:31:55+00:00"
+  },
+  "2d79099b0e6d4e9f": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b.json",
+    "drafted_at": "2026-12-17T05:32:09+00:00"
   }
 }

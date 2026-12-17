@@ -1,0 +1,103 @@
+{
+  "id": "2d79099b0e6d4e9f",
+  "status": "pending_review",
+  "created_at": "2026-12-17T05:32:09+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+    "title": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\" (Julia Love/Bloomberg)",
+    "published": "2026-12-17T04:40:03+00:00",
+    "text": "Julia Love / Bloomberg : Docs: Google executives said it was too much of a “boy scout” in its strategy promoting Gemini to kids, telling workers to “stop playing nice” and go “hardcore” — Some Google employees were uncomfortable with the company's aggressive plan to push …"
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google executives told staff to go \"hardcore\" with AI for kids, calling their old strategy too much of a \"boy scout.\"",
+    "threads_post": "Google executives told staff to \"stop playing nice\" and go \"hardcore\" when promoting Gemini to kids. Internal documents show leadership felt the company was being too much of a \"boy scout\" in its strategy. Some employees were reportedly uncomfortable with the aggressive plan to push the AI tool to a younger audience.\n\nShould AI companies use aggressive marketing strategies for kids?",
+    "x_post": "Google told staff to go \"hardcore\" promoting AI to kids.\n\nInternal docs show execs wanted to \"stop playing nice\" with Gemini. Some staff were reportedly uncomfortable with the aggressive plan.\n\nIs \"hardcore\" marketing the right move for kids' AI?",
+    "instagram_caption": "Google executives told employees to \"stop playing nice\" and go \"hardcore\" when promoting Gemini to kids. \n\nInternal documents reveal that leadership felt the company's previous strategy was too much of a \"boy scout\" approach. According to the reports, some employees were uncomfortable with the aggressive plan to push the AI tool to younger users.\n\nIs an aggressive AI push for kids a step too far?\n\n#ai #google #gemini #tech #safety",
+    "question": "Is an aggressive AI push for kids a step too far?",
+    "topic_tag": "Google Gemini",
+    "footage_query": "Google Gemini app interface",
+    "broll_query": "children using tablets",
+    "facts": [
+      "Google executives told staff to go \"hardcore\" with AI for kids.",
+      "Internal docs called previous strategies too much of a \"boy scout\" approach.",
+      "Staff were told to \"stop playing nice\" when promoting Gemini.",
+      "Some employees were reportedly uncomfortable with the aggressive plan."
+    ],
+    "slides": [
+      {
+        "title": "Google goes \"hardcore\" on kids",
+        "text": "Internal documents show Google executives want an aggressive push to get the Gemini AI tool in front of children."
+      },
+      {
+        "title": "No more \"boy scout\" strategy",
+        "text": "Leadership told workers to \"stop playing nice\" because they felt the company's previous approach was too much of a \"boy scout\" approach."
+      },
+      {
+        "title": "Internal pushback",
+        "text": "Some Google employees were uncomfortable with the company's aggressive plan."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The facts are directly sourced from the provided Bloomberg report summary.",
+    "facts_used": [
+      "Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids",
+      "telling workers to \"stop playing nice\" and go \"hardcore\"",
+      "Some Google employees were uncomfortable with the company's aggressive plan to push"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a summary of a Bloomberg report. The quotes \"boy scout,\" \"stop playing nice,\" and \"hardcore\" are the key factual anchors.",
+    "card": {
+      "category": "Policy",
+      "headline": "Google execs: \"Stop playing nice\" with Gemini for kids",
+      "highlight": "\"Stop playing nice\"",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/2d79099b0e6d4e9f-docs-google-executives-said-it-was-too-much-of-a-b-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
