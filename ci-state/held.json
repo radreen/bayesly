@@ -2107,5 +2107,16 @@
     ],
     "held_at": "2026-12-18T17:19:07+00:00",
     "message_id": 730
+  },
+  "920fd2f2740309da": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting."
+    ],
+    "held_at": "2026-12-18T19:33:56+00:00",
+    "message_id": 733
   }
 }

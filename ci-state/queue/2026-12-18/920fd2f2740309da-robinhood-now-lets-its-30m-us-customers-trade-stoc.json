@@ -1,0 +1,105 @@
+{
+  "id": "920fd2f2740309da",
+  "status": "held",
+  "created_at": "2026-12-18T19:33:32+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+    "title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
+    "published": "2026-12-18T19:15:00+00:00",
+    "text": "Financial Times : Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades — Retail-focused brokerages are competing to make artificial intelligence available to traders — Robinhood's traders will be free …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Robinhood adds AI trading plugins for ~30M US users, allowing automated trades on Grok Bot.",
+    "threads_post": "Robinhood now lets its ~30M US customers trade stocks and more through ChatGPT, Muse, and Grok Bot plugins.\n\nTraders can initiate orders directly inside the AI tools. On Grok Bot, users can even opt out of human approval, letting the bot execute trades without manual sign-off.\n\nWould you let an AI bot execute stock trades without your final approval?",
+    "x_post": "Robinhood is letting ~30M US users trade stocks via ChatGPT, Muse, and Grok Bot.\n\nGrok Bot users can even opt out of approving trades manually.\n\nWould you let an AI bot execute your stock trades without manual review?",
+    "instagram_caption": "Robinhood is rolling out AI plugins that let its ~30M US customers trade stocks and other assets through ChatGPT, Muse, and Grok Bot.\n\nThe feature brings trading directly into chatbot interfaces as retail brokerages compete to offer artificial intelligence. On Grok Bot, users can choose to opt out of human approval, allowing trades to execute automatically.\n\nWould you trust an AI bot to place stock trades without your final sign-off?\n\n#robinhood #ai #grok #chatgpt #investing",
+    "question": "Would you let an AI bot execute stock trades without your manual sign-off?",
+    "topic_tag": "Robinhood",
+    "footage_query": "",
+    "broll_query": "stock trading app",
+    "facts": [
+      "Robinhood launched trading plugins for ChatGPT, Muse, and Grok Bot.",
+      "The integrations are rolling out to Robinhood's ~30M US customers.",
+      "Grok Bot users can opt out of human approval for their trades."
+    ],
+    "slides": [
+      {
+        "title": "Trading inside AI chats",
+        "text": "Robinhood now lets its ~30M US customers trade stocks and more directly inside ChatGPT, Muse, and Grok Bot."
+      },
+      {
+        "title": "Automated order execution",
+        "text": "Users on Grok Bot can opt out of human trade confirmation, allowing orders to execute automatically."
+      },
+      {
+        "title": "Retail broker race",
+        "text": "Retail-focused brokerages are competing to make AI tools available to everyday traders."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is limited to a headline snippet from Techmeme.",
+    "facts_used": [
+      "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins",
+      "Grok Bot users can opt out of human approval of trades",
+      "Retail-focused brokerages are competing to make artificial intelligence available to traders"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source is an FT headline excerpt aggregated by Techmeme. Verify the full FT piece for fees, rollout timing, and safeguards.",
+    "card": {
+      "category": "Tools",
+      "headline": "Robinhood adds AI plugins for ~30M US traders",
+      "highlight": "adds AI plugins",
+      "number": {
+        "value": "~30M",
+        "caption": "US customers getting access to stock trading via AI bots",
+        "footnote": "Reported by Financial Times"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/920fd2f2740309da-robinhood-now-lets-its-30m-us-customers-trade-stoc-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
