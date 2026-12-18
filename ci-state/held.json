@@ -2098,5 +2098,14 @@
     ],
     "held_at": "2026-12-18T13:34:02+00:00",
     "message_id": 728
+  },
+  "b92221d49b5db082": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/b92221d49b5db082-anthropic-wants-to-solve-biology-it-needs-scientis.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Anthropic hired biologists"
+    ],
+    "held_at": "2026-12-18T17:19:07+00:00",
+    "message_id": 730
   }
 }

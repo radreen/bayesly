@@ -1994,5 +1994,9 @@
   "55a0c1b505692843": {
     "path": "skipped: duplicate of a recent story",
     "drafted_at": "2026-12-18T16:47:01+00:00"
+  },
+  "b92221d49b5db082": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/b92221d49b5db082-anthropic-wants-to-solve-biology-it-needs-scientis.json",
+    "drafted_at": "2026-12-18T17:18:18+00:00"
   }
 }
