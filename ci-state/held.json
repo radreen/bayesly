@@ -2089,5 +2089,14 @@
     ],
     "held_at": "2026-12-18T11:03:46+00:00",
     "message_id": 722
+  },
+  "d073ae5fe29f631d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/d073ae5fe29f631d-personal-ai-agents-stumble-on-social-cues-and-hone.json",
+    "reasons": [
+      "image: card.number '51.76%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-18T13:34:02+00:00",
+    "message_id": 728
   }
 }
