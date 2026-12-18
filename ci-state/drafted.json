@@ -2018,5 +2018,13 @@
   "9ebd4ebf6334736a": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi.json",
     "drafted_at": "2026-12-18T18:48:49+00:00"
+  },
+  "3aeade938fbaf241": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-18T19:02:25+00:00"
+  },
+  "a02d95410808f71d": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m.json",
+    "drafted_at": "2026-12-18T19:05:52+00:00"
   }
 }

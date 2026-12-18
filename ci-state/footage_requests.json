@@ -63,5 +63,10 @@
     "query": "US Department of Commerce building",
     "subject": "The US blacklisted 47 entities over concerns they are diverting restricted chips.",
     "at": "2026-12-18T18:49:52+00:00"
+  },
+  "a02d95410808f71d": {
+    "query": "ChatGPT Intelligent UI interactive chart",
+    "subject": "OpenAI has been using a new Intelligent UI system for every ChatGPT response since October.",
+    "at": "2026-12-18T19:06:28+00:00"
   }
 }

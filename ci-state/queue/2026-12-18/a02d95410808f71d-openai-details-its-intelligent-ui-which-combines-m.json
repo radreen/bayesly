@@ -1,0 +1,128 @@
+{
+  "id": "a02d95410808f71d",
+  "status": "pending_review",
+  "created_at": "2026-12-18T19:05:52+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+    "title": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)",
+    "published": "2026-12-18T18:51:15+00:00",
+    "text": "We’re so glad you’re here. You can expect all the best TNS content to arrive Monday through Friday to keep you on top of the news and at the top of your game.\nCheck your inbox for a confirmation email where you can adjust your preferences and even join additional groups.\nCheck out the latest featured and trending stories while you wait for your first TNS newsletter.\n“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings that convey the notion that words alone aren’t always the best way to convey information.\nIt’s also a principle that extends to how we interact with AI, and helps explain why, back in October, OpenAI debuted a new response system for ChatGPT , designed to give its increasingly capable AI models more freedom in how they communicate with users.\nWhile ChatGPT could already serve up visuals and interactive elements alongside text, these typically relied on prebuilt interfaces or relatively slow-to-generate HTML. With the new Intelligent UI, ChatGPT can compose bespoke, interactive interfaces on the fly, tailored to the question at hand.\nFor instance, rather than leafing through a chunky instruction manual, you could ask ChatGPT for interactive visual guidance on assembling a bicycle.\nOr, it could create interactive charts to explain complex statistical concepts, allowing users to adjust variables and see how they affect the results in real time.\nWhile the benefits for consumers are easy to see, the engineering required on OpenAI’s side was no mean feat.\nThe New Stack checked in with Ethan Kay and Andrew Chen , both members of technical staff at OpenAI, to get the lowdown on how Intelligent UI came to be, and the tradeoffs that shaped its development.\nChatGPT has taken the world by storm since its inception some four years ago , serving as a means to plan vacations, learn new skills, or even write a song about candlestick holders in the style of Bob Dylan (if that’s your jam).\nFor much of that time, ChatGPT has used Markdown as its default response format, enabling the model to organize its answers into headings, lists, and tables with minimal computational overhead. This relatively simple syntax also made it easy for ChatGPT to display formatted answers as the model generated them.\nHowever, as the models became more capable, Markdown’s limited support for visual and interactive content became clear.\nIn a separate engineering blog post published on Friday, Chen and Kay detail how OpenAI had experimented with letting ChatGPT generate inline HTML to deliver more elaborate responses. The downside was that the model had to spend a substantial portion of its token budget building the interface itself. There were problems on the client side, too: mobile devices had to accommodate embedded web pages within conversations, and having several of these open simultaneously could cause the app to crash.\nOpenAI consequently found a place for HTML in more specialized requests, where users could tolerate a longer wait.\n“But we could not justify putting it in the path of every response we served — it was too slow and too awkward,” they write.\nOpenAI also relied on prebuilt UI components for common queries such as weather forecasts and stock prices, though this required its developers to anticipate the kinds of interfaces users might need.\n“From the users perspective, it should always feel like any tokens spent are creating value for you.”\nWith Intelligent UI, the challenge was to give the model greater creative freedom without sacrificing the responsiveness users had come to expect. According to Kay, users shouldn’t have to wait any longer for ChatGPT to start answering than they did under the previous Markdown-based system. And while more elaborate visualizations can take longer to generate in their entirety, users can start exploring parts of the interface before the model has finished generating the answer.\n“So from the users perspective, it should always feel like any tokens spent are creating value for you,” Kay tells The New Stack .\nOpenAI didn’t provide specific comparative performance figures, though Kay explains that a model writing HTML can spend much of its time producing code that the user derives little immediate benefit from. The interface’s controls, for example, may only become operational toward the end of the generation process.\n“Intelligent UI is substantially more token efficient than basic HTML, both in terms of tokens needed to generate a comparable answer, and especially in terms of time to a useful answer,” Kay continues.\n“Intelligent UI is substantially more token efficient than basic HTML.”\nFor Intelligent UI, OpenAI developed a new response format that combines Markdown, JSX and JavaScript, resembling MDX but with its own library of UI components. Sticking with established web development conventions meant there was less for the models to learn from scratch, leaving OpenAI to concentrate its training efforts on the decisions involved in designing a good interface.\n“We want the model to spend its intelligence and tokens on the parts of the interface that are unique to your question.”\nAnother consideration was the division of labor between the model and the application. Take a carousel, for example: Chen explains that OpenAI ultimately decided to implement the mechanics of scrolling through a series of cards within its component library, freeing the model to focus on the information each card should contain.\n“One guiding principle is that we want the model to spend its intelligence and tokens on the parts of the interface that are unique to your question,” Chen tells The New Stack . “A lot of the work in choosing component granularity was figuring out where to draw that line.”\nTo support the new response format, OpenAI built its own server-side compiler — software that translates code from one format into another. In this case, the compiler takes the model’s output and turns it into a JavaScript program that can run on the user’s device. OpenAI also built a client-side runtime to execute the code and manage changes to the interface, alongside platform-specific renderers that use native UI elements on mobile.\nThe compiler also allows interfaces to start appearing before the model has finished generating them. An unfinished piece of JSX markup could ordinarily hold up the display of an interface, so the compiler supplies closing tags as needed. The runtime, meanwhile, has to accommodate two sources of change simultaneously: the model adding to the answer, and the user interacting with what’s already on screen. It does this by maintaining component identity and state between successive updates.\nOf course, having a model generate executable code on demand also raises questions around reliability and security.\n“In production we keep metrics on how often an answer has issues,” Kay says. “In practice, we see that in production, it’s extremely rare to see functional errors that prevent an entire response from rendering.”\nThe component library also provides some leeway for mistakes. Kay points to styling as an example: the application can disregard an erroneous color instruction and use a predefined alternative, salvaging the interface.\nModel-generated code is executed in an isolated sandbox, with restricted access to the wider application. As part of its automated red-teaming efforts, OpenAI simulated data leaks by setting up an external destination and challenging its models to find a way of getting dummy information out of the application. The extent of this testing, according to Chen, puts Intelligent UI among OpenAI’s most thoroughly scrutinized codebases.\n“One thing that became apparent pretty quickly was how most vulnerabilities arise from subtle interactions between parts of a software stack,” Chen says.\nBy repeatedly putting its models to work uncovering security flaws, fixing those flaws and running the tests again, OpenAI sees an opportunity to make adversarial testing an ongoing part of software development.\n“I think a major paradigm shift is that it’s now becoming possible to continuously red-team your entire software stack as it evolves,” Chen says.\nSeparately, OpenAI discovered during testing that its new response system was eating up more than twice as much server CPU capacity as before. With the help of Codex coding agents, its engineers identified and addressed a series of performance bottlenecks, bringing the extra CPU overhead down to just a few percent before Intelligent UI went live.\nAll ChatGPT responses have been served through the new architecture since October, according to Kay, though that’s not to say every interaction with the chatbot is now awash with funky visuals and interactive elements.\n“For answers that are text heavy, you shouldn’t even notice this change,” Kay says. “In Chat, we still have an enormous number of queries that just need a simple text answer.”\nFor software developers, specifically, Chen says that as AI takes on more of the coding burden, engineers increasingly need to understand unfamiliar technologies and evaluate the merits of different technical approaches.\n“For answers that are text heavy, you shouldn’t even notice this change.”\nAn engineer investigating whether a particular compression algorithm is suitable for their data, for example, could use ChatGPT to build an interactive demonstration of the algorithm’s inner workings, Chen explains.\n“I think that’s where Intelligent UI really shines,” Chen says. “It gives our models a much higher-bandwidth way to communicate ideas back to us.”\nFinally, there remains the lingering question of whether developers might eventually be able to incorporate OpenAI’s generative UI technology into their own applications. Others are already exploring this opportunity, with CopilotKit introducing an open source alternative — dubbed Open Intelligent UI — shortly after OpenAI’s October launch.\nWhen asked whether OpenAI intends to open up its technology to third-party developers, Kay is noncommittal.\nCommunity created roadmaps, articles, resources and journeys for developers to help you choose your path and grow in your career."
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI has been using a new Intelligent UI system for every ChatGPT response since October.",
+    "threads_post": "Every ChatGPT response since October has been powered by a new Intelligent UI that builds custom interfaces on the fly. \n\nIt combines Markdown, JSX, and JavaScript to create interactive charts and visual guides. OpenAI claims it is much more token-efficient than standard HTML. You can even start using the interface before the AI finishes writing the answer.\n\nWould you rather have interactive widgets or just plain text answers?",
+    "x_post": "Every ChatGPT response since October has been powered by a new Intelligent UI system.\n\nIt uses a custom compiler to build interactive charts and visual guides on the fly. OpenAI says it uses fewer tokens than HTML.\n\nInteractive apps or plain text?",
+    "instagram_caption": "OpenAI just revealed that every ChatGPT response since October has used a new system called Intelligent UI. \n\nInstead of just plain text, the AI can now build bespoke, interactive interfaces on the fly. It uses a mix of Markdown, JSX, and JavaScript to create things like live charts and visual assembly guides. \n\nOpenAI says this new format is substantially more token-efficient than using basic HTML, and it allows users to start interacting with the UI before the model even finishes its response. \n\nWould you rather have interactive widgets or just plain text answers?\n\n#ai #openai #chatgpt #coding #ux",
+    "question": "Would you rather have interactive widgets or just plain text answers?",
+    "topic_tag": "OpenAI",
+    "footage_query": "ChatGPT Intelligent UI interactive chart",
+    "broll_query": "software code compiler",
+    "facts": [
+      "OpenAI's Intelligent UI has served all ChatGPT responses since October.",
+      "It uses a custom server-side compiler for Markdown, JSX, and JavaScript.",
+      "Users can interact with UI elements before the model finishes generating.",
+      "OpenAI says it is substantially more token-efficient than basic HTML."
+    ],
+    "slides": [
+      {
+        "title": "ChatGPT's hidden upgrade",
+        "text": "Since October, OpenAI has been using a new Intelligent UI system to build interactive apps inside your chats."
+      },
+      {
+        "title": "How it works",
+        "text": "It blends Markdown, JSX, and JavaScript. A custom server-side compiler turns model output into live components on the fly."
+      },
+      {
+        "title": "Interactive on arrival",
+        "text": "You don't have to wait. OpenAI says you can use charts and guides before the AI even finishes its full response."
+      },
+      {
+        "title": "Why not HTML?",
+        "text": "OpenAI found standard HTML was too slow and crashed mobile apps. This new system is much more token-efficient."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are explicitly stated in the source text.",
+    "facts_used": [
+      "has served all ChatGPT responses since October",
+      "combines Markdown, JSX, and JavaScript with a server-side compiler",
+      "allows users to adjust variables and see how they affect the results in real time",
+      "Intelligent UI is substantially more token efficient than basic HTML",
+      "users can start exploring parts of the interface before the model has finished generating"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions ChatGPT started 'some four years ago' which fits the 2026-11-20 context of the prompt guide.",
+    "card": {
+      "category": "Infra",
+      "headline": "ChatGPT is now building apps on the fly",
+      "highlight": "building apps",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash-1024x683.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash-1024x683.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a02d95410808f71d-openai-details-its-intelligent-ui-which-combines-m-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
