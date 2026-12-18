@@ -1,0 +1,140 @@
+{
+  "id": "6ee7c6d9390c0362",
+  "status": "pending_review",
+  "created_at": "2026-12-18T21:48:29+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+    "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)",
+    "published": "2026-12-18T21:36:07+00:00",
+    "text": "We’re so glad you’re here. You can expect all the best TNS content to arrive Monday through Friday to keep you on top of the news and at the top of your game.\nCheck your inbox for a confirmation email where you can adjust your preferences and even join additional groups.\nCheck out the latest featured and trending stories while you wait for your first TNS newsletter.\nOn Friday, Meta launched Muse Glimmer 1.5 , a new dense 30B open-weight model that easily outperforms recent Chinese models in its class, while also still being small enough to run on a single high-end consumer GPU like an RTX 4090 or on 32GB M4 and M5 Macs.\nWhat maybe stands out more, though, is that its coding performance — at least on the standard benchmarks — is up there with models like Claude Haiku 5.5 and OpenAI’s GPT-6 Luna.\nLike its predecessor, Glimmer 1.5 is available under the permissive Apache 2.0 license. Developers can download the model from Hugging Face and Meta’s developer portal , both in full precision and in two 4-bit quantized versions. The model is natively multimodal and can handle both image and video inputs.\nMeta says the new model “achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.” On the benchmarks Meta provided, Glimmer 1.5 at its xhigh reasoning setting easily beats Qwen4-35B-A3B and Inkling 2 Mini, the open 26.4B model from Thinking Machines, on virtually every benchmark.\nIt’s also a huge step up from Muse Glimmer 1.0, which launched four months ago.\nWhile Glimmer 1.0 scored a rather sad 4.4 on the DeepSWE 1.1 benchmark, for example, the new model now scores 74.1. Qwen4-35B-A3B scores 63.0 here, while Inkling 2 Mini scores 48.2. On FrontierCode-AA 2.0, Glimmer 1.5 now scores 26.2, while Glimmer 1.0 was at 1.3.\nIt’s worth noting that Meta tested Glimmer 1.0 at its high reasoning setting and Glimmer 1.5 at xhigh.\nOn Artificial Analysis’ Intelligence Index , Glimmer 1.5 (at xhigh) scores a 34, up from 6 for Glimmer 1.0. That puts it not too far behind models like Amazon’s much larger Ergo model (at 38) and Mistral 5 Flash (40 points at max reasoning), and right in line with Mistral 5 Nano (36) and Claude Haiku 5.5 (37), both at max reasoning.\nWhat’s maybe even more interesting here is that Glimmer 1.5 used about 89 million output tokens to complete the Artificial Analysis benchmark suite, compared with about 175 million for Qwen4-35B-A3B and 172 million for Amazon’s Ergo.\nOn Terminal-Bench 4.1, Glimmer 1.5 actually beats both Claude Haiku 5.5 (34.9 vs. 33.3) and OpenAI’s GPT-6 Luna (12.6), even with both of these models at their highest reasoning settings.\nOn FrontierCode-AA 2.0, it also narrowly beats Luna (26.2 vs. 25.2), though Haiku 5.5 still has a comfortable lead here at 34.9. For comparison, OpenAI’s latest flagship model, GPT-6.3 Astra, scores 66.2 on Terminal-Bench and 48.4 on FrontierCode at max reasoning.\nAnd while Meta doesn’t include the individual benchmarks for its Muse Spark Open model — with 816 billion parameters (and 42 billion active ones) — that model only scored 25 on the AA Intelligence Index. On Terminal-Bench 4.1, it scored only 8.1, and on FrontierCode-AA 2.0, it scored 7.6 (both at xhigh reasoning).\nFor an open model you can run locally, to compete with the likes of Claude Haiku 5.5 and GPT-6 Luna is quite the achievement.\nThe model is launching with two quantized checkpoints for running locally (INT4 and NVFP4). To run the model efficiently on this local hardware, Meta is also launching a new inference engine (dubbed muse-inference) for Apple Silicon, Nvidia, and AMD GPUs.\nFor an Apple M5 Max machine, Meta expects the model to run inference at roughly 50 tokens per second. On an Nvidia RTX 5090, that number goes up to about 250 tokens per second. Even with 128,000 tokens of input, Meta says the model can still generate between 160 and 180 tokens per second on the 5090.\nTo achieve these speeds, Meta is also releasing a set of small DFlash-2 draft models for speculative decoding. These smaller models essentially predict the next few tokens, which the larger model can then verify in parallel.\nWhat’s maybe most impressive here is that thanks to some additional optimizations, including a 4-bit quantized KV cache, Glimmer 1.5 can handle a context window of a million tokens on a machine with only 32GB of memory.\nEven on an RTX 4090 with its 24GB of memory, the model can still handle 512,000 tokens of context, or the full million if you offload the vision encoder to the CPU.\nGetting started with the new model and inference engine is a matter of running three commands, Meta says.\nOnce installed, muse-inference starts a local HTTP server that developers can point their existing AI applications at. It supports tool calling and multiple sessions.\nDevelopers can also use Glimmer 1.5 with llama.cpp and ExecuTorch, serve it with vLLM and SGLang, and fine-tune it with TorchTitan.\nMaybe given the recent discussions around AI safety and open-weight models, Meta also notes that “American open source AI can help entrepreneurs build the next generation of businesses by lowering barriers to entry, giving developers more control over deployment, and enabling wider scrutiny of the models they build on.”\nThe company says the new model was post-trained to “meet a strong safety bar” and evaluated based on its Meta Superintelligence Scaling Framework .\nCommunity created roadmaps, articles, resources and journeys for developers to help you choose your path and grow in your career."
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Meta's new Muse Glimmer 1.5 fits on a MacBook and beats GPT-6 Luna at coding benchmarks.",
+    "threads_post": "Meta's new Muse Glimmer 1.5 fits on a MacBook and beats GPT-6 Luna at coding benchmarks.\n\nThe 30B open-weight model is small enough for an RTX 4090 or a 32GB Mac. It can handle a 1-million-token context window on those consumer machines. Meta says it hits 250 tokens per second on an RTX 5090.\n\nWould you switch to local AI if it matched GPT-6's performance?",
+    "x_post": "Meta’s Muse Glimmer 1.5 fits on a MacBook and beats GPT-6 Luna at coding.\n\nThe 30B model runs locally on an RTX 4090 or M5 Mac. It handles a 1M token context on just 32GB of RAM.\n\nWould you trade the cloud for a local model this fast?",
+    "instagram_caption": "Meta's new Muse Glimmer 1.5 fits on a MacBook and beats GPT-6 Luna at coding benchmarks.\n\nThe 30B open-weight model is small enough to run on a single consumer GPU or 32GB M4/M5 Mac. It’s natively multimodal, handling both image and video inputs.\n\nMeta says it hits speeds of 250 tokens per second on an RTX 5090. It even maintains a 1-million-token context window on machines with only 32GB of RAM. You can download it now via Hugging Face or Meta’s developer portal.\n\nWould you switch to local AI if it matched GPT-6's performance?\n\n#ai #meta #llm #coding #opensource",
+    "question": "Would you switch to local AI if it matched GPT-6's performance?",
+    "topic_tag": "Meta",
+    "footage_query": "Meta Muse Glimmer 1.5 local inference",
+    "broll_query": "gpu graphics card",
+    "facts": [
+      "Beats GPT-6 Luna on Terminal-Bench 4.1 (34.9 vs 12.6)",
+      "30B open-weight model runs on RTX 4090 or 32GB Mac",
+      "1-million-token context window on 32GB RAM",
+      "Speeds up to 250 tokens per second on Nvidia RTX 5090"
+    ],
+    "slides": [
+      {
+        "title": "Local AI beats GPT-6 Luna",
+        "text": "Meta's Muse Glimmer 1.5 is a 30B open-weight model that beats GPT-6 Luna on coding benchmarks like Terminal-Bench 4.1."
+      },
+      {
+        "title": "Runs on consumer gear",
+        "text": "The model is small enough to run on a single RTX 4090 or a 32GB Mac. Meta also released a local inference engine for Apple and Nvidia chips."
+      },
+      {
+        "title": "Massive context window",
+        "text": "It can handle 1 million tokens of context on a machine with just 32GB of memory using a 4-bit quantized cache."
+      },
+      {
+        "title": "Blazing fast inference",
+        "text": "Meta says the model hits 250 tokens per second on an RTX 5090 and 50 tokens per second on an Apple M5 Max."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific benchmarks, model sizes, and hardware specs.",
+    "facts_used": [
+      "Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model",
+      "small enough to run on a single high-end consumer GPU like an RTX 4090 or on 32GB M4 and M5 Macs",
+      "coding performance — at least on the standard benchmarks — is up there with models like Claude Haiku 5.5 and OpenAI’s GPT-6 Luna",
+      "Glimmer 1.5 actually beats both Claude Haiku 5.5 (34.9 vs. 33.3) and OpenAI’s GPT-6 Luna (12.6) [on Terminal-Bench 4.1]",
+      "Glimmer 1.5 can handle a context window of a million tokens on a machine with only 32GB of memory",
+      "On an Nvidia RTX 5090, that number goes up to about 250 tokens per second",
+      "For an Apple M5 Max machine, Meta expects the model to run inference at roughly 50 tokens per second",
+      "available under the permissive Apache 2.0 license"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Benchmark scores for GPT-6 Luna and Muse Glimmer are taken directly from the text. The model size (30B) and context window (1M) are verified.",
+    "card": {
+      "category": "Models",
+      "headline": "Muse Glimmer 1.5 beats GPT-6 Luna",
+      "highlight": "beats GPT-6 Luna",
+      "number": {
+        "value": "250",
+        "caption": "tokens per second on an RTX 5090",
+        "footnote": "Meta-reported"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.thenewstack.io/media/2026/12/e01107de-muse_glimmer_1.5_blogheader-1024x576.png",
+    "https://cdn.thenewstack.io/media/2026/12/82e5d365-artificial-analysis-intelligence-index-vs.-output-tokens-1024x608.png",
+    "https://cdn.thenewstack.io/media/2026/12/3de2bc4b-eval-table-913x1024.png",
+    "https://cdn.thenewstack.io/media/2026/12/337a3862-support-for-4-bit-quantized-deployment-1024x641.png",
+    "https://cdn.thenewstack.io/media/2026/12/db79c535-screenshot-2026-12-18-at-11.56.35-am-1024x214.png"
+  ],
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/e01107de-muse_glimmer_1.5_blogheader-1024x576.png",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/82e5d365-artificial-analysis-intelligence-index-vs.-output-tokens-1024x608.png",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/3de2bc4b-eval-table-913x1024.png",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.thenewstack.io/media/2026/12/337a3862-support-for-4-bit-quantized-deployment-1024x641.png",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6ee7c6d9390c0362-meta-unveils-muse-glimmer-1-5-a-dense-30b-open-wei-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

@@ -2118,5 +2118,16 @@
     ],
     "held_at": "2026-12-18T19:33:56+00:00",
     "message_id": 733
+  },
+  "1ac17e5a29e6c465": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/1ac17e5a29e6c465-a-look-at-the-flaws-in-ai-benchmarks-that-steer-sp.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: These scores drive millions in spending",
+      "lint: Fact-check: not in the source: millions of dollars in AI spending",
+      "image: card.number '12' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-18T21:49:13+00:00",
+    "message_id": 735
   }
 }
