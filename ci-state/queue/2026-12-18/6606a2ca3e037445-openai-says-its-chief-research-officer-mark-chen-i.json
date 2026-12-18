@@ -1,0 +1,99 @@
+{
+  "id": "6606a2ca3e037445",
+  "status": "pending_review",
+  "created_at": "2026-12-18T22:03:40+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+    "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+    "published": "2026-12-18T21:45:02+00:00",
+    "text": "Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer — The company's previous executive overseeing safety teams clashed with some researchers over model safeguards and third-party assessments"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI says Chief Research Officer Mark Chen is reassuming direct oversight of its safety teams.",
+    "threads_post": "OpenAI is reversing its summer safety shake-up.\n\nChief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams, OpenAI says.\n\nThe change comes after the previous executive overseeing safety clashed with researchers over model safeguards and third-party assessments.\n\nShould AI safety teams report to research heads or independent leaders?",
+    "x_post": "OpenAI is reversing its summer safety shake-up.\n\nChief Research Officer Mark Chen is reassuming direct oversight of safety teams after clashes over safeguards and outside assessments.\n\nWill this resolve the internal pushback?",
+    "instagram_caption": "OpenAI is reversing its safety leadership structure from earlier this summer.\n\nChief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams, according to OpenAI.\n\nThe switch comes after the previous executive overseeing safety clashed with researchers over model safeguards and third-party assessments.\n\nShould AI safety teams report to research heads or independent leaders?\n\n#openai #ai #aisafety #tech",
+    "question": "Should AI safety teams report to research heads or independent leaders?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "",
+    "facts": [
+      "OpenAI CRO Mark Chen is reassuming direct oversight of the company's safety teams.",
+      "The decision reverses a leadership restructuring made earlier in the summer.",
+      "The previous safety executive clashed with researchers over safeguards and assessments."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI reverses safety move",
+        "text": "Chief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams."
+      },
+      {
+        "title": "Reversing summer shake-up",
+        "text": "The decision undoes an organizational change OpenAI made earlier in the summer."
+      },
+      {
+        "title": "Internal clashes",
+        "text": "The previous safety leader clashed with researchers over model safeguards and third-party assessments."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "WSJ report citing OpenAI, but limited to a brief summary snippet.",
+    "facts_used": [
+      "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams",
+      "reversing a decision made earlier in the summer",
+      "The company's previous executive overseeing safety teams clashed with some researchers over model safeguards and third-party assessments"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a short Techmeme aggregation of a WSJ report; keep an eye out for full WSJ reporting on named executives.",
+    "card": {
+      "category": "Safety",
+      "headline": "OpenAI Chief Research Officer Reassumes Safety Oversight",
+      "highlight": "Reassumes Safety Oversight",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6606a2ca3e037445-openai-says-its-chief-research-officer-mark-chen-i-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
