@@ -1,6 +1,6 @@
 {
   "id": "2681d5c6d9d8356b",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-18T00:33:52+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -85,8 +85,21 @@
   "raw_model_output": null,
   "lint_warnings": [],
   "cover_image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
-  "clips": [],
-  "clips_credit": "",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b.phone0.mp4",
+      "credit": "Thinking Machines Lab",
+      "duration": 9.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b.phone1.mp4",
+      "credit": "Thinking Machines Lab",
+      "duration": 9.033333,
+      "start": 0.0
+    }
+  ],
+  "clips_credit": "Video: Thinking Machines Lab",
   "article_images": [
     "https://thinkingmachines.ai/news/inkling-interaction/media/hero-poster.jpg",
     "https://thinkingmachines.ai/news/inkling-interaction/media/brilliant-poster.jpg",
@@ -95,6 +108,16 @@
     "https://thinkingmachines.ai/news/inkling-interaction/media/robot-friend-poster.jpg"
   ],
   "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b.phone0.mp4",
+      "credit": "Video: Thinking Machines Lab"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b.phone1.mp4",
+      "credit": "Video: Thinking Machines Lab"
+    },
     {
       "kind": "image",
       "src": "https://thinkingmachines.ai/news/inkling-interaction/media/hero-poster.jpg",
@@ -109,19 +132,12 @@
       "kind": "image",
       "src": "https://thinkingmachines.ai/news/inkling-interaction/media/abridge-poster.jpg",
       "credit": ""
-    },
-    {
-      "kind": "image",
-      "src": "https://thinkingmachines.ai/news/inkling-interaction/media/parallel-output-poster.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "image",
-      "src": "https://thinkingmachines.ai/news/inkling-interaction/media/robot-friend-poster.jpg",
-      "credit": ""
     }
   ],
-  "slide_videos": {},
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b-thinking-machines-launches-a-free-us-preview-of-in-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b-thinking-machines-launches-a-free-us-preview-of-in-03.mp4"
+  },
   "images": [
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b-thinking-machines-launches-a-free-us-preview-of-in-01.png",
     "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2681d5c6d9d8356b-thinking-machines-launches-a-free-us-preview-of-in-02.png",

@@ -1,0 +1,101 @@
+{
+  "id": "f1e934b3ab8e01b4",
+  "status": "pending_review",
+  "created_at": "2026-12-18T00:47:21+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+    "published": "2026-12-17T21:20:00+00:00",
+    "text": "Perplexity : Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task — A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes. — 00Introduction"
+  },
+  "score": 0.96,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Perplexity launched a coding agent that lets developers switch AI models mid-task and keeps working when the laptop closes.",
+    "threads_post": "Perplexity launched Perplexity for Engineering, a coding agent designed to run across local, remote, and cloud setups.\n\nIts standout feature: developers can switch frontier AI models mid-task. Perplexity says the agent runs on any machine and keeps working even after you close your laptop.\n\nWould you trust a coding agent to keep working with your laptop closed, or do you prefer watching every line?",
+    "x_post": "Perplexity launched a coding agent that lets you switch AI models mid-task.\n\nIt runs across local, remote, and cloud environments, and keeps working after your laptop closes.\n\nWould you let an agent run code with your laptop shut?",
+    "instagram_caption": "Perplexity has launched Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments.\n\nThe tool lets developers swap frontier AI models mid-task. Perplexity says it runs on any machine and will keep working on tasks even after you close your laptop.\n\nWould you let an AI coding agent work in the background while your laptop is closed, or do you keep a close eye on code generation?\n\n#perplexity #coding #softwareengineering #aiagents #developers",
+    "question": "Would you let a coding agent work while your laptop is closed?",
+    "topic_tag": "AI agents",
+    "footage_query": "Perplexity for Engineering demo",
+    "broll_query": "programmer typing code laptop",
+    "facts": [
+      "Perplexity launched Perplexity for Engineering, an AI coding agent.",
+      "The agent lets developers switch frontier AI models mid-task.",
+      "It works across local, remote, and cloud environments.",
+      "Perplexity says the agent keeps working after the laptop closes."
+    ],
+    "slides": [
+      {
+        "title": "Switch models mid-task",
+        "text": "Perplexity launched Perplexity for Engineering, a coding agent that lets developers swap frontier models during a task."
+      },
+      {
+        "title": "Local, remote, and cloud",
+        "text": "The agent is built to run on any machine, operating across local, remote, and cloud development environments."
+      },
+      {
+        "title": "Works with laptop closed",
+        "text": "Perplexity says the coding agent continues working on tasks even after the user closes their laptop."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Announcement snippet with clear core feature claims but brief detail.",
+    "facts_used": [
+      "Perplexity launches Perplexity for Engineering, a coding agent",
+      "works across local, remote, and cloud environments",
+      "lets users switch AI models mid-task",
+      "switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a brief announcement teaser; pricing and supported frontier model lists are not mentioned in the source.",
+    "card": {
+      "category": "Tools",
+      "headline": "Perplexity launches coding agent that switches models mid-task",
+      "highlight": "switches models mid-task",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
