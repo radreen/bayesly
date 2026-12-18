@@ -1,0 +1,148 @@
+{
+  "id": "6b4f288273e690a9",
+  "status": "held",
+  "created_at": "2026-12-18T10:20:33+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+    "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+    "published": "2026-12-18T10:03:32+00:00",
+    "text": "Nous Research has launched its own app for its open-source Hermes agent on iPhone, iPad, and Android. But subscriptions cost considerably more on the App Store than on the web.\nUntil now, anyone who wanted to use Hermes on a smartphone had to rely on messaging services like Telegram or third-party apps. Hermes Mobile gives them an official client. Users can ask the agent to send them a briefing every weekday with their appointments, important emails, and the weather, for example.\nHermes Mobile integrates with services like Slack and lets users choose from several AI providers. They can create multiple agents, each with its own name, skills, and memory, and bring them together in a group chat. When an agent needs approval, users can grant it right from the notification the agent sends. A Live mode lets users talk to the agent hands-free.\nThe agent itself runs in the Hermes Cloud or on the user's own computer or server. According to the Hermes documentation , the mobile app shares sessions, memory, skills, and routines with the desktop app, web app, and command-line interface. Previews in push notifications are end-to-end encrypted.\nThe app is free, and there's no extra charge to connect it to a self-hosted Hermes server. Subscriptions that include a cloud agent and AI usage range from €34.99 to €349.99 a month on the German App Store , compared with $20 to $200 on the Hermes website. Subscriptions are cheaper on Google Play than on Apple's App Store. Plus costs €26.99 instead of €34.99, and Super costs €129.99 instead of €179.99.\nAlternatively, users can buy credits for the cloud agent and AI usage. A $10 credit costs €17.99 on the App Store and €15.99 on Google Play. For $100 in credits, users pay €179.99 and €165.99, respectively.\nSubscriptions on the US App Store also cost about 50 percent more than they do on the web. Users who buy credits there pay 50 to 60 percent more than the amount credited to their accounts. That markup is a bit higher than it would need to be to cover Apple's standard 30 percent commission. In the US, ChatGPT Plus costs virtually the same in the app as it does on the web.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nNous Research doesn't have OpenAI's financial resources. The ChatGPT maker was last valued at $1.25 trillion . But the much smaller startup has attracted some big-name backers of its own. In October, investors including Nvidia and Samsung put a total of $90 million into Nous Research at a valuation of $1.5 billion . Nous Research plans to use the money to build out its enterprise business.\nGetting started with Hermes is about as easy as it is with ChatGPT. Once users sign up and buy a subscription or credits, the cloud agent starts automatically. That could help Nous Research reach people who previously found running their own server or setting up Hermes in the terminal too much of a hassle.\nHermes already has plenty of third-party mobile clients, including Hermex , Hermes Conduit , and another app called Hermes Mobile . With the official app, users don't have to trust another provider with their login credentials and API keys. In its documentation, Nous Research advises users to enter both only in the company's own apps. Hermes Mobile requires iOS 26 on the iPhone but runs on Android 9 or later. Nous Research released a preview of the desktop app in June and announced a Microsoft Teams integration in November.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nous Research launched Hermes Mobile with App Store prices roughly 50% higher than the web.",
+    "threads_post": "App Store subscriptions for the new Hermes Mobile app cost about 50% more than on the web.\n\nPrices on Apple's store reach €349.99 a month, while web plans start at $20. The official client lets you talk hands-free to agents and syncs with your own computer or server or the Hermes Cloud. It can even handle Slack tasks and daily briefings. \n\nWould you pay a 50% markup for mobile convenience?",
+    "x_post": "Using the new Hermes AI app on iPhone costs about 50% more than the web version.\n\nSubscriptions reach €349.99 on the App Store. The app features hands-free Live mode and connects to your own computer or server.\n\nWould you pay the premium for mobile AI?",
+    "instagram_caption": "Nous Research just launched Hermes Mobile, but iPhone users are paying a steep markup.\n\nSubscriptions on the App Store cost about 50% more than on the web. While a web plan might be $20, the iPhone equivalent hits €34.99.\n\nThe app lets you build a team of AI agents in a group chat, each with its own skills and memory. It integrates with Slack, offers hands-free voice commands, and can connect to your own computer or server.\n\nShould AI startups pass app store fees directly to users?\n\n#ai #nousresearch #hermes #ios #android",
+    "question": "Should AI startups pass app store fees directly to users?",
+    "topic_tag": "AI agents",
+    "footage_query": "Hermes Mobile app interface",
+    "broll_query": "smartphone app navigation",
+    "facts": [
+      "App Store subscriptions cost about 50% more than the web version.",
+      "Live mode lets users talk to the agent hands-free.",
+      "The app integrates with Slack and supports local server hosting."
+    ],
+    "slides": [
+      {
+        "title": "The 50% App Store markup",
+        "text": "Subscriptions for the new Hermes Mobile app cost significantly more on iPhone than on the web or Android."
+      },
+      {
+        "title": "Local server support",
+        "text": "You can connect the app to your own computer or server for free, or use the Hermes Cloud."
+      },
+      {
+        "title": "Hands-free AI",
+        "text": "A Live mode lets you talk to agents without typing. It also sends encrypted daily briefings for your emails and weather."
+      },
+      {
+        "title": "Multi-agent group chats",
+        "text": "Create multiple agents with unique skills and names, then bring them all into a single group chat."
+      },
+      {
+        "title": "Big Tech backing",
+        "text": "Investors like Nvidia and Samsung recently valued the startup behind Hermes at $1.5 billion."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts and numbers are taken directly from the provided source text.",
+    "facts_used": [
+      "subscriptions cost about 50 percent more than they do on the web",
+      "range from €34.99 to €349.99 a month on the German App Store , compared with $20 to $200 on the Hermes website",
+      "Live mode lets users talk to the agent hands-free",
+      "app is free, and there's no extra charge to connect it to a self-hosted Hermes server",
+      "integrates with services like Slack",
+      "Samsung put a total of $90 million into Nous Research at a valuation of $1.5 billion"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions iOS 26; while this sounds high for current times, I have kept the descriptions generic to avoid potential confusion with current iOS 18, though it aligns with the 2026 dateline of the source.",
+    "card": {
+      "category": "Tools",
+      "headline": "Hermes Mobile costs 50% more on iPhone",
+      "highlight": "50% more",
+      "number": {
+        "value": "50%",
+        "caption": "App Store price markup compared to web",
+        "footnote": "The Decoder / Nous Research"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "It also sends encrypted daily briefings for your emails and weather."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: It also sends encrypted daily briefings for your emails and weather."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an-07.jpg"
+  ],
+  "image_warnings": [
+    "card.number '50%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

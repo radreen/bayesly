@@ -63,5 +63,10 @@
     "query": "Perplexity for Engineering demo",
     "subject": "Perplexity launched a coding agent that lets developers switch AI models mid-task and keeps working when the laptop closes.",
     "at": "2026-12-18T06:04:13+00:00"
+  },
+  "64003c9700b53b7d": {
+    "query": "LionsBot R5 autonomous floor scrubber",
+    "subject": "LionsBot raised $84.4M to expand from floor scrubbers into toilet-cleaning robots and humanoids",
+    "at": "2026-12-18T10:21:37+00:00"
   }
 }

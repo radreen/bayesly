@@ -2058,5 +2058,15 @@
     ],
     "held_at": "2026-12-18T06:04:13+00:00",
     "message_id": 713
+  },
+  "6b4f288273e690a9": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/6b4f288273e690a9-nous-research-launches-hermes-mobile-for-iphone-an.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: It also sends encrypted daily briefings for your emails and weather.",
+      "image: card.number '50%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-18T10:21:21+00:00",
+    "message_id": 718
   }
 }
