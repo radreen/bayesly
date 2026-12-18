@@ -1,9 +1,4 @@
 {
-  "704b1c557e92c0b8": {
-    "query": "Google Gemini AI agent demo",
-    "subject": "Google released a free Gemini AI agent that can call local businesses and manage calendars for you",
-    "at": "2026-12-15T22:03:42+00:00"
-  },
   "5c6ada29b6ccea58": {
     "query": "Jensen Huang NVIDIA",
     "subject": "Donald Trump says Jensen Huang is 10 years ahead of any competitor in chip development.",
@@ -58,5 +53,10 @@
     "query": "Mistral 5 Nano terminal coding demo",
     "subject": "Mistral's new \"NemoChonks\" models claim to outperform every US-built open-weight model while running on significantly less hardware.",
     "at": "2026-12-17T19:18:26+00:00"
+  },
+  "2681d5c6d9d8356b": {
+    "query": "Inkling Interaction AI demo",
+    "subject": "Inkling Interaction can build a 3D model, a web page, and a chart at once while talking to you in real time.",
+    "at": "2026-12-18T00:34:33+00:00"
   }
 }

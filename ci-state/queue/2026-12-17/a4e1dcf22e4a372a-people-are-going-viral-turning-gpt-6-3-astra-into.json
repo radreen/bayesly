@@ -1,6 +1,6 @@
 {
   "id": "a4e1dcf22e4a372a",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-17T19:26:45+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -84,23 +84,23 @@
   "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
   "slide_media": [
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126",
       "credit": ""
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126",
       "credit": ""
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126",
       "credit": ""
     },
     {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-17/a4e1dcf22e4a372a-people-are-going-viral-turning-gpt-6-3-astra-into.page.jpg",
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126",
       "credit": ""
     }
   ],
@@ -123,5 +123,6 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }
