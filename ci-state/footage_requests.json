@@ -1,9 +1,4 @@
 {
-  "5c6ada29b6ccea58": {
-    "query": "Jensen Huang NVIDIA",
-    "subject": "Donald Trump says Jensen Huang is 10 years ahead of any competitor in chip development.",
-    "at": "2026-12-16T10:37:00+00:00"
-  },
   "f2ed856374e3d48e": {
     "query": "robotic arm operating equipment",
     "subject": "Anthropic and Arm are building a safety standard for AI to control physical hardware.",
@@ -68,5 +63,10 @@
     "query": "LionsBot R5 autonomous floor scrubber",
     "subject": "LionsBot raised $84.4M to expand from floor scrubbers into toilet-cleaning robots and humanoids",
     "at": "2026-12-18T10:21:37+00:00"
+  },
+  "01e84229c56709ee": {
+    "query": "Google Gemini Helium live demo",
+    "subject": "Google announces Gemini Helium, a speed and efficiency model that completes coding up to two times faster than Gemini Hydrogen.",
+    "at": "2026-12-18T16:34:21+00:00"
   }
 }

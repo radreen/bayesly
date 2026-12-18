@@ -1,0 +1,133 @@
+{
+  "id": "01e84229c56709ee",
+  "status": "pending_review",
+  "created_at": "2026-12-18T16:33:35+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai",
+    "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
+    "published": "2026-12-18T16:25:01+00:00",
+    "text": "If you thought Google was done with the periodic table for model naming, think again.\nOn Friday, Google announced Gemini Helium, which prioritizes efficiency and speed while bringing what the company is calling \"best-in-class intelligence\" for demanding tasks such as \"high-volume workloads\" and \"parallel subagents.\" Until now, Gemini Hydrogen has been Google's offering for speed and efficiency, but at its default high setting, Helium matches Hydrogen's highest thinking score using far fewer output tokens, and it completes coding up to two times faster.\n\"Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model,\" said Koray Kavukcuoglu, SVP, Google DeepMind and Chief AI Architect, in the blog post. \"Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution.\"\nThe most useful announcement for the widest set of people is that it will optimize the experience in everyday Gemini apps, AI Mode in Search, and select Google Workspace features, with the latter two reserved for Google AI Pro or Ultra subscribers. Google says the Gemini app becomes faster and a more capable personal assistant, leading its class on AutomationBench v1.5, which measures AI models' ability to reliably execute multi-app business workflows. It scored 52%, ahead of even frontier models. Other features include:\nBeyond consumer Gemini products, Helium will roll out via the Gemini API, Google AI Studio (free and paid tiers), and Google Antigravity. The API is priced at $1.50 per million input tokens and $7.50 per million output tokens. Since it proved to be proficient at knowledge work, gaining 190 Elo points over Hydrogen, it is also available in Gemini for Business via the API and Google Antigravity, and is rolling out in Google Workspace for some business subscriptions, according to Google.\nGoogle has been placing a lot of emphasis on cybersecurity, just releasing its Titanium model earlier this week. As a result, it emphasized that Helium is built on its latest Gemini safety and security stack to ensure dependable execution at scale. To support this, it shared that, in internal evaluations, Helium tried to work around restrictions on impossible tasks in less than 1% of cases, lower than Hydrogen, which tried 2.1%. Google also shared that it strengthened safeguards against severe misuse.\nUnlike some competitors that focus primarily on enterprise customers, Google is in a unique position: it already serves a massive number of business and enterprise customers daily and, as a result, needs to keep them happy. This means offering AI products as an option that ideally enhances the experience customers already know, with capable models that add value rather than become annoying distractions. In my opinion, this model seems to target exactly that use case, creating something lightweight enough to be faster, more efficient, and economically reasonable to infuse into generally available products such as the Gemini app. This is a solid strategy, especially since Google also has the hardware advantage and the entire Android ecosystem.\nIf you thought Google was done with the periodic table for model naming, think again.\nOn Friday, Google announced Gemini Helium, which prioritizes efficiency and speed while bringing what the company is calling \"best-in-class intelligence\" for demanding tasks such as \"high-volume workloads\" and \"parallel subagents.\" Until now, Gemini Hydrogen has been Google's offering for speed and efficiency, but at its default high setting, Helium matches Hydrogen's highest thinking score using far fewer output tokens, and it completes coding up to two times faster.\n\"Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model,\" said Koray Kavukcuoglu, SVP, Google DeepMind and Chief AI Architect, in the blog post. \"Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution.\"\nThe most useful announcement for the widest set of people is that it will optimize the experience in everyday Gemini apps, AI Mode in Search, and select Google Workspace features, with the latter two reserved for Google AI Pro or Ultra subscribers. Google says the Gemini app becomes faster and a more capable personal assistant, leading its class on AutomationBench v1.5, which measures AI models' ability to reliably execute multi-app business workflows. It scored 52%, ahead of even frontier models. Other features include:\nBeyond consumer Gemini products, Helium will roll out via the Gemini API, Google AI Studio (free and paid tiers), and Google Antigravity. The API is priced at $1.50 per million input tokens and $7.50 per million output tokens. Since it proved to be proficient at knowledge work, gaining 190 Elo points over Hydrogen, it is also available in Gemini for Business via the API and Google Antigravity, and is rolling out in Google Workspace for some business subscriptions, according to Google.\nGoogle has been placing a lot of emphasis on cybersecurity, just releasing its Titanium model earlier this week. As a result, it emphasized that Helium is built on its latest Gemini safety and security stack to ensure dependable execution at scale. To support this, it shared that, in internal evaluations, Helium tried to work around restrictions on impossible tasks in less than 1% of cases, lower than Hydrogen, which tried 2.1%. Google also shared that it strengthened safeguards against severe misuse.\nUnlike some competitors that focus primarily on enterprise customers, Google is in a unique position: it already serves a massive number of business and enterprise customers daily and, as a result, needs to keep them happy. This means offering AI products as an option that ideally enhances the experience customers already know, with capable models that add value rather than become annoying distractions. In my opinion, this model seems to target exactly that use case, creating something lightweight enough to be faster, more efficient, and economically reasonable to infuse into generally available products such as the Gemini app. This is a solid strategy, especially since Google also has the hardware advantage and the entire Android ecosystem.\nGet our free, daily newsletter that makes you smarter about AI. Read by 750,000+ from Google, Meta, Microsoft, a16z and more."
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google announces Gemini Helium, a speed and efficiency model that completes coding up to two times faster than Gemini Hydrogen.",
+    "threads_post": "Google just announced Gemini Helium, a new speed-focused AI model that completes coding up to two times faster than Gemini Hydrogen.\n\nGoogle says it matches Hydrogen’s top thinking score using far fewer output tokens. It scored 52% on AutomationBench v1.5 for multi-app workflows—ahead of frontier models—and gained 190 Elo points over Hydrogen. The API costs $1.50 per 1M input tokens and $7.50 per 1M output tokens.\n\nWould you use faster, lightweight AI models over larger ones for daily tasks?",
+    "x_post": "Google says Gemini Helium completes coding up to two times faster than Hydrogen.\n\nIt scored 52% on AutomationBench v1.5 and costs $1.50 per 1M input tokens on Google's API.\n\nWould you switch to faster, lighter AI models for daily coding?",
+    "instagram_caption": "Google announced Gemini Helium, a new model built for speed and efficiency that completes coding up to two times faster than Gemini Hydrogen.\n\nGoogle claims Helium matches Hydrogen’s highest thinking score while using far fewer output tokens. It gained 190 Elo points over Hydrogen and scored 52% on AutomationBench v1.5 for multi-app business workflows, beating frontier models. \n\nThe new model is rolling out via API for $1.50 per 1M input tokens and $7.50 per 1M output tokens.\n\nWould you use faster, lightweight AI models over larger ones for daily tasks?\n\n#ai #google #gemini #coding",
+    "question": "Would you use faster, lightweight AI models over larger ones for daily tasks?",
+    "topic_tag": "Gemini",
+    "footage_query": "Google Gemini Helium live demo",
+    "broll_query": "person typing code laptop",
+    "facts": [
+      "Completes coding up to two times faster than Gemini Hydrogen",
+      "Scored 52% on AutomationBench v1.5, ahead of frontier models",
+      "API priced at $1.50 per 1M input and $7.50 per 1M output tokens"
+    ],
+    "slides": [
+      {
+        "title": "Google announces Gemini Helium",
+        "text": "Google revealed Gemini Helium, a new model prioritizing speed and efficiency for high-frequency workflows."
+      },
+      {
+        "title": "Two times faster coding",
+        "text": "Google says Helium completes coding up to two times faster than Gemini Hydrogen using far fewer output tokens."
+      },
+      {
+        "title": "Beats frontier models",
+        "text": "It scored 52% on AutomationBench v1.5 for multi-app business workflows and gained 190 Elo points over Hydrogen."
+      },
+      {
+        "title": "Pricing and availability",
+        "text": "API access costs $1.50 per 1M input and $7.50 per 1M output tokens."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides explicit specs, benchmarks, pricing, and quotes.",
+    "facts_used": [
+      "Google announced Gemini Helium, which prioritizes efficiency and speed",
+      "completes coding up to two times faster",
+      "matches Hydrogen's highest thinking score using far fewer output tokens",
+      "It scored 52%, ahead of even frontier models",
+      "gaining 190 Elo points over Hydrogen",
+      "API is priced at $1.50 per million input tokens and $7.50 per million output tokens"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims directly backed by Google DeepMind announcement text in the source.",
+    "card": {
+      "category": "Models",
+      "headline": "Gemini Helium scores 52% on AutomationBench business workflows",
+      "highlight": "52%",
+      "number": {
+        "value": "52%",
+        "caption": "AutomationBench v1.5 score, ahead of frontier models",
+        "footnote": "Company-reported (Google)"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=0,28,1456,761&w=1200&h=627&fm=jpg&q=85&fit=crop",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=3%2C0%2C1450%2C816&amp;w=3840&amp;h=2161&amp;fit=max&amp;auto=format",
+    "https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=126%2C0%2C1204%2C816&amp;w=3840&amp;h=2602&amp;fit=max&amp;auto=format"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=3%2C0%2C1450%2C816&amp;w=3840&amp;h=2161&amp;fit=max&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=126%2C0%2C1204%2C816&amp;w=3840&amp;h=2602&amp;fit=max&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
