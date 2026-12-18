@@ -1986,5 +1986,13 @@
   "01e84229c56709ee": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/01e84229c56709ee-gemini-helium-costs-1-50-1m-input-and-7-50-1m-outp.json",
     "drafted_at": "2026-12-18T16:33:35+00:00"
+  },
+  "06d6426bd3ada8fe": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-18T16:47:01+00:00"
+  },
+  "55a0c1b505692843": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-18T16:47:01+00:00"
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "01e84229c56709ee",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-18T16:33:35+00:00",
   "model": "gemini-3.5-flash",
   "source": {
@@ -129,5 +129,6 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }
