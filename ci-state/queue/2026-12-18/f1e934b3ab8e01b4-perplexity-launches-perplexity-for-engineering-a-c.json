@@ -1,6 +1,6 @@
 {
   "id": "f1e934b3ab8e01b4",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-18T00:47:21+00:00",
   "model": "gemini-3.8-flash",
   "source": {
@@ -74,23 +74,11 @@
   "clips": [],
   "clips_credit": "",
   "article_images": [],
-  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
+  "page_shot": null,
   "slide_media": [
-    {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
-      "credit": ""
-    },
-    {
-      "kind": "shot",
-      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
-      "credit": ""
-    }
+    null,
+    null,
+    null
   ],
   "slide_videos": {},
   "images": [
@@ -109,5 +97,6 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "text"
+  "layout": "text",
+  "video_skipped": "no live footage"
 }

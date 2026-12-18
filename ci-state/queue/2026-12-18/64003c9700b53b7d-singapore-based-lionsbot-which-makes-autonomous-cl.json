@@ -1,0 +1,118 @@
+{
+  "id": "64003c9700b53b7d",
+  "status": "pending_review",
+  "created_at": "2026-12-18T06:20:14+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.dealstreetasia.com/stories/lionsbot-series-b2-round-504418/",
+    "title": "Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)",
+    "published": "2026-12-18T05:40:02+00:00",
+    "text": "Singapore-based robotics company LionsBot International has raised $84.4 million in a Series B2 funding round, with Germany’s Freudenberg Group joining as an investor.\nThe entire $84.4 million represents new capital for the company, according to LionsBot.\nFounded in 2018, LionsBot develops autonomous cleaning robots for the facilities management industry. It has deployed more than 8,000 robots across over 40 countries, with customers including IKEA, Carrefour, the UK’s National Health Service and Frankfurt Airport.\nThe company plans to use the funding to develop products for new industries and expand beyond its existing cleaning robotics business. It launched its R5 autonomous floor scrubber and S3 sweeper this year.\nLionsBot is also expanding into physical artificial intelligence through its subsidiary Griffin Labs, which develops embodied AI systems and robots for facilities management tasks beyond floor cleaning. These include the T1 toilet-cleaning robot and humanoid robots built using its proprietary AI model, Griffin Alpha.\nThe company designs and engineers its robots in Singapore, and operates research and development centres in Singapore, Seoul and Suzhou.\n“Physical AI is where software meets the real world, and Freudenberg’s backing lets us go all in on smarter robots, a wider range and faster growth,” said Dylan Ng, chief executive of LionsBot.\nLionsBot previously raised $17 million in a Series A round in January 2023, led by TransLink Capital, which invested $7 million. Other investors included SuperSteam Asia Pacific, Freny Firoze Irani and the company’s founders. The round valued LionsBot at $80 million before the investment. It subsequently raised $21.4 million in a Series B1 round in April 2025.\nBlack Kite Capital, SG Growth. Capital (then EDBI), Reiwag Singapore, Sabre Ventures, SEA Frontier Fund, and Taycan Investments are also among its investors.\nPrinted by Unregistered user on Fri, 18 Dec 2026 06:19:06 GMT\nThis is your last free story for the month. Register to continue reading our content"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "LionsBot raised $84.4M to expand from floor scrubbers into toilet-cleaning robots and humanoids",
+    "threads_post": "LionsBot already has over 8,000 autonomous cleaning robots working in spots like IKEA, Frankfurt Airport, and the NHS.\n\nNow the Singapore startup just raised an $84.4M Series B2 round to go beyond floor scrubbers. Through its subsidiary Griffin Labs, it is building the T1 toilet-cleaning robot and humanoid robots run on its Griffin Alpha AI model.\n\nWould you trust a humanoid robot to clean public bathrooms, or stick to human staff?",
+    "x_post": "LionsBot has over 8,000 cleaning robots deployed across 40 countries.\n\nNow it just raised $84.4M to build toilet-cleaning robots and humanoids powered by its own AI model.\n\nWould you trust a humanoid robot to clean public bathrooms?",
+    "instagram_caption": "LionsBot already has over 8,000 autonomous cleaning robots working in places like IKEA, Carrefour, Frankfurt Airport, and the NHS across 40+ countries.\n\nNow the Singapore robotics maker just raised an $84.4 million Series B2 round, backed by Germany’s Freudenberg Group.\n\nThe company plans to use the new cash to expand into physical AI through its subsidiary Griffin Labs. That includes developing the T1 toilet-cleaning robot and humanoids powered by its proprietary Griffin Alpha model, moving past traditional floor scrubbers and sweepers.\n\nR&D is run across Singapore, Seoul, and Suzhou.\n\nWould you trust a humanoid robot to clean public bathrooms, or stick to human staff?\n\n#robotics #artificialintelligence #humanoid #robots #tech",
+    "question": "Would you trust a humanoid robot to clean public bathrooms, or stick to human staff?",
+    "topic_tag": "Robotics",
+    "footage_query": "LionsBot R5 autonomous floor scrubber",
+    "broll_query": "cleaning robot airport",
+    "facts": [
+      "LionsBot has deployed over 8,000 cleaning robots across 40+ countries.",
+      "Raised $84.4M in Series B2 funding with Germany's Freudenberg Group.",
+      "Griffin Labs is developing toilet-cleaning robots and humanoids using Griffin Alpha AI."
+    ],
+    "slides": [
+      {
+        "title": "From floor scrubbers to humanoids",
+        "text": "LionsBot raised $84.4 million in fresh capital to push into physical AI, backed by Germany's Freudenberg Group."
+      },
+      {
+        "title": "Over 8,000 robots deployed",
+        "text": "Founded in 2018 in Singapore, the company already serves IKEA, Carrefour, Frankfurt Airport, and the UK's NHS."
+      },
+      {
+        "title": "Targeting toilets with physical AI",
+        "text": "Subsidiary Griffin Labs is building the T1 toilet-cleaning robot and humanoids using its proprietary Griffin Alpha model."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear financial and product details directly reported by source.",
+    "facts_used": [
+      "Singapore-based LionsBot raised an $84.4 million Series B2 round with Germany's Freudenberg Group joining as an investor",
+      "LionsBot has deployed more than 8,000 robots across over 40 countries",
+      "Customers include IKEA, Carrefour, the UK's National Health Service and Frankfurt Airport",
+      "Expanding into physical AI through subsidiary Griffin Labs",
+      "Griffin Labs develops the T1 toilet-cleaning robot and humanoid robots built using Griffin Alpha model",
+      "R&D centres located in Singapore, Seoul and Suzhou"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All funding numbers and deployment metrics are directly taken from LionsBot statements in DealStreetAsia.",
+    "card": {
+      "category": "Business",
+      "headline": "LionsBot raises $84.4M to build toilet robots and humanoids",
+      "highlight": "toilet robots and humanoids",
+      "number": {
+        "value": "8,000",
+        "caption": "autonomous cleaning robots deployed across 40+ countries",
+        "footnote": "Company-reported"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.dealstreetasia.com/uploads/2023/01/LionsBot.jpg?fit=1422,884",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/64003c9700b53b7d-singapore-based-lionsbot-which-makes-autonomous-cl-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
