@@ -1,0 +1,137 @@
+{
+  "id": "cb63705f5c9dfe1a",
+  "status": "held",
+  "created_at": "2026-12-18T11:03:14+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+    "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+    "published": "2026-12-18T10:39:24+00:00",
+    "text": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. According to Perplexity , the agents write and test code inside the user's own environment. Diffs, reviews, and pull requests all live in one place. The agents themselves run in Perplexity's cloud, while their tools run on connected machines such as a Mac, a dev box, or a GPU server. On a server that stays on, tasks run to completion even after the laptop lid is closed.\nUsers can mix models from Anthropic, OpenAI, Google, and xAI with open-weight models, using one to plan, another to build, and a third to review the diff. Tasks start from the Mac app, the web, or the command line and can be tracked from a phone, Slack, or GitHub. Perplexity picks up existing AGENTS.md and CLAUDE.md files and connects to tools including Linear, Sentry, and Vercel. Persistent agents can also take on roles like code reviewer or release manager.\nPerplexity for Engineering is included in the Pro, Max, Enterprise Pro, and Enterprise Max plans. Engineering tasks count against the same usage allowance as Perplexity Computer , the agent system the company launched in February. The move pushes Perplexity further from its core AI search business and into an already crowded coding market. The company recently introduced Personal Computer , an always-on agent, and in November launched Teammates, persistent agents for ongoing work. Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.13,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Perplexity's new coding agents let you use models from Anthropic, OpenAI, and Google.",
+    "threads_post": "Perplexity is moving into the coding market with agents that let you use models from Anthropic, OpenAI, and Google.\n\nYou can use one model to plan, another to build, and a third to review the code. The agents run in the cloud, but the tools work directly on your Mac or GPU server. Tasks on a server even keep running after you close your laptop.\n\nWould you trust an AI agent to manage your pull requests?",
+    "x_post": "Perplexity’s new coding agents let you use models from Anthropic, OpenAI, and Google.\n\nUse one model to plan and another to build. It runs on your Mac or server and keeps working even when your laptop is closed.\n\nWould you trust AI to manage your pull requests?",
+    "instagram_caption": "One model plans, another builds, and a third reviews the code. \n\nPerplexity for Engineering is a new set of agents that uses models from Anthropic, OpenAI, Google, and xAI. While the agents live in the cloud, they connect to your own Mac, dev box, or GPU server to write and test code in your environment.\n\nThe system handles diffs, reviews, and pull requests in one place. On a server that stays on, tasks run to completion even after the laptop lid is closed. \n\nIt is included in Pro and Max plans, using the same allowance as Perplexity Computer. \n\nIs a model-agnostic agent better than using one ecosystem like Claude Code?\n\n#ai #coding #software #perplexity #dev",
+    "question": "Is a model-agnostic agent better than using one ecosystem like Claude Code?",
+    "topic_tag": "AI agents",
+    "footage_query": "Perplexity for Engineering coding agents demo",
+    "broll_query": "programmer typing on macbook",
+    "facts": [
+      "Users can mix models from Anthropic, OpenAI, Google, and xAI for a single task.",
+      "Agents run in the cloud while tools run on a connected Mac, dev box, or GPU server.",
+      "Tasks on a server run to completion even after the laptop lid is closed.",
+      "The system connects to tools like Linear, Sentry, and Vercel for pull requests."
+    ],
+    "slides": [
+      {
+        "title": "Mix and match AI models",
+        "text": "Perplexity for Engineering lets you use Anthropic to plan, OpenAI to build, and open-weight models to review code."
+      },
+      {
+        "title": "Works in your environment",
+        "text": "The agents live in Perplexity's cloud, but they run tools directly on your Mac, dev box, or GPU server."
+      },
+      {
+        "title": "Never stops working",
+        "text": "If you use an always-on server, your coding tasks will finish even after you close your laptop lid."
+      },
+      {
+        "title": "Integrated workflow",
+        "text": "Diffs, reviews, and pull requests live in one place, with connections to Linear, Sentry, and Vercel."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text provides specific names, plan details, and technical architecture.",
+    "facts_used": [
+      "Perplexity is launching 'Perplexity for Engineering,' a set of coding agents",
+      "Users can mix models from Anthropic, OpenAI, Google, and xAI",
+      "using one to plan, another to build, and a third to review the diff",
+      "agents themselves run in Perplexity's cloud, while their tools run on connected machines",
+      "tasks run to completion even after the laptop lid is closed",
+      "included in the Pro, Max, Enterprise Pro, and Enterprise Max plans"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source text is dated Dec 18, 2026. This is a future-dated scenario; ensure the publication date context is handled as a current event for the audience.",
+    "card": {
+      "category": "Tools",
+      "headline": "Perplexity launches model-agnostic coding agents",
+      "highlight": "model-agnostic coding agents",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Threads post claims you can use models from Anthropic, OpenAI, and Google (omits xAI and open-weight models mentioned in the source).",
+      "X post claims you can use models from Anthropic, OpenAI, and Google (omits xAI and open-weight models mentioned in the source).",
+      "Slide 1 claims Perplexity for Engineering lets you use open-weight models specifically to review code (source states users can mix models from Anthropic, OpenAI, Google, and xAI with open-weight model"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Threads post claims you can use models from Anthropic, OpenAI, and Google (omits xAI and open-weight models mentioned in the source).",
+    "Fact-check: not in the source: X post claims you can use models from Anthropic, OpenAI, and Google (omits xAI and open-weight models mentioned in the source).",
+    "Fact-check: not in the source: Slide 1 claims Perplexity for Engineering lets you use open-weight models specifically to review code (source states users can mix models from Anthropic, OpenAI, Google, and xAI with open-weight model"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 82 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

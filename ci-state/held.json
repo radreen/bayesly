@@ -2068,5 +2068,26 @@
     ],
     "held_at": "2026-12-18T10:21:21+00:00",
     "message_id": 718
+  },
+  "cb63705f5c9dfe1a": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/cb63705f5c9dfe1a-perplexity-wades-into-the-ai-coding-wars-with-mode.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Threads post claims you can use models from Anthropic, OpenAI, and Google (omits xAI and open-weight models mentioned in the source).",
+      "lint: Fact-check: not in the source: X post claims you can use models from Anthropic, OpenAI, and Google (omits xAI and open-weight models mentioned in the source).",
+      "lint: Fact-check: not in the source: Slide 1 claims Perplexity for Engineering lets you use open-weight models specifically to review code (source states users can mix models from Anthropic, OpenAI, Google, and xAI with open-weight model"
+    ],
+    "held_at": "2026-12-18T11:03:38+00:00",
+    "message_id": 721
+  },
+  "a22f0b7c0f1dfa7c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/a22f0b7c0f1dfa7c-micron-beats-on-earnings-as-revenue-more-than-quad.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The company says its data center business alone brought in $20.9 billion this quarter (source states Mehrotra said revenue from the data center business reached $20.9 billion, or 33% of total sales, w",
+      "lint: Fact-check: not in the source: Micron's data center sales reached $20.9 billion this quarter (source states revenue reached $20.9 billion, or 33% of total sales, without specifying 'this quarter')."
+    ],
+    "held_at": "2026-12-18T11:03:46+00:00",
+    "message_id": 722
   }
 }
