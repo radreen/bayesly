@@ -1970,5 +1970,13 @@
   "e315e76ed9fd202d": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/e315e76ed9fd202d-meta-s-new-voice-model-keeps-talking-while-a-text.json",
     "drafted_at": "2026-12-18T11:17:30+00:00"
+  },
+  "7e95224e1d951b34": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-18T13:02:26+00:00"
+  },
+  "dc02f8c9c1fd1f29": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/dc02f8c9c1fd1f29-mistral-5-flash-scores-40-on-the-intelligence-inde.json",
+    "drafted_at": "2026-12-18T13:04:02+00:00"
   }
 }
