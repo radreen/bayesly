@@ -58,5 +58,10 @@
     "query": "Inkling Interaction AI demo",
     "subject": "Inkling Interaction can build a 3D model, a web page, and a chart at once while talking to you in real time.",
     "at": "2026-12-18T00:34:33+00:00"
+  },
+  "f1e934b3ab8e01b4": {
+    "query": "Perplexity for Engineering demo",
+    "subject": "Perplexity launched a coding agent that lets developers switch AI models mid-task and keeps working when the laptop closes.",
+    "at": "2026-12-18T06:04:13+00:00"
   }
 }

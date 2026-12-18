@@ -2046,5 +2046,17 @@
     ],
     "held_at": "2026-12-17T18:51:33+00:00",
     "message_id": 701
+  },
+  "87c764ee223f35a8": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/87c764ee223f35a8-minervae-training-an-open-source-multilingual-moe.json",
+    "reasons": [
+      "lint: Threads post is 505 chars (> 500).",
+      "lint: Fact-check: not in the source: Threads post claim that English and Italian are used as \"equal\" pivot languages (source states they serve as pivot languages, but does not use the word \"equal\").",
+      "lint: Fact-check: not in the source: Instagram caption claim that English and Italian are treated as \"equal\" pivot languages.",
+      "lint: Fact-check: not in the source: Slides title/text claim that English and Italian are treated as \"equal\" pivot languages."
+    ],
+    "held_at": "2026-12-18T06:04:13+00:00",
+    "message_id": 713
   }
 }

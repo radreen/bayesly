@@ -1938,5 +1938,9 @@
   "f1e934b3ab8e01b4": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.json",
     "drafted_at": "2026-12-18T00:47:21+00:00"
+  },
+  "87c764ee223f35a8": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/87c764ee223f35a8-minervae-training-an-open-source-multilingual-moe.json",
+    "drafted_at": "2026-12-18T06:03:37+00:00"
   }
 }

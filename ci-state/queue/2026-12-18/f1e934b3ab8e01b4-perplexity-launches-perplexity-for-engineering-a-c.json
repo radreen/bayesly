@@ -74,11 +74,23 @@
   "clips": [],
   "clips_credit": "",
   "article_images": [],
-  "page_shot": null,
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
   "slide_media": [
-    null,
-    null,
-    null
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/f1e934b3ab8e01b4-perplexity-launches-perplexity-for-engineering-a-c.page.jpg",
+      "credit": ""
+    }
   ],
   "slide_videos": {},
   "images": [
