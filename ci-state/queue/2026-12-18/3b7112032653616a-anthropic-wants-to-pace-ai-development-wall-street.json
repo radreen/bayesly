@@ -1,0 +1,131 @@
+{
+  "id": "3b7112032653616a",
+  "status": "pending_review",
+  "created_at": "2026-12-18T21:04:29+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "published": "2026-12-18T20:48:26+00:00",
+    "text": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031.\nTheir growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership by pouring hundreds of billions of dollars into computing power for training and research and development and relying increasingly on AI to build more powerful versions of itself.\nIt’s a strategy at odds with Anthropic’s own warnings — and promises — about pacing the frontier. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.\nThe investment theses from JPMorgan and Wells Fargo, both of which worked on Anthropic’s IPO, rely on a self-reinforcing cycle in which Anthropic monetizes its models, reinvests the proceeds into training more capable models, uses those models to accelerate its own AI research, thus widening its competitive lead.\nIt would be an attractive business proposition were the technology in question not something that its own creators warn might kill us all in a few years.\nDue to that inconvenient truth, Anthropic CEO Dario Amodei has called for regulation to pace AI development and recently announced steps to do so himself. The company recently delayed pre-training its next frontier model by at least six weeks and is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research.\nBut Anthropic might soon find itself subject to constraints beyond the ones it voluntarily imposes. California’s recently introduced bill SB 27 would let regulators cap the computing resources devoted to frontier AI development, restrict the internal use of models to accelerate AI, and require companies to dedicate a share of their compute to safety.\nOn Wednesday, a bipartisan group of four state attorneys general sued Anthropic and several of its competitors, seeking to halt the training and release of new AI systems until their safety can be independently established .\nThat kind of a forced slowdown could complicate Wall Street’s calculations.\nWells Fargo, which set a price target of $150 for Anthropic, projected that the company will spend $400 billion annually on compute for training and R&D by 2031 — a tenfold increase in compute over the next five years, with an expectation that roughly 75% of that allocation will go towards training and R&D. Anthropic has said it plans to spend $900 billion on compute and AI infrastructure.\nThe analysts there “see the long-term bull case for Anthropic predicated upon widening the capability gap versus the competitive set, both open and closed models,” which Wells Fargo expects will help it get to free cashflow positive by 2029.\nJPMorgan set its price target even higher at $175. The bank estimates Anthropic will allocate about 80% of its compute to training this year and expects that proportion to remain high so the company can “maintain its leadership at the frontier.”\nThis focus on training and R&D is, of course, to encourage Anthropic to keep pushing the frontier and taking the lead, with no mention of the risks that might entail. But the speed at which Anthropic can churn out frontier models is clearly a selling point for the bank.\nJPMorgan’s analysts noted that models from OpenAI and Google DeepMind got close to overtaking Anthropic’s this fall.\n“However, the more telling data point is that Anthropic’s next frontier release followed within 15 and 12 days [of its competitors’ releases], respectively, with subsequent evaluations putting it back in front,” the note reads.\nIn other words, Wall Street rewards the speed at which Anthropic can develop and release increasingly powerful models. That speed is exactly what has so many safety researchers so worried.\nPerhaps the most eyebrow-raising example of that disconnect is JPMorgan’s apparent enthusiasm for what it calls “a research flywheel in which Claude increasingly helps build its successors.”\nThe bank cites a recent report from independent AI evaluator METR that found evidence suggesting Anthropic’s rate of capability progress roughly doubled, with over 90% of contributions to Anthropic’s codebase in September written by Claude. The irony is that METR published this research to demonstrate how rapidly potentially dangerous AI capabilities might emerge. JPMorgan, meanwhile, uses it as evidence of Anthropic’s ability to keep its competitive edge.\nThe analysts are alluding to a process called recursive self-improvement (RSI). It’s a process in which AI is able to develop subsequent iterations of itself, something that many safety experts warn will be a harbinger of a time when humans no longer have control over these powerful systems, in part because they’re advancing faster than humans can keep up.\nSam Marks, who leads Anthropic’s scalable oversight team, explained how that dynamic is already playing out in the labs in a recent essay advocating for restrictions on the resources needed to advance capabilities.\n“We were training and deploying models in agentic settings while nearly all of our alignment training was conducted in the context of simple chat interactions,” Marks wrote.\nHe also noted that Anthropic was producing reinforcement learning environments faster than safety systems could vet them, with reward hacks and misconfigurations emerging faster than researchers could fix them.\nAnthropic has acknowledged the financial risks associated with slowing down in its IPO prospectus, warning investors that safety measures might increase and hit the company’s bottom line as models grow more capable, potentially compromising revenue growth and its coveted spot at the top of the AI food chain.\nThe question is how much of that risk Wall Street has priced in. Based on the initiation of coverage from Wells Fargo and JPMorgan, it seems like not much.\nAnalysts from neither bank could not be reached for comment.\nThat said, industry-wide restrictions could allow Anthropic to keep its lead while slowing the pace of AI development. But if competitors, including open-weight model developers, don’t need to slow down until they close the gap, Anthropic’s ability to command a premium for its AI could slip.\nAn Anthropic spokesperson told TechCrunch there’s still plenty of growth at the enterprise level for existing models, pointing to the fact that Anthropic’s stock price jumped around 15% after Amodei announced Anthropic’s decision to delay pre-training of its next model. Of course, correlation does not equal causation.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nA new kind of cyberattack is targeting coding agents Russell Brandom\nOracle said it immediately sold Microsoft’s abandoned GPUs Julie Bort\nPerplexity raises at $35B valuation with participation from Nvidia Russell Brandom\nOpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams Sarah Perez\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library Sarah Perez\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ Connie Loizos"
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic could reach $1 trillion in annual revenue by 2031, according to Wall Street analysts.",
+    "threads_post": "Wall Street analysts think Anthropic could hit $1 trillion in annual revenue by 2031. To get there, the company plans to spend $900 billion on compute and AI infrastructure. Claude contributed over 90% of contributions to Anthropic's codebase this September. But state lawsuits and safety delays could slow that pace.\n\nShould AI labs prioritize safety or the $1 trillion race?",
+    "x_post": "Wall Street thinks Anthropic could hit $1 trillion in annual revenue by 2031.\n\nTo get there, Wells Fargo projected the company will spend $400 billion annually on compute by 2031. Claude contributed to over 90% of Anthropic's codebase.\n\nSafety first or a $1 trillion race?",
+    "instagram_caption": "Anthropic could reach $1 trillion in annual revenue by 2031, according to JPMorgan and Wells Fargo. To reach that goal, the company plans to spend $900 billion on compute and AI infrastructure.\n\nClaude is part of a research flywheel in which it helps build its successors. In September, over 90% of contributions to Anthropic’s codebase were written by Claude. While analysts want speed, Anthropic recently delayed pre-training its next frontier model. Now, four state attorneys general are suing to halt the training and release of new AI systems until safety is proven.\n\nCan AI safety and trillion-dollar growth happen at the same time?\n\n#anthropic #claude #ai #techinvesting #siliconvalley",
+    "question": "Should AI growth be capped by law, or should the market decide?",
+    "topic_tag": "Anthropic",
+    "footage_query": "Claude AI coding interface",
+    "broll_query": "data center servers",
+    "facts": [
+      "Analysts project Anthropic could hit $1 trillion in annual revenue by 2031.",
+      "Anthropic plans to spend $900 billion on compute and AI infrastructure.",
+      "Claude contributed to over 90% of Anthropic's codebase this September.",
+      "Four state attorneys general are suing to halt the release of new AI systems."
+    ],
+    "slides": [
+      {
+        "title": "The $1 Trillion AI Bet",
+        "text": "Wall Street analysts project Anthropic could reach $1 trillion in annual revenue by 2031."
+      },
+      {
+        "title": "AI Building Itself",
+        "text": "Over 90% of contributions to Anthropic's codebase in September were written by Claude, while METR found evidence that the company's rate of capability progress roughly doubled."
+      },
+      {
+        "title": "A $900 Billion Bill",
+        "text": "Anthropic has said it plans to spend $900 billion on compute and AI infrastructure to maintain its lead."
+      },
+      {
+        "title": "The Safety Slowdown",
+        "text": "Attorneys general from four states are suing to stop the training and release of new AI systems until safety is independently established."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Based on detailed analyst reports and specific company data points.",
+    "facts_used": [
+      "generate more than $1 trillion in annual revenue by 2031",
+      "Anthropic has said it plans to spend $900 billion on compute and AI infrastructure",
+      "over 90% of contributions to Anthropic’s codebase in September written by Claude",
+      "delayed pre-training its next frontier model by at least six weeks",
+      "four state attorneys general sued Anthropic... seeking to halt the training and release of new AI systems",
+      "Wells Fargo, which set a price target of $150 for Anthropic, projected that the company will spend $400 billion annually on compute for training and R&D by 2031"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The $1 trillion figure is an analyst projection from JPMorgan and Wells Fargo, not a company claim.",
+    "card": {
+      "category": "Business",
+      "headline": "Claude wrote 90% of Anthropic's internal code this September",
+      "highlight": "90% of Anthropic's internal code",
+      "number": {
+        "value": "90%",
+        "caption": "Of codebase contributions in September were written by Claude.",
+        "footnote": "Independent evaluator METR"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/3b7112032653616a-anthropic-wants-to-pace-ai-development-wall-street-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
