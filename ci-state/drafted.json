@@ -2002,5 +2002,13 @@
   "81712eebd4430177": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/81712eebd4430177-gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-th.json",
     "drafted_at": "2026-12-18T17:47:44+00:00"
+  },
+  "fa4b8a96533ec258": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-18T18:16:45+00:00"
+  },
+  "2ab9f1b8042b155e": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2ab9f1b8042b155e-chocolate-beer-and-auto-parts-once-fueled-this-cor.json",
+    "drafted_at": "2026-12-18T18:17:23+00:00"
   }
 }
