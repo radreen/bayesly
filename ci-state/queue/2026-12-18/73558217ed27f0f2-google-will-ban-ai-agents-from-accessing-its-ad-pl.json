@@ -1,0 +1,132 @@
+{
+  "id": "73558217ed27f0f2",
+  "status": "published",
+  "created_at": "2026-12-18T09:09:36+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+    "published": "2026-12-18T08:55:23+00:00",
+    "text": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. The Google Ad Manager team says the company is updating the \"Prohibited Activities\" section of its Platform Program Policies . Under the new rules, users will need explicit permission to use autonomous browsers, AI agents, or similar tools. The ban covers any automated access used to read or modify accounts, campaigns, or ad data across Google's platform products.\nGoogle says the change is intended to protect its advertising ecosystem from malicious activity and keep its platforms secure, auditable, and stable. Anyone currently using third-party AI agents, cloud-based virtual machines, or custom scripts to interact with Google Ad Manager's web interface will need to change their workflows. For automated access, Google recommends using the official APIs for Google Marketing Platform and Google Ad Manager or other authorized integrations.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google will ban unauthorized AI agents and autonomous browsers from its ad platforms starting in January 2027.",
+    "threads_post": "Google is banning unauthorized AI agents from its ad platforms in January 2027. \n\nUsers will need explicit permission to use autonomous browsers or agents to read or modify campaign data. The ban affects custom scripts and third-party tools used in Google Ad Manager. Google says the move is meant to keep the ecosystem secure, auditable, and stable. \n\nIs this a necessary security move or just Google protecting its data?",
+    "x_post": "Google will ban AI agents from its ad platforms starting January 2027.\n\nUnless you have explicit permission, autonomous browsers cannot touch campaign data or accounts. Google claims it is for platform security.\n\nSecurity win or anti-competitive?",
+    "instagram_caption": "Google is locking down its ad platforms. Starting in January 2027, the company will prohibit AI agents and autonomous browsers from accessing its advertising tools without explicit permission. \n\nThe ban covers any automated access used to read or modify accounts, campaigns, or ad data. Google says the change is intended to protect its ecosystem from malicious activity and keep the platform stable. Anyone currently using third-party AI agents or custom scripts for Google Ad Manager will need to switch to official APIs.\n\nShould platforms be allowed to block third-party AI agents, or does this limit innovation?\n\n#google #aiagents #adtech #techpolicy #digitalmarketing",
+    "question": "Should platforms be allowed to block AI agents, or does this limit innovation?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "digital advertising code",
+    "facts": [
+      "Google bans unauthorized AI agents from ad platforms in January 2027.",
+      "Users need explicit permission to use autonomous browsers for ad data.",
+      "The ban covers reading or modifying campaigns and account data.",
+      "Google says the change protects against malicious activity and ensures stability."
+    ],
+    "slides": [
+      {
+        "title": "Google bans AI ad agents",
+        "text": "Starting January 2027, you cannot use unauthorized AI agents to manage Google ads or access account data."
+      },
+      {
+        "title": "Permission required",
+        "text": "Users must get explicit permission to use autonomous browsers or scripts for reading and modifying campaigns."
+      },
+      {
+        "title": "Why now?",
+        "text": "Google says the move protects the ecosystem from malicious activity and keeps platforms stable and auditable."
+      },
+      {
+        "title": "What happens next?",
+        "text": "Third-party agents and custom scripts will be blocked. Google recommends using their official APIs instead."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific dates, names of platforms, and clear policy changes.",
+    "facts_used": [
+      "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission.",
+      "Under the new rules, users will need explicit permission to use autonomous browsers, AI agents, or similar tools.",
+      "The ban covers any automated access used to read or modify accounts, campaigns, or ad data across Google's platform products.",
+      "Google says the change is intended to protect its advertising ecosystem from malicious activity and keep its platforms secure, auditable, and stable."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions Google Ad Manager and Google Marketing Platform specifically; ensure the posts reflect that this is an ad-tech policy change, not a general search ban.",
+    "card": {
+      "category": "Policy",
+      "headline": "Google to ban unauthorized AI agents from ad platforms",
+      "highlight": "ban unauthorized AI agents",
+      "number": {
+        "value": "2027",
+        "caption": "The year the new \"Prohibited Activities\" policy begins",
+        "footnote": "Google Ad Manager team statement"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/73558217ed27f0f2-google-will-ban-ai-agents-from-accessing-its-ad-pl-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 81 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
