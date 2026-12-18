@@ -2010,5 +2010,13 @@
   "2ab9f1b8042b155e": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/2ab9f1b8042b155e-chocolate-beer-and-auto-parts-once-fueled-this-cor.json",
     "drafted_at": "2026-12-18T18:17:23+00:00"
+  },
+  "2229bf4ae61bfef8": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-18T18:46:50+00:00"
+  },
+  "9ebd4ebf6334736a": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi.json",
+    "drafted_at": "2026-12-18T18:48:49+00:00"
   }
 }

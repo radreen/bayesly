@@ -1,0 +1,105 @@
+{
+  "id": "9ebd4ebf6334736a",
+  "status": "pending_review",
+  "created_at": "2026-12-18T18:48:49+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+    "title": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns (Reuters)",
+    "published": "2026-12-18T18:21:11+00:00",
+    "text": "Reuters : The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns — WASHINGTON - The US Commerce Department has added 47 entities in China and other countries, including Megaspeed Indonesia …"
+  },
+  "score": 0.78,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The US blacklisted 47 entities over concerns they are diverting restricted chips.",
+    "threads_post": "The US Commerce Department just blacklisted 47 entities to stop them from getting restricted chips.\n\nOfficials added companies in China and other countries like Megaspeed Indonesia to the trade blacklist. The goal is to stop chip diversion—the unauthorized rerouting of hardware.\n\nWill trade blacklists actually stop the flow of high-end chips?",
+    "x_post": "The US just blacklisted 47 entities over chip diversion concerns.\n\nThe Commerce Department added groups in China and Indonesia to its trade restricted list.\n\nWill these trade blocks actually stop the flow of high-end chips?",
+    "instagram_caption": "The US just blacklisted 47 entities over fears they are secretly diverting restricted chips.\n\nThe Commerce Department added companies from China and other countries like Megaspeed Indonesia to its trade blacklist. This move aims to tighten controls on where advanced tech ends up.\n\nWill trade blacklists actually stop the flow of high-end chips?\n\n#policy #chips #semiconductors #tech #trade",
+    "question": "Will trade blacklists actually stop the flow of high-end chips?",
+    "topic_tag": "Chips",
+    "footage_query": "US Department of Commerce building",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "US Commerce Department blacklisted 47 entities",
+      "Megaspeed Indonesia is among the blacklisted groups",
+      "The list targets entities in China and other countries",
+      "The move addresses concerns about chip diversion"
+    ],
+    "slides": [
+      {
+        "title": "47 companies blacklisted",
+        "text": "The US Commerce Department added 47 entities to its trade blacklist over concerns they are diverting restricted chips."
+      },
+      {
+        "title": "Global reach",
+        "text": "The list includes entities in China and other countries, specifically naming Megaspeed Indonesia."
+      },
+      {
+        "title": "Why it matters",
+        "text": "The move targets groups the US believes are involved in diverting chips across borders."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text provides the exact number of entities and specific names used.",
+    "facts_used": [
+      "The US Commerce Department has added 47 entities in China and other countries... to its trade blacklist",
+      "including Megaspeed Indonesia",
+      "over chip diversion concerns"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Megaspeed Indonesia was highlighted by Reuters as a key entity on the new list.",
+    "card": {
+      "category": "Policy",
+      "headline": "US blacklists 47 entities over chip diversion",
+      "highlight": "47 entities",
+      "number": {
+        "value": "47",
+        "caption": "entities added to the US trade blacklist",
+        "footnote": "US Commerce Department"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-18/9ebd4ebf6334736a-the-us-commerce-department-adds-47-entities-in-chi-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 78 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

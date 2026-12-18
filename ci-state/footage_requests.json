@@ -1,14 +1,4 @@
 {
-  "f2ed856374e3d48e": {
-    "query": "robotic arm operating equipment",
-    "subject": "Anthropic and Arm are building a safety standard for AI to control physical hardware.",
-    "at": "2026-12-16T16:57:07+00:00"
-  },
-  "0418693892c96973": {
-    "query": "Google Gemini search interface",
-    "subject": "Google is paying $1 billion to settle claims it pushed Gemini on children under 13.",
-    "at": "2026-12-16T18:18:02+00:00"
-  },
   "2d79099b0e6d4e9f": {
     "query": "Google Gemini app interface",
     "subject": "Google executives told staff to go \"hardcore\" with AI for kids, calling their old strategy too much of a \"boy scout.\"",
@@ -68,5 +58,10 @@
     "query": "Google Gemini Helium live demo",
     "subject": "Google announces Gemini Helium, a speed and efficiency model that completes coding up to two times faster than Gemini Hydrogen.",
     "at": "2026-12-18T16:34:21+00:00"
+  },
+  "9ebd4ebf6334736a": {
+    "query": "US Department of Commerce building",
+    "subject": "The US blacklisted 47 entities over concerns they are diverting restricted chips.",
+    "at": "2026-12-18T18:49:52+00:00"
   }
 }
