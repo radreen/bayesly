@@ -1,29 +1,4 @@
 {
-  "2d79099b0e6d4e9f": {
-    "query": "Google Gemini app interface",
-    "subject": "Google executives told staff to go \"hardcore\" with AI for kids, calling their old strategy too much of a \"boy scout.\"",
-    "at": "2026-12-17T05:32:53+00:00"
-  },
-  "c72a22ae8aa7f90c": {
-    "query": "Nvidia Blackwell Ultra chip",
-    "subject": "A $1.2 billion smuggling network funneled banned Nvidia Blackwell Ultra chips to China via Taiwan.",
-    "at": "2026-12-17T10:33:58+00:00"
-  },
-  "4a4fa36f30fba87d": {
-    "query": "Nvidia chip production line",
-    "subject": "Howard Lutnick reportedly barred government officials from contacting Nvidia without approval.",
-    "at": "2026-12-17T11:18:21+00:00"
-  },
-  "376bb2c0d73c5fc1": {
-    "query": "UC Berkeley Autolab robot arms",
-    "subject": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation.",
-    "at": "2026-12-17T11:52:19+00:00"
-  },
-  "2c57eeb72e342099": {
-    "query": "Signal app messaging",
-    "subject": "Signal’s president warns AI agents could end private messaging within two years.",
-    "at": "2026-12-17T15:09:24+00:00"
-  },
   "2c1440efaab00c96": {
     "query": "Physical Intelligence pi1 robot demo",
     "subject": "Physical Intelligence trained its new π1 robotic model to handle tasks for nearly seven minutes in internal tests.",
@@ -78,5 +53,10 @@
     "query": "Meta Muse Glimmer 1.5 local inference",
     "subject": "Meta's new Muse Glimmer 1.5 fits on a MacBook and beats GPT-6 Luna at coding benchmarks.",
     "at": "2026-12-18T21:49:05+00:00"
+  },
+  "986030cf3fd3ac22": {
+    "query": "Axa CEO Thomas Buberl interview",
+    "subject": "Axa’s CEO says Chinese AI models may become unavoidable and could increase worker demand.",
+    "at": "2026-12-19T18:06:33+00:00"
   }
 }

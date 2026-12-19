@@ -1,0 +1,100 @@
+{
+  "id": "986030cf3fd3ac22",
+  "status": "pending_review",
+  "created_at": "2026-12-19T18:05:59+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
+    "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+    "published": "2026-12-19T15:40:02+00:00",
+    "text": "Lee Harris / Financial Times : Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become “unavoidable”, and more — Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers"
+  },
+  "score": 0.77,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Axa’s CEO says Chinese AI models may become unavoidable and could increase worker demand.",
+    "threads_post": "Chinese AI models may soon be unavoidable for the insurance industry. \n\nAxa CEO Thomas Buberl signals openness to using the tech. He also argues that the technology could increase rather than reduce demand for workers in the insurance sector.\n\nDo you think AI will create more jobs than it destroys?",
+    "x_post": "Axa’s CEO says Chinese AI models may become “unavoidable.”\n\nThomas Buberl argues that the technology could increase rather than reduce demand for workers.\n\nDo you think AI will create more jobs than it destroys?",
+    "instagram_caption": "Axa’s CEO says Chinese AI models may become \"unavoidable.\"\n\nThomas Buberl discusses AI's impact on his insurance company and the insurance industry. He also argues that AI could increase rather than reduce demand for workers.\n\nWould you trust an insurance company running on Chinese AI models?\n\n#ai #insurance #business #tech #axa",
+    "question": "Do you think AI will create more jobs than it destroys?",
+    "topic_tag": "AI",
+    "footage_query": "Axa CEO Thomas Buberl interview",
+    "broll_query": "corporate insurance office",
+    "facts": [
+      "Axa CEO Thomas Buberl says Chinese AI models may become unavoidable.",
+      "Buberl claims AI could increase demand for workers instead of reducing it.",
+      "The CEO signals openness to using Chinese models for the insurance giant."
+    ],
+    "slides": [
+      {
+        "title": "Chinese AI is 'unavoidable'",
+        "text": "Axa CEO Thomas Buberl says Chinese AI models may become \"unavoidable\" for his insurance company and the insurance industry."
+      },
+      {
+        "title": "A boost for hiring?",
+        "text": "Buberl argues that the technology could increase rather than reduce demand for workers."
+      },
+      {
+        "title": "Open to new models",
+        "text": "Thomas Buberl signals openness to Chinese models."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source is a brief summary of a longer Q&A interview.",
+    "facts_used": [
+      "using Chinese models may become “unavoidable”",
+      "technology could increase rather than reduce demand for workers",
+      "Thomas Buberl signals openness to Chinese models",
+      "Axa CEO Thomas Buberl"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a summary of an FT interview; the specific reasons why Chinese models are unavoidable are likely in the full text but not this snippet.",
+    "card": {
+      "category": "Business",
+      "headline": "Axa CEO: Chinese AI models may be unavoidable",
+      "highlight": "Chinese AI models",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/986030cf3fd3ac22-q-a-with-axa-ceo-thomas-buberl-on-ai-s-impact-on-h-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
