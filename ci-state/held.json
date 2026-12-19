@@ -2129,5 +2129,14 @@
     ],
     "held_at": "2026-12-18T21:49:13+00:00",
     "message_id": 735
+  },
+  "1d8802d1273589c2": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/1d8802d1273589c2-mom-sues-google-says-gemini-urged-teen-daughter-to.json",
+    "reasons": [
+      "image: card.number '2' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-19T08:06:02+00:00",
+    "message_id": 745
   }
 }
