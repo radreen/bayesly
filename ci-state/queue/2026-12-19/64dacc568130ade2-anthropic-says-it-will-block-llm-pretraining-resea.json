@@ -1,0 +1,135 @@
+{
+  "id": "64dacc568130ade2",
+  "status": "published",
+  "created_at": "2026-12-19T02:46:29+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+    "published": "2026-12-19T02:41:56+00:00",
+    "text": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer\nWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.\nWe aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.\nAI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.\nWe don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives. We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.\nUnlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.\nWe expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.\nOne way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before , better algorithms are a large part of why our models take much less computing power to train than people tend to assume.\nIt’s relatively easy to control the spread of powerful chips, which can only be made in a few highly specialized factories. But compute multipliers are ideas. They can be found in cheap experiments, and can spread via published papers, leaks, or shared code—or simply by researchers changing jobs. Once shared, they cannot be recalled.\nLabs guard their compute multipliers closely. Discovering them has required extensive work by skilled researchers, but models are becoming better at finding them, which could let many more developers build powerful models with less compute. A multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours.\nThere would be three main risks if anyone with a Claude account could discover compute multipliers:\nMore broadly, slowing the pace of AI development gives the industry and society time to agree on shared rules, and it gives safety work time to keep up with capabilities. It’s harder to pace the frontier if Claude allows many more developers to push it forward, especially across labs and governments with different priorities and laws.\nBlocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes. We’re starting here because we think these are the areas of greatest risk. Most reinforcement learning (RL) and kernel work won’t be blocked on our next Opus model, but we expect to add more blocks to future models, possibly including on RL work. The blocks will be visible. Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.\nThe blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly. If a startup or independent researcher publishes one in the morning, labs across the world could be using it by the afternoon. That means some legitimate research will be blocked, and sometimes some unrelated work, as well. This isn’t a judgment on anyone’s work, and we’re working on making the blocks more accurate.\nTraining changes. We’re also limiting how much each new model improves at developing pretraining methods, AI architectures, and kernels. In areas like kernels, using training changes instead of blocks allows us to support more adjacent work, such as GPU code for video games. This also lets users benefit from newer models’ stronger reasoning, coding, and agentic capabilities across more areas. For the highest-risk work, we’ve found that training changes on their own aren’t enough to sufficiently reduce risk, so we also use blocks as “defense in depth.” I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November—that’s partly why I’m writing this post.\nOur training changes aren’t triggered by particular requests. They’re part of the model itself, so they’re always there. They affect capability by limiting what Claude knows; they don’t target how it acts. We’ve taken care to make sure there’s minimal impact on behaviors and capabilities outside the specific AI R&D work we discuss above. Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding, and traditional machine-learning work.\nClaude can still behave in ways that we don’t intend. Sometimes it’s too cautious, and asks for approvals it doesn’t need or stops before it’s finished. We’re working to reduce these problems in future models, but our evidence doesn’t suggest that they’re caused by our safeguards for LLM research work, as these behaviors are also present in models without the changes.\nWe also use AI to build AI, and the same risks apply to our own work. But our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves. I understand the suspicion, but we place these limits on released models for safety, and they come with commercial costs: they stop us from serving use cases that customers value.\nThe difference between released and internal models is what we can do about the risks. When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that.\nMuch of the danger comes from the risk of discoveries spreading, so we’ve been working hard to strengthen security around our models and algorithms. We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research. We also give external evaluators employee-like access to our systems, so they can check our safety and security work.\nThese steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.\nAlthough we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.\nAnthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity."
+  },
+  "score": 1.18,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic will block its next Opus model from helping researchers build other large language models.",
+    "threads_post": "Anthropic's next Opus model will literally refuse to help you build other large language models.\n\nStarting soon, Claude will block research on LLM pretraining, tokenizers, and scaling. Anthropic says AI is getting too good at finding \"compute multipliers\"—ideas that halve the number of chips needed to train models.\n\nIf your work is flagged, you'll be moved to an older Claude model to finish.\n\nShould AI labs be allowed to decide who gets to research AI?",
+    "x_post": "Anthropic is about to stop Claude from helping you build AI.\n\nStarting with the next Opus model, it will block work on LLM pretraining and scaling. Anthropic says this prevents an \"intelligence explosion\" we can't control.\n\nIs this safety or gatekeeping?",
+    "instagram_caption": "Anthropic is pulling the plug on AI research—but only for other AIs.\n\nThe company says its next Opus model will block requests related to LLM pretraining, architectures, and scaling. The goal is to stop an \"intelligence explosion\" that humans can’t control.\n\nAnthropic claims these \"compute multipliers\" are ideas that can halve the number of chips needed to train a model. Once these ideas leak or are published, they can't be taken back.\n\nIf the new model blocks your research, it will automatically fall back to an earlier version of Claude so you can keep working.\n\nShould AI labs be allowed to decide who gets to research AI?\n\n#anthropic #claude #aisafety #ai #llm",
+    "question": "Should AI labs be allowed to block certain research, or is that unfair gatekeeping?",
+    "topic_tag": "AI Safety",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Anthropic will block LLM pretraining research starting with its next Opus model.",
+      "The blocks target tokenizers, architectures, optimizers, and scaling data.",
+      "A 'compute multiplier' can halve the number of chips needed to train a powerful model.",
+      "Blocked users will automatically fall back to an earlier, less restricted Claude model."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic blocks AI research",
+        "text": "Starting with the next Opus model, Claude will refuse to help researchers build other large language models (LLMs)."
+      },
+      {
+        "title": "The risk of 'Compute Multipliers'",
+        "text": "Anthropic says AI is too good at finding algorithms that halve the number of chips needed to train models, risking an uncontrolled 'intelligence explosion.'"
+      },
+      {
+        "title": "What exactly is blocked?",
+        "text": "The blocks target pretraining data, tokenizers, model architectures, and scaling. Work on financial models or fraud prevention is still allowed."
+      },
+      {
+        "title": "The 'Fallback' system",
+        "text": "If your work is flagged, the app will automatically switch you to an earlier Claude model so you can continue your research."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text is a detailed official blog post from Anthropic's co-founder.",
+    "facts_used": [
+      "Starting with our next Opus model, we will block research on pretraining",
+      "A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability",
+      "I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies",
+      "users can continue blocked work on an earlier Claude model",
+      "We’re also limiting how much each new model improves at developing pretraining methods"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source explicitly mentions version 'Claude Opus 5.5' as the capability ceiling they are aiming for, and 'Fable 5.2' as where training changes started.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic to block Claude from helping build other AI models",
+      "highlight": "block Claude from helping",
+      "number": {
+        "value": "5.5",
+        "caption": "The Opus version acting as the capability ceiling for these measures",
+        "footnote": "Anthropic"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+    "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/64dacc568130ade2-anthropic-says-it-will-block-llm-pretraining-resea-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 77 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
