@@ -2138,5 +2138,14 @@
     ],
     "held_at": "2026-12-19T08:06:02+00:00",
     "message_id": 745
+  },
+  "d23bd95d299f47a8": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/d23bd95d299f47a8-gpt-6-3-astra-turns-500-into-a-quindecillion-dolla.json",
+    "reasons": [
+      "image: Some text was too long to fit a slide even after shrinking. Shorten it."
+    ],
+    "held_at": "2026-12-19T09:03:52+00:00",
+    "message_id": 747
   }
 }
