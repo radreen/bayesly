@@ -1,0 +1,108 @@
+{
+  "id": "619063bd7538d628",
+  "status": "published",
+  "created_at": "2026-12-19T08:21:16+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+    "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+    "published": "2026-12-19T07:20:00+00:00",
+    "text": "Clara Murray / Financial Times : Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries — Coders capable of using AI agents can command much higher salaries, according to recruitment data"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Software job listings mentioning agentic AI jumped from 5% to 12.5% in less than a year.",
+    "threads_post": "Indeed data shows US and UK software job listings mentioning agentic AI rose from about 5% in January to 12.5% in November. These roles often offer higher salaries across industries. Coders who can use AI agents are commanding much higher pay according to the recruitment data.\n\nAre you learning to use AI agents for work, or is it still a niche skill?",
+    "x_post": "Job listings for software roles mentioning agentic AI rose from ~5% in January to ~12.5% in November in the US and UK.\n\nIndeed says these roles often pay higher salaries across industries.\n\n",
+    "instagram_caption": "Software job listings mentioning agentic AI jumped from ~5% in January to ~12.5% in November.\n\nRecruitment data from Indeed shows a surge in the US and UK between January and November. It isn’t just about the title—these roles often offer higher salaries across various industries.\n\nCoders who are capable of using AI agents can command much higher pay.\n\nWould you switch your toolset for a higher salary, or is the learning curve too steep?\n\n#ai #softwareengineering #agenticai #techjobs #coding",
+    "question": "Would you learn agentic AI tools if it meant a significantly higher salary?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "person coding laptop",
+    "facts": [
+      "Agentic AI mentions in software jobs rose from 5% to 12.5% since January.",
+      "Indeed data shows these roles often command higher salaries across industries.",
+      "The trend covers software roles in both the US and UK.",
+      "Coders capable of using AI agents can command much higher pay."
+    ],
+    "slides": [
+      {
+        "title": "Agentic AI jobs are surging",
+        "text": "Mentions in US and UK software job listings rose from ~5% in January to ~12.5% in November."
+      },
+      {
+        "title": "Higher pay for AI skills",
+        "text": "Indeed data shows roles mentioning AI agents often offer higher salaries across industries."
+      },
+      {
+        "title": "The new dev standard",
+        "text": "Software developers capable of using AI agents can command much higher pay, according to recruitment data."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific percentages, dates, and geographic locations for the data.",
+    "facts_used": [
+      "US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November",
+      "such roles often offer higher salaries across industries",
+      "Coders capable of using AI agents can command much higher salaries",
+      "according to recruitment data"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The trend data comes specifically from Indeed and covers the US and UK markets.",
+    "card": {
+      "category": "Business",
+      "headline": "Agentic AI mentions in software jobs hit 12.5%",
+      "highlight": "12.5%",
+      "number": {
+        "value": "12.5%",
+        "caption": "software jobs mentioning agentic AI",
+        "footnote": "Indeed recruitment data"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/619063bd7538d628-indeed-us-and-uk-software-jobs-mentioning-agentic-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 87 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
