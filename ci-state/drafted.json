@@ -2070,5 +2070,13 @@
   "d23bd95d299f47a8": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/d23bd95d299f47a8-gpt-6-3-astra-turns-500-into-a-quindecillion-dolla.json",
     "drafted_at": "2026-12-19T09:03:24+00:00"
+  },
+  "8d7697861a87d4fa": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-19T11:16:44+00:00"
+  },
+  "0c10f50768ccccc2": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/0c10f50768ccccc2-google-deepmind-safety-researcher-steps-down-warns.json",
+    "drafted_at": "2026-12-19T11:18:05+00:00"
   }
 }
