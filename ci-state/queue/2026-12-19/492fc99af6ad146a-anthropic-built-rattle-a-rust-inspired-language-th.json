@@ -1,0 +1,131 @@
+{
+  "id": "492fc99af6ad146a",
+  "status": "held",
+  "created_at": "2026-12-19T14:34:07+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+    "published": "2026-12-19T14:17:14+00:00",
+    "text": "Anthropic has released Rattle, a Rust-inspired programming language, as a research preview. The language formally verifies program correctness all the way down to executable machine code. Available on GitHub , Rattle aims to show how software can be developed safely when AI models write most of the code. Even if Rattle doesn't see further development, the project provides foundational work and specialized \"Agent Skills\" guides so that increasingly capable AI models can help formalize complex proofs.\nUnlike conventional languages, Rattle uses a system called AnTT, where conditions and mathematical proofs for code are written and checked. The project also targets recompilation of changed code in under 100 milliseconds when only affected parts are updated, and debug builds ten times faster than Rust's. As a proof of concept, Anthropic ships a fast data compression program and a formal CPU model that can run Linux and Doom.\nRattle isn't ready for production use, though. Anthropic says the system hasn't gone through a security audit, has known gaps, and relies on trust assumptions like the CPU and Linux kernel being bug-free. On top of that, an unverified Rust toolchain is still needed to build Rattle itself. Ad Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic released Rattle, a Rust-inspired language that formally verifies code down to machine level.",
+    "threads_post": "Anthropic built a programming language that formally proves code is correct all the way down to machine code.\n\nCalled Rattle, the Rust-inspired language is designed for an era where AI writes most software. Anthropic included a formal CPU model that runs Linux and Doom as a proof of concept, and targets 10x faster debug builds than Rust.\n\nIt isn't ready for production yet. Would you trust AI to write formally verified code?",
+    "x_post": "Anthropic just released Rattle, a Rust-inspired language that formally proves code correctness.\n\nIt verifies programs down to machine code, targeting 10x faster debug builds than Rust. Anthropic even built a CPU model in it that runs Doom.\n\nWould you let AI write verified code?",
+    "instagram_caption": "Anthropic built a programming language that formally proves code is correct all the way down to machine code.\n\nCalled Rattle, the Rust-inspired project is available on GitHub as a research preview. Anthropic designed it to help make software development safe when AI models write most of the code.\n\nKey details:\n- Uses a system named AnTT to check mathematical proofs.\n- Targets debug builds 10x faster than Rust's.\n- Ships with a formal CPU model that runs Linux and Doom.\n- Not ready for production: no security audit yet.\n\nWould you trust AI-generated code if it comes with a mathematical proof?\n\n#ai #anthropic #coding #rust #programming",
+    "question": "Would you trust AI-generated code if it comes with a mathematical proof?",
+    "topic_tag": "AI coding",
+    "footage_query": "Rattle formal CPU model running Doom",
+    "broll_query": "programmer writing code",
+    "facts": [
+      "Formally verifies program correctness down to machine code",
+      "Targets debug builds 10x faster than Rust's",
+      "Includes a formal CPU model that can run Linux and Doom"
+    ],
+    "slides": [
+      {
+        "title": "Anthropic built Rattle",
+        "text": "Anthropic released Rattle, a Rust-inspired language that formally proves code is correct down to machine level."
+      },
+      {
+        "title": "Built for AI coders",
+        "text": "Rattle aims to keep software safe when AI writes most of the code, using a proof system called AnTT."
+      },
+      {
+        "title": "It runs Linux and Doom",
+        "text": "Anthropic built a formal CPU model in Rattle that can run Linux and Doom, targeting 10x faster debug builds than Rust."
+      },
+      {
+        "title": "Not production-ready",
+        "text": "The language hasn't undergone a security audit yet and relies on an unverified Rust toolchain to build."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details Rattle release, key capabilities, performance goals, and limits.",
+    "facts_used": [
+      "Anthropic has released Rattle, a Rust-inspired programming language, as a research preview.",
+      "The language formally verifies program correctness all the way down to executable machine code.",
+      "debug builds ten times faster than Rust's",
+      "Anthropic ships a fast data compression program and a formal CPU model that can run Linux and Doom.",
+      "Rattle isn't ready for production use, though. Anthropic says the system hasn't gone through a security audit"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that 10x faster debug builds is stated as a project target in the source, so posts frame it as a targeted capability.",
+    "card": {
+      "category": "Research",
+      "headline": "Anthropic built Rattle to formally verify code down to machine level",
+      "highlight": "formally verify code",
+      "number": {
+        "value": "10x",
+        "caption": "faster target debug builds compared to Rust",
+        "footnote": "Source: Anthropic via The Decoder"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/492fc99af6ad146a-anthropic-built-rattle-a-rust-inspired-language-th-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '10x' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 79 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
