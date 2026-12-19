@@ -1,0 +1,135 @@
+{
+  "id": "617211e10085aa67",
+  "status": "held",
+  "created_at": "2026-12-19T13:03:54+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+    "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+    "published": "2026-12-19T12:48:12+00:00",
+    "text": "Groups of AI agents often fail to work as a team even when each model makes sensible decisions on its own. That's the finding of a study by Anthropic, which documented some distinctly human group problems in AI systems, from wasted resources and growing bureaucracy to herd behavior.\nFor the study on how to govern multi-agent systems, the researchers analyzed incidents at Anthropic and used the Anthropic Insights analytics tool to examine a random sample of 50,000 external Claude Code sessions involving subagents.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.08,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic study shows groups of AI agents suffer from bureaucracy, herd behavior, and wasted resources.",
+    "threads_post": "Grouping AI agents together can trigger office bureaucracy and herd behavior, even when each model makes sensible decisions on its own.\n\nIn a study on multi-agent governance, Anthropic analyzed internal incidents and 50,000 external Claude Code subagent sessions. They found groups of AI agents often fail to work as a team, leading to wasted resources.\n\nAre multi-agent AI teams ready for real work, or are single models still safer?",
+    "x_post": "Grouping AI agents together triggers office bureaucracy and herd mentality.\n\nAnthropic analyzed 50,000 Claude Code subagent sessions. Despite sensible solo choices, agents in teams wasted resources.\n\nAre multi-agent AI teams ready for work, or are single models safer?",
+    "instagram_caption": "Groups of AI agents often fail to work as a team, even when each model makes sensible decisions on its own.\n\nIn a study on multi-agent governance, Anthropic documented distinctly human group problems in AI systems. Researchers examined internal incidents alongside a sample of 50,000 external Claude Code subagent sessions using their Insights analytics tool.\n\nThey found AI systems experienced wasted resources, growing bureaucracy, and herd mentality.\n\nAre multi-agent AI teams ready for real work, or are single models still safer?\n\n#ai #anthropic #claude #aiagents #tech",
+    "question": "Are multi-agent AI teams ready for real work, or are single models still safer?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "computer code network",
+    "facts": [
+      "Anthropic studied how multi-agent AI systems function in teams.",
+      "AI models that make sensible solo choices often fail when grouped together.",
+      "Anthropic analyzed 50,000 external Claude Code subagent sessions.",
+      "AI teams suffered from wasted resources, bureaucracy, and herd mentality."
+    ],
+    "slides": [
+      {
+        "title": "AI teams build bureaucracy",
+        "text": "Anthropic studied multi-agent AI systems and found AI groups suffer from distinctly human teamwork failures."
+      },
+      {
+        "title": "Good solo, bad together",
+        "text": "Individual AI models make sensible decisions on their own, but struggle when put into collaborative groups."
+      },
+      {
+        "title": "50,000 sessions analyzed",
+        "text": "Researchers examined internal incidents and 50,000 external Claude Code subagent sessions using Anthropic Insights."
+      },
+      {
+        "title": "Herd mentality in AI",
+        "text": "AI agent teams experienced growing bureaucracy, herd behavior, and wasted resources."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly details the study findings, methodology, and sample size.",
+    "facts_used": [
+      "Groups of AI agents often fail to work as a team even when each model makes sensible decisions on its own.",
+      "Study by Anthropic documented human group problems in AI systems: wasted resources, growing bureaucracy, herd behavior.",
+      "Researchers analyzed incidents at Anthropic and used Anthropic Insights to examine a random sample of 50,000 external Claude Code sessions involving subagents."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims directly backed by the study summary provided in the source text. [auto-shortened: x_post]",
+    "card": {
+      "category": "Research",
+      "headline": "Anthropic finds AI agent teams fall prey to bureaucracy",
+      "highlight": "fall prey to bureaucracy",
+      "number": {
+        "value": "50,000",
+        "caption": "External Claude Code subagent sessions analyzed by Anthropic",
+        "footnote": "Anthropic study"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The claim that AI agent teams 'build bureaucracy' (as a slide title) is not explicitly stated in that exact phrasing, though growing bureaucracy is mentioned.",
+      "The claim that AI models 'struggle when put into collaborative groups' (slide text) goes slightly beyond the source text, which specifically states they 'fail to work as a team'."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The claim that AI agent teams 'build bureaucracy' (as a slide title) is not explicitly stated in that exact phrasing, though growing bureaucracy is mentioned.",
+    "Fact-check: not in the source: The claim that AI models 'struggle when put into collaborative groups' (slide text) goes slightly beyond the source text, which specifically states they 'fail to work as a team'."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

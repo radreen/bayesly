@@ -2156,5 +2156,15 @@
     ],
     "held_at": "2026-12-19T12:48:50+00:00",
     "message_id": 754
+  },
+  "617211e10085aa67": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/617211e10085aa67-multi-agent-ai-systems-fall-prey-to-bureaucracy-an.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The claim that AI agent teams 'build bureaucracy' (as a slide title) is not explicitly stated in that exact phrasing, though growing bureaucracy is mentioned.",
+      "lint: Fact-check: not in the source: The claim that AI models 'struggle when put into collaborative groups' (slide text) goes slightly beyond the source text, which specifically states they 'fail to work as a team'."
+    ],
+    "held_at": "2026-12-19T13:04:40+00:00",
+    "message_id": 755
   }
 }
