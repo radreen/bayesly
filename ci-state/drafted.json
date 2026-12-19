@@ -2078,5 +2078,9 @@
   "0c10f50768ccccc2": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/0c10f50768ccccc2-google-deepmind-safety-researcher-steps-down-warns.json",
     "drafted_at": "2026-12-19T11:18:05+00:00"
+  },
+  "3ca9dd03dba43ae3": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-19/3ca9dd03dba43ae3-anthropic-to-block-claude-users-from-ai-pretrainin.json",
+    "drafted_at": "2026-12-19T12:17:33+00:00"
   }
 }
