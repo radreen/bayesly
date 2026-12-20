@@ -2154,5 +2154,13 @@
   "d08b2d9f08695abf": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a.json",
     "drafted_at": "2026-12-20T13:34:13+00:00"
+  },
+  "weekly-2026-w51": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/weekly-2026-w51-ai-this-week-in-5-facts-2026-w51.json",
+    "drafted_at": "2026-12-20T14:05:34+00:00"
+  },
+  "09001d9677189f6e": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/09001d9677189f6e-openai-shows-the-ai-self-optimization-potential-an.json",
+    "drafted_at": "2026-12-20T14:08:15+00:00"
   }
 }
