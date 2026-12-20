@@ -2235,5 +2235,14 @@
     ],
     "held_at": "2026-12-20T10:03:39+00:00",
     "message_id": 768
+  },
+  "0369cc11a31872ab": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/0369cc11a31872ab-china-s-world-ai-cooperation-organization-official.json",
+    "reasons": [
+      "image: card.number '29' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-20T10:47:52+00:00",
+    "message_id": 769
   }
 }
