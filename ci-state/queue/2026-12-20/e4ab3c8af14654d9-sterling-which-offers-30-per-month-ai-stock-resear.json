@@ -1,0 +1,109 @@
+{
+  "id": "e4ab3c8af14654d9",
+  "status": "pending_review",
+  "created_at": "2026-12-20T07:17:50+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing",
+    "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+    "published": "2026-12-20T06:20:00+00:00",
+    "text": "Natalie Breymeyer / Axios : Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit — Sterling, which offers AI stock research for retail investors, raised a $30 million seed at a $125 million post-money valuation, CEO Alek Safarov tells Axios exclusively."
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI stock research startup Sterling raised a $30M seed round at a $125M valuation.",
+    "threads_post": "Retail investors are paying $30 a month for AI stock research, and investors just valued the startup behind it at $125 million.\n\nSterling raised a $30 million seed round led by Lightspeed and Ribbit, CEO Alek Safarov told Axios.\n\nWould you pay $30 a month for AI stock research, or stick to free tools?",
+    "x_post": "Sterling raised a $30M seed at a $125M valuation for retail AI stock research.\n\nThe platform charges retail investors $30 a month. Lightspeed and Ribbit led the round.\n\nWould you pay $30 a month for AI stock picks?",
+    "instagram_caption": "Sterling just raised a $30 million seed round at a $125 million valuation.\n\nThe startup charges retail investors $30 a month for AI stock research subscriptions. Venture firms Lightspeed and Ribbit led the financing, CEO Alek Safarov told Axios.\n\nWould you pay $30 a month for AI stock research, or stick to free tools?\n\n#ai #fintech #investing #stocks #venturecapital",
+    "question": "Would you pay $30 a month for AI stock research, or stick to free tools?",
+    "topic_tag": "AI investing",
+    "footage_query": "",
+    "broll_query": "stock market chart",
+    "facts": [
+      "Sterling raised a $30 million seed round at a $125 million valuation.",
+      "The platform charges retail investors $30 a month for AI stock research.",
+      "Venture firms Lightspeed and Ribbit led the round."
+    ],
+    "slides": [
+      {
+        "title": "$30M seed for AI stock research",
+        "text": "Sterling raised a $30 million seed round at a $125 million valuation to build AI stock research for retail investors."
+      },
+      {
+        "title": "$30 a month subscription",
+        "text": "The platform offers AI-powered stock research directly to everyday investors for $30 per month."
+      },
+      {
+        "title": "Backed by Lightspeed and Ribbit",
+        "text": "Lightspeed and Ribbit led the seed financing, CEO Alek Safarov told Axios."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly states round size, valuation, price, and investors.",
+    "facts_used": [
+      "offers $30-per-month AI stock research subscriptions for retail investors",
+      "raised a $30M seed at a $125M valuation",
+      "led by Lightspeed and Ribbit",
+      "CEO Alek Safarov tells Axios exclusively"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Single-sentence Axios scoop via Techmeme. All figures are direct from CEO statement to Axios.",
+    "card": {
+      "category": "Business",
+      "headline": "Sterling raises $30M seed at $125M valuation for AI stock research",
+      "highlight": "$30M seed",
+      "number": {
+        "value": "$30M",
+        "caption": "Seed round raised by retail AI research startup Sterling",
+        "footnote": "Reported by Axios / CEO Alek Safarov"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The slides claim the funding was raised 'to build' AI stock research."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The slides claim the funding was raised 'to build' AI stock research."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
