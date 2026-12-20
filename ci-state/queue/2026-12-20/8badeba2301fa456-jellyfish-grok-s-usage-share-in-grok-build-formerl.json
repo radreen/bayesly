@@ -1,0 +1,120 @@
+{
+  "id": "8badeba2301fa456",
+  "status": "held",
+  "created_at": "2026-12-20T18:32:55+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+    "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+    "published": "2026-12-20T18:25:01+00:00",
+    "text": "Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude — After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI model …"
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Grok's usage share in Grok Build dropped from ~39% in August to ~19% in November as users chose Claude.",
+    "threads_post": "Grok's usage share inside Grok Build dropped from ~39% in August to ~19% in November as users chose Claude.\n\nSpaceX bought Cursor for $60 billion in June, and made Grok the default model. But according to Jellyfish data reported by The Information, users chose Claude instead.\n\nDo you stick with the default AI model in your editor or swap it out?",
+    "x_post": "Grok's share in Grok Build dropped from ~39% to ~19% as users picked Claude.\n\nSpaceX bought Cursor for $60B in June and made Grok default, but Jellyfish data shows users chose Claude.\n\nDo you stick with default AI models in your code editor?",
+    "instagram_caption": "Grok's usage share inside Grok Build dropped from ~39% in August to ~19% in November as developers chose Claude instead.\n\nSpaceX announced its purchase of Cursor for $60 billion in June. After the deal, the startup began frequently switching to SpaceX's AI model as the default option.\n\nDespite being set as the default, Jellyfish data reported by The Information shows users chose Claude.\n\nDo you stick with default AI models in code editors or swap them?\n\n#ai #grok #claude #coding #spacex",
+    "question": "Do you stick with default AI models in code editors or swap them?",
+    "topic_tag": "AI tools",
+    "footage_query": "Cursor AI code editor",
+    "broll_query": "programmer writing code",
+    "facts": [
+      "Grok's share in Grok Build dropped from ~39% in August to ~19% in November.",
+      "SpaceX announced its purchase of Cursor for $60 billion in June.",
+      "Grok became the default model after SpaceX acquired Cursor.",
+      "Jellyfish data shows users chose Claude over default Grok."
+    ],
+    "slides": [
+      {
+        "title": "Grok Usage Drops in Grok Build",
+        "text": "Grok's usage share inside Grok Build fell from ~39% in August to ~19% in November, according to Jellyfish data."
+      },
+      {
+        "title": "$60 Billion Cursor Acquisition",
+        "text": "SpaceX announced its purchase of Cursor for $60 billion in June."
+      },
+      {
+        "title": "Default Model Swap",
+        "text": "After the deal, the startup began frequently switching to SpaceX's AI model."
+      },
+      {
+        "title": "Users Choose Claude",
+        "text": "Despite Grok being set as the default, users chose Claude."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts come directly from the provided source snippet.",
+    "facts_used": [
+      "Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November",
+      "users chose Claude",
+      "SpaceX announced its purchase of Cursor for $60 billion in June",
+      "startup began frequently switching to SpaceX's AI model",
+      "Jellyfish data reported by Aaron Tilley / The Information"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details are directly grounded in the provided source text.",
+    "card": {
+      "category": "Tools",
+      "headline": "Grok's share in Grok Build fell from ~39% to ~19%",
+      "highlight": "~39% to ~19%",
+      "number": {
+        "value": "~19%",
+        "caption": "Grok's usage share in Grok Build in November",
+        "footnote": "Jellyfish data via The Information"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "SpaceX made Grok the default model",
+      "Jellyfish data shows users chose Claude"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: SpaceX made Grok the default model",
+    "Fact-check: not in the source: Jellyfish data shows users chose Claude"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

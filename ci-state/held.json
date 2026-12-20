@@ -2273,5 +2273,15 @@
     ],
     "held_at": "2026-12-20T14:08:55+00:00",
     "message_id": 778
+  },
+  "8badeba2301fa456": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: SpaceX made Grok the default model",
+      "lint: Fact-check: not in the source: Jellyfish data shows users chose Claude"
+    ],
+    "held_at": "2026-12-20T18:33:27+00:00",
+    "message_id": 785
   }
 }
