@@ -1,0 +1,126 @@
+{
+  "id": "a3a2df56c5faed17",
+  "status": "published",
+  "created_at": "2026-12-20T21:19:36+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "published": "2026-12-20T20:06:14+00:00",
+    "text": "The Senate unanimously passed chip export controls overnight aimed at choking off China 's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened.\nThe bill, which included language from the closely watched AI Overwatch Act , Chip Security Act and MATCH Act , passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades. Their passage in the Senate sends them to the House, which could take them up as early as next week.\n\"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,\" said Sen. Elizabeth Warren , D-Mass., the incoming chair of the Senate Banking Committee that has jurisdiction over export controls. \"Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security.\"\nThe rush to toughen chip export controls comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at the chipmaker's customer Megaspeed . Senators on the banking committee grilled Commerce Secretary Howard Lutnick on Thursday over a perceived slow-walking of export control enforcement.\nThe Commerce Department recently blacklisted Megaspeed for suspected chip diversion to China.\nSenate Democratic Leader Chuck Schumer , D-N.Y., aimed directly at Huang and Nvidia, urging the House to pass the legislation immediately.\n\"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security,\" Schumer said.\nThe text of the bill the Senate passed overnight was not immediately available\nWarren's office said it included language from the Massachusetts Democrat's and Sen. Jim Banks', R-Ind., AI Overwatch Act, Sen. Tom Cotton's, R-Ark., Chip Security Act and Sen. Pete Ricketts', R-Neb., and Andy Kim's, D-N.J., MATCH Act. A person familiar with the bill, who was granted anonymity to discuss its details, said it also included the Blade and ECRA Penalty Increase Acts.\n\"Communist China's efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America's national security and long-term technological advantage,\" Cotton said in a social media post on Sunday morning. \"By strengthening export enforcement, my bipartisan Chip Security Act would ensure our most advanced chips don't end up in the hands of America's enemies.\"\nThe AI Overwatch Act would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea.\nThe MATCH Act would block sales of chipmaking equipment to companies located in \"adversary countries,\" while creating consequences for allied countries that do not follow suit by imposing similar export restrictions on semiconductor manufacturing equipment, to help the U.S. and its allies block adversaries from obtaining the equipment.\nThe Chip Security Act that would require location verification of advanced AI chips in an effort to crack down on diversion.\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "The Senate unanimously passed AI chip export controls following a scandal involving Nvidia's CEO and a customer executive.",
+    "threads_post": "The US Senate unanimously passed chip export rules to block advanced AI compute from reaching China.\n\nThe vote follows revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at customer Megaspeed. The new bill packages several acts that require location verification on advanced AI chips and bar exports to China, Iran, Cuba, and North Korea.\n\nWill location verification effectively stop chip diversion?",
+    "x_post": "The Senate passed new AI chip export controls after an Nvidia CEO scandal.\n\nThe vote follows reports CEO Jensen Huang had an affair with a suspected Chinese spy. The rules require location tracking on advanced chips.\n\nWill location tracking stop chip diversion?",
+    "instagram_caption": "The US Senate unanimously passed chip export control bills targeting advanced AI compute overnight.\n\nThe rush to pass the legislation follows revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at Megaspeed, an Nvidia customer. The Commerce Department recently blacklisted Megaspeed for suspected chip diversion to China.\n\nIf approved by the House, the legislation would:\n- Bar exports of top AI chips to China, Iran, Cuba, and North Korea\n- Require location verification on advanced AI chips to prevent diversion\n- Block sales of chipmaking equipment to companies in adversary countries\n\nWill location tracking on AI chips effectively prevent illegal exports?\n\n#ai #nvidia #chips #tech #policy",
+    "question": "Will location tracking on AI chips effectively prevent illegal exports?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "semiconductor chip manufacturing",
+    "facts": [
+      "Senate unanimously passed AI chip export controls overnight.",
+      "Vote follows revelations involving Nvidia CEO Jensen Huang and a Megaspeed executive.",
+      "Bills require location verification on advanced AI chips to prevent diversion."
+    ],
+    "slides": [
+      {
+        "title": "Senate passes strict AI chip export rules",
+        "text": "The US Senate unanimously approved chip export controls to choke off China's access to advanced American AI compute."
+      },
+      {
+        "title": "Nvidia scandal triggers Senate vote",
+        "text": "The vote follows revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy at customer Megaspeed."
+      },
+      {
+        "title": "Mandatory location tracking for AI chips",
+        "text": "The bill requires location verification on advanced AI chips and bans exports to China, Iran, Cuba, and North Korea."
+      },
+      {
+        "title": "What happens next in Congress",
+        "text": "The legislation now heads to the House, which could take up the export restriction bills as early as next week."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly stated in the CNBC report.",
+    "facts_used": [
+      "Senate unanimously passed chip export controls overnight aimed at choking off China 's ability to acquire the most advanced American artificial intelligence compute",
+      "revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at the chipmaker's customer Megaspeed",
+      "Commerce Department recently blacklisted Megaspeed for suspected chip diversion to China",
+      "AI Overwatch Act would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea",
+      "Chip Security Act that would require location verification of advanced AI chips in an effort to crack down on diversion"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims regarding the affair, export controls, and legislative titles are explicitly backed by the provided CNBC source.",
+    "card": {
+      "category": "Policy",
+      "headline": "Senate passes AI chip export controls after Nvidia scandal",
+      "highlight": "AI chip export controls",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

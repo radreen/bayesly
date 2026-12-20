@@ -2178,5 +2178,13 @@
   "297e76e557ec1b84": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/297e76e557ec1b84-anthropic-owned-open-source-javascript-runtime-bun.json",
     "drafted_at": "2026-12-20T19:04:05+00:00"
+  },
+  "5c5aa548a8bef18f": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-20T21:19:08+00:00"
+  },
+  "a3a2df56c5faed17": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/a3a2df56c5faed17-senate-approves-ai-chip-export-control-bills-amid.json",
+    "drafted_at": "2026-12-20T21:19:36+00:00"
   }
 }
