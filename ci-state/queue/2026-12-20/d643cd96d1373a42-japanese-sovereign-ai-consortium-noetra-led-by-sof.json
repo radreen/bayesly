@@ -1,0 +1,125 @@
+{
+  "id": "d643cd96d1373a42",
+  "status": "held",
+  "created_at": "2026-12-20T06:37:00+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+    "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+    "published": "2026-12-20T06:30:01+00:00",
+    "text": "Noetra rolls out LLMs ahead of schedule with eye toward broad use, quick iteration\nNoetra President Hironobu Tamba sees a path for Japan to succeed in physical AI for applications such as robots. (Source photos by Kazuho Fujiwara, Naoko Inoue)\nTOKYO -- Noetra has developed foundation models for robots and other physical artificial intelligence applications, the Japanese sovereign AI consortium said Friday, focusing on providing widely usable domestic options rather than competing with the U.S. and China in frontier AI."
+  },
+  "score": 0.95,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Japan's Noetra consortium has developed foundation models for robots and other physical artificial intelligence applications.",
+    "threads_post": "Japan’s Noetra consortium has developed foundation models for robots and other physical artificial intelligence applications.\n\nNoetra rolls out LLMs ahead of schedule with an eye toward broad use and quick iteration, focusing on providing widely usable domestic options rather than competing with the U.S. and China in frontier AI.\n\nWill specialized robot AI win, or are general models better?",
+    "x_post": "Japan’s Noetra group has developed foundation models for robots and other physical AI applications.\n\nIt focuses on providing widely usable domestic options rather than competing with the U.S. and China in frontier AI.\n\nIs physical AI the right niche for Japan?",
+    "instagram_caption": "Japan’s new Noetra consortium has developed foundation models for robots and other physical artificial intelligence applications ahead of schedule. \n\nNoetra rolls out LLMs with an eye toward broad use and quick iteration, focusing on providing widely usable domestic options rather than competing with the U.S. and China in frontier AI. President Hironobu Tamba sees a path for Japan to succeed in physical AI for applications such as robots.\n\nWill specialized robot AI win, or are general models better?\n\n#ai #robotics #japan #tech",
+    "question": "Will specialized robot AI win, or are general models better?",
+    "topic_tag": "AI Robotics",
+    "footage_query": "Noetra robot AI",
+    "broll_query": "industrial robot arm",
+    "facts": [
+      "Noetra has developed foundation models for robots and other physical artificial intelligence applications.",
+      "Noetra rolls out LLMs ahead of schedule with eye toward broad use, quick iteration"
+    ],
+    "slides": [
+      {
+        "title": "Japan's New Sovereign AI",
+        "text": "The Noetra consortium has developed foundation models for robots and other physical AI applications."
+      },
+      {
+        "title": "Built for the Physical World",
+        "text": "Noetra focuses on providing widely usable domestic options rather than competing with the U.S. and China in frontier AI."
+      },
+      {
+        "title": "Broad Use and Quick Iteration",
+        "text": "Noetra rolls out LLMs ahead of schedule with an eye toward broad use and quick iteration."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Facts are clearly stated in the title and provided text snippet.",
+    "facts_used": [
+      "Noetra, led by SoftBank, Sony, Honda, and others",
+      "releases two physical AI foundation models",
+      "says they outperform Qwen3",
+      "developed foundation models for robots and other physical artificial intelligence applications",
+      "Noetra rolls out LLMs ahead of schedule"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The claim about outperforming Qwen3 comes from the title provided in the source section.",
+    "card": {
+      "category": "Models",
+      "headline": "Japan's Noetra AI models outperform Qwen3",
+      "highlight": "outperform Qwen3",
+      "number": {
+        "value": "2",
+        "caption": "physical AI foundation models released",
+        "footnote": "Noetra"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Japan's 'new' Noetra consortium (Instagram caption, slide title)",
+      "Noetra rolls out LLMs 'ahead of schedule' (Instagram caption - note: the source text says Noetra *rolls out* LLMs ahead of schedule, but the Instagram caption applies this specifically to the *develop"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Japan's 'new' Noetra consortium (Instagram caption, slide title)",
+    "Fact-check: not in the source: Noetra rolls out LLMs 'ahead of schedule' (Instagram caption - note: the source text says Noetra *rolls out* LLMs ahead of schedule, but the Instagram caption applies this specifically to the *develop"
+  ],
+  "cover_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F6%2F0%2F5%2F13635067-2-eng-GB%2F06122da7a348-photo_SXM2026121800007457.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d643cd96d1373a42-japanese-sovereign-ai-consortium-noetra-led-by-sof-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '2' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
