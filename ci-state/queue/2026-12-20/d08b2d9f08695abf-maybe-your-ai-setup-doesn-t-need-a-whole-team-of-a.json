@@ -1,0 +1,113 @@
+{
+  "id": "d08b2d9f08695abf",
+  "status": "published",
+  "created_at": "2026-12-20T13:34:13+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+    "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+    "published": "2026-12-20T13:15:42+00:00",
+    "text": "Multi-agent systems have become a popular way to tackle complex tasks, but a new study finds that a well-optimized single agent usually does just as well for less money.\nOn paper, the idea makes sense: Instead of leaving everything to a single model, specialized agents split up the work and check each other's results. Each starts with a fresh context window. But does that actually produce better results, let alone make the process more efficient?\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.08,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A new study finds a well-optimized single AI agent usually performs just as well as a multi-agent system for less money.",
+    "threads_post": "A well-optimized single AI agent usually performs just as well as a multi-agent system, according to a new study.\n\nMulti-agent setups split complex tasks across specialized models, with each agent checking results with a fresh context window. But the study found a single tuned agent achieves similar results for less money.\n\nAre multi-agent systems worth the extra cost?",
+    "x_post": "A well-optimized single AI agent usually performs just as well as a team of agents.\n\nMulti-agent setups split work across models that check each other. But a new study finds single tuned agents match them for less money.\n\nAre multi-agent setups worth the extra cost?",
+    "instagram_caption": "A well-optimized single AI agent usually performs just as well as a team of agents.\n\nA new study looked at multi-agent systems, where specialized models split up complex tasks, check each other's work, and start with fresh context windows. While the idea works on paper, researchers found that a single tuned model often gets the same results while costing less money.\n\nDo you prefer building with single agents or multi-agent teams?\n\n#ai #aiagents #research #tech",
+    "question": "Do you prefer building with single agents or multi-agent teams?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "software developer coding",
+    "facts": [
+      "A new study finds single AI agents usually match multi-agent systems.",
+      "Multi-agent teams split tasks and review output with fresh context windows.",
+      "A well-optimized single agent delivers similar results for less money."
+    ],
+    "slides": [
+      {
+        "title": "Single agents vs multi-agent teams",
+        "text": "A new study finds that one well-optimized AI agent usually performs just as well as a whole team of specialized agents."
+      },
+      {
+        "title": "How multi-agent setups work",
+        "text": "Teams of agents split up complex work and review each other's output, with each agent starting from a fresh context window."
+      },
+      {
+        "title": "The cost tradeoff",
+        "text": "Despite the extra complexity of teams, single tuned agents match multi-agent performance while costing less money."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source provides summary findings of a study but lacks specific metrics.",
+    "facts_used": [
+      "a new study finds that a well-optimized single agent usually does just as well for less money",
+      "specialized agents split up the work and check each other's results",
+      "Each starts with a fresh context window"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief and does not name the authors or specific benchmarks of the study.",
+    "card": {
+      "category": "Research",
+      "headline": "Single AI agents match multi-agent systems for less money",
+      "highlight": "match multi-agent systems",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d08b2d9f08695abf-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-a-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
