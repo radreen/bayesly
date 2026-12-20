@@ -1,0 +1,109 @@
+{
+  "id": "c3151f3027170b07",
+  "status": "pending_review",
+  "created_at": "2026-12-20T06:46:59+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts",
+    "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+    "published": "2026-12-20T06:45:01+00:00",
+    "text": "Michael Gibney / Fierce Biotech : Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia — Terray Therapeutics has raised $157 million in series C funds to scale its AI platform and push new drugs through development."
+  },
+  "score": 0.98,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia-backed Terray Therapeutics just raised $157 million to scale its AI platform.",
+    "threads_post": "Nvidia-backed Terray Therapeutics just raised $157 million to scale its AI platform.\n\nThe company uses AI to accelerate small-molecule drug development and plans to use the Series C cash to scale its platform. Apandion led the round with participation from Nvidia to push new drugs through development.\n\nWould you trust a drug designed by AI, or should humans stay in charge of the process?",
+    "x_post": "Nvidia-backed Terray Therapeutics just raised $157M in series C funds.\n\nThe funding will scale their AI platform for small-molecule drug development. Apandion led the round with Nvidia joining in.\n\nWould you trust a drug designed by AI?",
+    "instagram_caption": "Nvidia-backed Terray Therapeutics just raised $157 million in series C funds.\n\nThe company is using its funding to scale its AI platform that accelerates small-molecule drug development and to push new drugs through development. The round was led by Apandion with backing from Nvidia.\n\nWould you trust a drug designed by AI, or should humans stay in charge of the process?\n\n#ai #biotech #nvidia #healthtech #terraytherapeutics",
+    "question": "Would you trust a drug designed by AI, or should humans stay in charge of the process?",
+    "topic_tag": "AI",
+    "footage_query": "Terray Therapeutics lab",
+    "broll_query": "robotic lab arm",
+    "facts": [
+      "Terray Therapeutics raised $157 million in a Series C funding round.",
+      "The company uses AI to accelerate small-molecule drug development.",
+      "Nvidia and lead investor Apandion participated in the funding.",
+      "The cash will be used to scale the platform and move drugs into development."
+    ],
+    "slides": [
+      {
+        "title": "$157M Series C raised",
+        "text": "Terray Therapeutics just raised a massive Series C to scale its AI platform."
+      },
+      {
+        "title": "Nvidia joins the round",
+        "text": "The funding was led by Apandion, with participation from Nvidia to scale the platform."
+      },
+      {
+        "title": "Small-molecule development",
+        "text": "Terray uses AI to accelerate small-molecule drug development and push new drugs through development."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source contains all specific funding amounts, names, and technical focus areas.",
+    "facts_used": [
+      "Terray Therapeutics... raised a $157M Series C",
+      "uses AI to accelerate small-molecule drug development",
+      "led by Apandion, with participation from Nvidia",
+      "to scale its AI platform and push new drugs through development"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The funding amount and participants are clear; no outside details were added.",
+    "card": {
+      "category": "Business",
+      "headline": "Nvidia-backed Terray Therapeutics raises $157M for AI drug discovery",
+      "highlight": "$157M",
+      "number": {
+        "value": "$157M",
+        "caption": "Raised in Series C funding to scale AI drug development",
+        "footnote": "Fierce Biotech report"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/c3151f3027170b07-terray-therapeutics-which-uses-ai-to-accelerate-sm-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

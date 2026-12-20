@@ -1,29 +1,4 @@
 {
-  "2c1440efaab00c96": {
-    "query": "Physical Intelligence pi1 robot demo",
-    "subject": "Physical Intelligence trained its new π1 robotic model to handle tasks for nearly seven minutes in internal tests.",
-    "at": "2026-12-17T18:51:44+00:00"
-  },
-  "4f346fcb2e1911dd": {
-    "query": "Meta Muse app voice demo",
-    "subject": "Meta opened its Muse Realtime Voice model to developers for $0.02 per minute.",
-    "at": "2026-12-17T19:07:34+00:00"
-  },
-  "329aa057841bfb64": {
-    "query": "Mistral 5 Nano terminal coding demo",
-    "subject": "Mistral's new \"NemoChonks\" models claim to outperform every US-built open-weight model while running on significantly less hardware.",
-    "at": "2026-12-17T19:18:26+00:00"
-  },
-  "2681d5c6d9d8356b": {
-    "query": "Inkling Interaction AI demo",
-    "subject": "Inkling Interaction can build a 3D model, a web page, and a chart at once while talking to you in real time.",
-    "at": "2026-12-18T00:34:33+00:00"
-  },
-  "f1e934b3ab8e01b4": {
-    "query": "Perplexity for Engineering demo",
-    "subject": "Perplexity launched a coding agent that lets developers switch AI models mid-task and keeps working when the laptop closes.",
-    "at": "2026-12-18T06:04:13+00:00"
-  },
   "64003c9700b53b7d": {
     "query": "LionsBot R5 autonomous floor scrubber",
     "subject": "LionsBot raised $84.4M to expand from floor scrubbers into toilet-cleaning robots and humanoids",
@@ -58,5 +33,10 @@
     "query": "Axa CEO Thomas Buberl interview",
     "subject": "Axa’s CEO says Chinese AI models may become unavoidable and could increase worker demand.",
     "at": "2026-12-19T18:06:33+00:00"
+  },
+  "c3151f3027170b07": {
+    "query": "Terray Therapeutics lab",
+    "subject": "Nvidia-backed Terray Therapeutics just raised $157 million to scale its AI platform.",
+    "at": "2026-12-20T06:47:14+00:00"
   }
 }
