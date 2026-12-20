@@ -1,0 +1,117 @@
+{
+  "id": "649347a524860b92",
+  "status": "held",
+  "created_at": "2026-12-20T10:02:55+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+    "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+    "published": "2026-12-20T10:00:20+00:00",
+    "text": "In an internal study, Anthropic security researchers found that simple AI agents handily beat complex analysis tools at spotting logic bugs in software. The team used this straightforward approach to uncover several previously unknown bugs in macOS, Linux, the Rust compiler, and Caliptra, an open-source security component for chips. Not all of those bugs are security vulnerabilities, though.\nAutomated tools like sanitizers, fuzzers, and static analyzers are well established for detecting memory bugs because any invalid memory access counts as an error. Logic bugs are harder to spot because what counts as a bug depends on unwritten rules specific to each program, known as invariants. These bugs rarely cause crashes, and finding them has typically meant painstaking manual reviews by human experts.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.01,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Simple AI agents beat complex analysis tools at detecting software logic bugs.",
+    "threads_post": "Simple AI agents just beat complex analysis tools at finding software logic bugs, according to an internal Anthropic study.\n\nResearchers used a straightforward agent setup to uncover previously unknown bugs in macOS, Linux, the Rust compiler, and Caliptra, an open-source security component for chips. Logic bugs rarely cause crashes and usually require painstaking manual reviews by human experts, making them much harder to spot than standard memory errors.\n\nWould you trust AI agents to audit your code?",
+    "x_post": "Simple AI agents beat complex tools at finding software logic bugs.\n\nIn an internal study, Anthropic researchers used simple agents to spot unknown bugs in macOS, Linux, and the Rust compiler.\n\nWould you trust AI to audit your code?",
+    "instagram_caption": "Simple AI agents beat complex analysis tools at spotting software logic bugs, according to an internal Anthropic study.\n\nSecurity researchers used a straightforward agent setup to find previously unknown bugs across macOS, Linux, the Rust compiler, and Caliptra, an open-source security component for chips. Not all of the findings are security vulnerabilities.\n\nStandard automated tools like fuzzers and static analyzers catch memory errors because invalid memory access triggers an error. Logic bugs are harder to find because they depend on unwritten rules specific to each program. They rarely crash software and typically require painstaking manual reviews by experts.\n\nWould you let AI agents review your codebase?\n\n#ai #anthropic #cybersecurity #coding #software",
+    "question": "Would you trust AI agents to audit your code for logic bugs?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "computer code screen",
+    "facts": [
+      "Anthropic researchers found simple AI agents beat complex tools at spotting logic bugs.",
+      "The approach found unknown bugs in macOS, Linux, the Rust compiler, and Caliptra.",
+      "Logic bugs rarely cause crashes and typically require manual human review."
+    ],
+    "slides": [
+      {
+        "title": "AI agents beat complex tools",
+        "text": "Anthropic researchers found simple AI agents beat complex tools at detecting software logic bugs."
+      },
+      {
+        "title": "Bugs found in major systems",
+        "text": "The team used simple agents to uncover unknown bugs in macOS, Linux, Rust, and Caliptra."
+      },
+      {
+        "title": "Why logic bugs are hard to spot",
+        "text": "Logic bugs rarely crash software. Finding them usually requires painstaking manual review by experts."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details internal Anthropic study on logic bug detection.",
+    "facts_used": [
+      "In an internal study, Anthropic security researchers found that simple AI agents handily beat complex analysis tools at spotting logic bugs in software.",
+      "The team used this straightforward approach to uncover several previously unknown bugs in macOS, Linux, the Rust compiler, and Caliptra, an open-source security component for chips.",
+      "Not all of those bugs are security vulnerabilities, though.",
+      "Logic bugs rarely cause crashes, and finding them has typically meant painstaking manual reviews by human experts."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No numeric stats or benchmarks were provided in the source text, so the card number field is set to null.",
+    "card": {
+      "category": "Research",
+      "headline": "Simple AI agents beat complex tools at finding logic bugs",
+      "highlight": "Simple AI agents",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "x_post omits Caliptra from the list of software/components where bugs were found."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Threads post is 506 chars (> 500).",
+    "Fact-check: not in the source: x_post omits Caliptra from the list of software/components where bugs were found."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -2216,5 +2216,24 @@
     ],
     "held_at": "2026-12-20T07:05:08+00:00",
     "message_id": 765
+  },
+  "649347a524860b92": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/649347a524860b92-simple-ai-agents-outperform-complex-analysis-tools.json",
+    "reasons": [
+      "lint: Threads post is 506 chars (> 500).",
+      "lint: Fact-check: not in the source: x_post omits Caliptra from the list of software/components where bugs were found."
+    ],
+    "held_at": "2026-12-20T10:03:26+00:00",
+    "message_id": 767
+  },
+  "e4ab3c8af14654d9": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e4ab3c8af14654d9-sterling-which-offers-30-per-month-ai-stock-resear.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The slides claim the funding was raised 'to build' AI stock research."
+    ],
+    "held_at": "2026-12-20T10:03:39+00:00",
+    "message_id": 768
   }
 }
