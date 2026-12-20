@@ -1,0 +1,115 @@
+{
+  "id": "78227ba9ce8c6856",
+  "status": "published",
+  "created_at": "2026-12-20T12:32:48+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "published": "2026-12-20T11:59:15+00:00",
+    "text": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, one of seven Millennium Prize math problems.",
+    "threads_post": "OpenAI claims it solved one of mathematics' most famous open problems.\n\nScientist Dan Roberts posted that the team made a \"millennial update\" to its math repository, claiming a solution to the Birch and Swinnerton-Dyer conjecture. It is one of seven Millennium Prize problems that has eluded mathematicians for decades. \n\nWould you trust an AI proof before human verification?",
+    "x_post": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture.\n\nScientist Dan Roberts called it a \"millennial update.\" It is one of seven Millennium Prize problems.\n\nWould you trust an AI proof before human verification?",
+    "instagram_caption": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, one of mathematics' hardest open problems.\n\nIn a post on X, OpenAI scientist Dan Roberts announced a \"millennial update\" to the company's online repository of math results. The conjecture is one of seven Millennium Prize problems that have eluded top mathematicians for decades.\n\n\n\nWould you trust an AI proof before human verification?\n\n#openai #ai #math #research #tech",
+    "question": "Would you trust an AI proof before human verification?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "chalkboard math equations",
+    "facts": [
+      "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture.",
+      "Scientist Dan Roberts announced a 'millennial update' to OpenAI's math repository.",
+      "The Birch and Swinnerton-Dyer conjecture is one of seven Millennium Prize problems."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI claims math breakthrough",
+        "text": "OpenAI scientist Dan Roberts says the team found a solution to the Birch and Swinnerton-Dyer conjecture."
+      },
+      {
+        "title": "A Millennium Prize problem",
+        "text": "The conjecture is one of seven famous Millennium Prize problems that have eluded mathematicians for decades."
+      },
+      {
+        "title": "Awaiting official verification",
+        "text": ""
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly details the claim, scientist name, and math problem.",
+    "facts_used": [
+      "OpenAI scientist Dan Roberts said the company had made a 'millennial update' to its online repository of mathematics results",
+      "claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture",
+      "The conjecture is one of seven Millennium Prize problems",
+      "challenge that has eluded some of the world's best mathematicians for decades",
+      "If verified"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source relies on an X post claim from OpenAI scientist Dan Roberts. Note that the proof has not yet been verified by peer review or independent mathematicians.",
+    "card": {
+      "category": "Research",
+      "headline": "OpenAI claims to solve Millennium Prize math problem",
+      "highlight": "Millennium Prize math problem",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

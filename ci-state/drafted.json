@@ -2142,5 +2142,13 @@
   "e63008501ee6c8a1": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub.json",
     "drafted_at": "2026-12-20T11:04:53+00:00"
+  },
+  "75265be231d49ee1": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-20T12:32:18+00:00"
+  },
+  "78227ba9ce8c6856": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/78227ba9ce8c6856-openai-claims-to-have-solved-another-prestigious-m.json",
+    "drafted_at": "2026-12-20T12:32:48+00:00"
   }
 }
