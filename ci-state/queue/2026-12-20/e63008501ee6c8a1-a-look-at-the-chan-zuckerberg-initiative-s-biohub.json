@@ -1,0 +1,112 @@
+{
+  "id": "e63008501ee6c8a1",
+  "status": "held",
+  "created_at": "2026-12-20T11:04:53+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub",
+    "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+    "published": "2026-12-20T11:00:16+00:00",
+    "text": "Harry McCracken / Fast Company : A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research — “You've got to be joking!” — Priscilla Chan is remembering the stunned reaction to a video she and her husband …"
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The Chan Zuckerberg Biohub released an open-source AI world model of protein biology to advance medical research.",
+    "threads_post": "The Chan Zuckerberg Initiative's Biohub has released an open-source \"world model of protein biology.\"\n\nThe project launched in May to advance AI-driven medical research. Chan says early videos of the technology drew \"stunned reactions\" from those who saw the demos.\n\nShould medical research AI be open-source by default?",
+    "x_post": "The Chan Zuckerberg Biohub released an open-source \"world model of protein biology.\"\n\nLaunched in May, to advance AI-driven medical research.\n\nShould medical AI be open-source by default?",
+    "instagram_caption": "The Chan Zuckerberg Biohub released an open-source \"world model of protein biology.\"\n\nThe project launched in May to advance AI-driven medical research. Priscilla Chan noted that early videos of the model drew \"stunned reactions\" from viewers, with some even saying \"You've got to be joking!\"\n\nShould medical AI be open-source or proprietary?\n\n#ai #biology #medicalresearch #opensource #czbiohub",
+    "question": "Should medical research AI be open-source or proprietary?",
+    "topic_tag": "AI research",
+    "footage_query": "Chan Zuckerberg Biohub protein model",
+    "broll_query": "protein biology animation",
+    "facts": [
+      "The CZ Biohub released an open-source \"world model of protein biology.\"",
+      "The model launched in May to advance AI-driven medical research.",
+      "Priscilla Chan reported a \"stunned reaction\" to early videos of the technology."
+    ],
+    "slides": [
+      {
+        "title": "A world model for proteins",
+        "text": "The Chan Zuckerberg Biohub released an open-source tool to map biology for researchers."
+      },
+      {
+        "title": "Accelerating medical research",
+        "text": "Launched in May, the model helps scientists use AI to advance medical breakthroughs."
+      },
+      {
+        "title": "Stunned reactions to the tech",
+        "text": "Priscilla Chan says early videos of the protein model drew \"stunned reactions\" from viewers."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides the specific tool name, release month, and a direct quote from Priscilla Chan.",
+    "facts_used": [
+      "released an open-source “world model of protein biology” in May",
+      "advance AI-driven medical research",
+      "Priscilla Chan is remembering the stunned reaction to a video",
+      "“You've got to be joking!”"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a snippet of a larger Fast Company article; specific technical details of the model (like parameter count) were not in the source and were excluded.",
+    "card": {
+      "category": "Research",
+      "headline": "CZI Biohub releases open-source AI world model for protein biology",
+      "highlight": "open-source AI world model",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Slides: 'The Chan Zuckerberg Biohub released an open-source tool to map biology for researchers.' (The source states it released a 'world model of protein biology' rather than 'a tool to map biology f",
+      "Slides: 'Launched in May, the model helps scientists use AI to advance medical breakthroughs.' (The source states it was released 'to advance AI-driven medical research', not specifically that 'the mo",
+      "Slides: 'Priscilla Chan says early videos of the protein model drew \"stunned reactions\" from viewers.' (The source states Priscilla Chan remembered the stunned reaction to a video she and her husband "
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Slides: 'The Chan Zuckerberg Biohub released an open-source tool to map biology for researchers.' (The source states it released a 'world model of protein biology' rather than 'a tool to map biology f",
+    "Fact-check: not in the source: Slides: 'Launched in May, the model helps scientists use AI to advance medical breakthroughs.' (The source states it was released 'to advance AI-driven medical research', not specifically that 'the mo",
+    "Fact-check: not in the source: Slides: 'Priscilla Chan says early videos of the protein model drew \"stunned reactions\" from viewers.' (The source states Priscilla Chan remembered the stunned reaction to a video she and her husband "
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 98 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

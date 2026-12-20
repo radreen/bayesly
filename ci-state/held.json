@@ -2244,5 +2244,16 @@
     ],
     "held_at": "2026-12-20T10:47:52+00:00",
     "message_id": 769
+  },
+  "e63008501ee6c8a1": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/e63008501ee6c8a1-a-look-at-the-chan-zuckerberg-initiative-s-biohub.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Slides: 'The Chan Zuckerberg Biohub released an open-source tool to map biology for researchers.' (The source states it released a 'world model of protein biology' rather than 'a tool to map biology f",
+      "lint: Fact-check: not in the source: Slides: 'Launched in May, the model helps scientists use AI to advance medical breakthroughs.' (The source states it was released 'to advance AI-driven medical research', not specifically that 'the mo",
+      "lint: Fact-check: not in the source: Slides: 'Priscilla Chan says early videos of the protein model drew \"stunned reactions\" from viewers.' (The source states Priscilla Chan remembered the stunned reaction to a video she and her husband "
+    ],
+    "held_at": "2026-12-20T11:05:27+00:00",
+    "message_id": 770
   }
 }
