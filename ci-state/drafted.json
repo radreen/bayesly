@@ -2166,5 +2166,13 @@
   "8badeba2301fa456": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/8badeba2301fa456-jellyfish-grok-s-usage-share-in-grok-build-formerl.json",
     "drafted_at": "2026-12-20T18:32:55+00:00"
+  },
+  "583964678885c35f": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-20T18:46:44+00:00"
+  },
+  "d75d996ccc67bca7": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d75d996ccc67bca7-microsoft-ceo-satya-nadella-warns-ai-favors-cybera.json",
+    "drafted_at": "2026-12-20T18:48:06+00:00"
   }
 }

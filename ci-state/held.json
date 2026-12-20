@@ -2283,5 +2283,14 @@
     ],
     "held_at": "2026-12-20T18:33:27+00:00",
     "message_id": 785
+  },
+  "d75d996ccc67bca7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-20/d75d996ccc67bca7-microsoft-ceo-satya-nadella-warns-ai-favors-cybera.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Open models like DeepSeek match 6-month-old frontier model hacking skills for far less cost."
+    ],
+    "held_at": "2026-12-20T18:48:55+00:00",
+    "message_id": 786
   }
 }
