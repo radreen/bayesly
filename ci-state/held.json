@@ -2321,5 +2321,14 @@
     ],
     "held_at": "2026-12-21T10:49:26+00:00",
     "message_id": 801
+  },
+  "9bb769ccdc7f40fe": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/9bb769ccdc7f40fe-google-admits-in-deleted-post-that-ai-answers-are.json",
+    "reasons": [
+      "image: card.number '2KB' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-21T11:04:40+00:00",
+    "message_id": 803
   }
 }
