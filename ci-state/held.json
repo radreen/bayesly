@@ -2351,5 +2351,17 @@
     ],
     "held_at": "2026-12-21T11:33:40+00:00",
     "message_id": 806
+  },
+  "a3f8acc598e5fc94": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Your chats with Meta’s Muse AI agent are about to become Instagram ads.",
+      "lint: Fact-check: not in the source: Meta is turning your private Muse AI chats into personalized Instagram ads.",
+      "lint: Fact-check: not in the source: Meta then uses that summary to target ads on your Facebook and Instagram profiles.",
+      "lint: Fact-check: not in the source: Meta's Muse AI agent will summarize your chats to create personalized ads."
+    ],
+    "held_at": "2026-12-21T12:05:06+00:00",
+    "message_id": 807
   }
 }

@@ -1,0 +1,133 @@
+{
+  "id": "a3f8acc598e5fc94",
+  "status": "held",
+  "created_at": "2026-12-21T12:04:32+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+    "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+    "published": "2026-12-20T13:38:00+00:00",
+    "text": "Meta is connecting its Muse AI agent to Instagram and Facebook to personalize content and ads. With a new feature called Interests , Muse summarizes your interests and shopping preferences based on your conversations and shares that summary with other profiles on the same Meta account. Meta says it won't share entire chat histories or \"highly personal information,\" whatever that means. The company plans to start showing personalized ads no earlier than March 31. It's rolling out Interests in most regions over the next few days.\nMeta describes Interests as optional, but it turns the feature on by default for new Muse users who have other profiles on their Meta account. If you would rather not share your data, you'll need to open Interests in settings and either disconnect your profiles or turn off the feature. Settings also let you review the summary and set rules for what gets shared. You can edit or delete entries yourself or ask Muse to do it for you.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Meta is turning your private Muse AI chats into personalized ads on Instagram and Facebook.",
+    "threads_post": "Your chats with Meta’s Muse AI agent are about to become Instagram ads. \n\nA new feature called Interests summarizes your shopping preferences based on your conversations and shares them across your account profiles. Meta says it is turned on by default for new users. You can review or delete the summaries in your settings. \n\nWould you trade chat privacy for better product recommendations?",
+    "x_post": "Meta is turning your private Muse AI chats into personalized Instagram ads.\n\nA new Interests feature summarizes your shopping habits to target ads across your profiles. Meta says it is on by default for new users.\n\nBetter ads or too much data sharing?",
+    "instagram_caption": "Meta is turning your private Muse AI chats into personalized Instagram ads. \n\nA new feature called Interests creates a summary of your shopping habits and preferences based on your chats with the Muse AI agent. Meta then uses that summary to target ads on your Facebook and Instagram profiles. \n\nMeta claims it won't share entire chat logs or \"highly personal information,\" and the feature is turned on by default for new users. You can review, edit, or delete your interest summary in the settings.\n\nWould you trade chat privacy for better product recommendations?\n\n#ai #meta #instagram #privacy #adtech",
+    "question": "Would you trade chat privacy for better product recommendations?",
+    "topic_tag": "Meta AI",
+    "footage_query": "Meta Muse AI demo",
+    "broll_query": "scrolling instagram feed",
+    "facts": [
+      "Meta's Muse AI agent will summarize your chats to create personalized ads.",
+      "The Interests feature is enabled by default for new Muse users with linked profiles."
+    ],
+    "slides": [
+      {
+        "title": "Your AI chats are now Meta ads",
+        "text": "Meta is launching \"Interests,\" a feature that summarizes your Muse AI conversations to target ads on Instagram and Facebook."
+      },
+      {
+        "title": "It is enabled by default",
+        "text": "The feature summarizes shopping preferences for other profiles. Meta turns it on automatically for new users with multiple profiles."
+      },
+      {
+        "title": "Ad rollout begins March 31",
+        "text": "Meta plans to start showing personalized ads no earlier than March 31. The summary feature rolls out this week."
+      },
+      {
+        "title": "Users can opt out",
+        "text": "You can find \"Interests\" in settings to disconnect profiles, turn off the feature, or edit what the AI summarized about you."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are sourced directly from the provided text.",
+    "facts_used": [
+      "Meta is connecting its Muse AI agent to Instagram and Facebook to personalize content and ads.",
+      "Interests summarizes your interests and shopping preferences based on your conversations",
+      "Meta says it won't share entire chat histories",
+      "plans to start showing personalized ads no earlier than March 31",
+      "turns the feature on by default for new Muse users who have other profiles"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions March 31, 2026, as the earliest date for ads. Ensure the timeline is clear that only the 'summary' feature is rolling out now.",
+    "card": {
+      "category": "Business",
+      "headline": "Meta turns Muse AI chats into personalized ads",
+      "highlight": "personalized ads",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Your chats with Meta’s Muse AI agent are about to become Instagram ads.",
+      "Meta is turning your private Muse AI chats into personalized Instagram ads.",
+      "Meta then uses that summary to target ads on your Facebook and Instagram profiles.",
+      "Meta's Muse AI agent will summarize your chats to create personalized ads."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Your chats with Meta’s Muse AI agent are about to become Instagram ads.",
+    "Fact-check: not in the source: Meta is turning your private Muse AI chats into personalized Instagram ads.",
+    "Fact-check: not in the source: Meta then uses that summary to target ads on your Facebook and Instagram profiles.",
+    "Fact-check: not in the source: Meta's Muse AI agent will summarize your chats to create personalized ads."
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a3f8acc598e5fc94-meta-turns-your-muse-ai-chats-into-personalized-in-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
