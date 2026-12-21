@@ -1,0 +1,101 @@
+{
+  "id": "134d7517e1b237e2",
+  "status": "held",
+  "created_at": "2026-12-21T14:04:47+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
+    "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)",
+    "published": "2026-12-21T13:50:07+00:00",
+    "text": "Bloomberg : OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada — OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models …"
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI launched Voyager to give select partners like AMD and Epic early access to unreleased models like GPT-Ada.",
+    "threads_post": "OpenAI is giving select partners early access to its unreleased AI models under a new initiative called Voyager.\n\nCorporate and research partners including AMD and Epic are part of the program.\nOne of the unreleased models being tested is called GPT-Ada.\n\nSmart move for testing, or does it give select companies an unfair head start?",
+    "x_post": "OpenAI launched Voyager to test unreleased models with select partners.\n\nAMD and Epic are among the first involved, with unreleased models including GPT-Ada.\n\nSmart safety testing, or an unfair head start?",
+    "instagram_caption": "OpenAI is giving select partners early access to its unreleased AI models through a new program called Voyager.\n\nThe initiative covers corporate and research partners, with AMD and Epic among the first involved.\n\nParticipants will test unreleased models, including one named GPT-Ada.\n\nDoes early partner access help improve AI models, or does it mainly give select companies an unfair edge?\n\n#ai #openai #tech #amd #epic",
+    "question": "Smart safety testing, or does it give select companies an unfair edge?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "OpenAI launched Voyager to share unreleased AI models with select partners",
+      "AMD and Epic are among the partners getting early access",
+      "One unreleased model included in the program is GPT-Ada"
+    ],
+    "slides": [
+      {
+        "title": "OpenAI launches Voyager",
+        "text": "OpenAI is giving select corporate and research partners early access to its unreleased AI models."
+      },
+      {
+        "title": "Who gets early access",
+        "text": "Corporate and research organizations in the program include AMD and Epic."
+      },
+      {
+        "title": "Unreleased models in testing",
+        "text": "The program lets partners work with unreleased systems, including a model called GPT-Ada."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is a single-sentence snippet with limited detail.",
+    "facts_used": [
+      "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
+      "OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Only a Techmeme headline snippet was provided. Verify the full Bloomberg report for further details on GPT-Ada capabilities and partner rollout terms.",
+    "card": {
+      "category": "Models",
+      "headline": "OpenAI launches Voyager for early model access",
+      "highlight": "OpenAI launches Voyager",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
