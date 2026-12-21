@@ -2393,5 +2393,28 @@
     ],
     "held_at": "2026-12-21T18:34:49+00:00",
     "message_id": 815
+  },
+  "9fc23ffe2d5d6cc7": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/9fc23ffe2d5d6cc7-anthropic-debuts-new-models-with-controversial-res.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The x_post claims that the blocking of the models begins with its next model release, whereas the source text states that the blocking of AI research was announced days before and begins with its next"
+    ],
+    "held_at": "2026-12-21T19:17:58+00:00",
+    "message_id": 818
+  },
+  "a7fd19e4be73dc84": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a7fd19e4be73dc84-ai-chatbot-companies-are-blocking-independent-test.json",
+    "reasons": [
+      "lint: X post contains a link or domain (costs $0.20 instead of $0.015).",
+      "lint: Fact-check: not in the source: The claim in the 'facts' list that Character.AI and Snap My AI have no public developer API 'for researchers to use' (adds 'for researchers to use').",
+      "lint: Fact-check: not in the source: The claim in the 'facts' list that Transluce found consumer apps are 'often' less safe than their developer APIs (source says 'sometimes').",
+      "lint: Fact-check: not in the source: The claim in the slides that researchers want 'special access programs to run automated safety tests directly inside chatbot apps' (the source attributes the proposal of special access programs to Tra",
+      "image: card.highlight 'block independent testing' is not in the headline; dropped.",
+      "image: card.number '1B' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-21T19:18:09+00:00",
+    "message_id": 819
   }
 }
