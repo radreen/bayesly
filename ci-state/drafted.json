@@ -2274,5 +2274,13 @@
   "c4761861537599c3": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c4761861537599c3-anthropic-details-claude-s-alignment-training-and.json",
     "drafted_at": "2026-12-21T18:17:28+00:00"
+  },
+  "4c66e0b85ebe4730": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T18:32:16+00:00"
+  },
+  "054103a3449e6684": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/054103a3449e6684-another-ai-employee-leaves-google-over-frontier-pa.json",
+    "drafted_at": "2026-12-21T18:34:05+00:00"
   }
 }
