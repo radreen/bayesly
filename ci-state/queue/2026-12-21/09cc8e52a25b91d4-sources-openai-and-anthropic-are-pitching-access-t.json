@@ -1,0 +1,101 @@
+{
+  "id": "09cc8e52a25b91d4",
+  "status": "published",
+  "created_at": "2026-12-21T14:35:19+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+    "title": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
+    "published": "2026-12-21T13:55:00+00:00",
+    "text": "Madison Mills / Axios : Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures — OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners …"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI and Anthropic are pitching unreleased AI models for deals reaching nine figures.",
+    "threads_post": "OpenAI and Anthropic are pitching unreleased AI models for deals reaching nine figures. Sources say these frontier models offer powerful new capabilities. \n\nIf your company had the budget, is early access to unreleased AI worth the price?",
+    "x_post": "OpenAI and Anthropic are pitching unreleased AI models for deals reaching nine figures.\n\nSources say these frontier models feature powerful new capabilities.\n\nIs early access worth the price?",
+    "instagram_caption": "Nine-figure deals are being pitched for early access to unreleased \"frontier\" AI models. OpenAI and Anthropic are pitching access to potential partners. \n\nSources say the models feature powerful new capabilities. \n\nWould you pay for early access to unreleased AI?\n\n#ai #openai #anthropic #technews #business",
+    "question": "Is early access to unreleased AI models worth a nine-figure price tag?",
+    "topic_tag": "AI Business",
+    "footage_query": "",
+    "broll_query": "corporate boardroom negotiation",
+    "facts": [
+      "OpenAI and Anthropic are pitching unreleased AI models to partners.",
+      "Some deals for early access are reportedly reaching nine figures.",
+      "The unreleased models feature \"powerful new capabilities.\""
+    ],
+    "slides": [
+      {
+        "title": "The nine-figure AI pitch",
+        "text": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models."
+      },
+      {
+        "title": "Powerful new capabilities",
+        "text": "Sources say these unreleased models feature powerful new capabilities."
+      },
+      {
+        "title": "High-stakes partnerships",
+        "text": "Access is being pitched to potential partners for deals in the nine figures."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The report comes from a reputable source with specific deal details.",
+    "facts_used": [
+      "OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners",
+      "some deals are in the nine figures",
+      "unreleased AI models with powerful new capabilities"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source specifies 'nine figures' and 'frontier models'. Note that these are pitches to corporate and research partners.",
+    "card": {
+      "category": "Business",
+      "headline": "OpenAI and Anthropic pitch unreleased models for nine figures",
+      "highlight": "nine figures",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}

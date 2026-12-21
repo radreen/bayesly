@@ -2242,5 +2242,13 @@
   "134d7517e1b237e2": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/134d7517e1b237e2-openai-launches-voyager-an-initiative-to-give-sele.json",
     "drafted_at": "2026-12-21T14:04:47+00:00"
+  },
+  "5cc12daa97a5ef6f": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T14:34:43+00:00"
+  },
+  "09cc8e52a25b91d4": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09cc8e52a25b91d4-sources-openai-and-anthropic-are-pitching-access-t.json",
+    "drafted_at": "2026-12-21T14:35:19+00:00"
   }
 }
