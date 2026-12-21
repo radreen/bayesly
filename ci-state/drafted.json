@@ -2230,5 +2230,13 @@
   "5ac83c0881b5a6c2": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5ac83c0881b5a6c2-the-answer-is-no-what-comes-next-after-americans-v.json",
     "drafted_at": "2026-12-21T12:18:38+00:00"
+  },
+  "a7e14f062bcdf901": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T13:30:24+00:00"
+  },
+  "c8791c79c25a0a01": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and.json",
+    "drafted_at": "2026-12-21T13:31:03+00:00"
   }
 }

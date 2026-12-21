@@ -1,0 +1,101 @@
+{
+  "id": "c8791c79c25a0a01",
+  "status": "published",
+  "created_at": "2026-12-21T13:31:03+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom",
+    "title": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
+    "published": "2026-12-21T12:35:01+00:00",
+    "text": "Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom — The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia, OpenAI, and Microsoft are hiring energy traders to secure power for the AI boom.",
+    "threads_post": "Nvidia and OpenAI are now hiring energy traders. \n\nTech giants like Microsoft, Alphabet, and Amazon are racing to find the electricity needed for massive AI data centers. They are recruiting negotiators and engineers to manage power deals as demand spikes.\n\nShould tech companies be allowed to buy up large portions of the public power grid?",
+    "x_post": "Nvidia and OpenAI are hiring energy traders.\n\nBig Tech is scrambling for electricity to power AI data centers. Amazon, Microsoft, and Alphabet are competing for power negotiators.\n\nWill energy limits slow down AI development?",
+    "instagram_caption": "AI giants are now competing for energy traders. \n\nTo fuel the infrastructure boom, companies like Nvidia, Microsoft, and Amazon are hiring specialists to secure massive amounts of electricity. Bloomberg reports that Oracle, Anthropic, and Alphabet are also in the race for negotiators and engineers who can power their data centers. \n\nShould tech companies build their own power grids to stay online?\n\n#ai #energy #nvidia #microsoft #datacenters",
+    "question": "Should tech companies build their own power grids to stay online?",
+    "topic_tag": "AI Infrastructure",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Nvidia, OpenAI, and Microsoft are hiring energy traders.",
+      "Tech firms need massive amounts of electricity to power new AI data centers.",
+      "Amazon, Alphabet, Oracle, and Anthropic are also competing for energy negotiators."
+    ],
+    "slides": [
+      {
+        "title": "AI giants are hiring energy traders",
+        "text": "Nvidia and OpenAI are recruiting to fuel the AI infrastructure boom."
+      },
+      {
+        "title": "A high-stakes electricity scramble",
+        "text": "Big Tech needs massive amounts of power for data centers. They are hiring engineers and negotiators to secure it."
+      },
+      {
+        "title": "Seven major firms in the race",
+        "text": "Amazon, Microsoft, Alphabet, Oracle, and Anthropic are all competing for the same energy talent."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly lists the companies and roles being hired.",
+    "facts_used": [
+      "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers",
+      "scramble for the electricity needed to power massive data centers",
+      "racing to hire energy and natural gas experts"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story is based on a Bloomberg report summarized by Techmeme. No specific headcount or salary numbers were provided in the source text.",
+    "card": {
+      "category": "Infra",
+      "headline": "Big Tech hires energy traders to power AI",
+      "highlight": "energy traders",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/c8791c79c25a0a01-nvidia-oracle-anthropic-openai-alphabet-amazon-and-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
