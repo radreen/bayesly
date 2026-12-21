@@ -1,0 +1,139 @@
+{
+  "id": "09f9ebe2ed051969",
+  "status": "held",
+  "created_at": "2026-12-21T10:48:45+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
+    "title": "Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training from January 21, despite being \"all in on AI\" (Jibin Joseph/PCMag)",
+    "published": "2026-12-21T10:40:01+00:00",
+    "text": "Epic Games is revising its terms of service to prohibit the use of its content for AI training and to hold guardians responsible for their children’s activities on its platforms. The revised terms take effect on Jan. 21, 2027, and Epic has begun notifying customers about them via email. Per the updated agreement, users are barred from using code or content extracted from games like Fall Guys, Fortnite, and Rocket League “as training input for any Generative AI Program or as prompt-based input where the Generative AI Program trains on input data.” The move is quite surprising, considering how vocal Epic executives have been in their support of generative AI. Following fan backlash over AI use in Fortnite, CEO Tim Sweeney reaffirmed the company’s commitment to adopting the rapidly growing technology earlier this month. \\n \\n \\n \\n \\n \\n You May Also Like \\n \\n \\n \\n \\n \\n window.videoEmbeds = window.videoEmbeds || [];\\n let data = {};\\n data.excoPlayListId = '683dd703f27d5e38f3432230';\\n data.excoPlayListVideos = {\\\"0527c766-1209-416d-92d8-fbe2806406d4\\\":\\\"02INYPCY6RjlU12zqZnaJMJ\\\",\\\"1e36dccf-5c15-5458-b970-3d21ab2a1ae4\\\":\\\"07mUdiwjOzPTDl7TEAhCQtZ\\\",\\\"25c96ac6-abd5-5b02-8fe9-cc51314a4b39\\\":\\\"00gIhWovTOwEAeue3SBNV9W\\\",\\\"27718777-c007-58c6-9c1f-568c8ca74a63\\\":\\\"07jpo1TutUZ3ws58IRgCoQj\\\",\\\"45a82b48-7bf9-504d-9e78-29aeaef8f929\\\":\\\"04CCXTc5hQ0vKqvOi6yNuI8\\\",\\\"4a4867f0-05e3-5954-9f3b-5959cca8f87a\\\":\\\"01QWCoa2mLxDcmnieVXTjQr\\\",\\\"4afcf9dc-5b19-50b5-acd8-8e56b8999fae\\\":\\\"00kMfrsBiZh3EFlZCrLsbUm\\\",\\\"4f9bf6f4-385b-54c9-b250-f30e0e919889\\\":\\\"04LJLeEmXmg5rJdQcIANSgT\\\",\\\"5056fa82-3ec8-517f-af3d-5929a02a1233\\\":\\\"03QgNgXCc4zHbZW7smnh7mv\\\",\\\"5ad06e28-2917-5feb-ab35-0551e3ca4238\\\":\\\"02pyuAbCDSg94oPnUUKzYo2\\\",\\\"6025e3e3-a186-50a8-b0ae-9123906a8cb7\\\":\\\"05hXfWAj8geLUn8ULofg43t\\\",\\\"732af05b-423e-5476-9597-4c497b9eb493\\\":\\\"06aVOPPyPB5WwXgccUawpQc\\\",\\\"7446a0c0-7359-5132-92fa-07f9d8a66f58\\\":\\\"050bHf5LeFDob8oEAC1lipv\\\",\\\"8c2073d0-502c-5eb3-a59a-54eaf66add21\\\":\\\"043v2pdZ8BMXrMooFT00j0R\\\",\\\"96a8d349-ff36-5450-aae3-ab02b68fedfd\\\":\\\"04okihdrfUaxy862SavqdYo\\\",\\\"a4311102-4d46-56d6-9266-d0193f2f43ed\\\":\\\"073AhkZupymWrsd7StA9ndn\\\",\\\"acb68272-356b-5e26-af94-915f82bbb923\\\":\\\"02sYSP09vNa5Vds1ZpIwWe0\\\",\\\"cadcf439-0c09-48ac-b9d4-98e09fc210fc\\\":\\\"01IKVocESHhh38ekLxl2MCH\\\",\\\"dfc9654b-285e-577d-b210-4693222265dc\\\":\\\"001Borekz4NDVQNT3gCxykM\\\",\\\"ff978989-a047-5cd1-b589-5e7db1ee98bc\\\":\\\"018FtqA9wLnZUQQxi2w6q5n\\\"};\\n \\n window.videoEmbeds.push({\\n elemId: 'video-container-683dd703f27d5e38f3432230',\\n data: data,\\n videoPlayerType: 'related-contextual',\\n variation: 'INJECTED',\\n });\\n \\n \\n \\n “Epic is all in on AI, as we’ve said many times in recent months. Anything we can make better and faster with AI, we’ll do it,” Sweeney tweeted . \\n \\n This Tweet is currently unavailable. It might be loading or has been removed.\\n \\n \\n Just a few days later, COO Daniel Vogel also lauded AI development, arguing that features from games like GTA 6 are well within the reach of current AI models. Going by these comments, Epic appears to be in favor of generative AI for game development, so long as its own intellectual property isn’t used to train AI models. Another important update to Epic’s ToS concerns teen users and their guardians. As Dexerto reports , the company has updated its terms to place the onus for a minor’s account activity on their parents or guardians. \\n \\n Recommended by Our Editors \\n \\n \\n \\n \\n \\n \\n \\n \\n Researchers Distract AI Agent Hackers With Video Games \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n Nintendo Is Using Its Own AI Upscaler for Games Alongside DLSS, FSR 1 \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n Google's New 'Playground' Tool Turns Your AI Prompts Into Games \\n \\n \\n \\n \\n \\n “If you are the parent or legal guardian of a minor, you accept and agree on behalf of yourself and the minor to be bound by these Terms. You are responsible for all use of the Epic Games Account and the Licensed Products, including purchases and redemptions, whether the minor has an account now or creates one later,” the updated terms read. If you have an Epic account, you may have already received the notification. The revised terms also mention how the company will handle mass complaints. You can read the entire agreement on the company website . \",\"articleSection\":\"Games\",\"datePublished\":\"2026-12-21T09:37:28+00:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PCMag\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/www.pcmag.com\\/images\\/pcmag-social-share.png\",\"width\":1200,\"height\":1200},\"alternateName\":\"PCMag\",\"sameAs\":[\"https:\\/\\/twitter.com\\/PCMag\",\"https:\\/\\/www.facebook.com\\/PCMag\",\"https:\\/\\/www.pinterest.com\\/pcmag\",\"https:\\/\\/www.youtube.com\\/@PCMag\",\"https:\\/\\/www.flipboard.com\\/@PCMag\",\"https:\\/\\/www.instagram.com\\/pcmag\\/\"],\"description\":\"PCMag is your complete guide to PC computers, peripherals and upgrades. We test and review computer- and Internet-related products and services, report technology news and trends, and provide shopping advice and price comparisons.\"},\"author\":[{\"@type\":\"Person\",\"name\":\"Jibin Joseph\",\"url\":\"https:\\/\\/www.pcmag.com\\/authors\\/jibin-joseph\",\"jobTitle\":\"Contributor\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/i.pcmag.com\\/imagery\\/authors\\/06secnx6VusubeWkWcdeLp9..v1719242165.jpg\",\"height\":3022,\"width\":3024}}],\"keywords\":\"Games, Epic Games\",\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/i.pcmag.com\\/imagery\\/articles\\/052dubLlyT44HF5nobTUAhG-1..v1797842461.jpg\",\"height\":3305,\"width\":5873}],\"description\":\"The revised terms also say parents and guardians will be held responsible for all account and game activities of their children.\",\"wordCount\":377,\"mainEntityOfPage\":\"https:\\/\\/www.pcmag.com\\/news\\/epic-games-updates-terms-to-curb-ai-training-on-its-game-data\"} window.template = \"article-page\";window.object_type = \"article\";window.object_uuid = \"052dubLlyT44HF5nobTUAhG\";window.object_subtype = \"News\";window.author = \"Jibin Joseph\";window.published_at = \"2026-12-21\";window.category = \"News>Games\";window.title = \"Epic Games Updates Terms to Curb AI Training on Its Game Data\";window.first_published_at = \"2026-12-21\";window.updated_at = \"2026-12-21\";window.word_count = 377;window.days_since_updated = 0;window.weeks_since_updated = 0;window.days_since_originally_published = 0;window.weeks_since_originally_published = 0;window.focus_keyword = null;window.seamless_index = 0; {\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"Organization\",\"url\":\"https:\\/\\/www.pcmag.com\",\"name\":\"PCMag\",\"alternateName\":\"PCMag\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/www.pcmag.com\\/images\\/pcmag-social-share.png\",\"width\":1200,\"height\":1200},\"sameAs\":[\"https:\\/\\/twitter.com\\/PCMag\",\"https:\\/\\/www.facebook.com\\/PCMag\",\"https:\\/\\/www.pinterest.com\\/pcmag\",\"https:\\/\\/www.youtube.com\\/@PCMag\",\"https:\\/\\/www.flipboard.com\\/@PCMag\",\"https:\\/\\/www.instagram.com\\/pcmag\\/\"],\"description\":\"PCMag is your complete guide to PC computers, peripherals and upgrades. We test and review computer- and Internet-related products and services, report technology news and trends, and provide shopping advice and price comparisons.\"} {\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"WebSite\",\"url\":\"https:\\/\\/www.pcmag.com\"} Skip to Main Content Menu Maggie: AI Product Finder #HolidayGiftGuide Best Products The Best Laptops for 2026 The Best PCs (Desktop Computers) for 2026 The Best Tablets for 2026 The Best Phones for 2026 The Best Wi-Fi Routers for 2026 The Best External Hard Drives for 2026 The Best All-in-One Printers for 2026 The Best TVs for 2026 The Best Headphones for 2026 The Best Robot Vacuums for 2026 The Best VPN Services for 2026 The Best Antivirus Software for 2026 The Best Password Managers for 2026 The Best Web Hosting Services for 2026 The Best Video Editing Software for 2026 The Best Graphics Cards for 2026 The Best Gaming Laptops for 2026 The Best Printers for 2026 The Best Monitors for 2026 See All Best Products Comparisons Reviews How-To News Opinions Deals PCs & Hardware Laptops Desktop Computers Tablets Monitors Hard Drives SSDs Network Attached Storage Wi-Fi Routers Wi-Fi Range Extenders Wi-Fi Mesh Networking Systems Printers 3D Printers Scanners Webcams Computer Mice Keyboards Graphics Cards Processors Motherboards PC Cases Mobile Mobile Phones Wireless Carriers Modems & Hotspots Bluetooth Headsets Mobile Phone Accessories Mobile Apps Android Apps iPhone Apps iPad Apps Electronics TVs Projectors Media Streaming Devices Headphones Speakers Ebook Readers Cameras Lenses Drones VR Electric & Hybrid Cars Car Accessories Smart Home Smart Home Home Security Home Security Cameras Robot Vacuums Smart Displays Smart Lighting Smart Locks Smart Plugs Smart Thermostats Smart Lawn Mowers Appliances Connected Kitchen Health & Fitness Health & Fitness Wearables Fitness Trackers Heart Rate Monitors Smart Scales Medical Alert Systems Gaming Gaming Hardware Gaming Systems Gaming Controllers & Accessories Games PC Games Microsoft Xbox Games Nintendo Games Sony Playstation Games Mobile Games Game Streaming Services Software & Services Artificial Intelligence (AI) Operating Systems Productivity System Utilities Photo & Design Education Website & App Building Tools Communications Personal Finance Accounting E-Commerce & Payments Human Resources IT Management Sales & Marketing Streaming Video Streaming Music Dating Apps DNA Testing Kits Meal Kits Security Security Security Suites Antivirus VPN Password Managers Parental Control Malware Removal Ransomware Protection Events Amazon Prime Big Deal Days Apple WWDC Black Friday Black Hat CES Comic Con Computex Cyber Monday E3 Google I/O IFA Microsoft Build Mobile World Congress (MWC) RSAC SXSW Samsung Unpacked Summer of Gaming Series 5G Accessibility Technology Advertising Content All About AI Amplify Android Apple Back to School Tech Best Internet Service Providers (ISPs) Business Choice Connected Traveler Fast Forward Fastest Mobile Networks Forward Thinking Get Organized Holiday Gift Guide How to Work From Home IT Watch In Depth Moms, Dads & Grads Gift Guide NextCar PCMag Picks PCMag Turns 40! Readers' Choice Refresh Your Tech Retro Computing Rigged Up Robotics Safety Net Science & Space SecurityWatch TechX Awards The Best of the Year The Pop-Off The Why Axis Try AI Weekend Project Windows 11 Newsletters { opacity = 0; setTimeout(() => { opacity = 1; }, 1000); }, 1000)\"> { opacity = 0; }, 100)\" x-on:mouseleave=\"setTimeout(() => { opacity = 1; }, 175)\"> #HolidayGiftGuide Best Products Comparisons Reviews How-To News Deals Newsletters ({ allowHTML: true, appendTo: () => document.body, maxWidth: 255, offset: [0, 10], interactive: false, placement: 'bottom', trigger: 'mouseenter', touch: false, moveTransition: 'transform 250ms ease-in-out', content: () => $refs.template.innerHTML, }), }\"> Maggie: AI Product Finder Meet Maggie, PCMag's AI-Powered Assistant Trained exclusively on our massive library of expert buying advice, finding the right tech to fit your life has never been easier.\nThe revised terms also say parents and guardians will be held responsible for all account and game activities of their children.\nEpic Games is revising its terms of service to prohibit the use of its content for AI training and to hold guardians responsible for their children’s activities on its platforms. The revised terms take effect on Jan. 21, 2027, and Epic has begun notifying customers about them via email.\nPer the updated agreement, users are barred from using code or content extracted from games like Fall Guys, Fortnite, and Rocket League “as training input for any Generative AI Program or as prompt-based input where the Generative AI Program trains on input data.”\nThe move is quite surprising, considering how vocal Epic executives have been in their support of generative AI. Following fan backlash over AI use in Fortnite, CEO Tim Sweeney reaffirmed the company’s commitment to adopting the rapidly growing technology earlier this month.\n“Epic is all in on AI, as we’ve said many times in recent months. Anything we can make better a"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Epic Games is banning AI from training on Fortnite and Rocket League code starting January 21.",
+    "threads_post": "Epic Games is banning anyone from using Fortnite, Fall Guys, or Rocket League content to train AI models.\n\nThe new rules take effect on January 21, 2027. Users cannot use extracted game code as input for generative AI programs.\n\nWhile protecting its IP, CEO Tim Sweeney says Epic is \"all in on AI\".\n\nShould game studios block AI from learning on their data?",
+    "x_post": "Epic Games is banning AI from training on Fortnite and Rocket League starting Jan 21.\n\nCEO Tim Sweeney says Epic is \"all in on AI\", but is now locking its IP away from outside models.\n\nShould AI training on game data require a license?",
+    "instagram_caption": "Epic Games is updating its terms to stop AI models from training on Fortnite, Fall Guys, and Rocket League data. \n\nStarting January 21, users are barred from using extracted game code or content as input for generative AI. It is a protective move for their intellectual property, even though CEO Tim Sweeney claims the company is \"all in on AI\". \n\nParents should also take note: the updated terms place the responsibility for a minor’s account activity on their guardians. \n\nShould companies be allowed to block AI from learning on their public games?\n\n#ai #fortnite #gaming #epicgames #generativeai",
+    "question": "Should game studios be allowed to block AI from learning on their public data?",
+    "topic_tag": "Epic Games",
+    "footage_query": "Fortnite gameplay building and shooting",
+    "broll_query": "gaming controller person playing",
+    "facts": [
+      "Epic Games is banning AI training on its game content starting January 21, 2027.",
+      "The ban includes code and content from Fortnite, Fall Guys, and Rocket League.",
+      "CEO Tim Sweeney claims Epic is \"all in on AI\".",
+      "New terms place responsibility for a minor's account activity on their parents or guardians."
+    ],
+    "slides": [
+      {
+        "title": "Epic Games blocks AI training",
+        "text": "Starting January 21, you cannot use Fortnite, Fall Guys, or Rocket League content to train generative AI models."
+      },
+      {
+        "title": "Internal AI is still a go",
+        "text": "CEO Tim Sweeney says Epic is \"all in on AI\", despite the training ban on outside users."
+      },
+      {
+        "title": "Parents now responsible",
+        "text": "Epic’s updated terms place the responsibility for a minor’s account activity and purchases on their parents or guardians."
+      },
+      {
+        "title": "What is banned exactly?",
+        "text": "The terms bar using extracted code or game content as training input or prompt-based input for any generative AI program."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific dates, game titles, and direct quotes from Epic leadership.",
+    "facts_used": [
+      "Epic Games is revising its terms of service to prohibit the use of its content for AI training",
+      "revised terms take effect on Jan. 21, 2027",
+      "users are barred from using code or content extracted from games like Fall Guys, Fortnite, and Rocket League as training input for any Generative AI Program",
+      "CEO Tim Sweeney tweeted: 'Epic is all in on AI, as we’ve said many times in recent months.'",
+      "updated its terms to place the onus for a minor’s account activity on their parents or guardians."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The date of Jan 21, 2027 is explicitly in the source text. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Policy",
+      "headline": "Epic Games bans AI training on Fortnite code",
+      "highlight": "bans AI training",
+      "number": {
+        "value": "Jan 21",
+        "caption": "Effective date for the new AI-blocking terms",
+        "footnote": "Epic Games terms of service update"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Epic is locking its IP away from outside models",
+      "Internal AI is still a go / despite the training ban on outside users"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Epic is locking its IP away from outside models",
+    "Fact-check: not in the source: Internal AI is still a go / despite the training ban on outside users"
+  ],
+  "cover_image": "https://i.pcmag.com/imagery/articles/052dubLlyT44HF5nobTUAhG-1.fit_lim.size_1200x630.v1797842461.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/09f9ebe2ed051969-epic-is-updating-its-tos-across-all-titles-includi-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'Jan 21' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 88 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
