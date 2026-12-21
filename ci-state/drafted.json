@@ -2306,5 +2306,13 @@
   "076ada66d2b8bd24": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.json",
     "drafted_at": "2026-12-21T20:05:13+00:00"
+  },
+  "8abd6144b6f5f694": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T21:16:46+00:00"
+  },
+  "67015297eae3fd37": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/67015297eae3fd37-meta-launches-muse-network-letting-users-muse-agen.json",
+    "drafted_at": "2026-12-21T21:17:01+00:00"
   }
 }
