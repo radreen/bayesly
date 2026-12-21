@@ -2298,5 +2298,13 @@
   "1f03989558a4d52c": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/1f03989558a4d52c-openai-s-gpt-ada-solves-a-research-problem-that-st.json",
     "drafted_at": "2026-12-21T19:47:07+00:00"
+  },
+  "4600b918ad266d3e": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T20:04:45+00:00"
+  },
+  "076ada66d2b8bd24": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.json",
+    "drafted_at": "2026-12-21T20:05:13+00:00"
   }
 }

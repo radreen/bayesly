@@ -1,0 +1,157 @@
+{
+  "id": "076ada66d2b8bd24",
+  "status": "held",
+  "created_at": "2026-12-21T20:05:13+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+    "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+    "published": "2026-12-21T19:31:01+00:00",
+    "text": "Anthropic on Monday introduced two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, and announced that it will double usage limits over the holidays.\nThe company said Opus 5.6 is a better collaborator than its predecessor, and that it excels at coding, healthcare and legal work. Sonnet 5.6, meanwhile, is the new default model for Anthropic's free users, and is better at handling repetitive work like checking spreadsheets and inboxes, according to a blog post .\nThe new models come as Anthropic is facing backlash for new safeguards that it announced on Friday. Anthropic co-founder Sam McCandlish said its next model would block requests for help with pretraining, the first stage of building a large language model. Anthropic wants to limit the spread of techniques that could let others build powerful models without safeguards.\n\"We expect this approach to be unpopular, and we know it's already frustrated some of our customers,\" McCandlish wrote in a blog post. \"But we think it's the right thing to do for safety, and an important way to reduce the risks of accelerating AI development.\"\nTech executives including SpaceX CEO Elon Musk and Hugging Face CEO Clément Delangue criticized the decision on social media, arguing that blocking pretraining research could have far-reaching and harmful consequences.\n\"In the past, the blast radius of these 'safeguards' has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic,\" Musk, whose AI company competes with Anthropic, wrote in a post on X . \"Pretty much anything in the future that uses software will also use AI, so this policy risks negatively affecting anyone doing technology development if not carefully managed.\"\nU.S. lawmakers, meanwhile, have been pressing AI companies like Anthropic to implement more guardrails and safety measures. As Democrats prepare to take over Congress in January, many have said that regulating AI will be a top priority, which Anthropic has welcomed.\nThe debate over AI safety has also burst into mainstream pop culture. Actor Timothée Chalamet urged \"those who are actually in power with this thing\" to place guardrails on the technology during the final moments of his \"Saturday Night Live\" guest host appearance on Saturday, adding that \"we don't all want to f------ die.\"\nAnthropic said Monday that both Opus 5.6 and Sonnet 5.6 are equipped with stronger safeguards, but the protections against advanced AI research and development apply only to Opus 5.6. Each model will also include Anthropic's existing biology and cyber safeguards, as well as new protections to prevent cryptanalysis and misuse in visual outputs.\nThe company said it will be overly cautious to start, which means some harmless queries could trigger the safeguards. Anthropic will work to reduce improper flags over time, and security and biology teams can apply for greater permissions through its verification programs.\nAnthropic also updated Claude's \"constitution\" on Monday, a document that the company uses to guide how it trains its models to behave. Most of the changes are intended to refine and clarify the constitution, Anthropic said, but it did add a new section about how Claude should handle \"autonomous work in collaboration with many other AI agents.\"\n\"We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy,\" Anthropic said in a blog post . \"The constitution sets out these standards and explains our reasoning.\"\nWATCH: OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 1.08,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic introduced two new models, Claude Opus 5.6 and Sonnet 5.6, and announced it will double usage limits over the holidays.",
+    "threads_post": "Anthropic introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, and announced that it will double usage limits over the holidays.\n\nOpus 5.6 is a better collaborator than its predecessor, and excels at coding, healthcare and legal work. Sonnet 5.6 is the new default model for free users, and is better at handling repetitive work like checking spreadsheets and inboxes.\n\nAnthropic said Opus 5.6 is equipped with stronger safeguards and will block requests for help with pretraining, the first stage of building a large language model.\n\nShould AI be banned from helping build other AI?",
+    "x_post": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6—and said Opus 5.6 will block requests for help with pretraining, the first stage of building a large language model.\n\nThe company announced that it will double usage limits over the holidays.\n\nIs this safety or just blocking the competition?",
+    "instagram_caption": "Anthropic introduced two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, and announced that it will double usage limits over the holidays.\n\nThe company introduced Opus 5.6 and Sonnet 5.6.\n\nOpus 5.6 is a better collaborator than its predecessor, and excels at coding, healthcare and legal work. Sonnet 5.6 is the new default model for free users, and is better at handling repetitive work like checking spreadsheets and inboxes.\n\nHowever, the update has sparked backlash. Anthropic said its next model would block requests for help with pretraining, the first stage of building a large language model, to limit the spread of techniques that could let others build powerful models without safeguards. Tech leaders like Elon Musk and Clément Delangue criticized the decision on social media, arguing that blocking pretraining research could have far-reaching and harmful consequences.\n\nAnthropic also updated Claude's \"constitution\" on Monday, adding a new section about how Claude should handle \"autonomous work in collaboration with many other AI agents.\"\n\nShould AI models be allowed to help people build competing AI models?\n\n#ai #anthropic #claude #llm #tech",
+    "question": "Should AI models be allowed to help people build competing AI models?",
+    "topic_tag": "Anthropic",
+    "footage_query": "Claude 5.6 interface demo",
+    "broll_query": "scrolling computer code",
+    "facts": [
+      "Anthropic launched two new models: Claude Opus 5.6 and Claude Sonnet 5.6.",
+      "The company said that it will double usage limits over the holidays.",
+      "Claude Opus 5.6 will block requests for help with pretraining.",
+      "Claude Sonnet 5.6 is the new default model for free users."
+    ],
+    "slides": [
+      {
+        "title": "Claude Opus 5.6 and Sonnet 5.6",
+        "text": "Anthropic introduced two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, and announced that it will double usage limits over the holidays."
+      },
+      {
+        "title": "New skills for Opus and Sonnet",
+        "text": "Opus 5.6 excels at coding, healthcare and legal work. Sonnet 5.6 is the new default model for free users and handles repetitive work like checking spreadsheets and inboxes."
+      },
+      {
+        "title": "The pretraining ban",
+        "text": "Anthropic said its next model would block requests for help with pretraining, the first stage of building a large language model, to limit the spread of techniques that could let others build powerful models without safeguards."
+      },
+      {
+        "title": "Tech leaders push back",
+        "text": "Tech executives including Elon Musk and Clément Delangue criticized the decision, arguing that blocking pretraining research could have far-reaching and harmful consequences."
+      },
+      {
+        "title": "Agent instructions",
+        "text": "Anthropic updated Claude's \"constitution\" on Monday, adding a new section about how Claude should handle \"autonomous work in collaboration with many other AI agents.\""
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are sourced directly from the provided CNBC text.",
+    "facts_used": [
+      "Anthropic on Monday introduced two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "announced that it will double usage limits over the holidays",
+      "Opus 5.6 ... excels at coding, healthcare and legal work",
+      "Sonnet 5.6 ... default model for Anthropic's free users",
+      "next model would block requests for help with pretraining",
+      "protections against advanced AI research and development apply only to Opus 5.6",
+      "Elon Musk and Hugging Face CEO Clément Delangue criticized the decision",
+      "updated Claude's 'constitution' ... section about how Claude should handle 'autonomous work in collaboration with many other AI agents'"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the source mentions the 'pretraining' ban is expected to be unpopular and has already been criticized by Musk and Delangue. Verified model names and usage limit claims.",
+    "card": {
+      "category": "Models",
+      "headline": "Anthropic launches Claude 5.6 and blocks AI research help",
+      "highlight": "blocks AI research",
+      "number": {
+        "value": "double",
+        "caption": "usage limits over the holidays",
+        "footnote": "Anthropic announcement"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Anthropic said its next model would block requests for help with pretraining (The source text states that Opus 5.6 is equipped with these safeguards and blocks pretraining, while the quote from Sam Mc"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Threads post is 596 chars (> 500).",
+    "X post is 300 chars (> 280).",
+    "Fact-check: not in the source: Anthropic said its next model would block requests for help with pretraining (The source text states that Opus 5.6 is equipped with these safeguards and blocks pretraining, while the quote from Sam Mc"
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108555255-17950986542026-11-19t143002z_1555294391_rc21roaxz2px_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1795098670&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://image.cnbcfm.com/api/v1/image/108575490-17978669891797866986-50383597183-1080pnbcnews.jpg?v=1797866988&amp;w=750&amp;h=422&amp;vtcrop=y"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://image.cnbcfm.com/api/v1/image/108575490-17978669891797866986-50383597183-1080pnbcnews.jpg?v=1797866988&amp;w=750&amp;h=422&amp;vtcrop=y",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/076ada66d2b8bd24-anthropic-launches-two-new-ai-models-claude-opus-5-07.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'double' not found in the source text; number slide dropped.",
+    "Some text was too long to fit a slide even after shrinking. Shorten it."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
