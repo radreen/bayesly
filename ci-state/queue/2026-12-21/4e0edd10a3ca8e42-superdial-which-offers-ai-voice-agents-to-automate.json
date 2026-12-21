@@ -1,0 +1,110 @@
+{
+  "id": "4e0edd10a3ca8e42",
+  "status": "held",
+  "created_at": "2026-12-21T08:03:11+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b",
+    "title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+    "published": "2026-12-21T05:25:01+00:00",
+    "text": "Will Maddox / Axios : SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 — SuperDial raised $38.5 million in Series B funding to scale its AI voice agents across insurers and providers, CEO Sam Schwager tells Axios Pro exclusively."
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "SuperDial raised $38.5M to let AI voice agents handle phone calls between healthcare providers and insurers.",
+    "threads_post": "SuperDial just raised $38.5 million to automate phone calls between doctors and insurance companies.\n\nThe startup uses AI voice agents to handle back-and-forth communications between healthcare providers and insurers. CEO Sam Schwager says the Series B funding, led by N47, will scale the system across more providers.\n\nWould you trust AI agents to handle administrative calls for your healthcare?",
+    "x_post": "SuperDial raised $38.5M to automate calls between doctors and insurers.\n\nThe Series B was led by N47. CEO Sam Schwager says the capital will scale its AI voice agents across providers and insurance plans.\n\nWould you trust AI with medical admin calls?",
+    "instagram_caption": "SuperDial just raised $38.5 million to let AI voice agents handle phone calls between healthcare providers and insurers.\n\nThe Series B round was led by N47. CEO Sam Schwager told Axios Pro that the company will use the funding to scale its automated voice agents across more insurance companies and medical providers.\n\nWould you trust AI voice agents to manage medical insurance communications?\n\n#ai #healthtech #aiagents #startups",
+    "question": "Would you trust AI voice agents to manage phone calls between doctors and insurers?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "medical phone call",
+    "facts": [
+      "SuperDial raised $38.5 million in a Series B round led by N47.",
+      "AI voice agents automate calls between healthcare providers and insurers.",
+      "CEO Sam Schwager says funding will scale the tech across insurers and providers."
+    ],
+    "slides": [
+      {
+        "title": "AI takes healthcare calls",
+        "text": "SuperDial raised $38.5M in Series B funding to automate phone calls between healthcare providers and insurers."
+      },
+      {
+        "title": "Led by N47",
+        "text": "N47 led the funding round to help scale SuperDial's AI voice technology."
+      },
+      {
+        "title": "Scaling up operations",
+        "text": "CEO Sam Schwager says the capital will expand voice agent coverage across more providers and insurance companies."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct funding announcement facts, investor details, and CEO statement.",
+    "facts_used": [
+      "SuperDial raised a $38.5M Series B led by N47",
+      "offers AI voice agents to automate communications between healthcare providers and insurers",
+      "scale its AI voice agents across insurers and providers, CEO Sam Schwager tells Axios Pro"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief; all facts strictly limited to the provided text.",
+    "card": {
+      "category": "Business",
+      "headline": "SuperDial raises $38.5M for healthcare AI voice agents",
+      "highlight": "raises $38.5M for healthcare",
+      "number": {
+        "value": "$38.5M",
+        "caption": "Series B raised by SuperDial for healthcare AI agents",
+        "footnote": "Reported by Axios Pro"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "CEO Sam Schwager says the capital will expand voice agent coverage across more providers and insurance companies (specifically in the context of the slides text)."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: CEO Sam Schwager says the capital will expand voice agent coverage across more providers and insurance companies (specifically in the context of the slides text)."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

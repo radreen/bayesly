@@ -2292,5 +2292,14 @@
     ],
     "held_at": "2026-12-20T18:48:55+00:00",
     "message_id": 786
+  },
+  "4e0edd10a3ca8e42": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/4e0edd10a3ca8e42-superdial-which-offers-ai-voice-agents-to-automate.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: CEO Sam Schwager says the capital will expand voice agent coverage across more providers and insurance companies (specifically in the context of the slides text)."
+    ],
+    "held_at": "2026-12-21T08:03:51+00:00",
+    "message_id": 798
   }
 }
