@@ -2330,5 +2330,17 @@
     ],
     "held_at": "2026-12-21T11:04:40+00:00",
     "message_id": 803
+  },
+  "7bb6adf97981d29c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The US Senate passed new chip curbs to restrict tech exports.",
+      "lint: Fact-check: not in the source: Washington is moving closer to enacting new export controls.",
+      "lint: Fact-check: not in the source: The US tightens its grip on chip technology.",
+      "lint: Fact-check: not in the source: The US Senate just passed new restrictions, moving Washington closer to enacting stricter export controls."
+    ],
+    "held_at": "2026-12-21T11:19:29+00:00",
+    "message_id": 804
   }
 }

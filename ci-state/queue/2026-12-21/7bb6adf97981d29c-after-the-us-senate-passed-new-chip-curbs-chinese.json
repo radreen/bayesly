@@ -1,0 +1,111 @@
+{
+  "id": "7bb6adf97981d29c",
+  "status": "held",
+  "created_at": "2026-12-21T11:18:52+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
+    "title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg)",
+    "published": "2026-12-21T11:10:00+00:00",
+    "text": "Grady McGregor / Bloomberg : After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a “silicon curtain” over AI, among the most senior officials to do so — China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to enacting …"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "China's Foreign Minister warns of a \"silicon curtain\" over AI after the US Senate passed new chip curbs.",
+    "threads_post": "China's Foreign Minister is warning of a \"silicon curtain\" falling over the AI industry.\n\nThe US Senate just passed new chip curbs. Wang Yi is among the most senior officials to do so as Washington moves closer to enacting ...\n\nWill trade barriers speed up or slow down AI development?",
+    "x_post": "China’s Foreign Minister warns of a \"silicon curtain\" over AI.\n\nThe US Senate just passed new chip curbs. Wang Yi is among the most senior officials to do so.\n\nWill a tech divide slow down AI development?",
+    "instagram_caption": "China’s Foreign Minister is warning of a \"silicon curtain\" falling over the AI industry.\n\nThe US Senate just passed new chip curbs as Washington moves closer to enacting ... Wang Yi is among the most senior officials to do so.\n\nWho wins in a divided AI landscape?\n\n#ai #policy #chips #semiconductors #geopolitics",
+    "question": "Will trade barriers speed up or slow down AI development?",
+    "topic_tag": "AI Policy",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "China's Foreign Minister warns of a \"silicon curtain\" over AI.",
+      "The US Senate passed new chip curbs to restrict tech exports.",
+      "Wang Yi is one of the most senior officials to address the divide.",
+      "Washington is moving closer to enacting new export controls."
+    ],
+    "slides": [
+      {
+        "title": "The \"silicon curtain\"",
+        "text": "China's Foreign Minister warns of a new divide in AI as the US tightens its grip on chip technology."
+      },
+      {
+        "title": "Senate passes chip curbs",
+        "text": "The US Senate just passed new restrictions, moving Washington closer to enacting stricter export controls."
+      },
+      {
+        "title": "High-level tensions",
+        "text": "Wang Yi is among the most senior officials to do so."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source clearly states the Senate action and the Minister's quote.",
+    "facts_used": [
+      "After the US Senate passed new chip curbs",
+      "Chinese Foreign Minister Wang Yi warns of a “silicon curtain” over AI",
+      "among the most senior officials to do so",
+      "Washington moves closer to enacting [export controls]"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a brief summary of a Bloomberg article; the key quote and legislative action are present.",
+    "card": {
+      "category": "Policy",
+      "headline": "China warns of a \"silicon curtain\" over AI",
+      "highlight": "silicon curtain",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The US Senate passed new chip curbs to restrict tech exports.",
+      "Washington is moving closer to enacting new export controls.",
+      "The US tightens its grip on chip technology.",
+      "The US Senate just passed new restrictions, moving Washington closer to enacting stricter export controls."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The US Senate passed new chip curbs to restrict tech exports.",
+    "Fact-check: not in the source: Washington is moving closer to enacting new export controls.",
+    "Fact-check: not in the source: The US tightens its grip on chip technology.",
+    "Fact-check: not in the source: The US Senate just passed new restrictions, moving Washington closer to enacting stricter export controls."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/7bb6adf97981d29c-after-the-us-senate-passed-new-chip-curbs-chinese-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
