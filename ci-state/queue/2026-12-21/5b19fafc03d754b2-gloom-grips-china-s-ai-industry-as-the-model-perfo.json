@@ -1,0 +1,116 @@
+{
+  "id": "5b19fafc03d754b2",
+  "status": "held",
+  "created_at": "2026-12-21T09:48:34+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+    "title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
+    "published": "2026-12-21T09:30:55+00:00",
+    "text": "Eleanor Olcott / Financial Times : Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks — Setbacks severely dented the ability to keep pace with increasingly powerful American models — The mood in China's AI sector is dark."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Z.ai and MiniMax shares have plummeted ~80% from their peaks as China's AI industry struggles.",
+    "threads_post": "Chinese firms Z.ai and MiniMax have seen their shares plunge about 80% from their peaks.\n\nUS chip and distillation curbs are widening the performance gap. The Financial Times reports that local models are failing to keep pace with increasingly powerful American AI.\n\nCan Chinese AI firms close the gap without access to US chips?",
+    "x_post": "Z.ai and MiniMax shares have plummeted about 80% from their peaks.\n\nUS chip and distillation curbs are widening the performance gap. China's AI industry is struggling to keep pace with American models.\n\nCan Chinese AI survive these trade restrictions?",
+    "instagram_caption": "Shares of Chinese firms Z.ai and MiniMax have fallen about 80% from their peaks. \n\nUS chip and distillation curbs are widening the performance gap between American and Chinese models. According to the Financial Times, these setbacks have severely dented the ability of Chinese firms to keep pace. \n\nCan China's AI sector find a way to compete without US hardware?\n\n#ai #china #chips #z.ai #minimax",
+    "question": "Can China's AI sector find a way to compete without US hardware?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "Z.ai and MiniMax shares fell ~80% from their peaks.",
+      "US curbs on chips and distillation are widening the performance gap.",
+      "The mood in China's AI sector is described as dark.",
+      "Chinese models are failing to keep pace with American AI performance."
+    ],
+    "slides": [
+      {
+        "title": "China's AI sector is struggling",
+        "text": "Shares of Z.ai and MiniMax have plummeted about 80% from their peak values."
+      },
+      {
+        "title": "The performance gap is widening",
+        "text": "US chip and distillation curbs are widening the performance gap as Chinese firms are unable to keep pace with American AI."
+      },
+      {
+        "title": "Restricting the shortcuts",
+        "text": "Curbs are affecting the industry."
+      },
+      {
+        "title": "A dark mood in the industry",
+        "text": "The Financial Times reports that these setbacks have severely dented the sector's ability to compete."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific company names, percentages, and reasons for the industry slump.",
+    "facts_used": [
+      "Z.ai and MiniMax shares fell ~80% from their peaks",
+      "the model performance gap widens after US chip and distillation curbs",
+      "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "The mood in China's AI sector is dark."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story relies on Financial Times reporting; ensure the Z.ai and MiniMax share price context is attributed correctly as their market situation.",
+    "card": {
+      "category": "Business",
+      "headline": "China's AI sector hits a wall as shares fall 80%",
+      "highlight": "shares fall 80%",
+      "number": {
+        "value": "~80%",
+        "caption": "Drop in Z.ai and MiniMax shares from their peaks",
+        "footnote": "Financial Times reporting"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "X post contains a link or domain (costs $0.20 instead of $0.015)."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/5b19fafc03d754b2-gloom-grips-china-s-ai-industry-as-the-model-perfo-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 92 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
