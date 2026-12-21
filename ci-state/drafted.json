@@ -2294,5 +2294,9 @@
   "9fc23ffe2d5d6cc7": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/9fc23ffe2d5d6cc7-anthropic-debuts-new-models-with-controversial-res.json",
     "drafted_at": "2026-12-21T19:17:24+00:00"
+  },
+  "1f03989558a4d52c": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/1f03989558a4d52c-openai-s-gpt-ada-solves-a-research-problem-that-st.json",
+    "drafted_at": "2026-12-21T19:47:07+00:00"
   }
 }

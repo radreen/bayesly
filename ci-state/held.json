@@ -2416,5 +2416,15 @@
     ],
     "held_at": "2026-12-21T19:18:09+00:00",
     "message_id": 819
+  },
+  "1f03989558a4d52c": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/1f03989558a4d52c-openai-s-gpt-ada-solves-a-research-problem-that-st.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: In the instagram_caption, the claim that GPT-5.2 and Opus 4.5 couldn't even handle 'simpler parts of' bet sizing is unsupported (the source states they couldn't even handle simpler parts of 'the task'",
+      "lint: Fact-check: not in the source: In the slides (slide 3), the description of GTO Wizard v3 as 'a popular professional poker training software' contains the unsupported word 'popular'."
+    ],
+    "held_at": "2026-12-21T19:48:15+00:00",
+    "message_id": 820
   }
 }
