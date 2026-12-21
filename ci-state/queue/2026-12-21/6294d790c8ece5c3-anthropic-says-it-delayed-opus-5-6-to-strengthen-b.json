@@ -1,0 +1,165 @@
+{
+  "id": "6294d790c8ece5c3",
+  "status": "pending_review",
+  "created_at": "2026-12-21T21:49:38+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+    "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
+    "published": "2026-12-21T21:15:01+00:00",
+    "text": "Our gifting experts are obsessively searching for holiday gifts that are unique, thoughtful and suitable for any budget.\nThe company said its six-week training pause did not apply to these releases.\nAnthropic has released Opus 5.6 and Sonnet 5.6, which are likely its last model releases of the year. The former had been rumored to be coming soon for weeks, with developers posting suspicions online after noticing Opus 5.5 was suddenly performing better than usual.\nIn his Nov. 30 letter , part two of his call to “pace the frontier” of AI model development, Anthropic CEO Dario Amodei said the company “delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.”\nAlso: An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn\nBut that doesn’t cover these new models. Anthropic told ZDNET it had paused releasing new frontier models “because our misuse classifiers weren’t yet at the standard that more capable models require,” and that the company “held Opus 5.6 back until its biology safeguards met a higher bar. The delay of at least six weeks is a separate decision, about our next major pretraining run.”\nGiven mounting cybersecurity concerns around new model capabilities — most notably the NSA’s recent warnings about the future of cryptography — both models will flag “most cybersecurity work, like malware analysis, red teaming, reverse engineering, and penetration testing,” the company said.\n“We’re starting out cautious, so some harmless requests may be blocked,” Anthropic said. “Like with Fable 5, we’ll narrow these safeguards as we reduce false positives over time.”\nThey will also flag “advanced biology research” and most cryptography-related research. Opus 5.6 will flag large language model (LLM) pretraining, and both models may downgrade a user asking about any of these topics to an earlier model.\nAlso: ARTEX attacks are coming for your business next: 8 ways to fight AI threats\nThat last one has struck a nerve with some academics and AI researchers, who argue that blocking pretraining research will effectively let the company monopolize intelligence and impede third-party safety researchers.\n“Security teams and life scientists can apply for fewer blocks through our cyber and life sciences verification programs,” Anthropic said.\nAnthropic said both models — which are also available in Claude Duet , its personal agent — cost the same as their respective predecessors, Opus 5.5 and Sonnet 5.5, but outperform them on tasks including coding, legal work, and healthcare-related work (Opus 5.6 is $4 per million input tokens, and Sonnet 5.6 is $2). That’s to be expected, as leaps in training over the last year have yielded models that do more for less, though testing will confirm or deny that (OpenAI’s GPT-6.2 flopped , for example, despite the GPT-6 Astra family overall being impressive amongst competitors).\nAs a holiday treat, the company said it’s doubling usage limits.\nAlso: More ChatGPT users can try Skydive AI agent for free, with some caveats\n“Pro, Max, Ultra, Team, and seat-based Enterprise plans get up to 2x usage until January 3 at 4pm PT. Users also get one free banked reset, to use by December 24 at 11:59pm PT,” the company said.\nPlease accept cookies to view the comments powered by Disqus."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic held back its new Opus 5.6 model until its biology safeguards met a higher bar.",
+    "threads_post": "Anthropic held back its new Opus 5.6 model until its biology safeguards met a higher bar.\n\nThe company is now flagging most cybersecurity, cryptography, and biology requests, which might get downgraded to an older model. Opus 5.6 and Sonnet 5.6 cost the same as previous versions but beat them at coding and legal tasks. Usage limits for paid plans are doubled until January 3.\n\nShould AI labs block users from doing AI research on their models?",
+    "x_post": "Anthropic held back Opus 5.6 until its biology safeguards met a \"higher bar.\"\n\nThe new Opus and Sonnet models will now flag and potentially downgrade requests about cybersecurity, cryptography, and biology.\n\nIs blocking security research the right move?",
+    "instagram_caption": "Anthropic held back its new Opus 5.6 model until its biology safeguards met a \"higher bar.\"\n\nThe company claims the new model, along with Sonnet 5.6, beats previous versions at coding, legal, and healthcare work. However, most cybersecurity, cryptography, and advanced biology requests will now be flagged. If you ask about these topics, Anthropic may downgrade your session to an older, less capable model.\n\nSome researchers worry that blocking AI pretraining research will let the company monopolize the field. As a holiday bonus, usage limits for paid users are doubled through January 3.\n\nShould AI labs be allowed to block certain types of research?\n\n#ai #anthropic #claude #llm #tech",
+    "question": "Should AI labs be allowed to block certain types of research?",
+    "topic_tag": "AI",
+    "footage_query": "Anthropic Claude Opus interface",
+    "broll_query": "biology research laboratory",
+    "facts": [
+      "Anthropic held Opus 5.6 back to improve biology safeguards.",
+      "Models flag and may downgrade cybersecurity, cryptography, and biology requests.",
+      "Opus 5.6 and Sonnet 5.6 outperform predecessors at coding and legal work.",
+      "Paid users get 2x usage limits until January 3 at 4pm PT."
+    ],
+    "slides": [
+      {
+        "title": "Opus 5.6 is finally here",
+        "text": "Anthropic released Opus 5.6 and Sonnet 5.6 after holding them back to strengthen biology safeguards."
+      },
+      {
+        "title": "Stricter safety blocks",
+        "text": "The models will flag most cybersecurity, cryptography, and biology research. Opus 5.6 also flags AI pretraining requests."
+      },
+      {
+        "title": "Automatic model downgrades",
+        "text": "If a request is flagged, Anthropic may downgrade the user to an older, less capable model to prevent misuse."
+      },
+      {
+        "title": "Better performance, same price",
+        "text": "Anthropic says the new models beat predecessors at coding and legal work. They cost $4 and $2 per million input tokens."
+      },
+      {
+        "title": "Holiday usage boost",
+        "text": "Paid users get 2x usage limits until January 3 and one free banked reset to use by December 24."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are directly supported by the source text provided.",
+    "facts_used": [
+      "Anthropic held Opus 5.6 back until its biology safeguards met a higher bar.",
+      "both models will flag 'most cybersecurity work, like malware analysis, red teaming, reverse engineering, and penetration testing,' the company said.",
+      "both models may downgrade a user asking about any of these topics to an earlier model.",
+      "Opus 5.6 will flag large language model (LLM) pretraining",
+      "Opus 5.6 is $4 per million input tokens, and Sonnet 5.6 is $2",
+      "outperform them on tasks including coding, legal work, and healthcare-related work",
+      "Pro, Max, Ultra, Team, and seat-based Enterprise plans get up to 2x usage until January 3 at 4pm PT."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions a 6-week training pause for the *next* major model, which is separate from the Opus 5.6 release delay. I have clarified this distinction in the post where space allowed. The model numbers (5.6) and prices are confirmed in the text.",
+    "card": {
+      "category": "Models",
+      "headline": "Anthropic delays Opus 5.6 for biology safeguards",
+      "highlight": "biology safeguards",
+      "number": {
+        "value": "2x",
+        "caption": "usage limits for paid plans until Jan 3",
+        "footnote": "Anthropic"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.src0.mp4",
+      "credit": "zdnet.com",
+      "duration": 8.0,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.src1.mp4",
+      "credit": "zdnet.com",
+      "duration": 28.766667,
+      "start": 2.8766667000000004
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.src2.mp4",
+      "credit": "zdnet.com",
+      "duration": 28.766667,
+      "start": 2.8766667000000004
+    }
+  ],
+  "clips_credit": "Video: zdnet.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.src0.mp4",
+      "credit": "Video: zdnet.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.src1.mp4",
+      "credit": "Video: zdnet.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.src2.mp4",
+      "credit": "Video: zdnet.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-04.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/6294d790c8ece5c3-anthropic-says-it-delayed-opus-5-6-to-strengthen-b-07.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

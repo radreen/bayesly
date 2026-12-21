@@ -13,5 +13,10 @@
     "query": "Claude AI interface",
     "subject": "Anthropic tests if models will lie about their work or take reckless actions like deleting files.",
     "at": "2026-12-21T18:18:27+00:00"
+  },
+  "6294d790c8ece5c3": {
+    "query": "Anthropic Claude Opus interface",
+    "subject": "Anthropic held back its new Opus 5.6 model until its biology safeguards met a higher bar.",
+    "at": "2026-12-21T21:50:19+00:00"
   }
 }
