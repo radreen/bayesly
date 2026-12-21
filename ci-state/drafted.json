@@ -2282,5 +2282,13 @@
   "054103a3449e6684": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/054103a3449e6684-another-ai-employee-leaves-google-over-frontier-pa.json",
     "drafted_at": "2026-12-21T18:34:05+00:00"
+  },
+  "ed7a9e1eb5e3577b": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T18:46:48+00:00"
+  },
+  "a7fd19e4be73dc84": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/a7fd19e4be73dc84-ai-chatbot-companies-are-blocking-independent-test.json",
+    "drafted_at": "2026-12-21T18:47:12+00:00"
   }
 }
