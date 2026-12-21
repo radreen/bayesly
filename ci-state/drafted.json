@@ -2262,5 +2262,13 @@
   "83ded02c4e455fb5": {
     "path": "skipped: duplicate of a recent story",
     "drafted_at": "2026-12-21T17:17:18+00:00"
+  },
+  "e08a47024c59ff3c": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-21T18:02:38+00:00"
+  },
+  "f52d0929f1b24677": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-21/f52d0929f1b24677-more-chatgpt-users-can-try-skydive-ai-agent-for-fr.json",
+    "drafted_at": "2026-12-21T18:03:52+00:00"
   }
 }
