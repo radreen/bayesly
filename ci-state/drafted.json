@@ -2394,5 +2394,9 @@
   "f73cadd1f18e511a": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f73cadd1f18e511a-report-anthropic-s-frontier-internal-models-could.json",
     "drafted_at": "2026-12-22T20:18:30+00:00"
+  },
+  "faa23b6e0e93c8af": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/faa23b6e0e93c8af-claude-opus-5-6-hands-on-across-5-327-computer-bas.json",
+    "drafted_at": "2026-12-22T20:35:29+00:00"
   }
 }
