@@ -1,6 +1,6 @@
 {
   "id": "4629a596ad7d6d77",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-22T05:17:13+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -131,5 +131,7 @@
     "card.confidence_reason trimmed from 85 to 70 chars."
   ],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/4629a596ad7d6d77-baltimore-based-apkudo-which-uses-ai-to-grade-used.page.jpg",
+  "video_skipped": "no live footage"
 }
