@@ -1,0 +1,102 @@
+{
+  "id": "ca721a4749aa39cf",
+  "status": "held",
+  "created_at": "2026-12-22T19:18:51+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
+    "title": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
+    "published": "2026-12-22T18:30:01+00:00",
+    "text": "Bloomberg : Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal — Like bringing a chainsaw to a surgery. … Hello and welcome to the newsletter, a grab bag of daily content from the Odd Lots universe."
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Congress passed chip curbs while Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal.",
+    "threads_post": "Congress just passed chip curbs.\n\nAt the same time, Democrats are asking the DOJ to scrutinize Nvidia's deal with Hugging Face. Bloomberg described Congress's AI policy as bringing a chainsaw to surgery.\n\nAre chip curbs the right move for AI?",
+    "x_post": "Congress just passed chip curbs.\n\nDemocrats are also pushing the DOJ to inspect Nvidia’s deal with Hugging Face. Bloomberg compares Congress's AI policy to bringing a chainsaw to surgery.\n\nAre chip curbs the right move?",
+    "instagram_caption": "Congress just passed chip curbs.\n\nMeanwhile, Democrats are asking the DOJ to scrutinize Nvidia's deal with Hugging Face. Bloomberg described Congress's approach to AI policy as bringing a chainsaw to surgery.\n\nAre chip curbs the right way to regulate AI?\n\n#aipolicy #nvidia #huggingface #chips #congress",
+    "question": "Are chip curbs the right move for AI?",
+    "topic_tag": "AI policy",
+    "footage_query": "",
+    "broll_query": "capitol building congress",
+    "facts": [
+      "Congress passed chip curbs.",
+      "Democrats are seeking DOJ scrutiny of Nvidia's Hugging Face deal.",
+      "Bloomberg described Congress's AI policy as bringing a chainsaw to surgery."
+    ],
+    "slides": [
+      {
+        "title": "Congress passes chip curbs",
+        "text": "Congress passed chip curbs."
+      },
+      {
+        "title": "Nvidia deal under scrutiny",
+        "text": "Democrats are asking the DOJ to scrutinize Nvidia's deal with Hugging Face."
+      },
+      {
+        "title": "Chainsaw to surgery",
+        "text": "Bloomberg described Congress's AI policy as bringing a chainsaw to surgery."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is only a brief newsletter headline snippet.",
+    "facts_used": [
+      "Congress unanimously passes chip curbs",
+      "Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal",
+      "Congress' AI policy feels like bringing a chainsaw to surgery"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source item is a newsletter snippet headline. Verify details of the bill and DOJ request once full reporting is available.",
+    "card": {
+      "category": "Policy",
+      "headline": "Congress unanimously passes chip curbs amid DOJ scrutiny",
+      "highlight": "passes chip curbs",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/ca721a4749aa39cf-congress-ai-policy-feels-like-bringing-a-chainsaw-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
