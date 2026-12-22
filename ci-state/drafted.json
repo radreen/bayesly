@@ -2354,5 +2354,9 @@
   "54e59e78cd4551ff": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/54e59e78cd4551ff-anthropic-says-it-finished-training-model-8-on-dec.json",
     "drafted_at": "2026-12-22T09:18:43+00:00"
+  },
+  "5704eb3d5d0a47fd": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio.json",
+    "drafted_at": "2026-12-22T11:22:48+00:00"
   }
 }

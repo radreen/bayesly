@@ -1,0 +1,149 @@
+{
+  "id": "5704eb3d5d0a47fd",
+  "status": "held",
+  "created_at": "2026-12-22T11:22:48+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)",
+    "published": "2026-12-22T11:10:00+00:00",
+    "text": "We’re sharing an update on how AI is changing AI research at Anthropic. It builds on some of the metrics we’ve reported in our previous posts about recursive self-improvement and the pace of AI development , and includes new data that offers a more complete picture of our work.\nAs AI plays an increasing role in its own development, it’s critical for the public and for policymakers to understand how AI research is changing. We were glad to see OpenAI share similar reports recently of its internal AI usage, and we encourage more public reporting from other developers.\nIn all, our data suggests that AI is speeding up our research. As models improve, automation could accelerate it faster still, even with humans still directing much of the work. This is one of the reasons we’re taking steps to pace the development of our own models, as we described in our recent AI R&D Risk Update . This includes delaying our next major pretraining run 2 , which we’re doing primarily to strengthen model-weight security and make progress on alignment, as well as shifting more staff to safety and security work. Most of our analysis of humans’ work ends in October, so it only partly reflects this shift. Ultimately, our aim is to keep AI from improving itself faster than humans can understand and control it.\nFigure 1 shows AI agent usage for the median and 90th-percentile researcher on our Research, Safety, and Inference teams, measured at API list prices rather than our own cost. Usage spans Claude Code, Cowork, and our internal agents, and is averaged over the previous 28 calendar days.\nSince January, the median researcher’s spend has grown about 100 times (Figure 1). Some of our internal models don’t have a list price, so we make simple assumptions like using the price of the closest public models. Depending on those assumptions, growth ranged from about 60 times to 350 times, and dollar amounts moved by a factor of two or more (Appendix E). Spend has fluctuated with the price and popularity of different models, but underlying use rose steadily for most of the year.\nAmong researchers, agent spend is increasingly concentrated in a small group of “power users.” In the first half of the year, the 90th-percentile researcher spent about four to five times as much as the median researcher. The gap began to widen in early August, reaching 11 times the median by late November (Figure 2).\nThe Anthropic R&D Automation Index, first introduced in Measurements for understanding the pace of AI development inside frontier labs , sorts AI R&D into 542 workstreams. It rates each on six levels defined by Epoch AI , from no AI involvement (AL0) to fully automated (AL5). At AL3, AI collaborates with humans under close direction. At AL4, humans act as managers while AIs drive the task to completion. While we’ve previously referred to this level as “AI leads,” we find this shortening glosses over the role of human oversight that is present in the full definition by Epoch :\nBy contrast, AL5 is defined as “Autonomous, end-to-end with little or no human involvement.”\nBy late November, the share of AI R&D work at AL4 had risen to about half, up from under 1% in February and 26% in August (Figure 3), with humans increasingly acting as managers.\nOur use of coding agents is a good illustration of what work at AL4 looks like. We previously reported that in May 2026, Claude was authoring more than 80% of the code merged into our codebase. At the time, this often happened via turn-by-turn collaboration with humans. Today, most of our code is written by our internal agents, with humans acting more like managers, often directing several agents at once. This matches the move from AL3 to AL4. Almost all merged changes are now authored by these agents.\nNo workstream has yet reached AL5. The Automation Index counts a workstream as AL5 only when fully autonomous work is the norm there. For example, if humans set up a standing job for an agent but still step in regularly to review work or revisit its goals, the work isn’t fully autonomous, since humans are still needed. Whether a workstream counts as fully autonomous partly reflects how finely we divide the work: the Automation Index’s workstreams are broad, so an automated system designed by humans may cover only part of a workstream, or it may lie across multiple workstreams where humans still hold authority. At the level of individual tasks, we do see some work at AL5, which we discuss later in this post.\nTo see which kinds of work AI is taking on, we created a new, expanded dataset that builds on the methodology of our Automation Index and covers the whole company. Both draw on “work traces,” which are the records that humans and agents leave in internal communication channels and documents. Where transcripts show what agents work on, work traces also capture the work that happens outside AI tools, such as discussion among humans, where a piece of work came from, and what it affected.\nThe dataset is built in stages: we sample staff work each week, group it into workstreams, gather evidence on how each one gets done, and rate it against fixed criteria for each automation level (Appendix D). We rely on Claude agents and classifiers to carry out the data collection and rating. For the Automation Index, which used broadly the same methodology, Claude agreed with staff ratings about as often as staff agreed with each other. We haven’t yet calibrated the numbers in this analysis, and our estimates should be treated as approximate. We believe the dataset covers most of our AI R&D work, though it misses some private channels. For this post, we leave out teams such as sales, policy, finance, and legal. 3\nWe sampled about 200 employees each week. We sorted what they worked on into 5,597 workstreams, then rated how automated each workstream was at four time points: January, April, July, and October 2026. We also closely followed a sample of each workstream’s individual units of work from start to finish, noting, for example, what work was done by agents and where humans stepped in. We weighted workstreams by the total time humans spent on them from January to October, held fixed across months. Automation levels in this dataset aren’t directly comparable with Figure 3, which covered an overlapping but differently defined scope of work.\nUnless stated otherwise, we report specifically on AI R&D work, including training models, building tools and infrastructure, serving models, and safety research and evaluation. This spans about 2,200 workstreams. For full definitions on how we defined scope, see Appendix B.\nTo see which parts of research are most automated, we broke AI R&D work down by type using a taxonomy from Epoch AI’s O*NET for AI R&D , which lists 62 tasks in six types: deciding, designing, building, running, analyzing, and communicating. Per their taxonomy, a task is one step within our units of work, such as launching a run or reviewing code. For each traced unit of work, we identified what tasks it includes and rated the level of automation. 4\nAutomation varied widely across task types. In October, 78% of Analyze tasks were at AL4 or above, followed by Build (74%), Communicate (70%), Run (64%), Design (32%), and Decide (14%). Individual tasks can reach higher levels of automation earlier than whole workstreams, since a workstream includes many tasks, some slower to automate than others.\nOur task-level analysis also reveals some individual tasks being done at AL5, or without a person involved. These tend to be routine steps within a larger unit of work, such as monitoring runs, fixing common failures, and posting status updates.\nTasks don’t need to be fully automated, however, for AI to speed up research. For example, most of our work on writing kernels (the low-level code that runs on AI chips) is now at AL4. Agents propose and test speedups, while humans still ultimately decide what ships. In one case, an internal model sped up one of our most heavily optimized kernels in under a day. Claude can also build reinforcement learning environments from only a short brief. One researcher built a system in which Claude created a large number of candidate environments over three weeks. After human review, we ended up selecting about 2% of them for a production training run. Although cases like these are still a small share of total research, they matter more than raw figures suggest. Because we weight work by how much time humans spend, not by how much it contributes to AI progress, our averages may understate large gains that come from a few areas.\nAI plays a smaller role in coming up with ideas. Twenty-three percent of “Have the core idea” tasks were at AL4 or above (Figure 5), though this covers a wide variety of day-to-day ideation work, and the core insights behind the vast majority of our research advances still come from humans. Still, we are seeing early signs that Claude can find good ideas autonomously, though humans are still needed to review, refine, and integrate them into production.\nAs AI carries out more of the work, the volume of work has grown too. Although more research activity doesn’t necessarily suggest faster progress, we believe it’s indicative of how AI use is changing the research process in ways likely to speed up progress. For our estimates of how quickly capabilities are advancing and how much AI contributes, see our December AI R&D Risk Update .\nWe observe that growth narrows like a funnel from one end of the research process to the other. From January to October, the median researcher’s spend grew about 100 times, whereas lines of code per contributor grew about 30 times on average, and completed work per person grew about nine times. This is a familiar pattern: speeding up one part of a process sometimes moves the bottleneck somewhere else. Although agents can now write code more quickly, code is only one input to research, and as we show in the next section, much of the work still depends on humans.\nOur code output has grown rapidly as Claude has taken over most of its writing. This November, lines of code changed per contributor reached about 150 times the Anthropic average between 2021 and 2024.\nResearchers on core training teams also launched about six times as many training runs per week as they averaged across 2025. At the 90th percentile, the increase was nearly 30-fold.\nCode changes and training runs are logged automatically, but most workstreams have no system record of their output, so we estimated volume by looking at work traces in internal channels. Agents sometimes start work that no one ends up using, so we count a unit of work as completed only if it was finished and used, and a person either asked for it, worked on it, or approved it.\nBy this measure, output per person in the median AI R&D workstream grew about nine times from January to October (Figure 7). This is a noisier signal than more verifiable metrics like code changes or training runs, but is a helpful complement, as it covers the types of work our systems don’t log automatically, such as analyses and operations.\nOutput per person rose throughout the year, but it varied widely. By October, the middle half of workstreams had grown between about three and 25 times.\nTo check whether these estimates are in the right range, we looked at two types of work that appear in both work traces and system logs, software and model experiments, so we could compare the two measurement methods. From January to October, work traces showed growth of about 11 times for software and eight times for model experiments. Our system logs showed about 16 times for merged code changes per author and four times for training runs per researcher. These measures count different things in different ways, so we wouldn’t expect them to match precisely. And some of the growth in our estimates likely also reflects that more of our work leaves a trace now than it did in January. But although the exact multiples are unce"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic says its AI agents now execute half of the company's research and development work.",
+    "threads_post": "Anthropic says half of its AI research work is now handled by agents. \n\nIn February, that number was less than 1%. Today, humans act as managers while internal agents author almost all the code merged into the company's codebase. Median researcher spend on AI tools has jumped 100x since January.\n\nWould you trust an AI to write 100% of your company's code?",
+    "x_post": "Anthropic says agents now execute ~50% of its R&D work.\n\nThat’s up from under 1% in February. Humans now act as managers while agents write almost all the code.\n\nAre you ready for AI to manage its own research?",
+    "instagram_caption": "Half of Anthropic’s research is now handled by AI agents. \n\nThe company says its R&D work hit “Level 4” automation in November, a massive jump from just 1% in February. At this level, humans act as supervisors while agents execute the tasks. \n\nInternal agents now author almost all code merged into Anthropic’s codebase. To keep up, the median researcher’s spend on AI tools has grown 100x since the start of the year. The company is even delaying its next major model training run to focus on safety as AI self-improvement speeds up.\n\nIs AI self-improvement moving too fast?\n\n#ai #anthropic #claude #automation #coding",
+    "question": "Is AI self-improvement moving too fast?",
+    "topic_tag": "Anthropic",
+    "footage_query": "Claude Code terminal demo",
+    "broll_query": "software code terminal",
+    "facts": [
+      "Anthropic says ~50% of its AI R&D work reached Automation Level 4 in November.",
+      "Automation was under 1% in February and hit 26% in August.",
+      "Median researcher spend on AI tools has grown 100 times since January.",
+      "Internal agents now author almost all code merged into Anthropic's codebase."
+    ],
+    "slides": [
+      {
+        "title": "AI is now building itself",
+        "text": "Anthropic says half of its research work is now at Level 4 automation, where agents do the heavy lifting while humans manage."
+      },
+      {
+        "title": "From 1% to 50% in months",
+        "text": "In February, less than 1% of work was automated. By November, the Automation Index sorts AI R&D into 542 different workstreams."
+      },
+      {
+        "title": "Agents are the lead coders",
+        "text": "Claude was writing 80% of code in May. Now, agents author almost all merged changes while humans supervise multiple agents at once."
+      },
+      {
+        "title": "A 100x jump in usage",
+        "text": "The median Anthropic researcher now spends 100 times more on AI API costs than they did in January to get work done."
+      },
+      {
+        "title": "Why Anthropic is slowing down",
+        "text": "The company is delaying its next big pretraining run to focus on safety and keep AI from outpacing human control."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are taken directly from the Anthropic research update provided.",
+    "facts_used": [
+      "~50% of its AI R&D work hit Automation Level 4... in November, up from under 1% in February",
+      "AL4, where humans supervise while agents execute most tasks",
+      "the median researcher’s spend has grown about 100 times",
+      "Almost all merged changes are now authored by these agents.",
+      "delaying our next major pretraining run... to strengthen model-weight security and make progress on alignment"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is dated December 2026, which is in the future relative to the current date. I have written the post as if this date is current per the system prompt's source text.",
+    "card": {
+      "category": "Research",
+      "headline": "Half of Anthropic's research is now AI-automated",
+      "highlight": "AI-automated",
+      "number": {
+        "value": "~50%",
+        "caption": "Share of AI R&D work at Automation Level 4",
+        "footnote": "Anthropic-reported data (Nov 2026)"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+    "https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+    "https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+    "https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+    "https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max"
+  ],
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/3792a798761047250a20233e0bae516f38ac7abe.jpg?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png?w=2560&amp;q=70&amp;fm=webp&amp;fit=max",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/5704eb3d5d0a47fd-anthropic-says-50-of-its-ai-r-d-work-hit-automatio-07.jpg"
+  ],
+  "image_warnings": [
+    "card.number '~50%' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
