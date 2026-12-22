@@ -2334,5 +2334,13 @@
   "0428fc8c2c13543b": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas.json",
     "drafted_at": "2026-12-22T04:17:23+00:00"
+  },
+  "fac3ad5b6d622f06": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-22T05:16:58+00:00"
+  },
+  "4629a596ad7d6d77": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/4629a596ad7d6d77-baltimore-based-apkudo-which-uses-ai-to-grade-used.json",
+    "drafted_at": "2026-12-22T05:17:13+00:00"
   }
 }
