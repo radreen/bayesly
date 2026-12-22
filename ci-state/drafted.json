@@ -2326,5 +2326,13 @@
   "7ef8c57358f97de8": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i.json",
     "drafted_at": "2026-12-22T00:06:33+00:00"
+  },
+  "996a2b0ffaad8494": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-22T04:17:02+00:00"
+  },
+  "0428fc8c2c13543b": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas.json",
+    "drafted_at": "2026-12-22T04:17:23+00:00"
   }
 }

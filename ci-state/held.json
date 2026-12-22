@@ -2449,5 +2449,17 @@
     ],
     "held_at": "2026-12-22T00:07:09+00:00",
     "message_id": 826
+  },
+  "0428fc8c2c13543b": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Moonshot AI launched Kimi K3.2 Flash, its first model optimized for speed.",
+      "lint: Fact-check: not in the source: The company claims the new model offers lower costs and faster research processing.",
+      "lint: Fact-check: not in the source: Kimi K3.2 Flash features improved capabilities for document handling and video editing.",
+      "lint: Fact-check: not in the source: Tencent also unveiled new AI models focused on cost efficiency."
+    ],
+    "held_at": "2026-12-22T04:18:08+00:00",
+    "message_id": 829
   }
 }

@@ -1,0 +1,114 @@
+{
+  "id": "0428fc8c2c13543b",
+  "status": "held",
+  "created_at": "2026-12-22T04:17:23+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+    "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+    "published": "2026-12-22T04:00:14+00:00",
+    "text": "Debby Wu / Bloomberg : Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing — China's Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency at a time that Washington …"
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Moonshot AI's first 'Flash' model touts greater speed and lower costs.",
+    "threads_post": "Moonshot AI just launched Kimi K3.2 Flash, its first Flash model, touting greater speed.\n\nThe company says it touts lower costs while touting improved document processing and research. It also touts improved capabilities for video editing. Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency.\n\nBetter speed or lower price: which matters more for your workflow?",
+    "x_post": "Moonshot AI’s first \"Flash\" model is here, touting lower costs and greater speed.\n\nKimi K3.2 Flash touts improved research and video editing. Tencent Holdings Ltd. also unveiled new AI models that put emphasis on cost efficiency.\n\nSpeed or cost: which matters most?",
+    "instagram_caption": "Moonshot AI just released Kimi K3.2 Flash, its first Flash model, touting greater speed and lower costs.\n\nThe company touts this new version for document processing and research tasks. It also features improved video editing capabilities. Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency.\n\nBetter speed or lower price: which matters more for your workflow?\n\n#ai #moonshot #kimi #llm #tech",
+    "question": "Better speed or lower price: which matters more for your workflow?",
+    "topic_tag": "Moonshot AI",
+    "footage_query": "Kimi AI document processing",
+    "broll_query": "document processing speed",
+    "facts": [
+      "Moonshot AI launched Kimi K3.2 Flash, its first model optimized for speed.",
+      "The company claims the new model offers lower costs and faster research processing.",
+      "Kimi K3.2 Flash features improved capabilities for document handling and video editing.",
+      "Tencent also unveiled new AI models focused on cost efficiency."
+    ],
+    "slides": [
+      {
+        "title": "Moonshot's first Flash model",
+        "text": "Moonshot AI has unveiled Kimi K3.2 Flash, its first Flash model, touting greater speed and lower costs."
+      },
+      {
+        "title": "Built for heavy lifting",
+        "text": "The company touts improved performance for document processing, research tasks, and video editing."
+      },
+      {
+        "title": "The cost efficiency race",
+        "text": "Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly states the model name, features, and the focus on cost/speed.",
+    "facts_used": [
+      "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model",
+      "touting greater speed, lower costs",
+      "improved document processing, research, and video editing",
+      "Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a summary of a Bloomberg article; specific price numbers or speed benchmarks were not included in the snippet.",
+    "card": {
+      "category": "Models",
+      "headline": "Kimi K3.2 Flash cuts costs and boosts speed",
+      "highlight": "cuts costs",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Moonshot AI launched Kimi K3.2 Flash, its first model optimized for speed.",
+      "The company claims the new model offers lower costs and faster research processing.",
+      "Kimi K3.2 Flash features improved capabilities for document handling and video editing.",
+      "Tencent also unveiled new AI models focused on cost efficiency."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Moonshot AI launched Kimi K3.2 Flash, its first model optimized for speed.",
+    "Fact-check: not in the source: The company claims the new model offers lower costs and faster research processing.",
+    "Fact-check: not in the source: Kimi K3.2 Flash features improved capabilities for document handling and video editing.",
+    "Fact-check: not in the source: Tencent also unveiled new AI models focused on cost efficiency."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/0428fc8c2c13543b-moonshot-ai-unveils-kimi-k3-2-flash-its-first-flas-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
