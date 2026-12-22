@@ -1,0 +1,142 @@
+{
+  "id": "7ef8c57358f97de8",
+  "status": "held",
+  "created_at": "2026-12-22T00:06:33+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+    "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+    "published": "2026-12-21T23:55:01+00:00",
+    "text": "Google's app for managing AI coding agents is out on Android and iOS, but not in the EEA, the UK or Switzerland. Free users can now run its agents in the cloud.\nGoogle has launched its Antigravity coding app on Android and iOS, but people in Europe cannot download it. Google offers it wherever Antigravity runs, except the European Economic Area, the UK and Switzerland, it said in a blog post on Monday.\nAntigravity is Google’s platform for AI coding agents. It became a full platform with a desktop app, a command-line tool and an SDK with Antigravity 2.0 in May. Google did not say why the mobile app skips Europe.\nGoogle calls the app “mission control for managing agents”. Users can start tasks on remote agents, which run in isolated environments that Google manages, so they need no laptop. They can also pair the phone with the Antigravity desktop app or command-line tool on macOS, Windows or Linux over an encrypted connection.\nFrom the phone, users can review code changes, approve terminal commands and leave comments on an agent’s plan. The app sends a notification only when an agent gets stuck or finishes.\nPersonal Google accounts can use it on both platforms. Eligible Google Workspace accounts work on Android now, with iOS support coming soon. Gemini Enterprise accounts are not eligible.\nThe launch follows a change on Sunday. Since they arrived in November, remote agents had been open only to paying Google AI Pro and Ultra subscribers. Varun Mohan, who leads Antigravity, said on X that Google had opened them to all free, Plus and Pro trial users.\n“Enjoy swarming with Helium without a local machine,” Mohan wrote.\nSwarming refers to splitting a task across several agents. Helium is the fast, low-cost model Google released last week for that kind of parallel work.\nThe changes come as Google folds its coding tools into Antigravity. Its standalone coding agent, Jules, has been read-only since 11 November and shuts down on 31 December, according to Google’s shutdown notice . Google says it is unifying its agentic coding efforts, and that lessons from Jules are shaping Antigravity. Users can export their settings and session history before it closes.\nRivals are moving the same way. SpaceX renamed Cursor as Grok Build at the end of November, and Perplexity launched a coding agent that users can follow from their phones.\nAna Maria Constantin covers AI, cybersecurity, and digital infrastructure for TNW. As COO at Tekpon, she leads SEO and editorial operations. (show all) Ana Maria Constantin covers AI, cybersecurity, and digital infrastructure for TNW. As COO at Tekpon, she leads SEO and editorial operations. Her more than a decade in digital marketing and SaaS spans product and brand management, affiliate strategy, partnerships, and business development. She trained in interior design before earning a Digitalization Agent diploma in Spain, where she learned to help small businesses adopt digital tools, simplify workflows, and automate routine tasks.\nCopyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam."
+  },
+  "score": 1.07,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google's new Antigravity app lets you manage AI coding agents without a laptop, but it's currently blocked in Europe.",
+    "threads_post": "Google’s new coding app lets you run AI agents without a laptop, but not if you live in Europe.\n\nAntigravity is now on Android and iOS, allowing users to review code and approve terminal commands from their phones. Google also just made these remote agents free for all users, including those on personal accounts.\n\nWould you trust a mobile app to manage your codebase on the go?",
+    "x_post": "You can now run Google’s AI coding agents from your phone without a laptop.\n\nThe Antigravity app just launched on iOS and Android to manage cloud-based agents. But it’s currently blocked in the UK and Europe.\n\nCoding on a phone: useful or too risky?",
+    "instagram_caption": "Google just turned your phone into mission control for AI coding agents.\n\nThe new Antigravity app lets you manage \"swarms\" of agents in the cloud without needing a laptop nearby. You can approve terminal commands and review code changes directly on Android or iOS. \n\nWhile remote agents used to be for paying subscribers, Google says they are now open to all free users. However, the app is not currently available in the UK, Switzerland, or the EEA.\n\nIs managing code from a phone a productivity win or a recipe for bugs?\n\n#google #ai #coding #softwareengineering #antigravity",
+    "question": "Is managing code from a phone a productivity win or a recipe for bugs?",
+    "topic_tag": "AI coding agents",
+    "footage_query": "Antigravity mobile app demo",
+    "broll_query": "mobile phone coding app",
+    "facts": [
+      "Google launched Antigravity on Android and iOS to manage AI agents.",
+      "Remote agents run in the cloud, so you don't need a laptop to code.",
+      "Google opened remote agents to all free, Plus, and Pro trial users."
+    ],
+    "slides": [
+      {
+        "title": "Coding agents on your phone",
+        "text": "Google just launched the Antigravity app on Android and iOS, though it is currently blocked in the UK, Switzerland, and the EEA."
+      },
+      {
+        "title": "No laptop required",
+        "text": "The app lets you run AI agents in isolated cloud environments. You can approve terminal commands and review code changes from your mobile screen."
+      },
+      {
+        "title": "Now free for everyone",
+        "text": "Google says remote agents are now open to all free users; they previously required a paid AI Pro or Ultra subscription."
+      },
+      {
+        "title": "RIP Jules",
+        "text": "Google is shutting down its standalone agent Jules on December 31 to unify its agentic coding efforts under Antigravity."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts come directly from the provided TNW/Techmeme source text.",
+    "facts_used": [
+      "Google has launched its Antigravity coding app on Android and iOS",
+      "not currently available in the European Economic Area, the UK, or Switzerland",
+      "Free users can now run its agents in the cloud",
+      "users can review code changes, approve terminal commands and leave comments on an agent’s plan",
+      "Google had opened them to all free, Plus and Pro trial users",
+      "Jules... shuts down on 31 December"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The release date mentioned in the source is 'Monday' and the Jules shutdown is '31 December'. Ensure the year 2026 matches the publication context.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google Antigravity is now a mobile app",
+      "highlight": "now a mobile",
+      "number": {
+        "value": "Dec 31",
+        "caption": "Date Google shuts down standalone agent Jules",
+        "footnote": "Google-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "SpaceX renamed Cursor as Grok Build at the end of November"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: SpaceX renamed Cursor as Grok Build at the end of November"
+  ],
+  "cover_image": "https://media.thenextweb.com/2026/12/google-antigravity-mobile-app-two-phones-code-review.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://media.thenextweb.com/2026/12/google-antigravity-mobile-app-two-phones-code-review.avif",
+    "https://media.thenextweb.com/2026/12/image.avif",
+    "https://media.thenextweb.com/2026/12/atal-setu-mumbai-trans-harbour-link-bay.avif",
+    "https://media.thenextweb.com/2026/12/neel-nanda-portrait-floral-hoodie-1200.avif",
+    "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif"
+  ],
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://media.thenextweb.com/2026/12/google-antigravity-mobile-app-two-phones-code-review.avif",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://media.thenextweb.com/2026/12/image.avif",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://media.thenextweb.com/2026/12/atal-setu-mumbai-trans-harbour-link-bay.avif",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://media.thenextweb.com/2026/12/neel-nanda-portrait-floral-hoodie-1200.avif",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/7ef8c57358f97de8-google-launches-antigravity-apps-for-android-and-i-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'Dec 31' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
