@@ -2350,5 +2350,9 @@
   "843d3a4bb266bdc2": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/843d3a4bb266bdc2-reflection-releases-beam-2-0-base-an-839b-paramete.json",
     "drafted_at": "2026-12-22T08:33:33+00:00"
+  },
+  "54e59e78cd4551ff": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/54e59e78cd4551ff-anthropic-says-it-finished-training-model-8-on-dec.json",
+    "drafted_at": "2026-12-22T09:18:43+00:00"
   }
 }
