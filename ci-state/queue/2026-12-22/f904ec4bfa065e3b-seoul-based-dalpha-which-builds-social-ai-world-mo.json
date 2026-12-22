@@ -1,0 +1,131 @@
+{
+  "id": "f904ec4bfa065e3b",
+  "status": "published",
+  "created_at": "2026-12-22T11:24:46+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+    "title": "Seoul-based Dalpha, which builds social AI world models that simulate and predict human decision-making and consumer responses, raised a $35M Series A (Kyt Dotson/SiliconANGLE)",
+    "published": "2026-12-22T10:55:01+00:00",
+    "text": "Seoul-based Dalpha Inc. , an artificial intelligence startup developing technology that can predict and simulate human responses to real-world decisions, today announced it has raised $35 million in early-stage funding.\nMultiple investors joined the Series A round, including gaming giant Krafton Inc., K2 Investment Partners, Legend Capital, NAU IB Capital, Pinot Partners, Mirae Asset Venture Investment, DSC Investment and Sazze Partners.\nDalpha develops social world models that operate to predict human decisions. For example, how consumers might respond to a price increase or demand for a new product. Businesses often must look at historical data and local trends to understand how audience sentiment and metrics may affect decisions.\nThe company wants to build models that help decision-making teams better understand their audiences before making a move.\nJust as today’s large language models learn from vast amounts of data to generate language and predict the next word in a conversation, Dalpha’s social world models aim to learn from real-world behavioral data to predict how people might respond to different situations.\n“Understanding and predicting human behavior is one of the most important and challenging problems in AI,” said co-founder and Chief Executive Dogyun Kim. “By bringing together world-class research talent, we aim to drive fundamental advances in social world models and establish Dalpha as a global technology leader in this emerging field.”\nDalpha’s funding comes amid growing investor interest in AI that can predict human behavior. In the United States Simile Inc. , which simulates “digital twins” of individual people for predictions, raised $200 million Series B in July at $2 billion valuation, while Aaru Inc.’s Series A in December 2025 reportedly led $1 billion in valuation. Other companies such as Interhuman AI ApS and Neurologyca Technologies Ltd. have been developing human-centric AI aimed at understanding and interpreting human emotions.\nSince its founding, Dalpha has served more than 300 enterprise customers, primarily large and midsize, across a multitude of industries.\nDalpha has been building domain-specific expertise into scalable AI solutions to predict human behavior. The company has also established research collaborations with AI labs hosting professors focused on predicting decision-making, including Professors Hyunwoo Kim and Kijung Shin at the Korea Advanced Institute of Science and Technology. The research is focused on model architectures, training methods and evaluation benchmarks.\nSupport our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network , where technology leaders connect, share intelligence and create opportunities.\nFounded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.\nSwedish startup XIOS/3 gets €12M in backing to reimagine vibe coding outputs\nThe outcome era of AI belongs to the specialists: 10 vertical AI companies to know\nAgent harness developer Earendil raises $25M in seed funding\nMeta's Muse agents can now talk to other Muse Agents and collaborate on shared goals\nChina warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions\nSwedish startup XIOS/3 gets €12M in backing to reimagine vibe coding outputs\nThe outcome era of AI belongs to the specialists: 10 vertical AI companies to know\nAgent harness developer Earendil raises $25M in seed funding\nMeta's Muse agents can now talk to other Muse Agents and collaborate on shared goals\nChina warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions\nWe use cookies for analytics and measurement. You can accept or reject tracking cookies. See our Privacy Policy ."
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Seoul-based Dalpha raised $35M to build AI that predicts how you'll react to price hikes.",
+    "threads_post": "Imagine a company knowing exactly how you'll react to a price hike before they announce it. \n\nSeoul-based startup Dalpha just raised $35M to build \"social world models\" that simulate human decision-making. The company says these models learn from behavioral data to predict consumer demand and audience sentiment. \n\nDalpha already serves 300+ enterprise customers. \n\nShould brands be allowed to \"pre-test\" their moves on AI versions of us?",
+    "x_post": "Dalpha is building AI to predict how you’ll react to price hikes before they happen.\n\nThe Seoul-based startup just raised $35M for \"social world models\" that simulate human decisions.\n\nShould companies \"pre-test\" their moves on AI versions of us?",
+    "instagram_caption": "Dalpha is building AI that predicts how you’ll react to a price hike before it happens.\n\nThe Seoul-based startup just raised a $35M Series A to develop \"social world models.\" These models aim to learn from real-world behavioral data to simulate human responses to decisions—like whether you’ll actually buy a new product or ditch a service when the cost goes up.\n\nGaming giant Krafton is among the investors backing the tech. Dalpha says it already serves more than 300 enterprise customers across multiple industries, helping teams understand their audience before making a move.\n\nWould you trust a business decision made by an AI simulating your behavior?\n\n#ai #predictiveai #startup #tech #southkorea",
+    "question": "Would you trust a brand that simulates your reaction before they announce a price hike?",
+    "topic_tag": "Predictive AI",
+    "footage_query": "",
+    "broll_query": "shoppers looking at prices",
+    "facts": [
+      "Dalpha raised $35M to build AI that predicts human behavior and decisions.",
+      "The startup already serves more than 300 enterprise customers.",
+      "Investors include gaming giant Krafton Inc. and Legend Capital."
+    ],
+    "slides": [
+      {
+        "title": "AI that predicts your next move",
+        "text": "Seoul-based Dalpha raised $35M to build models that simulate how humans respond to real-world decisions."
+      },
+      {
+        "title": "How it works",
+        "text": "These \"social world models\" learn from behavioral data to predict consumer demand or reactions to price hikes."
+      },
+      {
+        "title": "300+ enterprise customers",
+        "text": "Dalpha is already working with hundreds of companies to help teams understand audiences before they make a move."
+      },
+      {
+        "title": "Backed by gaming giants",
+        "text": "Investors include Krafton, alongside venture firms like Legend Capital and Pinot Partners."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific funding amounts, investor names, and customer counts.",
+    "facts_used": [
+      "Seoul-based Dalpha Inc. ... raised $35 million in early-stage funding.",
+      "Dalpha develops social world models that operate to predict human decisions. For example, how consumers might respond to a price increase",
+      "Multiple investors joined the Series A round, including gaming giant Krafton Inc.",
+      "Since its founding, Dalpha has served more than 300 enterprise customers."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is from 2026-12-22, which matches the prompt context. No outside info used.",
+    "card": {
+      "category": "Models",
+      "headline": "AI that predicts how you'll react to price hikes",
+      "highlight": "predicts how you'll react",
+      "number": {
+        "value": "$35M",
+        "caption": "Series A funding for Dalpha's social world models",
+        "footnote": "Company-reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://images.siliconangle.com/blogs.dir/1/files/2024/09/Designer-14.jpeg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 82 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
