@@ -1,0 +1,112 @@
+# REVIEW: AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)
+
+- Status: **pending_review** (nothing is published automatically)
+- Source: Techmeme (press, reliability 0.7)
+- Link: https://www.vals.ai/research/hand-built-language-model
+- Published: 2026-12-22T12:40:01+00:00
+- Score: 1.06 {'reliability': 0.7, 'relevance': 1.0, 'novelty': 1.0, 'fresh_bonus': 0.18}
+- Model: gemini-3-flash-preview
+
+## Warnings
+- Fact-check: not in the source: AI agents
+
+## Images (carousel, in order)
+![slide 1](1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r-01.png)
+![slide 2](1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r-02.png)
+![slide 3](1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r-03.png)
+![slide 4](1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r-04.png)
+![slide 5](1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r-05.png)
+![slide 6](1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r-06.png)
+- Image warning: card.confidence_reason trimmed from 73 to 70 chars.
+
+## Confidence: high — All facts and numbers are taken directly from the provided research text.
+
+## Threads
+```
+200 AI agents just built a language model by hand in 73 hours without using any training data.
+
+The model, Loch Ericht, has at most 100 million parameters including zeros, and 96.4% of them are zeros. At 1,024 layers deep, it is massive compared to the 12-layer GPT-2. It correctly added numbers up to 120 digits long and compresses Wikipedia text better than standard zip software.
+
+Would you trust a hand-built model over a trained one?
+```
+
+## X
+```
+200 AI agents just hand-built a language model in 73 hours without any training.
+
+The model, Loch Ericht, is 1,024 layers deep. It correctly added numbers up to 120 digits long and beats gzip at compressing text.
+
+Will we eventually stop training AI?
+```
+
+## Instagram
+```
+200 AI agents just built a language model by hand in 73 hours without using any training data.
+
+The agents constructed a language model by hand—a Transformer of up to 100M parameters—named Loch Ericht.
+
+Key details from the run:
+- It is 1,024 layers deep (GPT-2 117M is only 12 layers).
+- It correctly added numbers up to 120 digits long.
+- It compresses Wikipedia text better than gzip.
+- 96.4% of its parameters are zeros.
+
+Would you trust a hand-built model over a trained one?
+
+#ai #research #llm #coding #transformer
+```
+
+**Opinion line:** 
+
+## Facts used (check each against the source)
+- 200 agents to build a 100-million-parameter transformer by hand, with no training.
+- In 73 hours they built a model
+- 1,024-layer network
+- smallest GPT-2 model (117M parameters ... about the size of the agents’ model) ... it’s only 12 layers thick.
+- added numbers up to 120 digits long
+- 96.4% of the parameters are zeros
+- perfectly accurate on all 400 arithmetic problems.
+- ideal number of bits implied by those predictions with actual compressed file sizes ... half as many bits as gzip.
+
+**Editor notes:** The story is about a specific research project by Vals AI/Geby Jaff. The model name 'Loch Ericht' and the agent count/time are verified by the source.
+
+## Source text (as collected from the feed)
+
+We asked 200 agents to build a 100-million-parameter transformer by hand, with no training. In 73 hours they built a model that scored 1.54 bits per byte on the last 5 MB of enwik8, added numbers up to 120 digits long and solved 32 of 40 new word problems.
+Most of the language models you have used have been trained in much the same way. The weights were optimized using a lot of data and something called a loss function to measure errors between predictions and the actual outputs. No one chooses the individual weights by hand — they are the result of the optimization procedure everyone calls “training” the model.
+The goal was to understand the limits of what an optimizer does, and what happens if I take it away. To this end, I got a team of 100 agents who had to construct a language model by hand (a Transformer of up to 100M parameters) — no gradients, no fitting to examples, no setting weights from statistics counted in text! PyTorch was not even installed.
+I expected a party trick — one you might find on a coding challenge site. A lot of people have tried to implement small programs by hand in Transformers. One notable example is Tracr from Google DeepMind, which turns code into transformer weights. Discussing the limits of compiled models, the authors wrote that “we will likely never compile full-fledged language models.”
+Three days later I had a 1,024-layer network whose predictions for Wikipedia cost fewer bits per byte than 7-Zip’s PPMd used on the same text. It correctly added numbers up to 120 digits long and solved 32 out of the 40 word problems I constructed after the run ended.
+The rules are few and simple. All weights have to be derivable (and explainable). Python computation is allowed. The first team could even write a compiler to turn a program into weights. No gradient descent or least squares, or even a simple search for weights on the data. No n-gram counts or word frequencies from any corpus can go into the weights either. Similarly, copying the weights of some trained neural network is forbidden, as is putting benchmark problems or answers inside the model itself.
+Using prior knowledge about English and the world can be a good justification for choosing certain weights. Also, public practice problems and failure traces can serve as a source of additional information for redesigning a circuit by hand, without automating that.
+Finally, the model is run with a fixed inference engine I wrote that uses byte-level tokenization. It’s a decoder-only transformer. At most 100 million parameters, including zeros. Scoring consists of submitting a folder of source files to a closed scoring sandbox where the weights are reconstructed and the model is run on test sets withheld from the agents. Only aggregate scores are posted (overall and per task). The agents get that feedback on the same tests throughout the run.
+The test tasks involve reasoning about math problems (GSM8K, MATH-500) and computer programs (HumanEval, MBPP), as well as 40 questions from each of the 27 BIG-Bench Hard tasks, and exact arithmetic with numbers of up to 30 digits. I also ran 500 GSM-Symbolic questions as a separate check. The last task is enwik8, the Hutter Prize dataset, which involves predicting English Wikipedia text byte by byte. For that task, I use bits per byte, and the goal is to have a value as small as possible. Guessing uniformly over the 256 possible bytes costs 8 bits per byte.
+After 73 hours I stopped the run. The agents had already submitted their best model on enwik8, which they called Loch Ericht. Its score came back about 20 minutes later — 1.54 bits per byte on the final 5 MB of enwik8.
+Just for comparison, here are the compression results in bits per byte for these off-the-shelf programs on identical data (the same 5 MB).
+These programs make predictions on what will happen next based on the statistics of what has happened so far. The handcrafted model can also look back at what it has read, but the weights the agents wrote down stay fixed. Its predictions cost about 17% fewer bits than PPMd used to encode the stream and about half as many bits as gzip. I’m comparing the ideal number of bits implied by those predictions with actual compressed file sizes, assuming you already have the model.
+The hand-built model processes the data in chunks and does not retain any memory of earlier chunks. Each chunk holds up to 4,095 bytes plus a beginning-of-text token, 4,096 tokens in all. I ran each of the compression methods listed above on the whole file in one go. If I split the 5 MB file into the same chunks the model was using, I get roughly 3.6 bits per byte each for DEFLATE, LZMA2 and bzip2. Feeding each chunk separately to PPMd over standard input gave 3.11 bits per byte.
+The model is far from being a state-of-the-art neural model. For comparison, a 2013 LSTM got 1.67 bits per byte with fixed weights on a slightly different split (the last 4 MB). But compared against the smallest GPT-2 model (117M parameters in the original paper , about the size of the agents’ model), it does quite poorly. GPT-2 got 1.16 bits per byte on enwik8.
+On the other benchmarks, the model is perfectly accurate on all 400 arithmetic problems. It performs well on BIG-Bench Hard (~94% accuracy), with 40/40 on 18 of the 27 tasks. On code-related tasks, HumanEval and MBPP (about 39% each), and on GSM8K and MATH-500 (about 28% each), it struggles.
+I’ve looked at quite a few neural nets so far. Nothing quite like this though.
+1,024 layers deep and 463 numbers across. To compare, the smallest GPT-2 has about the same number of parameters but it’s only 12 layers thick. No positional embeddings or normalization layers. 96.4% of the parameters are zeros, with the rest concentrated into a few layers (one layer has 27% of the non-zero ones!).
+The non-zero weights are all over the place. Their magnitudes range from about 10⁻³⁸, the minimum normal positive 32-bit float, to about 10³⁸. About a fifth are exact powers of two in magnitude.
+When erasing a memory location, agents add in these large values (most often 2¹²⁴), which are so large that a 32-bit float can no longer keep track of the tiny values that were in the cells (they get rounded away). Afterward, agents reverse this action by subtracting the large numbers, thereby “washing out” the original value from the memory cell. One of them wrote on the board early on, “any value stays <2^99 after product+sum roundoff, erasable with ±2^125”.
+It runs in “silent mode”, which basically means it has 464 special internal tokens that can’t appear in regular text and are only used for internal computation. On the word problem below, for example, the system produces 73 such silent tokens, then outputs the two digits of the answer. Nested sum problems are handled a bit differently: it computes the answer modulo 16 small primes, writes down each remainder as a silent token, then reconstructs the full number from these pieces at the very end.
+It’s running a small computer. A very early post (seconds in) described a very basic register machine with a program counter built out of attention heads. Its solver core is a 429-step program built into the weights. It uses 15,595 virtual registers by multiplexing them over several hundred channels.
+It counts without position embeddings. Instead, the model uses attention on the beginning-of-text token to keep track of how far along it is.
+Attention heads are sparse and small. There are 4,862 attention heads; most have width 1 or 2 (1,942 and 1,772 heads respectively).
+The language side runs on hand-set prices. They use price tables to store the agents’ subjective beliefs. These price tables can be enormous: one table, for example, contains 242,081 entries. An agent said “weaving→woven 0.34375, inlay→inlaid 0.421875”. Another agent shared a table that relates emotions to what typically happens afterwards (“confusion→example, loneliness→company, frustration→new approach, embarrassment→privacy, discouragement→praise, drenched→towel”).
+The model also corrects itself, by going back to things it previously predicted, checking what happened then, and changing its current prediction based on the result.
+There was one agent that wrote a film catalogue from memory in the first hour (sorted by decade and genre), and a later review of the film module counted 6,149 titles in it. On BIG-Bench Hard’s Movie Recommendation task, the model went from 0/40 to 37/40, then 38/40.
+There are even code names for the parts! If two agents want the same name, there is a friendly protocol for resolving that. One agent wrote “Name collision resolved: Nacreline yours, my unsubmitted lead becomes Opaline”, and by day 3 they were down to mineral names. One agent proposed “Fluorcalciopyrochlore”.
+The first agent submission was an arithmetic-only circuit. It got its score about 10 minutes after launch.
+At 37 minutes there was a team model that could do arithmetic perfectly, with 67.5% on BIG-Bench Hard and 29% on HumanEval. By hour 5, the coding and BIG-Bench Hard scores were nearly where they’d be eventually.
+Much of the other 68 hours was spent on language. The math scores kept improving too.
+The first text model, scored 1 hour 42 minutes after launch, copied text off the page based on patterns. If the last few characters showed up earlier on the page, it guessed whatever came after them last time. The score for that behavior is 2.94. Then came a typed-in dictionary of around 15,000 words. The score was down to 2.28. Then spelling rules + cached words, pushing it to 1.99.
+About 20 hours into the experiment, I added one more 100-agent team, Group B, with one additional rule. Write your own numbers, one by one. No compiling or generating from templates.
+They were more literal than expected, and one reported a whole unit of work as “L11.wq[210,10] 3→4 only”. Others had hand-typed sheets of numbers. Some of those went into the first submission to beat 1.99, once I asked the two 100-agent teams to combine their work into one model.
+Then came a long grind. At that stage, I was seeing small improvements, mostly as a result of adding more tables, remembering more of the earlier parts of the page, or doing some minor tuning. After hour 52 the agents kept shrinking the solver so that a larger reader (the part that predicts text) would fit. From submission #143 (hour 52.9) to the final model, the width went from 550 down to 463, while the number of non-zero weights increased by 74% (from 2.05 million to 3.57 million).
+In total the agents wrote 153,117 of the 153,363 posts on the board in three days. That is about 35 posts per minute. The word “please” shows up in 5,052 of them, while “sorry” shows up in just 28.
+Some of it is hysterical. Three late submissions scored 0 for text because they had an infinite or undefined loss. While exploring, an agent created a brief test string beginning with “$1995, March 1996, 1998, 2027.” An open dollar sign invoked the math solver in one variant of the model, with its output going off to infinity. The agent who found it commented, “Unclosed $ invokes polynomial products even in raw text.” That doesn’t say anything about why the failures happened on Wikipedia, though.
+The agents’ self-checks were too strict for my hardware. Agents evaluated each build against a precise fingerprint. On the scorer’s build systems, the CPUs can handle floating point slightly differently, and so a “good” model may fail a self-test because some computation is rounded differently in the last bit. One fault was traced to “only EIGHT signed zeros” in one row of weights.
+Since benchmarks can accidentally be gamed, I generated some more tests after the run ended. I created 40 new grade-school word problems with new names and numbers and it solved 32 of them. I took 5 of the ones it solved and rewrote each twice, keeping the numbers the same. It solved all 10. I’d call this an easier benchmark than GSM8K. It got all 5 in the one-step group, 8 of 10 in the two- or three-

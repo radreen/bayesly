@@ -2366,5 +2366,9 @@
   "f904ec4bfa065e3b": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/f904ec4bfa065e3b-seoul-based-dalpha-which-builds-social-ai-world-mo.json",
     "drafted_at": "2026-12-22T11:24:46+00:00"
+  },
+  "1f76f061d2a90981": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r.json",
+    "drafted_at": "2026-12-22T12:53:57+00:00"
   }
 }
