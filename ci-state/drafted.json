@@ -2370,5 +2370,9 @@
   "1f76f061d2a90981": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/1f76f061d2a90981-ai-evaluator-vals-details-using-200-codex-agents-r.json",
     "drafted_at": "2026-12-22T12:53:57+00:00"
+  },
+  "be9ae078c43e3d95": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-22/be9ae078c43e3d95-anthropic-filters-out-select-training-data-that-co.json",
+    "drafted_at": "2026-12-22T15:03:05+00:00"
   }
 }
