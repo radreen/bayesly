@@ -1,0 +1,106 @@
+{
+  "id": "e1328bdbf2ae31d0",
+  "status": "published",
+  "created_at": "2026-12-23T01:47:05+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?st=WTBVGi&reflink=desktopwebshare_permalink",
+    "title": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)",
+    "published": "2026-12-22T23:15:21+00:00",
+    "text": "Sebastian Pellejero / Wall Street Journal : OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 — The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer"
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Oracle is building data centers through 2030, but its top customer OpenAI may lack the cash to pay for them.",
+    "threads_post": "Oracle says its data center buildout is fully funded through 2030, but there is a catch: its biggest customer might not be able to pay. \n\nOpenAI is currently Oracle's top AI client. Recent funding issues are raising questions about whether OpenAI can cover the cost of the capacity it needs. Oracle says it has the money for construction, but getting paid back depends on its biggest customer.\n\nShould cloud giants slow down if AI startups can't pay?",
+    "x_post": "Oracle builds data centers through 2030, but top customer OpenAI may lack cash to pay. OpenAI is Oracle's top AI client facing funding issues. Oracle says its buildout is funded, but needs OpenAI to pay. Is the AI buildout happening too fast?",
+    "instagram_caption": "Oracle says its massive data center expansion is fully funded through fiscal year 2030, but getting paid back depends on its biggest customer. \n\nOpenAI is currently Oracle's top AI customer. However, recent funding issues are raising questions about whether OpenAI can actually pay for the capacity Oracle is building. Oracle says it has the capital to keep building, but getting paid back depends on its biggest client. \n\nShould tech giants keep building if their top customers are struggling to pay?\n\n#ai #openai #oracle #techinvesting #datacenter",
+    "question": "Should cloud giants slow down building if their top customers are struggling to pay?",
+    "topic_tag": "AI infrastructure",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "OpenAI is Oracle's top AI customer",
+      "Oracle says its data center buildout is funded through FY 2030",
+      "OpenAI funding issues raise questions about its ability to pay for capacity"
+    ],
+    "slides": [
+      {
+        "title": "The AI Buildout Paradox",
+        "text": "Oracle has the cash to build data centers through 2030, but its top customer is facing a money crunch."
+      },
+      {
+        "title": "OpenAI's Funding Gap",
+        "text": "As Oracle's biggest AI client, OpenAI's funding issues raise questions about whether it can pay for capacity."
+      },
+      {
+        "title": "Oracle's 2030 Plan",
+        "text": "Oracle says its data center expansion is fully funded for the next several years, but it needs to get paid back."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source text explicitly states these facts about Oracle and OpenAI.",
+    "facts_used": [
+      "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity",
+      "Oracle says its buildout is funded through FY 2030",
+      "getting paid back depends on its biggest AI customer"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a WSJ report via Techmeme; the core tension is Oracle's solvency vs. OpenAI's ability to pay. [auto-shortened: x_post]",
+    "card": {
+      "category": "Infra",
+      "headline": "Oracle is building through 2030 but OpenAI might not pay",
+      "highlight": "Oracle is building",
+      "number": {
+        "value": "2030",
+        "caption": "The year Oracle's buildout is funded through",
+        "footnote": "As reported by Oracle"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/e1328bdbf2ae31d0-openai-s-funding-issues-raise-questions-about-whet-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
