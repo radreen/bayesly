@@ -1,0 +1,132 @@
+{
+  "id": "cf062284dc1bcaba",
+  "status": "held",
+  "created_at": "2026-12-23T15:48:11+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+    "published": "2026-12-23T15:45:06+00:00",
+    "text": "Google Creative Lab has released a free set of open-source skills on GitHub for developers building browser-based music apps with AI agents. The GemJam package includes eight skills that developers can combine. Among other things, they teach agents music theory and notation, how to play audio with Web Audio, how to analyze harmony, and how to use MIDI for control and evaluation.\nGemJam is designed for developers and AI agent environments, not end users. The skills give AI agents structured instructions, reference materials, and helper scripts to help them tackle musical tasks with language models. Developers could use the skills to build their own digital music teacher, for example, one that creates exercises and evaluates how well you play the keyboard in real time.\nThe GitHub project also includes five sample apps built with Next.js. Developers can run them locally using Node.js and npm. Local features and templates work out of the box, but requests to Gemini require an API key with sufficient quota or billing enabled. The team showed off several demos , including a 3D choir you can conduct, a music chat app, a synthesizer playground, and an interactive jazz trio . Ad\nGemJam isn't an official Google product. Its Apache 2.0 license covers only the code and documentation. That means users are responsible for securing all the necessary rights and permissions for any music they use, generate, or distribute, Google says. Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.16,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google Creative Lab open-sourced eight skills that teach AI agents music theory and browser audio.",
+    "threads_post": "Google Creative Lab just released eight open-source skills to teach AI agents music theory and browser audio.\n\nThe package, called GemJam, includes skills for harmony analysis, Web Audio playback, MIDI control, and music notation. Developers can combine them to build tools like real-time digital music teachers. It also includes five Next.js sample apps, like an interactive jazz trio and a 3D choir you can conduct.\n\nWould you build audio tools with AI agents?",
+    "x_post": "Google Creative Lab released 8 open-source skills to teach AI agents music theory.\n\nGemJam lets developers build browser audio apps like digital music teachers using Web Audio and MIDI. It includes 5 sample Next.js apps.\n\nWould you build music apps with AI agents?",
+    "instagram_caption": "Google Creative Lab released eight open-source skills designed to teach AI agents music theory and browser audio.\n\nCalled GemJam, the GitHub package gives language model agents instructions and helper scripts to handle music notation, Web Audio playback, harmony analysis, and MIDI control.\n\nIt also comes with five Next.js sample apps developers can run locally, including a synthesizer playground, an interactive jazz trio, and a 3D choir you can conduct. GemJam is released under an Apache 2.0 license, though requests to Gemini still require an API key.\n\nWould you use AI agents to learn or teach music?\n\n#ai #musictech #developers #webdev #aiagents",
+    "question": "Would you use AI agents to learn or teach music?",
+    "topic_tag": "AI agents",
+    "footage_query": "Google GemJam browser audio demo",
+    "broll_query": "musician playing midi keyboard",
+    "facts": [
+      "Google Creative Lab released 8 open-source skills for AI agents in browser audio.",
+      "GemJam teaches agents music theory, notation, Web Audio, harmony, and MIDI control.",
+      "The GitHub project includes 5 Next.js sample apps, like a 3D choir and jazz trio."
+    ],
+    "slides": [
+      {
+        "title": "AI agents learn music theory",
+        "text": "Google Creative Lab released eight open-source skills on GitHub for browser-based music apps."
+      },
+      {
+        "title": "How GemJam works",
+        "text": "It gives agents scripts and reference materials for Web Audio, MIDI control, and harmony analysis."
+      },
+      {
+        "title": "Sample apps included",
+        "text": "Developers get five Next.js sample projects, including an interactive jazz trio and a 3D choir."
+      },
+      {
+        "title": "Built for developers",
+        "text": "GemJam uses an Apache 2.0 license and requires a Gemini API key for model requests."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source gives detailed facts on GemJam skills, sample apps, and license.",
+    "facts_used": [
+      "Google Creative Lab has released a free set of open-source skills on GitHub",
+      "The GemJam package includes eight skills",
+      "teach agents music theory and notation, how to play audio with Web Audio, how to analyze harmony, and how to use MIDI",
+      "includes five sample apps built with Next.js",
+      "Apache 2.0 license"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Tools",
+      "headline": "Google Creative Lab open-sources 8 AI skills for music theory and audio",
+      "highlight": "8 AI skills",
+      "number": {
+        "value": "8",
+        "caption": "open-source skills released in the GemJam package",
+        "footnote": "Google Creative Lab"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/cf062284dc1bcaba-google-creative-lab-open-sources-eight-skills-that-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '8' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
