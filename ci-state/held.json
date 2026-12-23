@@ -2546,5 +2546,25 @@
     ],
     "held_at": "2026-12-23T04:19:52+00:00",
     "message_id": 857
+  },
+  "ee6148cbe123ce98": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Would you build your own OS for $99?",
+      "lint: Fact-check: not in the source: Would you trade your current phone for a $99 DIY device?"
+    ],
+    "held_at": "2026-12-23T11:05:48+00:00",
+    "message_id": 864
+  },
+  "515dc3851df48177": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/515dc3851df48177-researchers-detail-a-campaign-using-8-000-maliciou.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Researchers found more than 8,000 skills that use this to drop a Windows information stealer (the source states they found 'more than 8,000 skills that use this to drop a Windows information stealer, ",
+      "image: card.number '8,000+' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-23T11:05:52+00:00",
+    "message_id": 865
   }
 }

@@ -1,0 +1,134 @@
+{
+  "id": "ee6148cbe123ce98",
+  "status": "held",
+  "created_at": "2026-12-23T11:05:26+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "title": "This $99 phone has a vibe-codable OS",
+    "published": "2026-12-23T10:39:56+00:00",
+    "text": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch. That's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need … Read the full story at The Verge."
+  },
+  "score": 0.94,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A new $99 phone lets you vibe-code almost its entire operating system.",
+    "threads_post": "The new Violet Phone costs $99 and lets you vibe-code almost all of its software.\n\nImmortal Protocols designed the device as an alternative to iOS and Android. It ships with only six apps installed, including a browser and a music player. You are meant to use AI to build the rest of your tools from scratch or modify the open-source VioletOS.\n\nIs vibe-coding your own apps better than using a standard app store?",
+    "x_post": "The $99 Violet Phone lets you vibe-code almost all of its software.\n\nIt ships with only 6 apps. You use AI to build the rest of your tools from scratch or tinker with the open-source VioletOS.\n\nWould you build your own OS for $99?",
+    "instagram_caption": "This $99 phone comes almost empty so you can vibe-code the apps yourself.\n\nThe Violet Phone from Immortal Protocols runs on an open-source OS called VioletOS. It only has six apps installed out of the box, including Ladybird Browser and Locomo Music. You are meant to use AI to build the rest of the software from scratch.\n\nIt is designed to offer an alternative to established operating systems like iOS, Android, and Linux.\n\nWould you trade your current phone for a $99 DIY device?\n\n#ai #coding #gadgets #vibecoding #opensource",
+    "question": "Would you trade your current phone for a $99 DIY device?",
+    "topic_tag": "AI hardware",
+    "footage_query": "Violet Phone vibe-coding apps",
+    "broll_query": "handheld phone screen code",
+    "facts": [
+      "The Violet Phone costs $99.",
+      "It ships with only 6 pre-installed apps.",
+      "Users can vibe-code the OS and custom apps using AI.",
+      "It runs on an open-source system called VioletOS."
+    ],
+    "slides": [
+      {
+        "title": "A $99 DIY phone",
+        "text": "The Violet Phone is from Immortal Protocols. It costs $99 and lets you \"vibe-code\" almost all of its software."
+      },
+      {
+        "title": "Only 6 apps included",
+        "text": "It ships nearly empty with only six apps like Home, Bitchat, and Settings. You have to build the rest yourself using AI."
+      },
+      {
+        "title": "The VioletOS",
+        "text": "It runs on an open-source OS based on the seL4 microkernel. You can tinker with the OS code as much as the apps."
+      },
+      {
+        "title": "Why it exists",
+        "text": "It is designed to offer an alternative to established operating systems like iOS, Android, and Linux. If you want a custom tool, you just code it into existence."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides specific price, app count, OS name, and company name.",
+    "facts_used": [
+      "The $99 Violet Phone from Immortal Protocols",
+      "lets you vibe-code almost all of its software",
+      "ships with an open-source VioletOS that runs on the seL4 microkernel",
+      "only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The term 'vibe-code' is used in the source to describe the AI-assisted coding process for this specific device.",
+    "card": {
+      "category": "Tools",
+      "headline": "This $99 phone lets you vibe-code its software",
+      "highlight": "vibe-code its software",
+      "number": {
+        "value": "$99",
+        "caption": "Price of the Violet Phone",
+        "footnote": "Immortal Protocols"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Would you build your own OS for $99?",
+      "Would you trade your current phone for a $99 DIY device?"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Would you build your own OS for $99?",
+    "Fact-check: not in the source: Would you trade your current phone for a $99 DIY device?"
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ee6148cbe123ce98-this-99-phone-has-a-vibe-codable-os-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
