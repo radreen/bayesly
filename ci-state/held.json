@@ -2566,5 +2566,14 @@
     ],
     "held_at": "2026-12-23T11:05:52+00:00",
     "message_id": 865
+  },
+  "da622f7c73c847ec": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/da622f7c73c847ec-nvidia-s-70-billion-investment-spree-in-2026-deepe.json",
+    "reasons": [
+      "lint: Threads post is 504 chars (> 500)."
+    ],
+    "held_at": "2026-12-23T11:19:35+00:00",
+    "message_id": 866
   }
 }
