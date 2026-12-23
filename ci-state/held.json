@@ -2586,5 +2586,14 @@
     ],
     "held_at": "2026-12-23T15:21:18+00:00",
     "message_id": 868
+  },
+  "634cdff1e0778e35": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: x_post: Anthropic restricted its new Claude 5.6 models (Source says Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but does not explicitly name the overarching series 'Claude 5.6')."
+    ],
+    "held_at": "2026-12-23T15:34:06+00:00",
+    "message_id": 869
   }
 }

@@ -2430,5 +2430,9 @@
   "f579a3efae9ffe34": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/f579a3efae9ffe34-coding-agents-can-pause-their-own-work-to-rewrite.json",
     "drafted_at": "2026-12-23T15:20:43+00:00"
+  },
+  "634cdff1e0778e35": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now.json",
+    "drafted_at": "2026-12-23T15:33:15+00:00"
   }
 }

@@ -1,0 +1,118 @@
+{
+  "id": "634cdff1e0778e35",
+  "status": "held",
+  "created_at": "2026-12-23T15:33:15+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "title": "Claude is refusing to do a ton of math now",
+    "published": "2026-12-23T15:13:22+00:00",
+    "text": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure. \"This renders Opus 5.6 useless for m … Read the full story at The Verge."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, but restricted their math capabilities over fears of breaking internet encryption.",
+    "threads_post": "Anthropic restricted its newest AI models over fears they could break internet encryption.\n\nThe company released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday. Anthropic blocked Claude from helping pretrain new AI models and placed limits on math and biology tasks.\n\nAnthropic says math forms the base of modern cryptography, and it fears its models could be used to break the encryption that helps keep the internet secure.\n\nShould AI labs restrict math capabilities over safety fears?",
+    "x_post": "Anthropic restricted its new Claude 5.6 models over fears they could break encryption.\n\nOpus 5.6 and Sonnet 5.6 are blocked from pretraining new AI models and face limits on math and biology.\n\nShould AI labs throttle math capabilities over safety fears?",
+    "instagram_caption": "Anthropic just restricted its newest AI models over fears they could be used to break internet encryption.\n\nOn Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. But alongside the launch, the company blocked Claude from helping pretrain new AI models and placed conservative limits on math and biology tasks.\n\nAnthropic says math forms the foundation of modern cryptography, and it fears its models could be used to break the encryption that helps keep the internet secure.\n\nShould AI labs restrict math features to protect encryption, or does it hold back research?\n\n#ai #anthropic #claude #cybersecurity #tech",
+    "question": "Should AI labs restrict math features over safety fears?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "chalkboard math equations",
+    "facts": [
+      "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday.",
+      "Anthropic blocked Claude from helping pretrain new AI models.",
+      "The company added conservative safeguards to math and biology tasks.",
+      "Anthropic fears advanced models could be used to break internet encryption."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic restricts new Claude models",
+        "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, but added immediate safeguards to limit what they can do."
+      },
+      {
+        "title": "Blocked from pretraining AI",
+        "text": "The company blocked Claude from helping pretrain new AI models and placed conservative safeguards on math and biology."
+      },
+      {
+        "title": "The internet encryption fear",
+        "text": "Anthropic says math powers cryptography, and it fears powerful models could be used to break web encryption."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly details the model releases and specific restrictions.",
+    "facts_used": [
+      "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6",
+      "blocked Claude from helping pretrain new AI models",
+      "implemented what it describes as 'conservative' safeguards in potentially risky fields like biology and mathematics",
+      "fears its models could be used to break the encryption that helps keep the internet secure"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet truncates at the end ('This renders Opus 5.6 useless for m...'). Double-check the full Verge story for the full quote if publishing quote graphics. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic limits Claude 5.6 over internet encryption fears",
+      "highlight": "internet encryption fears",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "x_post: Anthropic restricted its new Claude 5.6 models (Source says Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but does not explicitly name the overarching series 'Claude 5.6')."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: x_post: Anthropic restricted its new Claude 5.6 models (Source says Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but does not explicitly name the overarching series 'Claude 5.6')."
+  ],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/634cdff1e0778e35-claude-is-refusing-to-do-a-ton-of-math-now-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
