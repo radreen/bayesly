@@ -2622,5 +2622,15 @@
     ],
     "held_at": "2026-12-23T16:34:22+00:00",
     "message_id": 872
+  },
+  "a62b10411d314a50": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: In the x_post, the claim that Altman proposed a federal agency focused on a 'handful of top AI companies' (adding the word 'top').",
+      "lint: Fact-check: not in the source: In the x_post, the claim that Altman wants government to cap AI intelligence (phrased as a direct desire rather than outlining principles/suggestions in the source text)."
+    ],
+    "held_at": "2026-12-23T21:33:44+00:00",
+    "message_id": 876
   }
 }

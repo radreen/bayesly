@@ -1,0 +1,108 @@
+{
+  "id": "a62b10411d314a50",
+  "status": "held",
+  "created_at": "2026-12-23T21:33:11+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/sama/status/2135841878721589325",
+    "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+    "published": "2026-12-23T21:30:01+00:00",
+    "text": "Sam Altman / @sama : Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people” — This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does not depend on whether or how governments regulate AI...."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Sam Altman outlines principles for a federal AI agency, proposing limits on how smart AI can be relative to humans.",
+    "threads_post": "Sam Altman is proposing federal limits on how smart AI can be relative to humans.\n\nIn a new proposal, the OpenAI CEO outlined principles for a federal AI agency. He suggested focusing oversight on a handful of companies. Altman claims models are already smarter than people in key ways, making federal attention urgent. He added that OpenAI's safety work won't rely on government action.\n\nShould the federal government set caps on AI intelligence?",
+    "x_post": "Sam Altman wants federal limits on how smart AI can get compared to humans.\n\nHe proposed a federal agency focused on a handful of top AI companies. He claims models are already smarter than people in key ways.\n\nShould government cap AI intelligence?",
+    "instagram_caption": "Sam Altman wants the federal government to limit how smart AI can get relative to humans.\n\nThe OpenAI CEO outlined principles for a new federal AI agency. His proposal includes focusing regulation on a \"handful of companies\".\n\nAltman says models are already smarter than humans in key ways, creating a qualitative shift that requires federal oversight. He noted that OpenAI's safety commitments do not depend on whether government regulation happens.\n\nShould governments cap AI smartness, or would that slow down progress?\n\n#ai #openai #tech #policy #artificialintelligence",
+    "question": "Should the federal government set caps on AI intelligence?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "US Capitol building",
+    "facts": [
+      "Sam Altman proposed principles for a federal AI agency.",
+      "He suggested limiting how smart AI can be relative to people.",
+      "Altman wants oversight focused on a handful of top companies."
+    ],
+    "slides": [
+      {
+        "title": "Caps on AI smartness?",
+        "text": "Sam Altman outlined principles for a federal AI agency, including limits on AI intelligence compared to people."
+      },
+      {
+        "title": "Focus on top players",
+        "text": "Altman proposed that federal oversight should focus specifically on a handful of companies."
+      },
+      {
+        "title": "Smarter than humans",
+        "text": "He claims current AI models are already smarter than people in several important ways."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides direct quotes and key details from Altman's proposal.",
+    "facts_used": [
+      "Sam Altman outlines principles for a federal AI agency",
+      "limiting 'how smart AI can be relative to people'",
+      "focusing on a 'handful of companies'",
+      "Models are now smarter than people in some important ways",
+      "OpenAI's commitment to safety does not depend on whether or how governments regulate AI"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No explicit numbers were mentioned in the source post, so card.number is set to null.",
+    "card": {
+      "category": "Policy",
+      "headline": "Sam Altman proposes federal agency to limit AI smartness relative to humans",
+      "highlight": "limit AI smartness",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "In the x_post, the claim that Altman proposed a federal agency focused on a 'handful of top AI companies' (adding the word 'top').",
+      "In the x_post, the claim that Altman wants government to cap AI intelligence (phrased as a direct desire rather than outlining principles/suggestions in the source text)."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: In the x_post, the claim that Altman proposed a federal agency focused on a 'handful of top AI companies' (adding the word 'top').",
+    "Fact-check: not in the source: In the x_post, the claim that Altman wants government to cap AI intelligence (phrased as a direct desire rather than outlining principles/suggestions in the source text)."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
