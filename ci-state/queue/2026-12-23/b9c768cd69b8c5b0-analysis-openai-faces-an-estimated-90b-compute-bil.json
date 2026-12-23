@@ -1,0 +1,128 @@
+{
+  "id": "b9c768cd69b8c5b0",
+  "status": "held",
+  "created_at": "2026-12-23T22:33:12+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+    "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+    "published": "2026-12-23T21:55:02+00:00",
+    "text": "The Information : Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash — When OpenAI earlier this year laid out an ambitious plan to spend $750 billion through 2030 on computing capacity to train and run its AI …"
+  },
+  "score": 0.98,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI faces an estimated $90B+ compute bill in 2027 as revenue growth stalls",
+    "threads_post": "OpenAI faces an estimated $90B+ compute bill in 2027 alone, according to an analysis by The Information.\n\nThat bill could climb to $120B–$160B in 2028.\nOpenAI currently holds $130B in cash, alongside a plan to spend $750B on computing capacity through 2030.\nWith revenue growth stalling, mounting compute costs are increasing pressure on OpenAI to go public.\n\nShould OpenAI IPO early to fund its compute plans?",
+    "x_post": "OpenAI faces an estimated $90B+ compute bill in 2027 alone.\n\nThe Information reports it could reach $120B–$160B in 2028. OpenAI holds $130B in cash, while revenue growth is stalling.\n\nCan AI revenue grow fast enough to cover the bill?",
+    "instagram_caption": "OpenAI faces an estimated $90B+ compute bill in 2027 alone, according to an analysis by The Information.\n\nBy 2028, that annual bill could reach $120B to $160B. OpenAI currently holds $130B in cash, and earlier this year laid out plans to spend $750 billion through 2030 on computing capacity to train and run its AI.\n\nWith revenue growth stalling, the massive costs are adding pressure on the company to pursue an IPO.\n\nCan AI revenue catch up with compute costs, or will an IPO happen sooner?\n\n#openai #ai #tech #business #computing",
+    "question": "Can AI revenue catch up with compute costs, or will an IPO happen sooner?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "OpenAI faces an estimated compute bill of $90B+ in 2027 and $120B-$160B in 2028.",
+      "OpenAI currently holds $130B in cash.",
+      "OpenAI previously planned $750B in compute spending through 2030."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI's massive compute bill",
+        "text": "An analysis by The Information estimates OpenAI faces a $90B+ compute bill in 2027 alone."
+      },
+      {
+        "title": "Bills reaching $160B by 2028",
+        "text": "The compute bill could rise to $120B–$160B in 2028."
+      },
+      {
+        "title": "$130B cash vs $750B plan",
+        "text": "OpenAI has $130B in cash, and laid out plans to spend $750B on computing capacity through 2030."
+      },
+      {
+        "title": "Pressure to go public",
+        "text": "With revenue growth stalling, mounting compute expenses are adding pressure on OpenAI to IPO."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from title and summary of The Information report.",
+    "facts_used": [
+      "OpenAI faces an estimated $90B+ compute bill in 2027",
+      "$120B-$160B in 2028",
+      "adding pressure to IPO as revenue growth stalls",
+      "it has $130B in cash",
+      "spend $750 billion through 2030 on computing capacity to train and run its AI"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is an analysis summary of The Information report.",
+    "card": {
+      "category": "Business",
+      "headline": "OpenAI faces an estimated $90B+ compute bill in 2027",
+      "highlight": "$90B+ compute bill",
+      "number": {
+        "value": "$90B+",
+        "caption": "Estimated 2027 compute bill for OpenAI",
+        "footnote": "The Information analysis"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "'alone' modifying the 2027 compute bill in threads_post",
+      "'alone' modifying the 2027 compute bill in x_post",
+      "'alone' modifying the 2027 compute bill in instagram_caption",
+      "'annual' describing the bill in instagram_caption",
+      "'alone' modifying the 2027 compute bill in slides[0]"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: 'alone' modifying the 2027 compute bill in threads_post",
+    "Fact-check: not in the source: 'alone' modifying the 2027 compute bill in x_post",
+    "Fact-check: not in the source: 'alone' modifying the 2027 compute bill in instagram_caption",
+    "Fact-check: not in the source: 'annual' describing the bill in instagram_caption",
+    "Fact-check: not in the source: 'alone' modifying the 2027 compute bill in slides[0]"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 76 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

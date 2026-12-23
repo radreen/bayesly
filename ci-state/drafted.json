@@ -2462,5 +2462,13 @@
   "a62b10411d314a50": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/a62b10411d314a50-sam-altman-outlines-principles-for-a-federal-ai-ag.json",
     "drafted_at": "2026-12-23T21:33:11+00:00"
+  },
+  "fa035a94507ef2b4": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-23T22:32:14+00:00"
+  },
+  "b9c768cd69b8c5b0": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c768cd69b8c5b0-analysis-openai-faces-an-estimated-90b-compute-bil.json",
+    "drafted_at": "2026-12-23T22:33:12+00:00"
   }
 }
