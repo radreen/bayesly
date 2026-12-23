@@ -1,9 +1,4 @@
 {
-  "c3151f3027170b07": {
-    "query": "Terray Therapeutics lab",
-    "subject": "Nvidia-backed Terray Therapeutics just raised $157 million to scale its AI platform.",
-    "at": "2026-12-20T06:47:14+00:00"
-  },
   "f52d0929f1b24677": {
     "query": "OpenAI Skydive agent demo",
     "subject": "OpenAI is letting ChatGPT Plus users test its computer-controlling Skydive agent for free through January 2.",
@@ -23,5 +18,10 @@
     "query": "Apkudo testing robot grading phone",
     "subject": "AI robots are now grading your phone trade-ins using data from 80 million devices.",
     "at": "2026-12-22T05:17:44+00:00"
+  },
+  "cba5c849331e75c9": {
+    "query": "Anthropic Claude interface scanning code",
+    "subject": "Anthropic’s AI scanner has flagged 85,077 security vulnerabilities in open-source software.",
+    "at": "2026-12-23T05:17:25+00:00"
   }
 }
