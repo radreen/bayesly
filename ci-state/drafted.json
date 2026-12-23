@@ -2450,5 +2450,13 @@
   "f82ef3f38f41615b": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/f82ef3f38f41615b-metr-s-alignment-assessment-shows-model-7-is-stron.json",
     "drafted_at": "2026-12-23T16:49:52+00:00"
+  },
+  "b7eaad7757838852": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-23T17:19:52+00:00"
+  },
+  "5edb641d575961ac": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/5edb641d575961ac-metr-anthropic-s-ai-agent-ensembles-use-message-bo.json",
+    "drafted_at": "2026-12-23T17:21:48+00:00"
   }
 }
