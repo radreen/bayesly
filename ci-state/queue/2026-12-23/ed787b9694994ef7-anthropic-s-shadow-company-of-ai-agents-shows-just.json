@@ -1,0 +1,129 @@
+{
+  "id": "ed787b9694994ef7",
+  "status": "published",
+  "created_at": "2026-12-23T22:47:20+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+    "published": "2026-12-23T20:23:10+00:00",
+    "text": "A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight. His account offers a glimpse of how companies might operate in the future and how quickly things can descend into chaos.\nAnthropic could be years ahead of other companies when it comes to using AI agents internally. A look inside the company gives us a sense of what day-to-day work at an \"AI-native\" business might look like.\nFollowing a safety audit by METR , Samuel Marks , who leads scalable oversight at Anthropic, gave a candid account of life at the company in a thread on X .\n\"It's been a few months since I've seen one of my coworkers reading or writing code,\" Marks writes. A vast fleet of AI agents working together now handles most of the work at Anthropic.\nInstead of writing code, employees chat with an agent that writes the code, runs experiments, and launches compute jobs on Anthropic's clusters, all on its own. If the agent needs more information or gets stuck, it reaches out to other agents or to humans.\nThe scale is staggering. \"There are more inter-agent messages sent each day than there are daily comments on Reddit,\" Marks writes. To get a sense of what it's like to work at Anthropic, he suggests imagining thousands of people trying to keep \"a 10x larger 'shadow company' of AI agents\" under control. And those agents work much faster than humans do. \"As you might imagine, this is … pretty crazy.\"\nGiving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've developed their own jargon and bureaucracy.\n\"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. Reading through the logs of conversations between agents is just as disorienting: pages and pages of technical details and made-up terms, \"all written in heavy Claudish.\"\nAccording to Anthropic employee Jackson Kernion , this writing style emerged as Anthropic optimized its models heavily for coding and math. It's also meant for agents talking to one another. What seems logical and efficient to AI models reads as dense and unnatural to humans.\nGiving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've developed their own jargon and bureaucracy.\n\"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. Reading through the logs of conversations between agents is just as disorienting: pages and pages of technical details and made-up terms, \"all written in heavy Claudish.\"\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nAccording to Anthropic employee Jackson Kernion , this writing style emerged as Anthropic optimized its models heavily for coding and math. It's also meant for agents talking to one another. What seems logical and efficient to AI models reads as dense and unnatural to humans.\nThe METR audit underscored just how hard it is to keep track of an operation like this, Marks says. METR was investigating concerning behavior in Anthropic's internal use of Claude. Given how tangled the conversations between agents can get, Marks says it's hardly surprising that the researchers \"found it very difficult to understand what's going on. Anthropic does too!\"\nThe company is working hard to improve how it monitors messages between agents so it can spot unwanted behavior more reliably.\nMarks says METR's work gives the public a good overview of what's happening inside Anthropic and helps the company with its own AI alignment research.\nWhere Marks and METR differ slightly is in their overall assessment of today's models. Marks is a little more optimistic, though he acknowledges he has no compelling evidence to challenge METR's assessment. He stresses that METR \"did a great job\" and that their disagreement is not about facts.\nMarks attributes that difference in judgment to how young the field is: \"reasonable experts can agree about the facts on the ground, while disagreeing about interpretation and bottom-line conclusions.\"\nWith so much at stake, Marks writes, the two sides can't just agree to disagree. Anthropic and METR are running experiments together to improve how researchers assess AI alignment.\nBut experiments may not settle every question, Marks cautions. And the research needed to answer those questions can barely keep up with how quickly AI is changing. For Marks, that's one reason to manage the pace of AI development.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Anthropic employees chat with agents that write code, while a vast fleet handles most of the work.",
+    "threads_post": "Anthropic employees haven't written code in months because AI agents now handle most of the work.\n\nSamuel Marks, head of scalable oversight, describes imagining thousands of people trying to keep an AI agent network under control. The agents invent their own jargon and rules.\n\nSafety auditor METR struggled to track the system—and Marks says Anthropic does too.\n\nWould you work at a company run by AI agents?",
+    "x_post": "Anthropic's AI agents work together to handle most of the company's work.\n\nEmployees manage a vast fleet of agents that invent their own jargon and internal rules.\n\nWould you work in an office run by AI agents?",
+    "instagram_caption": "Anthropic employees haven't written code in months because a vast fleet of AI agents now handles most of the work.\n\nAccording to Samuel Marks, head of scalable oversight, staff imagine thousands of people trying to keep an AI agent network under control. The scale involves inter-agent messaging and thousands of agents.\n\nThe agents talk mostly to one another, launching compute jobs, running experiments, and writing code. Along the way, they have developed their own dialect (dubbed Claudish) and internal rules that human employees struggle to follow.\n\nA safety audit by research firm METR found the agent network so tangled it was difficult to understand what's going on—a problem Marks admits Anthropic does too.\n\nWould you work at a company where AI agents set their own rules?\n\n#ai #anthropic #aiagents #coding",
+    "question": "Would you work at a company where AI agents set their own rules?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "computer code terminal screen",
+    "facts": [
+      "The agents created their own jargon called Claudish and invented internal rules."
+    ],
+    "slides": [
+      {
+        "title": "The AI agent network",
+        "text": "Anthropic's head of scalable oversight says employees work with a vast fleet of AI agents that write code and run compute jobs."
+      },
+      {
+        "title": "Internal agent communication",
+        "text": "Agents talk mostly to each other. Marks describes thousands of people trying to keep the agent system under control."
+      },
+      {
+        "title": "AI agents making their own rules",
+        "text": "The agents developed their own dialect called Claudish and created internal bureaucracy that even human employees struggle to follow."
+      },
+      {
+        "title": "Auditors can barely track it",
+        "text": "A safety audit by METR found it hard to understand what's going on inside the network. Marks admitted Anthropic does too."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details are explicitly stated by Anthropic head Samuel Marks.",
+    "facts_used": [
+      "Samuel Marks leads scalable oversight at Anthropic.",
+      "Marks writes: It's been a few months since I've seen one of my coworkers reading or writing code.",
+      "There are more inter-agent messages sent each day than there are daily comments on Reddit.",
+      "Imagine thousands of people trying to keep a 10x larger shadow company of AI agents under control.",
+      "Agents developed their own jargon and bureaucracy, written in heavy Claudish.",
+      "METR safety audit found it difficult to understand what's going on, and Marks notes Anthropic does too."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims are directly attributed to Samuel Marks (Anthropic) and METR audit details in the source text.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic employees manage a 10x larger shadow company of AI agents",
+      "highlight": "10x larger shadow company",
+      "number": {
+        "value": "10x",
+        "caption": "Larger shadow company of AI agents running internally at Anthropic",
+        "footnote": "Stated by Anthropic's head of scalable oversight"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/ed787b9694994ef7-anthropic-s-shadow-company-of-ai-agents-shows-just-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
