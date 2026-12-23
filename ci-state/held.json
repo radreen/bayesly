@@ -2613,5 +2613,14 @@
     ],
     "held_at": "2026-12-23T16:04:23+00:00",
     "message_id": 871
+  },
+  "b9c54f3e4514f206": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/b9c54f3e4514f206-anthropic-s-ai-models-could-get-better-at-evading.json",
+    "reasons": [
+      "image: card.number '40%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-23T16:34:22+00:00",
+    "message_id": 872
   }
 }
