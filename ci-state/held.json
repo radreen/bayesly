@@ -2575,5 +2575,16 @@
     ],
     "held_at": "2026-12-23T11:19:35+00:00",
     "message_id": 866
+  },
+  "f579a3efae9ffe34": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-23/f579a3efae9ffe34-coding-agents-can-pause-their-own-work-to-rewrite.json",
+    "reasons": [
+      "lint: X post is 339 chars (> 280).",
+      "lint: Fact-check: not in the source: Researchers from Microsoft and several universities look at how Boxbox lets AI revise instructions and rework tools mid-task",
+      "lint: Fact-check: not in the source: Boxbox lets coding agents decide for themselves when to revise their instructions and rework their tools, according to researchers at Microsoft and several universities."
+    ],
+    "held_at": "2026-12-23T15:21:18+00:00",
+    "message_id": 868
   }
 }
