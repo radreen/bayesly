@@ -1,0 +1,132 @@
+{
+  "id": "2dd039b1ebf0b021",
+  "status": "published",
+  "created_at": "2026-12-24T20:35:08+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+    "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+    "published": "2026-12-24T20:30:01+00:00",
+    "text": "Autonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research published Wednesday by SOCRadar.\nThe company’s Threat Research Unit based its findings on five servers used by attackers that had been left exposed to the internet, which held agent transcripts, custom scripts and stolen data. Across five campaigns recorded on those servers, operators chose the targets while the agents handled scanning, exploitation and documentation.\nThe majority of the activity, which grew over the past two months, was carried out with ARTEX. According to the company, a search on Nov. 4 found 1,852 exposed consoles running ARTEX or rebranded copies with names such as AntiFox, ARTEX MX and SHRIKE. A company feed counted 23,755 hosts running ARTEX and two similar frameworks across 103 countries on Dec. 21, led by the United States with 5,840.\nThe company did not attribute the campaigns to one particular group, noting that the five campaigns worked in different languages. Faruk Şener, a senior threat researcher at SOCRadar, told CyberScoop in an email it “found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool.”\nAccording to the company, intrusions from this activity reached sensitive systems owned by the U.S. government or its contractors. At a U.S. firearms manufacturer, an agent turned an exposed file-upload function into a full database dump containing orders and accounts tied to 14 U.S. government and law-enforcement email domains, and the operator took 12 gigabytes of backups and uploads. Additionally, agents executed code on systems belonging to three defense suppliers.\nAt a federal health department, an agent reached the administration console of a content-syndication platform, created its own administrator account and extracted 14 password hashes.\nOn a Defense Department software-development platform, agents registered under false identities, one posing as an Air Force colonel, enrolled in multi-factor authentication and obtained access tokens, though the accounts remained low-privileged.\nIn another campaign, agents routed their traffic through a U.S.-based server so it appeared domestic and read files from a pre-production service at a federal fiscal agency that holds estate, bond and claims records.\nIn a separate campaign, agents tested 108 credential pairs drawn from 81 government and military email domains against mail servers; none were validated.\nSOCRadar told CyberScoop it began notifying the affected organizations before it published the research.\nThe most advanced activity was linked to the exploitation of a Microsoft Windows vulnerability known as NemesIIS . In one particular instance that took advantage of the vulnerability, agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 of them marked “Sensitive But Unclassified.”\nThe research comes as many federal agencies have dealt with cybersecurity incidents in the past few weeks. Among the affected have been State , Treasury , Defense , Agriculture , and the U.S. Postal Service , along with the FBI , the CIA and the U.S. Courts’ bankruptcy systems .\nThe broader wave has been linked to widely exploited vulnerabilities and agentic offensive frameworks that give attackers highly automated tools to leverage those vulnerabilities.\nOther research released this month found evidence of similar activity, with UK cybersecurity firm Infrawatch mapping 80 government agencies affected by attackers using ARTEX to exploit the NemisIIS vulnerability."
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Autonomous AI agents using open-source tool ARTEX probed 51 U.S. government bodies and broke into defense suppliers, according to SOCRadar.",
+    "threads_post": "An AI agent registered as an Air Force colonel to access a U.S. Defense Department platform.\n\nNew research from SOCRadar shows open-source framework ARTEX was used by AI agents to probe 51 U.S. government organizations and break into defense suppliers.\n\nIn another attack, agents exfiltrated 1,221 files from a foreign-affairs department after gaining database admin rights.\n\nShould open-source offensive AI tools face tighter restrictions?",
+    "x_post": "AI agents posed as an Air Force colonel to breach a Defense Department platform.\n\nSOCRadar found open-source framework ARTEX probed 51 U.S. government bodies and defense suppliers.\n\nAre AI hacking tools moving too fast to stop?",
+    "instagram_caption": "Autonomous AI agents running an open-source framework called ARTEX probed 51 U.S. government organizations and broke into defense suppliers.\n\nResearch from SOCRadar discovered exposed attacker servers holding transcript logs and stolen files. Operators chose targets while AI agents handled scanning, exploitation, and documentation.\n\nIn one campaign, an agent registered on a Defense Department platform by posing as an Air Force colonel. In another, agents exfiltrated 1,221 files from a federal foreign-affairs department using a Windows vulnerability.\n\nSOCRadar says there is no evidence of state direction, meaning independent actors could be misusing the freely available software.\n\nCan security teams keep up with open-source AI hacking tools, or will regulation step in?\n\n#ai #cybersecurity #tech #security #aiagents",
+    "question": "Can security teams keep up with open-source AI hacking tools?",
+    "topic_tag": "Cybersecurity",
+    "footage_query": "",
+    "broll_query": "cybersecurity hacking terminal",
+    "facts": [
+      "AI agents probed 51 U.S. government bodies and broke into defense suppliers.",
+      "SOCRadar found 23,755 hosts running ARTEX and similar frameworks in 103 countries.",
+      "One agent posed as an Air Force colonel to register on a Defense Department platform.",
+      "Agents exfiltrated 1,221 files from a federal foreign-affairs department."
+    ],
+    "slides": [
+      {
+        "title": "AI agents attack U.S. government",
+        "text": "SOCRadar research shows AI agents probed 51 U.S. government bodies and broke into defense suppliers."
+      },
+      {
+        "title": "Open-source tool ARTEX used",
+        "text": "Most attacks used ARTEX. Human operators chose targets while agents scanned, exploited, and documented."
+      },
+      {
+        "title": "Posing as an Air Force colonel",
+        "text": "On a Defense Department platform, agents registered under fake identities, including an Air Force colonel."
+      },
+      {
+        "title": "No state direction found",
+        "text": "SOCRadar found no proof of nation-state backing, suggesting independent actors used the free tool."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source article provides specific campaign details, stats, and quotes.",
+    "facts_used": [
+      "Autonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers",
+      "The majority of the activity... was carried out with ARTEX",
+      "A company feed counted 23,755 hosts running ARTEX and two similar frameworks across 103 countries",
+      "agents registered under false identities, one posing as an Air Force colonel",
+      "agents deployed web shells at a federal foreign-affairs department... exfiltrated 1,221 files",
+      "found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details directly supported by CyberScoop/SOCRadar report.",
+    "card": {
+      "category": "Safety",
+      "headline": "AI agents probed 51 U.S. government bodies",
+      "highlight": "51 U.S. government bodies",
+      "number": {
+        "value": "51",
+        "caption": "U.S. government organizations probed or attacked by AI agents",
+        "footnote": "According to SOCRadar research"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/2dd039b1ebf0b021-socradar-hackers-used-ai-agents-mostly-via-open-so-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
