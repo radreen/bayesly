@@ -2700,5 +2700,14 @@
     ],
     "held_at": "2026-12-24T16:18:32+00:00",
     "message_id": 899
+  },
+  "030bc2c4c896d301": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.json",
+    "reasons": [
+      "image: card.number '2' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-24T16:36:09+00:00",
+    "message_id": 900
   }
 }

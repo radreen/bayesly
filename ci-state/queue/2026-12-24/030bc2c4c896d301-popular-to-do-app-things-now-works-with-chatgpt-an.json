@@ -1,0 +1,148 @@
+{
+  "id": "030bc2c4c896d301",
+  "status": "held",
+  "created_at": "2026-12-24T16:35:31+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "published": "2026-12-24T15:00:00+00:00",
+    "text": "Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\nToday, people use Things to create to-dos and checklists, or plan their day or week ahead, set reminders, and more. With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. As users work with their AI, they can ask it to create to-dos or lists in Things or organize their projects with headings and notes, and keep track of them as they are scheduled and completed. AI apps can also query Things, reading the content of current notes or lists.\nThe update expands Things’ AI integrations beyond Apple’s Siri AI, which it began supporting in September . It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use. For instance, Todoist offers its own Todoist Assist features in addition to MCP support. Other productivity apps like Notion , Asana , and ClickUp support MCP as well.\nThings’ developer, Cultured Code, says there are two MCP servers being made available with this launch. One runs on users’ Macs, while the other runs in the cloud.\nThe local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, or Grok. This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background.\nThe cloud MCP server cannot read users’ Things data—it can only enter data as it creates and edits a to-do list or project, as the user chats with their AI assistant.\nTo access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud server. After the cloud MCP server is set up, it will be available in the user’s preferred AI app across all their devices, the company notes.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nTesla delivers its first Cybercab to a private customer Aisha Malik\nEarendil releases Pi Roam, an open source agentic operating system Tim Fernholz\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence Rebecca Bellan\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld Julie Bort\nThinking Machines launches its real-time AI model in limited preview Connie Loizos"
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Popular to-do app Things now works directly with ChatGPT and Claude",
+    "threads_post": "ChatGPT and Claude can now manage your to-do lists directly inside Things.\n\nDeveloper Cultured Code added Model Context Protocol (MCP) support in public beta with Things 3.26. Its local Mac server lets AI read and organize your notes, while a cloud server lets mobile apps like ChatGPT, Claude, and Grok add tasks on the go without reading your existing data.\n\nWould you let an AI assistant edit your personal task manager?",
+    "x_post": "ChatGPT and Claude can now build your to-do lists directly inside Things.\n\nThings 3.26 added MCP support in public beta, featuring a local Mac server and a privacy-focused cloud server.\n\nWould you trust an AI agent with your daily tasks?",
+    "instagram_caption": "ChatGPT and Claude can now manage your to-do lists inside Things.\n\nCultured Code added support for Model Context Protocol (MCP) in the Things 3.26 public beta. The update introduces two servers:\n\n- A local Mac server that gives AI access to read and create tasks, notes, and headings.\n- A cloud server for mobile apps like ChatGPT, Claude, and Grok to add items on the go.\n\nThe cloud server is write-only, meaning mobile AI agents can create to-dos in the background without reading your private notes.\n\nWould you let an AI assistant manage your daily tasks?\n\n#ai #productivity #things #chatgpt #claude",
+    "question": "Would you let an AI assistant manage your daily to-do list?",
+    "topic_tag": "AI tools",
+    "footage_query": "Things 3 app demo",
+    "broll_query": "to do list laptop",
+    "facts": [
+      "Things 3.26 added public beta support for Model Context Protocol (MCP).",
+      "Cultured Code launched two servers: a full-access Mac server and a cloud server.",
+      "The cloud server is write-only: AI can add tasks but cannot read existing notes.",
+      "Works with mobile AI apps including ChatGPT, Claude, and Grok."
+    ],
+    "slides": [
+      {
+        "title": "AI comes to Things",
+        "text": "Popular to-do app Things now works directly with AI assistants like ChatGPT and Claude via public beta support for MCP."
+      },
+      {
+        "title": "Two ways to connect",
+        "text": "Cultured Code launched two servers: a local Mac server with full access and a cloud server for mobile AI apps."
+      },
+      {
+        "title": "Privacy on the go",
+        "text": "The cloud server is write-only. Mobile apps like Grok and ChatGPT can add tasks but cannot read your existing notes."
+      },
+      {
+        "title": "How to try it",
+        "text": "Users need to update to Things 3.26 and follow setup instructions to link their preferred AI app across devices."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source details feature specs, version numbers, and developer details.",
+    "facts_used": [
+      "Things announced support for Model Context Protocol (MCP) in public beta",
+      "Cultured Code says there are two MCP servers being made available",
+      "Local server runs on Mac and gives full access to Things data",
+      "Cloud server can create to-dos using mobile apps like ChatGPT, Claude, or Grok but cannot read users' Things data",
+      "To access either MCP server, users will need to update to Things 3.26"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Tools",
+      "headline": "Things now connects directly to ChatGPT and Claude",
+      "highlight": "ChatGPT and Claude",
+      "number": {
+        "value": "2",
+        "caption": "MCP servers launched: local Mac and cloud",
+        "footnote": "Cultured Code"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.src0.mp4",
+      "credit": "techcrunch.com",
+      "duration": 13.2,
+      "start": 0.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.src1.mp4",
+      "credit": "techcrunch.com",
+      "duration": 33.433333,
+      "start": 3.0
+    }
+  ],
+  "clips_credit": "Video: techcrunch.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.src0.mp4",
+      "credit": "Video: techcrunch.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.src1.mp4",
+      "credit": "Video: techcrunch.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-03.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '2' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

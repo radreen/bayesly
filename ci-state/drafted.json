@@ -2518,5 +2518,13 @@
   "86c25bcbd4db9791": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd.json",
     "drafted_at": "2026-12-24T16:17:36+00:00"
+  },
+  "7961b417b7e529af": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-24T16:34:40+00:00"
+  },
+  "030bc2c4c896d301": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/030bc2c4c896d301-popular-to-do-app-things-now-works-with-chatgpt-an.json",
+    "drafted_at": "2026-12-24T16:35:31+00:00"
   }
 }
