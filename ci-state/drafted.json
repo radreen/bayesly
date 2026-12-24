@@ -2498,5 +2498,13 @@
   "c83d86940756a5fe": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/c83d86940756a5fe-microsoft-analyzes-hundreds-of-exposed-attacker-co.json",
     "drafted_at": "2026-12-24T07:35:20+00:00"
+  },
+  "6cf65b4ea4cd774c": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-24T11:02:25+00:00"
+  },
+  "5c932f931aa1d7f4": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee.json",
+    "drafted_at": "2026-12-24T11:02:57+00:00"
   }
 }

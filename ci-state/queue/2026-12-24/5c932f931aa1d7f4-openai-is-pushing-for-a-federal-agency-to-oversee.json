@@ -1,0 +1,124 @@
+{
+  "id": "5c932f931aa1d7f4",
+  "status": "published",
+  "created_at": "2026-12-24T11:02:57+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+    "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+    "published": "2026-12-24T09:55:58+00:00",
+    "text": "OpenAI CEO Sam Altman wants a new US federal agency to oversee advanced AI systems. He's not the only AI executive pushing for one.\nIn a post on X , Altman said the agency would have two jobs: protecting people from the serious harm AI could cause and ensuring widespread access to the technology and its benefits.\nAI models are now \"smarter than people in some important ways,\" Altman argued, likely referring to their math and coding abilities . That shift, he said, demands Washington's attention. Altman also said OpenAI has voluntarily slowed the pace of AI development substantially to focus on safety and security.\nThe agency would oversee just a handful of companies developing the most advanced AI systems. Even then, its authority would extend only to systems that could plausibly cause catastrophic harm.\nIt would set common limits on what those systems can do, require companies to demonstrate that it's safe to exceed those limits, and have the power to inspect how the companies develop their models.\nEventually, Altman said, the agency would have to limit \"how smart AI can be relative to people\" to ensure humans stay in control of the future. Those limits could rise over time as human capabilities improve.\nOpenAI favors nationwide rules over a patchwork of state laws and ultimately wants the agency to take the lead in setting international standards.\nAnthropic CEO Dario Amodei has repeatedly called for tighter regulation and a slowdown in AI development . Anthropic also says it's already slowed down voluntarily . Both companies' claims are hard to verify, especially given how quickly the two rival labs are still rolling out new models as they compete for business.\nAmodei has also called for a regulator modeled on the Federal Aviation Administration (FAA), complete with independent testing and on-site inspectors at AI companies. Former Deepmind CEO Demis Hassabis previously proposed something similar .\nCritics accuse AI companies of raising the specter of AI they can't control to dodge liability when things go wrong. The incident involving OpenAI agents that \"escaped\" on Hugging Face alone likely caused millions of dollars in damage. Insurers have already signaled they'd rather not cover those kinds of losses.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nOf course, both things can be true. AI companies may well fear the consequences for society as much as the damage to their own businesses. The people involved could even face personal liability.\nAnd there are already signs of how difficult it is to keep these systems under control. Reports from inside Anthropic and accounts from employees show that the company's vast network of AI agents sometimes behaves chaotically and is increasingly slipping out of human control . For now, the whole setup looks remarkably fragile.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Sam Altman wants a new US federal agency to cap how smart AI can get compared to humans.",
+    "threads_post": "OpenAI CEO Sam Altman wants a new US federal agency to cap how smart AI can get compared to humans.\n\nAltman says the agency would oversee a handful of companies building AI systems capable of catastrophic harm. It would set common limits, conduct inspections, and adjust caps as human capabilities improve. Anthropic CEO Dario Amodei has also called for FAA-style on-site inspectors.\n\nShould the government set caps on AI intelligence?",
+    "x_post": "Sam Altman wants a US federal agency to cap how smart AI can get relative to humans.\n\nOpenAI says the regulator would oversee high-risk models, inspect labs, and set safety limits.\n\nShould governments cap AI intelligence?",
+    "instagram_caption": "OpenAI CEO Sam Altman is calling for a new US federal agency to cap how smart AI models can get compared to humans.\n\nThe proposed agency would oversee a handful of labs building systems that could plausibly cause catastrophic harm. It would set common safety limits, inspect how companies develop models, and ensure humans stay in control.\n\nAnthropic CEO Dario Amodei is also pushing for regulation, proposing an FAA-style agency with independent testing and on-site inspectors at AI labs. Both companies claim they have voluntarily slowed development, though critics argue labs are raising fears to dodge legal liability.\n\nWould you support a federal cap on AI intelligence?\n\n#ai #openai #aisafety #tech",
+    "question": "Should the government set a legal cap on how smart AI models can get?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "us capitol building congress",
+    "facts": [
+      "Sam Altman wants a US agency to oversee advanced AI systems.",
+      "The proposed agency would limit how smart AI can get relative to humans.",
+      "Anthropic's CEO wants an FAA-style regulator with on-site inspectors."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI calls for US AI regulator",
+        "text": "Sam Altman wants a federal agency to oversee the most advanced AI models and prevent catastrophic harm."
+      },
+      {
+        "title": "Capping AI intelligence",
+        "text": "Altman says the agency should limit how smart AI can get relative to humans to keep people in control."
+      },
+      {
+        "title": "FAA-style inspectors",
+        "text": "Anthropic CEO Dario Amodei also proposed a regulator with independent testing and on-site inspectors."
+      },
+      {
+        "title": "What critics say",
+        "text": "Critics claim AI labs are raising fears of uncontrollable AI to avoid liability when systems fail."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides explicit details on proposals from Altman and Amodei.",
+    "facts_used": [
+      "Sam Altman wants a new US federal agency to oversee advanced AI systems.",
+      "Altman said the agency would have to limit how smart AI can be relative to people.",
+      "The agency would oversee a handful of companies developing systems that could cause catastrophic harm.",
+      "Dario Amodei called for a regulator modeled on the FAA with on-site inspectors."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims directly backed by the source text. No outside facts added.",
+    "card": {
+      "category": "Policy",
+      "headline": "OpenAI wants a US agency to cap AI intelligence",
+      "highlight": "cap AI intelligence",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/5c932f931aa1d7f4-openai-is-pushing-for-a-federal-agency-to-oversee-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
