@@ -2482,5 +2482,13 @@
   "1245383c2f131ac0": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.json",
     "drafted_at": "2026-12-24T05:47:22+00:00"
+  },
+  "50844c5a3896803b": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-24T06:03:27+00:00"
+  },
+  "f1de2e6d25d87726": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi.json",
+    "drafted_at": "2026-12-24T06:04:17+00:00"
   }
 }

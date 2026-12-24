@@ -1,0 +1,108 @@
+{
+  "id": "f1de2e6d25d87726",
+  "status": "held",
+  "created_at": "2026-12-24T06:04:17+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+    "title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
+    "published": "2026-12-24T05:30:00+00:00",
+    "text": "Yuan Gao / Bloomberg : Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal — Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal …"
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Singapore prosecutors will file criminal charges against Megaspeed on December 28 over an Nvidia chip-smuggling scandal.",
+    "threads_post": "Singapore prosecutors are set to file criminal charges against Megaspeed on December 28.\n\nMegaspeed International Pte is the company at the center of an Nvidia chip-smuggling scandal. Filings state Singapore is bringing formal criminal action.\n\nWill criminal charges actually stop global chip smuggling?",
+    "x_post": "Singapore prosecutors will file criminal charges against Megaspeed on December 28.\n\nThe firm sits at the center of an Nvidia chip-smuggling scandal.\n\nWill criminal charges actually stop global chip smuggling?",
+    "instagram_caption": "Singapore prosecutors are set to file criminal charges against Megaspeed on December 28.\n\nMegaspeed International Pte is the company at the center of an Nvidia chip-smuggling scandal. Filings state Singapore is bringing criminal action against the firm.\n\nWill criminal charges actually stop global chip smuggling?\n\n#nvidia #chips #singapore #tech #semiconductors",
+    "question": "Will criminal charges actually stop global chip smuggling?",
+    "topic_tag": "Chips",
+    "footage_query": "",
+    "broll_query": "semiconductor silicon wafer",
+    "facts": [
+      "Singapore prosecutors will file criminal charges against Megaspeed on December 28.",
+      "Megaspeed International Pte is at the center of an Nvidia chip-smuggling scandal.",
+      "Filing states Singapore is bringing criminal action against the firm."
+    ],
+    "slides": [
+      {
+        "title": "Megaspeed faces criminal charges",
+        "text": "Singapore prosecutors are set to file criminal charges against Megaspeed on December 28."
+      },
+      {
+        "title": "Nvidia chip scandal",
+        "text": "Megaspeed International Pte is the company at the center of an Nvidia chip-smuggling scandal."
+      },
+      {
+        "title": "Legal enforcement",
+        "text": "Singapore is bringing criminal action."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts come directly from the official Bloomberg report snippet.",
+    "facts_used": [
+      "Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed",
+      "company at the center of the Nvidia chip-smuggling scandal",
+      "Singapore is bringing criminal charges against Megaspeed International Pte"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Check for official court filings on Dec 28 for additional charge details.",
+    "card": {
+      "category": "Chips",
+      "headline": "Singapore to file criminal charges in Nvidia chip smuggling probe",
+      "highlight": "file criminal charges",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Filings state Singapore is bringing formal criminal action",
+      "Filings state Singapore is bringing criminal action against the firm",
+      "Filing states Singapore is bringing criminal action against the firm"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Filings state Singapore is bringing formal criminal action",
+    "Fact-check: not in the source: Filings state Singapore is bringing criminal action against the firm",
+    "Fact-check: not in the source: Filing states Singapore is bringing criminal action against the firm"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/f1de2e6d25d87726-filing-singapore-prosecutors-are-set-to-file-crimi-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
