@@ -1,0 +1,105 @@
+{
+  "id": "d2de2ee70817e9db",
+  "status": "published",
+  "created_at": "2026-12-24T00:37:19+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
+    "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+    "published": "2026-12-24T00:25:00+00:00",
+    "text": "Shira Ovide / Washington Post : A letter shows the SEC pressed Anthropic to use “super intelligence”, Trump's preferred term for AI, before the company added the term to its IPO prospectus — Artificial intelligence company Anthropic, maker of the Claude chatbot, suddenly changed how it described the technology …"
+  },
+  "score": 1.05,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The SEC pressed Anthropic to use the term 'super intelligence' in its IPO prospectus.",
+    "threads_post": "The SEC pressed Anthropic to describe its technology as 'super intelligence' in its IPO prospectus.\n\nA revealed letter shows regulators urged the Claude maker to adopt the phrasing, which is Donald Trump's preferred term for AI. Anthropic subsequently changed how it described its technology in the filing.\n\nShould regulators influence the specific terms AI companies use in financial filings?",
+    "x_post": "The SEC pressed Anthropic to use the term \"super intelligence\" in its IPO filing.\n\nA letter shows regulators urged the Claude maker to use the phrase, Trump's preferred term for AI.\n\nShould regulators influence how AI models are labeled?",
+    "instagram_caption": "The SEC pressed Claude maker Anthropic to use the term \"super intelligence\" in its IPO prospectus, according to a revealed letter.\n\n\"Super intelligence\" is Donald Trump's preferred term for AI. Following the SEC's push, Anthropic suddenly changed how it described its technology in the filing.\n\nShould government regulators influence the terminology AI companies use?\n\n#ai #anthropic #sec #tech #business",
+    "question": "Should government regulators influence the terms AI companies use?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "government building documents",
+    "facts": [
+      "The SEC pressed Anthropic to use the term 'super intelligence' in its IPO prospectus.",
+      "'Super intelligence' is Donald Trump's preferred term for AI.",
+      "Anthropic, maker of the Claude chatbot, changed how it described its technology."
+    ],
+    "slides": [
+      {
+        "title": "SEC pressed Anthropic",
+        "text": "A letter shows the SEC pressed Anthropic to use the term 'super intelligence' in its IPO prospectus."
+      },
+      {
+        "title": "Trump's preferred term",
+        "text": "'Super intelligence' is described as Donald Trump's preferred term for artificial intelligence."
+      },
+      {
+        "title": "Filings updated",
+        "text": "Anthropic, the maker of the Claude chatbot, suddenly changed how it described its technology in the filing."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source text is a brief article summary with key SEC and Anthropic details.",
+    "facts_used": [
+      "A letter shows the SEC pressed Anthropic to use 'super intelligence'",
+      "Trump's preferred term for AI",
+      "before the company added the term to its IPO prospectus",
+      "Artificial intelligence company Anthropic, maker of the Claude chatbot",
+      "suddenly changed how it described the technology"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Double-check full Washington Post report for details on SEC timeline once published.",
+    "card": {
+      "category": "Policy",
+      "headline": "SEC pressed Anthropic to call AI 'super intelligence' in IPO filing",
+      "highlight": "call AI 'super intelligence'",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/d2de2ee70817e9db-a-letter-shows-the-sec-pressed-anthropic-to-use-su-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
