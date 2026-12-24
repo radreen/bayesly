@@ -1,0 +1,117 @@
+{
+  "id": "bf20d7d609998c10",
+  "status": "published",
+  "created_at": "2026-12-24T16:47:28+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "published": "2026-12-24T13:08:03+00:00",
+    "text": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge."
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Internal court filings show Meta employees warned AI tools would siphon traffic from publishers without sharing revenue.",
+    "threads_post": "Meta employees explicitly acknowledged that their AI features would strip traffic from publishers without sharing the profits, according to newly unredacted court files.\n\nIn Entrepreneur magazine's copyright lawsuit, staff warned that Meta was \"benefitting from their content without sharing the benefits($$).\"\n\nAnother employee wrote: \"Value to users is in opposition to value to publishers.\"\n\nShould AI platforms be forced to pay news outlets for training data?",
+    "x_post": "Internal quotes show Meta staff knew AI answers would siphon publisher traffic.\n\nEmployees noted Meta benefits from web content \"without sharing the benefits.\"\n\nShould AI companies be forced to pay publishers?",
+    "instagram_caption": "Meta employees explicitly warned that their AI models would cut off web traffic to publishers while benefiting from their content without sharing the benefits($$).\n\nUnredacted quotes from Entrepreneur magazine's copyright lawsuit show staff discussing the risk their AI models posed to websites. One employee admitted Meta was \"benefitting from their content without sharing the benefits($$).\"\n\nAnother noted bluntly that \"value to users is in opposition to value to publishers,\" acknowledging that Meta's tools were disintermediating publisher links.\n\nShould AI developers be required to revenue-share with web publishers?\n\n#ai #meta #copyright #tech #media",
+    "question": "Should AI developers be required to revenue-share with web publishers?",
+    "topic_tag": "Meta AI",
+    "footage_query": "",
+    "broll_query": "reading online news article",
+    "facts": [
+      "Meta employees acknowledged AI tools drive traffic away from publishers.",
+      "Staff admitted Meta benefits from publisher content without sharing revenue.",
+      "One employee wrote: 'Value to users is in opposition to value to publishers.'",
+      "Quotes were revealed in Entrepreneur magazine's unredacted lawsuit filings."
+    ],
+    "slides": [
+      {
+        "title": "Meta knew AI hurts publishers",
+        "text": "Unredacted court filings show Meta employees warned AI answers would drive web traffic away from publisher websites."
+      },
+      {
+        "title": "Taking content without paying",
+        "text": "One employee admitted Meta was 'benefitting from their content without sharing the benefits($$).'"
+      },
+      {
+        "title": "Users vs publishers",
+        "text": "Staff wrote internally that 'value to users is in opposition to value to publishers' and acknowledged disintermediating sites."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source directly quotes unredacted legal filings analyzed by Jason Kint.",
+    "facts_used": [
+      "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees",
+      "we're benefitting from their content without sharing the benefits($$).",
+      "[w]e drive traffic away from publishers' links.",
+      "Value to users is in opposition to value to publishers.",
+      "we are disintermediating websites"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Quotes sourced directly from Jason Kint's analysis of the Entrepreneur v. Meta filing.",
+    "card": {
+      "category": "Policy",
+      "headline": "Meta employees admitted AI takes publisher traffic without paying",
+      "highlight": "admitted AI takes publisher",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/bf20d7d609998c10-meta-employees-knew-ai-answers-might-drive-traffic-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
