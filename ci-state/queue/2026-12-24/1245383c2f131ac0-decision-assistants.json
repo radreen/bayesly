@@ -1,0 +1,138 @@
+{
+  "id": "1245383c2f131ac0",
+  "status": "held",
+  "created_at": "2026-12-24T05:47:22+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL (Computation and Language)",
+    "kind": "research",
+    "reliability": 0.7,
+    "url": "https://arxiv.org/abs/2612.37771",
+    "title": "Decision Assistants",
+    "published": "2026-12-24T05:00:00+00:00",
+    "text": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of actions, which makes the predictions long-form, and not formally verifiable. We solve this challenge by measuring reader outcomes: a reader model uses the long-form prediction to answer relevant verifiable forecasting questions. This grounds the evaluation in real-world outcomes, creating a scalable supervision signal. Using Reader Outcome Rewards (ROR), we post-train models up to 594B parameters, leading to large improvements in their ability to predict consequences, beating Claude Opus 5.5 and Gemini 4 Neon at $\\sim50\\times$ lower cost. The trained model's outputs better anticipate important consequences, and faithfully express verbalized uncertainty, becoming both, more informative for readers, and shorter. We hope our work helps build language models that improve human decision making."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18,
+    "niche_research_penalty": -0.15
+  },
+  "draft": {
+    "headline": "A 594B AI model beat Claude Opus 5.5 and Gemini 4 Neon at predicting decision outcomes at ~50x lower cost.",
+    "threads_post": "A 594B model beat Claude Opus 5.5 and Gemini 4 Neon at predicting decision outcomes—at ~50x lower cost.\n\nResearchers trained models to predict the real-world consequences of actions in plain English. A reader model uses predictions to answer verifiable forecasting questions. The study reports the outputs are shorter and better anticipate key results.\n\nWould you let AI help you make high-stakes choices?",
+    "x_post": "A new 594B model predicts action consequences, beating Claude Opus 5.5 at ~50x lower cost.\n\nIt uses real-world outcomes to post-train language models on decision-making.\n\nWould you let an AI evaluate options before you decide?",
+    "instagram_caption": "A 594B parameter AI model beat Claude Opus 5.5 and Gemini 4 Neon at predicting the outcomes of decisions, while running at ~50x lower cost.\n\nResearchers set out to solve a growing problem: as AI speeds up work, human decision-making becomes the bottleneck. They trained models to predict consequences of actions in natural language, using personal, public, and scientific decision data from the web.\n\nTo post-train the system, they used Reader Outcome Rewards (ROR). A separate reader model uses predictions to answer verifiable forecasting questions, grounding evaluation in real-world results.\n\nThe team says the final model outputs are shorter, clearer on uncertainty, and better at anticipating important consequences.\n\nWould you trust AI to weigh consequences before making a big decision?\n\n#ai #machinelearning #llm #research",
+    "question": "Would you trust AI to weigh consequences before making a big decision?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "person thinking laptop decision",
+    "facts": [
+      "A 594B model beat Claude Opus 5.5 and Gemini 4 Neon at predicting action outcomes.",
+      "The model operates at ~50x lower cost specifically compared to Claude Opus 5.5 and Gemini 4 Neon.",
+      "It uses Reader Outcome Rewards to post-train models.",
+      "The researchers trained models on personal, public, and scientific web decision data."
+    ],
+    "slides": [
+      {
+        "title": "Predicting decision consequences",
+        "text": "Researchers post-trained AI models up to 594B parameters to predict real-world action outcomes in natural language."
+      },
+      {
+        "title": "~50x lower cost",
+        "text": "The post-trained model beat Claude Opus 5.5 and Gemini 4 Neon at ~50x lower cost."
+      },
+      {
+        "title": "Reader Outcome Rewards",
+        "text": "To verify open-ended predictions, a reader model evaluates predictions against verifiable forecasting questions."
+      },
+      {
+        "title": "Clearer, shorter answers",
+        "text": "The study reports outputs express verbalized uncertainty better while anticipating key consequences in fewer words."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, model names, parameter counts, and benchmark comparisons come directly from the source abstract.",
+    "facts_used": [
+      "post-train models up to 594B parameters",
+      "beating Claude Opus 5.5 and Gemini 4 Neon at ~50x lower cost",
+      "predict the consequences of any action in free-form natural language",
+      "a reader model uses the long-form prediction to answer relevant verifiable forecasting questions"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note the future model names mentioned in the arXiv abstract (Claude Opus 5.5 and Gemini 4 Neon).",
+    "card": {
+      "category": "Research",
+      "headline": "594B model predicts action consequences at ~50x lower cost",
+      "highlight": "~50x lower cost",
+      "number": {
+        "value": "~50x",
+        "caption": "lower cost while beating Claude Opus 5.5 and Gemini 4 Neon",
+        "footnote": "Paper author benchmark claims"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The instagram_caption claims the team says the final model outputs are clearer on uncertainty (the source text states they 'faithfully express verbalized uncertainty').",
+      "The instagram_caption claims the final model outputs are clearer (the source text does not state the outputs are clearer)."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The instagram_caption claims the team says the final model outputs are clearer on uncertainty (the source text states they 'faithfully express verbalized uncertainty').",
+    "Fact-check: not in the source: The instagram_caption claims the final model outputs are clearer (the source text does not state the outputs are clearer)."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '~50x' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 107 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

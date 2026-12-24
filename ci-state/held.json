@@ -2645,5 +2645,16 @@
     ],
     "held_at": "2026-12-23T22:33:45+00:00",
     "message_id": 877
+  },
+  "1245383c2f131ac0": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/1245383c2f131ac0-decision-assistants.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The instagram_caption claims the team says the final model outputs are clearer on uncertainty (the source text states they 'faithfully express verbalized uncertainty').",
+      "lint: Fact-check: not in the source: The instagram_caption claims the final model outputs are clearer (the source text does not state the outputs are clearer).",
+      "image: card.number '~50x' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-24T05:47:49+00:00",
+    "message_id": 884
   }
 }
