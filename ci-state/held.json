@@ -2676,5 +2676,14 @@
     ],
     "held_at": "2026-12-24T11:33:14+00:00",
     "message_id": 897
+  },
+  "cf2b0a45e1122ae6": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode.json",
+    "reasons": [
+      "image: card.number '70.5%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-24T12:18:02+00:00",
+    "message_id": 898
   }
 }

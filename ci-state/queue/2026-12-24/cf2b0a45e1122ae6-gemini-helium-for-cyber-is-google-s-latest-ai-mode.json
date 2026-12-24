@@ -1,0 +1,134 @@
+{
+  "id": "cf2b0a45e1122ae6",
+  "status": "held",
+  "created_at": "2026-12-24T12:17:27+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+    "published": "2026-12-24T11:46:27+00:00",
+    "text": "Google has released Gemini Helium for cyber, a new AI model for cyber defense. Google says the model is now available to all approved accounts in the Fairwind Program . It joins Gemini Neon for cyber and Gemini Titanium , both designed for more complex, in-depth analysis. Google built Gemini Helium for cyber on its new Helium model .\nGoogle designed the model to handle large-scale security tasks quickly and coordinate multiple subagents in parallel, the company says. On CWE-Bench v2 , which tests how well models generate patches, Helium scored 70.5 percent, just shy of Neon's 70.7 percent. Google says Helium achieved that result at half the cost. The company says approved teams can use Helium to find vulnerabilities, draft patches, and review findings from web security tests.\nGemini Helium for cyber is available only through the Gemini Platform API and requires prior approval . For approved defensive work, Google eases restrictions on cybersecurity capabilities and jailbreaks. Core safeguards against prompt injection and misuse by AI agents remain in place. Google also requires 30 days of logging to monitor for abuse. Ad Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google says its new Gemini Helium AI model scores 70.5% on patch testing at half the cost.",
+    "threads_post": "Google says Helium scored 70.5% on CWE-Bench v2 patch testing at half the cost.\n\nOn the CWE-Bench v2 patch test, Helium scored 70.5%, just shy of Gemini Neon's 70.7%. It coordinates multiple AI subagents in parallel to find vulnerabilities and draft patches.\n\nIt requires prior approval and 30 days of logging to monitor for abuse.\n\nWould you trust AI agents to write security patches for critical code?",
+    "x_post": "Google says its new Helium AI model hits 70.5% on cyber patch tests at half the cost.\n\nApproved security teams can use it to find flaws, draft patches, and run subagents in parallel.\n\nWould you trust AI to draft security patches for your software?",
+    "instagram_caption": "Google says its new Gemini Helium model delivers cyber defense at half the cost.\n\nIn testing on CWE-Bench v2, Helium scored 70.5% on generating security patches, nearly matching Gemini Neon’s 70.7% mark.\n\nGoogle built Helium to handle large-scale security tasks fast, allowing teams to coordinate AI subagents in parallel to search for vulnerabilities, review web security tests, and draft fixes.\n\nAccess requires prior approval via the Gemini Platform API. Google is easing capability restrictions for approved defensive work while maintaining core prompt injection safeguards and requiring 30 days of logging.\n\nWould you trust AI agents to write security patches for critical systems?\n\n#ai #cybersecurity #google #tech #security",
+    "question": "Would you trust AI agents to write security patches for critical code?",
+    "topic_tag": "Cybersecurity",
+    "footage_query": "",
+    "broll_query": "cybersecurity code patch",
+    "facts": [
+      "Helium scored 70.5% on CWE-Bench v2 patch testing at half the cost.",
+      "Google says Helium coordinates subagents in parallel for security tasks.",
+      "Approved teams can use Helium to find vulnerabilities and draft patches.",
+      "Access requires Gemini Platform API approval and 30 days of abuse logging."
+    ],
+    "slides": [
+      {
+        "title": "Half the cost, new model",
+        "text": "Google released Gemini Helium for cyber, an AI model built to handle large-scale defensive tasks."
+      },
+      {
+        "title": "Near-matching patch score",
+        "text": "Google says Helium scored 70.5% on CWE-Bench v2 patch testing, just shy of Neon's 70.7% at half the cost."
+      },
+      {
+        "title": "Parallel AI subagents",
+        "text": "The model coordinates subagents in parallel to hunt vulnerabilities, draft patches, and review web tests."
+      },
+      {
+        "title": "Strict access rules",
+        "text": "It is available only through the Gemini Platform API and requires prior approval and 30 days of logging to monitor for abuse."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides clear facts, benchmark numbers, and explicit context.",
+    "facts_used": [
+      "Google has released Gemini Helium for cyber, a new AI model for cyber defense.",
+      "On CWE-Bench v2, which tests how well models generate patches, Helium scored 70.5 percent, just shy of Neon's 70.7 percent.",
+      "Google says Helium achieved that result at half the cost.",
+      "Google designed the model to handle large-scale security tasks quickly and coordinate multiple subagents in parallel",
+      "approved teams can use Helium to find vulnerabilities, draft patches, and review findings from web security tests",
+      "Gemini Helium for cyber is available only through the Gemini Platform API and requires prior approval",
+      "Google also requires 30 days of logging to monitor for abuse."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details accurately reflect vendor claims and benchmark scores from the provided article text.",
+    "card": {
+      "category": "Models",
+      "headline": "Google says new Helium cyber AI matches Neon at half the cost",
+      "highlight": "at half the cost",
+      "number": {
+        "value": "70.5%",
+        "caption": "Score on CWE-Bench v2 patch testing at half of Neon's cost",
+        "footnote": "Google claim"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/cf2b0a45e1122ae6-gemini-helium-for-cyber-is-google-s-latest-ai-mode-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '70.5%' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
