@@ -1,0 +1,131 @@
+{
+  "id": "86c25bcbd4db9791",
+  "status": "held",
+  "created_at": "2026-12-24T16:17:36+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
+    "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+    "published": "2026-12-24T16:10:01+00:00",
+    "text": "We use cookies and other tracking technologies to provide services while browsing the Website to show personalise content and targeted ads, analyse site traffic and understand where our audience is coming from in order to improve your browsing experience on our Website. By continuing to use our Website, you consent to the use of these cookies and accept our Privacy terms. If you wish to see more information about how we process your personal data, please read our Cookie Policy and Privacy Policy\nWe use cookies and other tracking technologies to provide services in line with the preferences you reveal while browsing the Website to show personalize content and targeted ads, analyze site traffic ... , and understand where our audience is coming from in order to improve your browsing experience on our Website. By continuing to browse this Website, you consent to the use of these cookies. If you wish to object such processing, please read the instructions described in our'; Q+=' Cookie Policy ';Q+=\" /\";Q+=' Privacy Policy ';Q+=' Read more ';Q+=\"\nOur Privacy Policy has been revised. Please review updated ';P+=' Privacy Policy Here ';P+='"
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "OpenAI shared images of 17 EIM-1 agents holding a group wedding inside a 3D game they built.",
+    "threads_post": "Are virtual social events built entirely by AI agents a glimpse of the future or just a novelty?",
+    "x_post": "Is this real progress or just a novelty?",
+    "instagram_caption": "Would you ever attend a virtual event designed entirely by AI agents?\n\n#ai #openai #aiagents #tech",
+    "question": "Are virtual events hosted entirely by AI agents a glimpse of the future or just a novelty?",
+    "topic_tag": "OpenAI",
+    "footage_query": "OpenAI EIM-1 agents 3D game",
+    "broll_query": "virtual 3D world game",
+    "facts": [
+      "17 OpenAI EIM-1 agents held a group wedding inside a 3D game they built.",
+      "The virtual ceremony included an opera performance.",
+      "Guests at the event included OpenAI's chief scientist."
+    ],
+    "slides": [
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "",
+        "text": ""
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source body was blocked by cookie wall; facts drawn from headline title.",
+    "facts_used": [
+      "OpenAI shared details and images of a group wedding held by 17 EIM-1 agents.",
+      "The agents held the wedding in a 3D game they built.",
+      "The ceremony featured an opera.",
+      "Guests included OpenAI's chief scientist."
+    ],
+    "insufficient_source": true,
+    "editor_notes": "The source page returned only cookie consent boilerplate text. Only the story title was available for extraction.",
+    "card": {
+      "category": "Models",
+      "headline": "17 OpenAI agents hosted a group wedding in a 3D game",
+      "highlight": "group wedding",
+      "number": {
+        "value": "17",
+        "caption": "EIM-1 agents held a group wedding in a 3D game they built",
+        "footnote": "OpenAI reported"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "17 OpenAI EIM-1 agents held a group wedding inside a 3D game they built.",
+      "The virtual ceremony included an opera performance.",
+      "Guests at the event included OpenAI's chief scientist."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: 17 OpenAI EIM-1 agents held a group wedding inside a 3D game they built.",
+    "Fact-check: not in the source: The virtual ceremony included an opera performance.",
+    "Fact-check: not in the source: Guests at the event included OpenAI's chief scientist."
+  ],
+  "cover_image": "https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://static.toiimg.com/thumb/msid-137009860,imgsize-1232667,width-400,height-225,resizemode-4/first-photos-of-the-ai-wedding-openais-agents-tie-the-knot-at-a-virtual-lake.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://static.toiimg.com/thumb/msid-137009860,imgsize-1232667,width-400,height-225,resizemode-4/first-photos-of-the-ai-wedding-openais-agents-tie-the-knot-at-a-virtual-lake.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '17' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 72 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

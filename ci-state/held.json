@@ -2685,5 +2685,20 @@
     ],
     "held_at": "2026-12-24T12:18:02+00:00",
     "message_id": 898
+  },
+  "86c25bcbd4db9791": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-24/86c25bcbd4db9791-openai-shares-details-and-images-of-the-group-wedd.json",
+    "reasons": [
+      "model said the source text is insufficient",
+      "confidence is 'low'",
+      "lint: Model flagged the source text as insufficient. Check the source before posting.",
+      "lint: Fact-check: not in the source: 17 OpenAI EIM-1 agents held a group wedding inside a 3D game they built.",
+      "lint: Fact-check: not in the source: The virtual ceremony included an opera performance.",
+      "lint: Fact-check: not in the source: Guests at the event included OpenAI's chief scientist.",
+      "image: card.number '17' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-24T16:18:32+00:00",
+    "message_id": 899
   }
 }
