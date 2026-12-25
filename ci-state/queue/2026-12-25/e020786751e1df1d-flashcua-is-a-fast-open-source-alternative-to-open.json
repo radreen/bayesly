@@ -1,0 +1,157 @@
+{
+  "id": "e020786751e1df1d",
+  "status": "held",
+  "created_at": "2026-12-25T19:48:35+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+    "published": "2026-12-25T19:35:47+00:00",
+    "text": "FlashCUA is an open-source system that lets off-the-shelf AI models control computers in real time without specialized training. Researchers at Carnegie Mellon University have unveiled the toolkit for open vision-language models. They report that Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as Skydive, OpenAI's new computer-use agent .\nTo achieve those speeds, FlashCUA replaces lengthy XML or JSON commands with a compact format, sends only changed portions of each screenshot, and captures and uploads the next frame while the GPU processes the previous one.\nOn OSWorld-50, Qwen4-35B-A3B completes 75.8 percent of tasks on a single Nvidia B300 GPU, versus 87.6 percent for Skydive in default mode. Deepseek-V4.1-Flash matches Skydive's score but needs four B300 GPUs.\nThe researchers still advise against production use without further specialized training. Unaccustomed to these speeds, the models mistake operating system delays for errors, repeat commands, or type too soon. Prompts can't cover every edge case, and models often generate long chains of thought instead of acting immediately. The system also \"is expensive to run, obviously.\"\nMore details are in the researchers' blog post . The code is available on GitHub under the Apache 2.0 license.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.3,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "CMU’s open-source FlashCUA tool controls computers twice as fast as OpenAI’s Skydive agent.",
+    "threads_post": "FlashCUA is an open-source tool from CMU that controls computers twice as fast as OpenAI’s Skydive. On a single B300 GPU, it responds in about 100 milliseconds. It skips slow XML commands and uploads frames while the GPU is still thinking. It still makes mistakes like typing too early, but it’s a big step for open-source agents.\n\nIs speed or accuracy more important for an AI that uses your PC?",
+    "x_post": "CMU’s new FlashCUA tool controls a computer twice as fast as OpenAI’s Skydive.\n\nIt hits 100ms response times on a single B300 GPU using open-source models.\n\nWould you trust a faster, open-source AI to click around your PC?",
+    "instagram_caption": "Carnegie Mellon researchers just released FlashCUA, an open-source system that lets AI control your computer in real time.\n\nThe system is roughly twice as fast as OpenAI’s new Skydive agent. On a single Nvidia B300 GPU, it reacts in about 100 milliseconds per step. To get these speeds, it ditches heavy XML commands for a compact format and captures the next frame while the model is still processing the last one.\n\nWhile fast, it isn’t perfect. It completes 75.8% of tasks on the OSWorld benchmark compared to Skydive’s 87.6%. The researchers also warn that it can repeat commands or type too soon because it isn't used to its own speed yet.\n\nFast and open vs. slower and polished: which computer agent would you trust?\n\n#ai #cmu #opensource #aiagents #nvidia",
+    "question": "Is speed or accuracy more important for an AI using your PC?",
+    "topic_tag": "AI agents",
+    "footage_query": "FlashCUA AI agent controlling a computer desktop",
+    "broll_query": "data center server",
+    "facts": [
+      "FlashCUA controls computers roughly twice as fast as OpenAI’s Skydive.",
+      "It responds in about 100 milliseconds per step on a single B300 GPU.",
+      "Success rate is 75.8% on OSWorld-50, compared to 87.6% for Skydive.",
+      "The researchers released the code on GitHub under the Apache 2.0 license."
+    ],
+    "slides": [
+      {
+        "title": "Twice as fast as OpenAI",
+        "text": "CMU researchers unveiled FlashCUA, an open-source toolkit that lets AI models control computers in real time."
+      },
+      {
+        "title": "100ms reaction times",
+        "text": "On a single Nvidia B300 GPU, the system reacts in about 100 milliseconds per step—roughly 2x faster than OpenAI's Skydive."
+      },
+      {
+        "title": "How it works",
+        "text": "It uses a compact command format and uploads the next frame while the GPU processes the previous one to save time."
+      },
+      {
+        "title": "Open source but buggy",
+        "text": "It’s available on GitHub now, but researchers warn it can type too soon or mistake OS delays for errors."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, names, and benchmarks are pulled directly from the provided source text.",
+    "facts_used": [
+      "Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as Skydive, OpenAI's new computer-use agent",
+      "FlashCUA replaces lengthy XML or JSON commands with a compact format",
+      "captures and uploads the next frame while the GPU processes the previous one",
+      "Qwen4-35B-A3B completes 75.8 percent of tasks on a single Nvidia B300 GPU, versus 87.6 percent for Skydive",
+      "The code is available on GitHub under the Apache 2.0 license.",
+      "models mistake operating system delays for errors, repeat commands, or type too soon"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions Qwen4 and B300 GPUs, which are likely futuristic or specific to the 2026 context of the article; I have used them as stated. Verified that the 2x speed claim is attributed to the researchers.",
+    "card": {
+      "category": "Research",
+      "headline": "CMU's FlashCUA is twice as fast as OpenAI's Skydive",
+      "highlight": "twice as fast",
+      "number": {
+        "value": "100ms",
+        "caption": "response time per step on a single B300 GPU",
+        "footnote": "Carnegie Mellon University researchers"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+  "clips": [
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.src0.mp4",
+      "credit": "the-decoder.com",
+      "duration": 90.087667,
+      "start": 3.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.src1.mp4",
+      "credit": "the-decoder.com",
+      "duration": 90.066667,
+      "start": 3.0
+    },
+    {
+      "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.src2.mp4",
+      "credit": "the-decoder.com",
+      "duration": 20.0,
+      "start": 2.0
+    }
+  ],
+  "clips_credit": "Video: the-decoder.com",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.page.jpg",
+  "slide_media": [
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.src0.mp4",
+      "credit": "Video: the-decoder.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.src1.mp4",
+      "credit": "Video: the-decoder.com"
+    },
+    {
+      "kind": "video",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.src2.mp4",
+      "credit": "Video: the-decoder.com"
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {
+    "2": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-02.mp4",
+    "3": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-03.mp4",
+    "4": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-04.mp4"
+  },
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '100ms' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 83 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

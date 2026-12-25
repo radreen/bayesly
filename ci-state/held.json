@@ -2736,5 +2736,14 @@
     ],
     "held_at": "2026-12-25T19:04:05+00:00",
     "message_id": 922
+  },
+  "e020786751e1df1d": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e020786751e1df1d-flashcua-is-a-fast-open-source-alternative-to-open.json",
+    "reasons": [
+      "image: card.number '100ms' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-25T19:49:40+00:00",
+    "message_id": 924
   }
 }
