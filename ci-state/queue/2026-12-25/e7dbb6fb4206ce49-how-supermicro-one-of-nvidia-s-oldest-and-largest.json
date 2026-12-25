@@ -1,0 +1,104 @@
+{
+  "id": "e7dbb6fb4206ce49",
+  "status": "published",
+  "created_at": "2026-12-25T05:36:12+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
+    "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+    "published": "2026-12-25T05:00:15+00:00",
+    "text": "New York Times : How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling — For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. — Jensen Huang founded Nvidia in April 1993."
+  },
+  "score": 0.9,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The US has accused Supermicro of facilitating chip smuggling to China.",
+    "threads_post": "The US has accused Supermicro of facilitating chip smuggling to China.\n\nSupermicro is one of Nvidia’s oldest and largest customers, working side by side with the chipmaker in Silicon Valley for three decades. Nvidia itself was founded by Jensen Huang in April 1993.\n\nShould suppliers be held liable if their chips are smuggled overseas?",
+    "x_post": "The US accused Supermicro of facilitating chip smuggling to China.\n\nSupermicro is one of Nvidia's largest customers after 30 years alongside the company.\n\nShould suppliers be held liable for smuggling?",
+    "instagram_caption": "The US has accused Supermicro of facilitating chip smuggling to China.\n\nSupermicro is one of Nvidia’s oldest and largest customers. The two companies have grown side by side in Silicon Valley for three decades. Nvidia was founded by Jensen Huang in April 1993.\n\nNow, those accusations are turning one of Nvidia's key partners into one of its biggest liabilities.\n\nShould suppliers be held legally responsible if their hardware is smuggled overseas?\n\n#nvidia #chips #supermicro #tech #policy",
+    "question": "Should suppliers be held legally responsible if their hardware is smuggled overseas?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "The US accused Supermicro of facilitating chip smuggling to China.",
+      "Supermicro is one of Nvidia's oldest and largest customers.",
+      "Nvidia and Supermicro grew side by side in Silicon Valley for three decades.",
+      "Jensen Huang founded Nvidia in April 1993."
+    ],
+    "slides": [
+      {
+        "title": "US Accuses Supermicro",
+        "text": "The US has accused Supermicro of facilitating chip smuggling to China."
+      },
+      {
+        "title": "A Key Nvidia Partner",
+        "text": "Supermicro is one of Nvidia's oldest and largest customers."
+      },
+      {
+        "title": "Three Decades of Growth",
+        "text": "The two companies grew side by side for 30 years after Jensen Huang founded Nvidia in April 1993."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly derived from source summary text.",
+    "facts_used": [
+      "accused by the US of facilitating China chip smuggling",
+      "Supermicro, one of Nvidia's oldest and largest customers",
+      "became one of its biggest liabilities",
+      "For three decades, Nvidia and Super Micro rose side by side in Silicon Valley",
+      "Jensen Huang founded Nvidia in April 1993"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a short excerpt of a NYT article; all facts strictly grounded.",
+    "card": {
+      "category": "Chips",
+      "headline": "US accuses Supermicro of facilitating China chip smuggling",
+      "highlight": "China chip smuggling",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/e7dbb6fb4206ce49-how-supermicro-one-of-nvidia-s-oldest-and-largest-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
