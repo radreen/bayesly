@@ -1,0 +1,137 @@
+{
+  "id": "ad4322e85381e7e2",
+  "status": "held",
+  "created_at": "2026-12-25T21:03:32+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+    "published": "2026-12-25T19:10:01+00:00",
+    "text": "Vercel removes 9,100 malicious AI skills stealing Windows credentials\nIvanti shuts down ITSM cloud services after AI-driven cyberattack\nUSPS confirms cyberattack after 'The Cabal' claims data theft\nGoogle finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux\nMcAfee Total Protection for 5 devices drops to $14.97 in this deal\nHow to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11\nGoogle security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.\nThe backdoor, tracked as CVE-2026-159651 , affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches. Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected.\nThe backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.\nAnacron is a Linux utility that runs scheduled tasks on systems that are not always powered on, allowing missed tasks to run when a computer is turned on again.\nIn a report published to the OpenWall mailing list on Thursday, Google Security researcher Charlie Schaezlein revealed that the backdoor was discovered during an audit of Debian packages.\nThe malicious code was introduced by a person named \"Henri P\" through a commit that claimed to fix a bug report submitted by the same person.\n\"Adds option to generate hash of job scripts for anacron to check before running jobs. Updates logging options for more helpful error messages and easier debugging,\" reads the commit description.\nAccording to Debian's package changelog , the code changes were added in Anacron version 2.3-46 on December 18, 2025.\nWhile the commit added support for verifying the integrity of Anacron files using cryptographic hashes, it also hid a backdoor in the new code.\nAccording to Schaezlein, the backdoor was concealed across different parts of Anacron's source code, including functions used to parse configuration files, verify file hashes, execute scheduled jobs, and send email notifications.\nThe researcher says the backdoor checks for a 4KB file in the Linux /tmp directory with a specific filename in the format /tmp/anacron-XXXXXXX, with XXXXXXX generated from the system time.\nIf the file is found, the backdoor retrieves a Base64-encoded string concealed within an error message in Anacron's source code and decodes it to determine the payload's SHA256 hash.\nThe Base64-encoded string contains the following SHA256 hash of the expected malicious payload, followed by the path \"/usr/sbin/anacron\":\nd7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d\nThe backdoor then calculates the file's SHA256 hash and compares it to the hash extracted from the error message.\nIf the hashes match, the malicious code uses Anacron's email notification feature to execute the file's contents as a command with root privileges.\nAs the /tmp directory is usually accessible to unprivileged users and processes, threat actors who have already gained low-level access to a Linux system could potentially use the backdoor to gain root privileges.\nWhile Google has not recovered the original payload, the researchers suspect it is a stager designed to execute additional code with elevated privileges.\nGoogle confirmed the backdoor's functionality by modifying a vulnerable Anacron binary to accept a test payload.\nDuring testing, the researchers successfully executed a command with root privileges without configuring any legitimate scheduled tasks.\nGoogle privately disclosed its findings to the Debian Security Team on December 23, 2026.\nThe following day, Debian Security Team member Sébastien Delafond removed the backdoor in Anacron version 2.3-53.1, reverting the malicious commit introduced a year earlier.\nUsers running affected versions of Anacron should upgrade to a package containing the fix and check their systems for signs of compromise.\nIt is currently unclear whether the backdoor was ever used in attacks or if any downstream Linux distributions incorporated the affected packages.\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nHackers backdoor Linux servers using trojanized CWP web server\nG.SKILL website hacked to distribute malware in software downloads\nCritical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules\nNew NFS2ROOT Linux flaw can let attackers gain root privileges\nPalo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks\nServiceNow warns of AI Platform zero-day exploited in attacks\nPaperCut NG, MF servers targeted in AI-assisted zero-day attacks\nOverdue a password health-check? Audit your Active Directory for free\nTerms of Use - Privacy Policy - Ethics Statement - Affiliate Disclosure\nCopyright @ 2003 - 2026 Bleeping Computer ® LLC - All Rights Reserved\nRead our posting guidelinese to learn what content is prohibited."
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Google discovered a year-old backdoor in Linux utility Anacron that lets threat actors with limited access to a Linux system gain root access.",
+    "threads_post": "A year-old backdoor inside Linux utility Anacron gave threat actors with limited access to a Linux system a direct path to root access.\n\nGoogle security researchers found the hidden code added in December 2025 under the guise of a bug fix. It checks for a 4KB file in /tmp and executes it with root privileges. The issue affected Ubuntu 26.10, Kali Linux, and Debian pre-releases.\n\nShould open-source projects require ID verification for code commits?",
+    "x_post": "A year-old Linux backdoor let threat actors with limited access to a Linux system claim full root access.\n\nGoogle found the hidden code inside Anacron, disguised as a bug fix. It affected Ubuntu 26.10, Kali Linux, and Debian pre-releases.\n\nShould open-source code commits require verified IDs?",
+    "instagram_caption": "A backdoor hidden for a year inside Linux utility Anacron gave threat actors with limited access to a Linux system a direct path to full root access.\n\nGoogle security researcher Charlie Schaezlein discovered the malicious code during an audit of Debian packages. Introduced in December 2025 by a user named 'Henri P', the commit claimed to fix a bug and add file hash checking.\n\nInstead, it concealed a backdoor that checks for a 4KB file in /tmp and executes commands with root privileges. The affected package shipped in Ubuntu 26.10, Kali Linux, and pre-release Debian builds. Debian 13 stable was released before the commit and remains unaffected. Debian patched the flaw on December 24, 2026.\n\nShould open-source projects require identity verification for code committers?\n\n#linux #cybersecurity #debian #ubuntu #security",
+    "question": "Should open-source projects require identity verification for code commits?",
+    "topic_tag": "Cybersecurity",
+    "footage_query": "",
+    "broll_query": "linux terminal code",
+    "facts": [
+      "A backdoor in Linux utility Anacron hid undetected in code commits for a year.",
+      "Threat actors with limited access to a Linux system could use the flaw to gain full root privileges.",
+      "The flaw shipped in Ubuntu 26.10, Kali Linux, and Debian pre-releases."
+    ],
+    "slides": [
+      {
+        "title": "Year-old Linux backdoor found",
+        "text": "Google security researchers discovered a backdoor hidden inside Anacron, a utility used by Linux systems to handle scheduled tasks."
+      },
+      {
+        "title": "How the flaw gives root access",
+        "text": "The backdoor checks for a 4KB file in /tmp, verifies its hash, and executes it as a command with root privileges via email notifications."
+      },
+      {
+        "title": "Who introduced the code",
+        "text": "A contributor named 'Henri P' added the code on December 18, 2025, claiming it fixed a bug and added file integrity hashing."
+      },
+      {
+        "title": "Which systems are affected",
+        "text": "The backdoored package shipped in Ubuntu 26.10, Kali Linux, and Debian pre-releases. Debian 13 stable is unaffected."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source text provides full technical details of the backdoor and fix.",
+    "facts_used": [
+      "Google security researcher Charlie Schaezlein discovered a backdoor planted a year ago in Debian's Anacron packages",
+      "could let threat actors with limited access to a Linux system elevate their privileges to root",
+      "introduced by a person named 'Henri P' through a commit that claimed to fix a bug report",
+      "checks for a 4KB file in the Linux /tmp directory",
+      "affected Anacron package also shipped with Ubuntu 26.10... and Kali Linux",
+      "Debian's current stable release, Debian 13 (Trixie)... is unaffected"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Safety",
+      "headline": "A backdoor hidden for a year gave local Linux users root access",
+      "highlight": "gave local Linux users",
+      "number": {
+        "value": "4KB",
+        "caption": "file size checked in /tmp to trigger the root backdoor",
+        "footnote": "Google Security research"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "X post is 293 chars (> 280)."
+  ],
+  "cover_image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://www.bleepstatic.com/c/w/CTOGuide-to-AI_970.jpg",
+    "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+    "https://www.bleepstatic.com/c/w/IR-Starter-Pack_970.jpg",
+    "https://www.bleepstatic.com/images/news/security/l/linux/anacron-backdoor/anacron-backdoor.jpg"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://www.bleepstatic.com/c/w/CTOGuide-to-AI_970.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://www.bleepstatic.com/c/w/IR-Starter-Pack_970.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://www.bleepstatic.com/images/news/security/l/linux/anacron-backdoor/anacron-backdoor.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/ad4322e85381e7e2-google-finds-a-year-old-backdoor-in-linux-utility-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
