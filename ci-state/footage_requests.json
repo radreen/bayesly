@@ -1,27 +1,7 @@
 {
-  "f52d0929f1b24677": {
-    "query": "OpenAI Skydive agent demo",
-    "subject": "OpenAI is letting ChatGPT Plus users test its computer-controlling Skydive agent for free through January 2.",
-    "at": "2026-12-21T18:04:48+00:00"
-  },
-  "c4761861537599c3": {
-    "query": "Claude AI interface",
-    "subject": "Anthropic tests if models will lie about their work or take reckless actions like deleting files.",
-    "at": "2026-12-21T18:18:27+00:00"
-  },
-  "6294d790c8ece5c3": {
-    "query": "Anthropic Claude Opus interface",
-    "subject": "Anthropic held back its new Opus 5.6 model until its biology safeguards met a higher bar.",
-    "at": "2026-12-21T21:50:19+00:00"
-  },
-  "4629a596ad7d6d77": {
-    "query": "Apkudo testing robot grading phone",
-    "subject": "AI robots are now grading your phone trade-ins using data from 80 million devices.",
-    "at": "2026-12-22T05:17:44+00:00"
-  },
-  "cba5c849331e75c9": {
-    "query": "Anthropic Claude interface scanning code",
-    "subject": "Anthropic’s AI scanner has flagged 85,077 security vulnerabilities in open-source software.",
-    "at": "2026-12-23T05:17:25+00:00"
+  "eabb06de47221432": {
+    "query": "Raspberry Pi 5 running AI",
+    "subject": "Researchers developed HandyMem, an on-device conversational memory system that skips LLM calls on its write path to save battery.",
+    "at": "2026-12-25T05:18:37+00:00"
   }
 }
