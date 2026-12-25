@@ -1,0 +1,100 @@
+{
+  "id": "62316fb6742fa3fd",
+  "status": "published",
+  "created_at": "2026-12-25T15:47:30+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
+    "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+    "published": "2026-12-25T15:35:01+00:00",
+    "text": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI"
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Amazon is in talks to connect its ecommerce store with OpenAI's and Meta's AI agents.",
+    "threads_post": "Amazon wants AI agents from OpenAI and Meta to recommend its products.\n\nThe ecommerce giant is already partnering with AI agent Instinct for product recommendations. According to the Financial Times, discussions with Meta and OpenAI are ongoing, though Amazon execs remain wary of Meta over data sharing and potential commission fees.\n\nWould you let an AI agent shop on Amazon for you?",
+    "x_post": "Amazon is in talks to connect its store to OpenAI and Meta's AI agents.\n\nFT reports Amazon is partnering with AI agent Instinct to recommend products, but execs are wary of Meta over data sharing and fees.\n\nWould you let an AI agent shop for you?",
+    "instagram_caption": "Amazon is in talks to connect its store with AI agents from OpenAI and Meta.\n\nAccording to the Financial Times, the ecommerce giant is already partnering with AI agent Instinct to recommend Amazon products. It is now discussing broader tie-ins with OpenAI and Meta.\n\nHowever, Amazon executives are reportedly wary of Meta over data sharing concerns and the prospect of Meta charging commissions.\n\nWould you let an AI agent shop on Amazon for you?\n\n#ai #amazon #openai #meta #aiagents",
+    "question": "Would you let an AI agent shop on Amazon for you?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "online shopping smartphone checkout",
+    "facts": [
+      "Amazon is in talks to connect with AI agents from OpenAI and Meta.",
+      "Amazon is partnering with AI agent Instinct to recommend products.",
+      "Execs are wary of Meta over data sharing and potential commission fees."
+    ],
+    "slides": [
+      {
+        "title": "Amazon eyes AI agents",
+        "text": "Amazon is discussing tie-ins to connect its store with AI agents built by OpenAI and Meta."
+      },
+      {
+        "title": "Current partner: Instinct",
+        "text": "The ecommerce giant is already partnering with AI agent Instinct to recommend Amazon products."
+      },
+      {
+        "title": "Caution around Meta",
+        "text": "FT reports Amazon execs are wary of Meta over data sharing concerns and potential commissions."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly names companies, partner, and executive concerns.",
+    "facts_used": [
+      "Amazon is in talks to connect with OpenAI's and Meta's AI agents",
+      "execs are wary of Meta over data sharing and the prospect of it charging commissions",
+      "partnering with AI agent Instinct to recommend Amazon products"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No numeric data provided in source text, so card.number is set to null.",
+    "card": {
+      "category": "Business",
+      "headline": "Amazon in talks to connect store with OpenAI and Meta AI agents",
+      "highlight": "OpenAI and Meta",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/62316fb6742fa3fd-sources-amazon-is-in-talks-to-connect-with-openai-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
