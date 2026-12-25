@@ -1,0 +1,117 @@
+{
+  "id": "92b1571d3c21df20",
+  "status": "published",
+  "created_at": "2026-12-25T08:17:22+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "published": "2026-12-25T08:00:10+00:00",
+    "text": "A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks.\nAn AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar. The agent has to ask the user. If it goes with the usual time from a recurring calendar event instead, it fails the task. Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.2,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Even top AI models fail at nearly a third of everyday workplace tasks, according to Google DeepMind's new MultiVerse benchmark.",
+    "threads_post": "Even the best AI models fail at nearly a third of everyday workplace tasks.\n\nA new Google DeepMind benchmark called MultiVerse tested 12 AI models inside replicas of Gmail, Slack, and other services. The test checks if agents can work across apps. In one scenario, an AI had to reschedule dinner. If it guessed a time using an old calendar event instead of asking the user for missing info, it failed.\n\nWould you trust an AI agent with your work inbox, or is it too risky?",
+    "x_post": "Even the best AI models fail at nearly a third of everyday tasks.\n\nGoogle DeepMind tested 12 models in replicas of Gmail and Slack. If an agent guessed missing info instead of asking the user, it failed.\n\nWould you trust an AI agent to handle your work inbox yet?",
+    "instagram_caption": "Even the best AI models fail at nearly a third of everyday workplace tasks.\n\nGoogle DeepMind built a new benchmark called MultiVerse to measure how reliably AI agents complete work across multiple apps. The benchmark tested 12 AI models inside replicas of Gmail, Slack, and other daily services.\n\nThe scenarios test real-world judgment. In one case, an AI agent needs to send an email rescheduling dinner, but the new time isn't in the inbox or calendar. The agent must ask the user. If it picks a time from a recurring calendar event instead, it fails the task.\n\nWould you trust an AI agent to manage your work calendar today, or is it too early?\n\n#ai #google #deepmind #aiagents #tech",
+    "question": "Would you trust an AI agent to handle your work calendar, or is it too risky?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "office worker typing email",
+    "facts": [
+      "Google DeepMind tested 12 AI models across fake versions of Gmail and Slack.",
+      "Even the best AI model failed nearly a third of everyday workplace tasks.",
+      "The new MultiVerse benchmark tests AI agents across multiple connected services."
+    ],
+    "slides": [
+      {
+        "title": "Top AI models fail 1 in 3 tasks",
+        "text": "Google DeepMind tested 12 AI models on everyday work tasks. Even the best model failed nearly a third of the time."
+      },
+      {
+        "title": "Tested in fake Gmail and Slack",
+        "text": "The new MultiVerse benchmark puts AI agents to work inside replicas of Gmail, Slack, and other daily productivity tools."
+      },
+      {
+        "title": "Why the AI agents failed",
+        "text": "If an agent needs to reschedule dinner and guesses an old calendar time instead of asking the user, it fails the test."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All details come directly from the benchmark text in the source item.",
+    "facts_used": [
+      "A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services.",
+      "Even the best model fails at nearly a third of the tasks.",
+      "Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services.",
+      "An AI agent needs to send an email rescheduling dinner plans... If it goes with the usual time from a recurring calendar event instead, it fails the task."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Research",
+      "headline": "Top AI models fail nearly a third of everyday work tasks",
+      "highlight": "nearly a third",
+      "number": {
+        "value": "12",
+        "caption": "AI models tested by Google DeepMind in workplace app replicas",
+        "footnote": "Google DeepMind MultiVerse benchmark"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/92b1571d3c21df20-even-top-ai-agents-still-miss-nearly-a-third-of-ev-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
