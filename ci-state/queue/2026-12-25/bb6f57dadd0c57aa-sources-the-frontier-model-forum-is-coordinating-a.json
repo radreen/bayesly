@@ -1,0 +1,101 @@
+{
+  "id": "bb6f57dadd0c57aa",
+  "status": "held",
+  "created_at": "2026-12-25T13:32:37+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+    "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+    "published": "2026-12-25T13:05:01+00:00",
+    "text": "The Information : Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards …"
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "The Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord.",
+    "threads_post": "The Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord.\n\nAccording to sources reported by The Information, the group is retaining outside counsel to formalize its work.\n\nThe effort comes months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards.\n\nCan voluntary industry accords handle AI safety, or is formal regulation needed?",
+    "x_post": "The Frontier Model Forum is coordinating AI compliance with Trump's voluntary safety accord.\n\nThe group is hiring outside counsel to formalize its work, months after the White House abandoned an effort to create a self-regulatory organization to develop safety standards.\n\nCan voluntary AI accords work?",
+    "instagram_caption": "The Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord.\n\nSources tell The Information that the industry group is hiring outside counsel to formalize its work.\n\nThe push comes months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards.\n\nCan voluntary industry accords effectively oversee AI safety?\n\n#ai #aisafety #aipolicy #tech",
+    "question": "Can voluntary industry accords effectively handle AI safety?",
+    "topic_tag": "AI policy",
+    "footage_query": "",
+    "broll_query": "government legal documents",
+    "facts": [
+      "Frontier Model Forum is coordinating compliance with Trump's voluntary AI safety accord.",
+      "The group is hiring outside counsel to formalize its work.",
+      "The move follows the White House abandoning an effort to create a self-regulatory organization for the AI industry to develop safety standards."
+    ],
+    "slides": [
+      {
+        "title": "Self-Regulating AI Accord",
+        "text": "The Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord."
+      },
+      {
+        "title": "Hiring Outside Counsel",
+        "text": "Sources tell The Information the group is retaining outside counsel to formalize its work."
+      },
+      {
+        "title": "White House Pivot",
+        "text": "The move follows the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly reflect the snippet from The Information.",
+    "facts_used": [
+      "The Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord",
+      "Retaining outside counsel to formalize its work",
+      "Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a short news summary from The Information via Techmeme; no specific member companies or monetary figures were mentioned.",
+    "card": {
+      "category": "Policy",
+      "headline": "Frontier Model Forum to coordinate compliance with Trump AI accord",
+      "highlight": "Trump AI accord",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "X post is 303 chars (> 280)."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

@@ -2718,5 +2718,14 @@
     ],
     "held_at": "2026-12-24T16:41:17+00:00",
     "message_id": 901
+  },
+  "bb6f57dadd0c57aa": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-25/bb6f57dadd0c57aa-sources-the-frontier-model-forum-is-coordinating-a.json",
+    "reasons": [
+      "lint: X post is 303 chars (> 280)."
+    ],
+    "held_at": "2026-12-25T13:33:07+00:00",
+    "message_id": 914
   }
 }
