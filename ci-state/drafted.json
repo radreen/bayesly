@@ -2590,5 +2590,9 @@
   "826658d5e3fcd3c0": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ.json",
     "drafted_at": "2026-12-26T06:17:20+00:00"
+  },
+  "a6614d5178f25cf0": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.json",
+    "drafted_at": "2026-12-26T06:32:40+00:00"
   }
 }

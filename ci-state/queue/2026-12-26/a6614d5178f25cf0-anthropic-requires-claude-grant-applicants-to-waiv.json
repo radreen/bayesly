@@ -1,0 +1,124 @@
+{
+  "id": "a6614d5178f25cf0",
+  "status": "pending_review",
+  "created_at": "2026-12-26T06:32:40+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+    "published": "2026-12-24T11:23:16+00:00",
+    "text": "Researchers applying for Anthropic grants waive any claims arising from similarities between their proposals and the company's independent research. The terms leave Anthropic free to pursue research in any field.\nThrough its Exploration Grant Program, Anthropic funds research institutions that test conjectures developed with Claude. Under Anthropic's terms , applications aren't confidential, even when they include unpublished data and experimental plans. Anthropic can have its own researchers, outside reviewers, and Claude evaluate the submissions.\nSection 3.5 makes clear that applicants have little recourse if Anthropic independently pursues the same idea. \"You acknowledge that Anthropic and others may be pursuing, or may later pursue, research, products, or materials similar or identical to your application, independently of the Program. You waive any claim arising from such similarities.\"\nThe section goes on to say that \"Nothing in these Terms obligates Anthropic to refrain from independent research or development in any field.\"\nUnder Section 3.7, Anthropic stops accepting new applications for a conjecture once it selects a proposal or starts testing the conjecture itself.\nResearch institutions retain ownership of the data, results, and inventions that come out of their funded projects. Anthropic gets no ownership or licensing rights. Still, the terms touch on a question scientists are already debating: Can they trust AI labs with their ideas?\nA recent dispute over an AI-generated mathematical proof from OpenAI highlighted the risk. If scientists' experiments with AI end up in the training data for future models, AI labs could use their considerable resources to beat those researchers to the punch. OpenAI denied all allegations.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nThe obvious concern is that Anthropic could take researchers' ideas and use AI to develop them faster than the researchers themselves. But with millions of AI agents processing vast amounts of information across so many projects at Anthropic, some overlap may be inevitable. The company may simply need those safeguards to protect itself from a flood of claims that would be nearly impossible to sort out.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.7768,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 0.867,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "Anthropic grant applicants must waive claims if the company independently pursues similar research ideas.",
+    "threads_post": "Anthropic is requiring AI grant applicants to waive any claims if the company pursues similar research.\n\nUnder Section 3.5 of its Exploration Grant Program terms, applications are not confidential, even if they include unpublished data and experimental plans. Anthropic researchers, outside reviewers, and Claude can evaluate submissions.\n\nInstitutions keep full ownership of their funded project results.\n\nIs this legal protection fair to AI researchers?",
+    "x_post": "Anthropic requires grant applicants to waive claims if it pursues similar research.\n\nApplications aren't confidential, though researchers keep ownership of funded project results.\n\nNecessary legal shield or unfair to scientists?",
+    "instagram_caption": "Anthropic is requiring AI grant applicants to waive claims if the company independently pursues similar research ideas.\n\nUnder Section 3.5 of its Exploration Grant Program terms, submitted applications are not confidential. This applies even when proposals contain unpublished data and experimental plans. Anthropic can have researchers, outside reviewers, and Claude evaluate the submissions.\n\nResearch institutions still retain full ownership of their funded results and inventions, with Anthropic taking no ownership or licensing rights. But the non-confidential terms mean applicants have little recourse if similar ideas are developed internally.\n\nShould scientists share raw research ideas with AI labs under these terms?\n\n#ai #anthropic #airesearch #claude #tech",
+    "question": "Should scientists share raw research ideas with AI labs under these terms?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "scientist working at computer",
+    "facts": [
+      "Anthropic requires grant applicants to waive claims over similar independent research.",
+      "Applications are not confidential, even when including unpublished data and plans.",
+      "Funded institutions retain full ownership of their project data, results, and inventions."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic's new grant terms",
+        "text": "Researchers applying for Anthropic grants must waive claims if the company pursues similar research."
+      },
+      {
+        "title": "No confidentiality for ideas",
+        "text": "Applications are non-confidential, even with unpublished data. Anthropic researchers and Claude evaluate submissions."
+      },
+      {
+        "title": "Who owns the results?",
+        "text": "Research institutions retain full ownership of project data, results, and inventions. Anthropic gets no licensing rights."
+      },
+      {
+        "title": "The risk for scientists",
+        "text": "Section 3.5 makes clear applicants have little recourse if Anthropic independently develops identical ideas."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly quoted or closely paraphrased from grant terms text.",
+    "facts_used": [
+      "Researchers applying for Anthropic grants waive any claims arising from similarities between their proposals and the company's independent research.",
+      "Under Anthropic's terms, applications aren't confidential, even when they include unpublished data and experimental plans.",
+      "Anthropic can have its own researchers, outside reviewers, and Claude evaluate the submissions.",
+      "Research institutions retain ownership of the data, results, and inventions that come out of their funded projects. Anthropic gets no ownership or licensing rights."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details accurately reflect the grant program terms reported in the source text.",
+    "card": {
+      "category": "Policy",
+      "headline": "Anthropic grant terms require waiving claims on similar research",
+      "highlight": "waiving claims",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
