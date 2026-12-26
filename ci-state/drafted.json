@@ -2614,5 +2614,13 @@
   "6551f04a5d988ac7": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/6551f04a5d988ac7-don-t-push-chatgpt-and-other-chatbots-too-hard-on.json",
     "drafted_at": "2026-12-26T13:47:30+00:00"
+  },
+  "a7aa053b64c0875b": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-26T16:02:41+00:00"
+  },
+  "637c230c06d4f4ac": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/637c230c06d4f4ac-tencent-claims-hy4-1-flash-nearly-matches-deepseek.json",
+    "drafted_at": "2026-12-26T16:04:47+00:00"
   }
 }

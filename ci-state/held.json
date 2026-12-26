@@ -2795,5 +2795,14 @@
     ],
     "held_at": "2026-12-26T13:47:58+00:00",
     "message_id": 941
+  },
+  "637c230c06d4f4ac": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/637c230c06d4f4ac-tencent-claims-hy4-1-flash-nearly-matches-deepseek.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Tencent says its new Hy4.1 Flash model handles document work for 5 cents per task, while Deepseek costs 40 cents."
+    ],
+    "held_at": "2026-12-26T16:05:15+00:00",
+    "message_id": 945
   }
 }
