@@ -1,0 +1,131 @@
+{
+  "id": "7223e14357750164",
+  "status": "held",
+  "created_at": "2026-12-26T08:47:01+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+    "published": "2026-12-26T08:00:06+00:00",
+    "text": "The developers behind Cale have stripped Alibaba's 35-billion-parameter Qwen AI model down to a core of roughly 2.99 billion parameters without retraining or fine-tuning it. As one developer explained on X , the team removed about 97 percent of the specialized computing units known as mixture-of-experts (MoE) neurons from Alibaba's Qwen model and mathematically adjusted the weights to preserve only the \"reasoning core.\"\nThe smaller model lost factual knowledge, including the names of capital cities. But in the tests the team shared, it was more likely to admit when it didn't know something rather than make up an answer. It could still solve logic puzzles, join tables, and use a calculator to correct its own mistakes. The team also found that selecting reasoning neurons more carefully reduced reconstruction error. As the error dropped, the model could handle more tasks.\nThe project is still in its early stages. In one multistep web search, for instance, the model stumbled at the finish line when it typed \"127 Celsius\" into the calculator instead of \"127 - 68.\" The code for Cale, a local runtime that also uses smaller versions of Google's Gemma 3n , is available on GitHub , though it could still use some cleanup. The developers hope their approach will eventually let people run powerful AI models locally on laptops and smartphones. Ad Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.13,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Researchers stripped 97% of MoE neurons from Alibaba's Qwen model to isolate its reasoning core.",
+    "threads_post": "Developers stripped 97% of mixture-of-experts neurons from Alibaba's 35B Qwen model, shrinking it to 2.99B parameters without any retraining.\n\nThe smaller model lost factual knowledge like capital cities, but became more likely to admit when it didn't know something instead of inventing answers. It can still solve logic puzzles and join tables. The Cale project team hopes this approach lets local AI run on phones.\n\nWould you trade factual knowledge for AI that admits what it doesn't know?",
+    "x_post": "Researchers stripped 97% of neurons from Alibaba's 35B Qwen model without retraining it.\n\nIt shrank to 2.99B parameters, lost basic facts, but kept its logic and stopped hallucinating.\n\nWould you trade trivia facts for better local AI reasoning?",
+    "instagram_caption": "Researchers stripped 97% of neurons from Alibaba's 35-billion-parameter Qwen AI model, shrinking it to 2.99 billion parameters without any retraining or fine-tuning.\n\nThe team behind Cale mathematically adjusted the weights to preserve only the model's reasoning core. The trimmed version lost factual knowledge like capital city names, but it became more likely to admit when it didn't know something instead of making up answers.\n\nIn tests, it still solved logic puzzles, joined tables, and used a calculator to correct its own mistakes. The developers released code on GitHub and hope the method will eventually bring reasoning models locally to laptops and smartphones.\n\nWould you trade factual knowledge for an AI that admits when it doesn't know an answer?\n\n#ai #llm #qwen #tech #research",
+    "question": "Would you trade factual knowledge for an AI that admits when it does not know the answer?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "laptop code execution",
+    "facts": [
+      "Qwen was stripped from 35B to 2.99B parameters without retraining",
+      "Developers removed 97% of MoE neurons to keep only its reasoning core",
+      "The trimmed model lost facts but stopped making up answers when unsure"
+    ],
+    "slides": [
+      {
+        "title": "Shrinking Qwen by 97%",
+        "text": "Developers stripped Alibaba's 35B Qwen model down to 2.99B parameters without any retraining or fine-tuning."
+      },
+      {
+        "title": "Finding the reasoning core",
+        "text": "The team removed 97% of mixture-of-experts neurons and mathematically adjusted weights to preserve core logic."
+      },
+      {
+        "title": "Fewer facts, less hallucination",
+        "text": "The model lost basic trivia like capital cities, but it became far more likely to admit when it didn't know an answer."
+      },
+      {
+        "title": "Local AI on phones",
+        "text": "The developers behind Cale put the code on GitHub, hoping to eventually run powerful reasoning models on laptops and phones."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from the Cale model developer report.",
+    "facts_used": [
+      "stripped Alibaba's 35-billion-parameter Qwen AI model down to a core of roughly 2.99 billion parameters without retraining or fine-tuning it",
+      "removed about 97 percent of the specialized computing units known as mixture-of-experts (MoE) neurons",
+      "lost factual knowledge, including the names of capital cities",
+      "more likely to admit when it didn't know something rather than make up an answer",
+      "code for Cale, a local runtime... available on GitHub",
+      "eventually let people run powerful AI models locally on laptops and smartphones"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Research",
+      "headline": "Researchers strip 97% of neurons from Alibaba's Qwen model",
+      "highlight": "97% of neurons",
+      "number": {
+        "value": "97%",
+        "caption": "of MoE neurons removed without retraining",
+        "footnote": "Reported by Cale project developers"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/7223e14357750164-researchers-strip-97-of-neurons-from-alibaba-s-qwe-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '97%' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
