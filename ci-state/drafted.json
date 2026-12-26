@@ -2610,5 +2610,9 @@
   "3bd2369a72089031": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes.json",
     "drafted_at": "2026-12-26T09:47:19+00:00"
+  },
+  "6551f04a5d988ac7": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/6551f04a5d988ac7-don-t-push-chatgpt-and-other-chatbots-too-hard-on.json",
+    "drafted_at": "2026-12-26T13:47:30+00:00"
   }
 }
