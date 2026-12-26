@@ -2622,5 +2622,9 @@
   "637c230c06d4f4ac": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/637c230c06d4f4ac-tencent-claims-hy4-1-flash-nearly-matches-deepseek.json",
     "drafted_at": "2026-12-26T16:04:47+00:00"
+  },
+  "62186e649009e25d": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro.json",
+    "drafted_at": "2026-12-26T19:19:03+00:00"
   }
 }

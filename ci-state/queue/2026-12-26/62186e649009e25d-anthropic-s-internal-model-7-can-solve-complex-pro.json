@@ -1,0 +1,133 @@
+{
+  "id": "62186e649009e25d",
+  "status": "published",
+  "created_at": "2026-12-26T19:19:03+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+    "published": "2026-12-26T19:10:36+00:00",
+    "text": "Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters. A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor.\n\"Let's think step by step.\" That simple prompt helped language models perform better on a wide range of tasks, researchers found in 2022 . Before answering, the models would write out a series of reasoning steps known as a chain of thought (CoT) .\nPrices are in USD before tax. You may be charged in your local currency.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.13,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic's internal Model 7 can write attack code in under 320 characters.",
+    "threads_post": "Anthropic's internal Model 7 can write attack code in fewer than 320 characters. \n\nIt produces mathematical proofs and tricky crosswords. A safety evaluation by METR suggests this makes the AI harder to monitor.\n\nShould AI be forced to \"show its work,\" or is speed more important?",
+    "x_post": "Anthropic’s Model 7 writes attack code in under 320 characters.\n\nIt produces mathematical proofs and cracks tricky crosswords. METR researchers say this could make the model harder to monitor.\n\nIs hidden reasoning a safety risk or a speed win?",
+    "instagram_caption": "Anthropic's internal Model 7 can write attack code in fewer than 320 characters. \n\nIt produces mathematical proofs and cracks tricky crosswords. \n\nA safety review by METR found that this could make the model harder to monitor.\n\nShould AI be forced to show its reasoning for safety, or is raw performance better?\n\n#ai #anthropic #cybersecurity #llm #safety",
+    "question": "Should AI be forced to \"show its work,\" or is speed more important?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "mathematical chalkboard equations",
+    "facts": [
+      "Model 7 writes attack code in fewer than 320 characters.",
+      "It produces mathematical proofs and cracks tricky crosswords.",
+      "Safety group METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor."
+    ],
+    "slides": [
+      {
+        "title": "The AI",
+        "text": "Anthropic's internal Model 7 produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters."
+      },
+      {
+        "title": "320 characters for attack code",
+        "text": "The model can write attack code in fewer than 320 characters."
+      },
+      {
+        "title": "The \"Chain of Thought\" problem",
+        "text": "Before answering, models would write out a series of reasoning steps known as a chain of thought (CoT)."
+      },
+      {
+        "title": "Why researchers are worried",
+        "text": "Safety evaluation by METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides a specific model name, task capability, and safety evaluator.",
+    "facts_used": [
+      "Anthropic's internal AI model, 'Model 7'",
+      "can write attack code in fewer than 320 characters",
+      "produces mathematical proofs, cracks tricky crosswords",
+      "without showing its work",
+      "safety evaluation by the research organization METR",
+      "the model's ability to do all this without spelling out its reasoning could make AI harder to monitor"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source describes an internal model, so no public link or video exists to showcase the performance. All claims are attributed to a safety evaluation by METR.",
+    "card": {
+      "category": "Models",
+      "headline": "Anthropic's Model 7 writes attack code in under 320 characters",
+      "highlight": "320 characters",
+      "number": {
+        "value": "320",
+        "caption": "Characters used to write attack code",
+        "footnote": "METR safety evaluation"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/62186e649009e25d-anthropic-s-internal-model-7-can-solve-complex-pro-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 81 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
