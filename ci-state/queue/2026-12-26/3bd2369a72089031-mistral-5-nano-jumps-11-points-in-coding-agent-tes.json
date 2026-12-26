@@ -1,0 +1,131 @@
+{
+  "id": "3bd2369a72089031",
+  "status": "published",
+  "created_at": "2026-12-26T09:47:19+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+    "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+    "published": "2026-12-26T09:34:13+00:00",
+    "text": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The larger Mistral 5 Flash climbed from 43 to 47. Mistral credits a better harness , released a week after both models launched .\nNano's API cost per task rose from $0.35 to $0.42, according to Artificial Analysis , while Flash's dipped from $0.67 to $0.63. Nano burns through about a third more tokens but, like Flash, needs roughly 20 percent less time per task. The token count includes previously processed context pulled from cache, which takes very little compute time. With Flash, Vibe still scores below the 52-point median of the coding agents tested, but it comes in far under the median cost of $5.41.\nStudies disagree on how much the harness matters. One found little difference in success rates when the model stayed the same. Another showed that fixed instructions in the harness help smaller models but tend to hold top models back. Ad Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A software update to Mistral's Vibe agent pushed Mistral 5 Nano up 11 points on a coding benchmark.",
+    "threads_post": "Mistral 5 Nano just jumped from 31 to 42 points on the Artificial Analysis Coding Agent Index.\n\nMistral credits a better harness for its Vibe agent, released a week after the models launched. Flash also rose from 43 to 47 points. Both models take about 20% less time per task. According to Artificial Analysis, Flash's cost dipped to $0.63 per task and Nano costs $0.42—well below the test median of $5.41.\n\nWould you choose cheap models or top accuracy for coding?",
+    "x_post": "A software update just boosted Mistral 5 Nano from 31 to 42 points on a coding agent benchmark.\n\nMistral says a better harness for its Vibe agent drove the jump. Per task, Nano costs $0.42 and Flash costs $0.63, far below the $5.41 median.\n\nIs lower cost worth lower accuracy?",
+    "instagram_caption": "Mistral 5 Nano jumped from 31 to 42 points on the Artificial Analysis Coding Agent Index after an update to its Vibe coding agent.\n\nMistral credits a better harness released a week after the models launched. The larger Mistral 5 Flash also climbed from 43 to 47 points.\n\nAccording to Artificial Analysis, Nano's cost per task reached $0.42, while Flash dropped to $0.63. Both models now complete tasks roughly 20% faster. While Flash still scores below the 52-point benchmark median, its cost sits far below the $5.41 average.\n\nWould you use a budget coding agent or stick to higher-scoring models?\n\n#mistral #ai #coding #developers #aiagents",
+    "question": "Would you trade lower accuracy on coding tasks for a fraction of the cost?",
+    "topic_tag": "AI agents",
+    "footage_query": "Mistral Vibe coding agent demo",
+    "broll_query": "programmer writing code",
+    "facts": [
+      "Mistral 5 Nano rose from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
+      "Mistral credits a new Vibe agent harness released a week after the models launched.",
+      "Flash costs $0.63 per task and Nano costs $0.42, far below the $5.41 median cost."
+    ],
+    "slides": [
+      {
+        "title": "Mistral 5 Nano gets benchmark boost",
+        "text": "A harness update to Mistral's Vibe coding agent moved Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index."
+      },
+      {
+        "title": "Flash jumps to 47 points",
+        "text": "Mistral 5 Flash climbed from 43 to 47 points. Both models now take about 20% less time per task."
+      },
+      {
+        "title": "Costs stay well below average",
+        "text": "According to Artificial Analysis, Nano costs $0.42 per task while Flash costs $0.63. That is far under the $5.41 benchmark median."
+      },
+      {
+        "title": "What changed under the hood",
+        "text": "Mistral credits a better harness released a week after launch. Cached context keeps compute low despite higher token counts."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts, scores, speeds, and prices directly match source text.",
+    "facts_used": [
+      "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
+      "The larger Mistral 5 Flash climbed from 43 to 47.",
+      "Mistral credits a better harness , released a week after both models launched .",
+      "Nano's API cost per task rose from $0.35 to $0.42, according to Artificial Analysis , while Flash's dipped from $0.67 to $0.63.",
+      "Nano burns through about a third more tokens but, like Flash, needs roughly 20 percent less time per task.",
+      "With Flash, Vibe still scores below the 52-point median of the coding agents tested, but it comes in far under the median cost of $5.41."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All pricing and benchmark figures are attributed to Artificial Analysis as stated in the source text.",
+    "card": {
+      "category": "Models",
+      "headline": "Mistral 5 Nano jumps 11 points in coding test after software update",
+      "highlight": "jumps 11 points",
+      "number": {
+        "value": "42",
+        "caption": "Mistral 5 Nano score on Artificial Analysis Coding Agent Index",
+        "footnote": "Artificial Analysis"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/3bd2369a72089031-mistral-5-nano-jumps-11-points-in-coding-agent-tes-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
