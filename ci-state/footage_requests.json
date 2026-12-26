@@ -3,5 +3,10 @@
     "query": "Raspberry Pi 5 running AI",
     "subject": "Researchers developed HandyMem, an on-device conversational memory system that skips LLM calls on its write path to save battery.",
     "at": "2026-12-25T05:18:37+00:00"
+  },
+  "c320a21070cd5407": {
+    "query": "Blue Origin rocket launch",
+    "subject": "Amazon Leo has ~431 satellites in space compared to SpaceX Starlink's 11,000+ active satellites.",
+    "at": "2026-12-26T06:05:51+00:00"
   }
 }

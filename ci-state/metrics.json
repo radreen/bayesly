@@ -1,374 +1,5 @@
 {
   "days": {
-    "2026-11-26": {
-      "at": "2026-11-26T06:02:17+00:00",
-      "followers": {
-        "threads": 0,
-        "instagram": 4
-      },
-      "posts": {
-        "threads:18036506963910245": {
-          "views": 3,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18040041308852586": {
-          "views": 31,
-          "likes": 1,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18087914336754690": {
-          "views": 75,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18162645337509076": {
-          "views": 100,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:17968096791243567": {
-          "views": 52,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18118876808147840": {
-          "views": 25,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18158912314522862": {
-          "views": 21,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18079518254727271": {
-          "views": 46,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18115437470141437": {
-          "views": 42,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18109438694529880": {
-          "views": 15,
-          "likes": 0,
-          "replies": 1,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18387816910229808": {
-          "views": 41,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:17992177695085130": {
-          "views": 2,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18045751448839120": {
-          "views": 43,
-          "likes": 1,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:17917615041557939": {
-          "views": 4,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18647005510057775": {
-          "views": 40,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18140222368633791": {
-          "views": 130,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:17914230360591740": {
-          "views": 0,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18117551018019490": {
-          "views": 7,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:17993673345080467": {
-          "views": 37,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18117468389120504": {
-          "views": 27,
-          "likes": 1,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18131622925882412": {
-          "views": 44,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18158161498520662": {
-          "views": 22,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18130085123483950": {
-          "views": 72,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18144141163618362": {
-          "views": 29,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:17913886086307134": {
-          "views": 41,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18139830592640457": {
-          "views": 60,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18110330105285691": {
-          "views": 26,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18134378809780319": {
-          "views": 19,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18118685858125292": {
-          "views": 4,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "threads:18153227053479987": {
-          "views": 7,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        },
-        "instagram:18122006513042154": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18136728325738773": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18129672091968897": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17918262480490574": {
-          "likes": 1,
-          "replies": 0
-        },
-        "instagram:18116212835165202": {
-          "likes": 1,
-          "replies": 0
-        },
-        "instagram:18214218568367307": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17996707440062380": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18095067065206722": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18142135954727267": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18202928845388090": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18121859066584718": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17941992303408075": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17930672991435381": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17920667517259671": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17956648383302951": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18148785778601735": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17976990207180284": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18391483351300012": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18143685673725180": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18120933610812828": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18291500470289362": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18059567222811214": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18146605102615277": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18187264588420864": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18112301405190123": {
-          "likes": 2,
-          "replies": 0
-        },
-        "instagram:18138687598644984": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18178602148456037": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:18166699555446117": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17959340631258070": {
-          "likes": 0,
-          "replies": 0
-        },
-        "instagram:17972069301198241": {
-          "likes": 0,
-          "replies": 0
-        }
-      }
-    },
     "2026-11-27": {
       "at": "2026-11-27T06:01:46+00:00",
       "followers": {
@@ -23245,7 +22876,912 @@
           "replies": 0
         }
       }
+    },
+    "2026-12-26": {
+      "at": "2026-12-26T06:01:54+00:00",
+      "followers": {
+        "threads": 2,
+        "instagram": 4
+      },
+      "posts": {
+        "threads:17928370257225194": {
+          "views": 40,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18075788420571578": {
+          "views": 44,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17965248666266200": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17888536890528148": {
+          "views": 14,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17912045289600073": {
+          "views": 8,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18445650103180965": {
+          "views": 132,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18104564768558372": {
+          "views": 38,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17885254917554185": {
+          "views": 6,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18138734995690034": {
+          "views": 19,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18008468895041949": {
+          "views": 32,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18174441604465493": {
+          "views": 14,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18121144991167435": {
+          "views": 29,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18066601949539949": {
+          "views": 66,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18074009429795265": {
+          "views": 25,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17921284482471270": {
+          "views": 25,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18036413237882750": {
+          "views": 19,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18041468771857714": {
+          "views": 32,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17884977273553605": {
+          "views": 39,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18126395870083151": {
+          "views": 28,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18131323415313196": {
+          "views": 9,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18180358627457849": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18152930962583366": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18138972137501520": {
+          "views": 16,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18662666767001897": {
+          "views": 16,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17928130158224640": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18158806834546844": {
+          "views": 10,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18091233287565150": {
+          "views": 15,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18020780444978014": {
+          "views": 4,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18144816709535094": {
+          "views": 4,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18124983232766913": {
+          "views": 12,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17971868043207701": {
+          "views": 7,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18142983850711227": {
+          "views": 29,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17998688591849549": {
+          "views": 19,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18078425636603014": {
+          "views": 61,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18665244322039541": {
+          "views": 49,
+          "likes": 0,
+          "replies": 3,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18132029773922335": {
+          "views": 47,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18245200498328643": {
+          "views": 14,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18125665247060097": {
+          "views": 3,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18106104536536748": {
+          "views": 48,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17961633909296279": {
+          "views": 55,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17899334973617382": {
+          "views": 14,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18078484229771137": {
+          "views": 19,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18140116726745169": {
+          "views": 152,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18150737941600617": {
+          "views": 23,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18022041980981739": {
+          "views": 15,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18111184166343799": {
+          "views": 51,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18206488993378806": {
+          "views": 14,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18117752315272732": {
+          "views": 18,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18124417403083844": {
+          "views": 6,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18119113010618134": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17982299058159103": {
+          "views": 5,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18254771230313923": {
+          "views": 10,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18164920918459780": {
+          "views": 9,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18120720248143094": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17980474296169276": {
+          "views": 18,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18115252217186583": {
+          "views": 10,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17880804969584160": {
+          "views": 0,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18392052649235258": {
+          "views": 17,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18085067423741112": {
+          "views": 16,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18105439178381599": {
+          "views": 19,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18126468950602829": {
+          "views": 4,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18131157715855296": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18134057500876080": {
+          "views": 18,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18157870717554456": {
+          "views": 17,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18256474705310115": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18081159650754176": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18117571742073749": {
+          "views": 13,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18122744779965826": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17903334417614760": {
+          "views": 14,
+          "likes": 0,
+          "replies": 3,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18134198734895541": {
+          "views": 5,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18431187658158045": {
+          "views": 7,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18077769698602612": {
+          "views": 6,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18118801229026635": {
+          "views": 10,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17979068274179413": {
+          "views": 9,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18101079638650632": {
+          "views": 25,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18667035682044055": {
+          "views": 8,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18102081236691229": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18124054265077749": {
+          "views": 37,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18034977578687972": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18114785003179858": {
+          "views": 39,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18124249768964792": {
+          "views": 12,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18134541208881965": {
+          "views": 12,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18107800667049718": {
+          "views": 9,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18465732505192832": {
+          "views": 13,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18132871904479812": {
+          "views": 23,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18215258815318720": {
+          "views": 11,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18144782269620141": {
+          "views": 5,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18075347078788786": {
+          "views": 17,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18107424500646432": {
+          "views": 3,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18083715944416296": {
+          "views": 38,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18118222865617674": {
+          "views": 10,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18034532045863316": {
+          "views": 13,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18125454427980005": {
+          "views": 66,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18118889005859970": {
+          "views": 18,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17961533157270692": {
+          "views": 88,
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17916803163578263": {
+          "views": 16,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18032631437698643": {
+          "views": 19,
+          "likes": 0,
+          "replies": 3,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18148486174525400": {
+          "views": 15,
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18105044507551694": {
+          "views": 30,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18118980872617870": {
+          "views": 16,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18019527029977790": {
+          "views": 35,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18140492227798487": {
+          "views": 21,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:17919797106491326": {
+          "views": 68,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18153972190529358": {
+          "views": 9,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18506757931101390": {
+          "views": 14,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18137760448768938": {
+          "views": 45,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "threads:18100983761139112": {
+          "views": 23,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        },
+        "instagram:18092509607736595": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18115146296217558": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:17997728493096430": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18364730389219123": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18196890031410215": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18117761297169534": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18125137024758320": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18061011953807175": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:18151065352578285": {
+          "likes": 0,
+          "replies": 0
+        },
+        "instagram:17961049797316957": {
+          "likes": 0,
+          "replies": 0
+        }
+      }
     }
   },
-  "summary_sent": "2026-12-25"
+  "summary_sent": "2026-12-26"
 }

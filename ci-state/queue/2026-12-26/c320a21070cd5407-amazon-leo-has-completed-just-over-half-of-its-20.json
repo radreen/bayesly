@@ -1,0 +1,107 @@
+{
+  "id": "c320a21070cd5407",
+  "status": "pending_review",
+  "created_at": "2026-12-26T06:05:15+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
+    "title": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
+    "published": "2026-12-26T05:55:01+00:00",
+    "text": "Rafe Rosner-Uddin / Financial Times : Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites — Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin — Amazon is losing more ground …"
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Amazon Leo has ~431 satellites in space compared to SpaceX Starlink's 11,000+ active satellites.",
+    "threads_post": "Amazon has about 431 satellites in space right now. SpaceX Starlink has over 11,000.\n\nAmazon Leo has completed just over half of its 20 planned launches for 2026. The cloud giant is losing ground as it remains heavily dependent on Jeff Bezos's rocket company, Blue Origin.\n\nCan Amazon ever close the satellite gap with SpaceX?",
+    "x_post": "Amazon has ~431 satellites in space. SpaceX Starlink has over 11,000.\n\nAmazon Leo has completed just over half of its 20 planned 2026 launches, leaving it heavily dependent on Jeff Bezos's Blue Origin.\n\nCan Amazon ever catch SpaceX?",
+    "instagram_caption": "Amazon has about 431 satellites in space right now. SpaceX Starlink has more than 11,000 active satellites in orbit.\n\nAccording to the Financial Times, Amazon Leo has completed just over half of its 20 planned launches for 2026. Amazon is losing ground to SpaceX while remaining heavily dependent on founder Jeff Bezos's rocket venture, Blue Origin.\n\nCan Amazon catch SpaceX in satellite internet?\n\n#tech #amazon #spacex #starlink #satellites",
+    "question": "Can Amazon ever close the satellite internet gap with SpaceX?",
+    "topic_tag": "Amazon",
+    "footage_query": "Blue Origin rocket launch",
+    "broll_query": "satellite orbiting earth",
+    "facts": [
+      "Amazon has ~431 satellites in space versus SpaceX Starlink's 11K+ active satellites.",
+      "Amazon Leo completed just over half of its 20 planned 2026 launches.",
+      "Amazon remains heavily dependent on Jeff Bezos's Blue Origin."
+    ],
+    "slides": [
+      {
+        "title": "Amazon vs SpaceX in orbit",
+        "text": "Amazon has ~431 satellites in space right now. SpaceX Starlink has over 11,000 active satellites."
+      },
+      {
+        "title": "2026 launch delay",
+        "text": "Amazon Leo has completed just over half of its 20 planned launches for 2026, losing ground to SpaceX."
+      },
+      {
+        "title": "Relying on Blue Origin",
+        "text": "Amazon remains heavily dependent on founder Jeff Bezos's rocket company, Blue Origin, to reach orbit."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides exact counts (~431 vs 11K+), 2026 targets, and Blue Origin dependency.",
+    "facts_used": [
+      "Amazon Leo has completed just over half of its 20 planned launches for 2026",
+      "~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites",
+      "remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin",
+      "Amazon is losing more ground"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All satellite counts and launch stats match the FT report cited in the source text.",
+    "card": {
+      "category": "Infra",
+      "headline": "Amazon has ~431 satellites in space vs Starlink's 11K+",
+      "highlight": "~431 satellites in space",
+      "number": {
+        "value": "~431",
+        "caption": "Amazon Leo satellites currently in space",
+        "footnote": "Financial Times report"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/c320a21070cd5407-amazon-leo-has-completed-just-over-half-of-its-20-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 86 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}
