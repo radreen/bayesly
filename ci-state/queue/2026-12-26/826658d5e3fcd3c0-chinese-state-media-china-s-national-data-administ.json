@@ -1,0 +1,102 @@
+{
+  "id": "826658d5e3fcd3c0",
+  "status": "published",
+  "created_at": "2026-12-26T06:17:20+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+    "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+    "published": "2026-12-26T06:05:00+00:00",
+    "text": "Bloomberg : Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference …"
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "China is fast-tracking new rules to support the use of legally obtained data for AI training.",
+    "threads_post": "China is fast-tracking new rules to get more data into AI models. The country's National Data Administration wants to speed up the rollout of guidelines for using legally obtained data. This move targets both AI training and inference. \n\nWill clearer data rules help China's AI catch up, or will legal limits slow it down?",
+    "x_post": "China is fast-tracking rules to help AI models train on legally obtained data. \n\nThe National Data Administration plans to speed up guidelines for training and inference.\n\nWill this speed up AI or add red tape?",
+    "instagram_caption": "China is fast-tracking new rules to help AI models train on legally obtained data. The country's National Data Administration says it plans to accelerate the introduction of these guidelines. \n\nThe rules will cover both AI training and inference.\n\nWill clear rules help AI companies move faster, or will they create more hurdles?\n\n#china #ai #policy #bigdata #artificialintelligence",
+    "question": "Will clear data rules help AI companies move faster, or create more hurdles?",
+    "topic_tag": "China AI Policy",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "China plans to fast-track rules for AI training data.",
+      "The National Data Administration is leading the acceleration.",
+      "The new rules cover both AI training and inference."
+    ],
+    "slides": [
+      {
+        "title": "China fast-tracks AI data rules",
+        "text": "The National Data Administration is speeding up guidelines for using legally obtained data in AI models."
+      },
+      {
+        "title": "Training and inference",
+        "text": "The new rules support training and inference."
+      },
+      {
+        "title": "A push for legal clarity",
+        "text": "China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source explicitly states the plans from the National Data Administration.",
+    "facts_used": [
+      "National Data Administration plans to fast-track rules supporting the use of legally obtained data",
+      "China plans to accelerate the introduction of rules",
+      "supporting the use of legally obtained data for artificial intelligence training and inference"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The story is based on Bloomberg's reporting of CCTV/state media claims.",
+    "card": {
+      "category": "Policy",
+      "headline": "China is fast-tracking rules for legally obtained AI training data",
+      "highlight": "legally obtained AI",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/826658d5e3fcd3c0-chinese-state-media-china-s-national-data-administ-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 77 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
