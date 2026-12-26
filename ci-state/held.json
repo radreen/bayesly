@@ -2763,5 +2763,19 @@
     ],
     "held_at": "2026-12-25T21:18:33+00:00",
     "message_id": 926
+  },
+  "4f31a417f18d9144": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: AI agents just built working clones",
+      "lint: Fact-check: not in the source: Would you trust software cloned by an AI agent?",
+      "lint: Fact-check: not in the source: Claude Sonnet 5.5 took first place",
+      "lint: Fact-check: not in the source: Would you trust software cloned by AI?",
+      "lint: Fact-check: not in the source: AI agents built working clones",
+      "image: card.number '69%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-26T08:18:49+00:00",
+    "message_id": 934
   }
 }

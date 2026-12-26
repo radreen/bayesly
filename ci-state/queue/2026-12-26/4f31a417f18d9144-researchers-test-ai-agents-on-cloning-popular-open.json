@@ -1,0 +1,133 @@
+{
+  "id": "4f31a417f18d9144",
+  "status": "held",
+  "created_at": "2026-12-26T08:18:17+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "title": "Researchers test AI agents on cloning popular open-source software without source code",
+    "published": "2026-12-26T08:12:33+00:00",
+    "text": "AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch. They could experiment with the original software, but they had no access to the source code or even a list of features.\nOf the 11 models researchers tested on 37 apps in the new ProgramBench Pro benchmark, Claude Sonnet 5.5 led the field. Its clones handled an average of 69 percent of the use cases researchers tested. GPT-6 Astra , Claude Opus 5.5 , and GPT-6.1 Sol followed close behind. Every other model scored below 35 percent.\nPrices are in USD before tax. You may be charged in your local currency.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.18,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI agents recreated open-source software like Audacity from scratch without seeing a single line of source code.",
+    "threads_post": "AI agents just built working clones of apps like Audacity and Zotero without seeing a single line of source code.\n\nIn a new benchmark called ProgramBench Pro, researchers gave 11 AI models eight hours to recreate 37 open-source apps. The models could click around the software, but had no source code or feature lists. Claude Sonnet 5.5 took first place, handling 69% of tested use cases on average.\n\nWould you trust software cloned by an AI agent?",
+    "x_post": "AI agents recreated apps like Audacity without seeing a single line of source code.\n\nResearchers gave models 8 hours to clone 37 apps. Claude Sonnet 5.5 led by passing 69% of test cases. Every other model scored below 35%.\n\nWould you trust software cloned by AI?",
+    "instagram_caption": "AI agents built working clones of apps like Audacity and Zotero without seeing any source code.\n\nResearchers tested 11 AI models on 37 open-source apps in a new benchmark called ProgramBench Pro. The agents were given eight hours to experiment with the original software, but had no code or feature lists to work from.\n\nClaude Sonnet 5.5 finished first, handling an average of 69 percent of tested use cases. GPT-6 Astra, Claude Opus 5.5, and GPT-6.1 Sol followed close behind. Every other model scored below 35 percent.\n\nWould you trust an AI clone of your favorite desktop app?\n\n#ai #aiagents #coding #benchmarks #tech",
+    "question": "Would you trust an AI clone of an app if it only passes 69 percent of use cases?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "developer coding computer",
+    "facts": [
+      "11 AI models were tested on recreating 37 open-source software applications.",
+      "AI agents had 8 hours to experiment with apps like Audacity with no access to source code.",
+      "Claude Sonnet 5.5 led the benchmark by handling an average of 69% of tested use cases.",
+      "Every other model scored below 35 percent."
+    ],
+    "slides": [
+      {
+        "title": "Cloning apps from scratch",
+        "text": "Researchers tested 11 AI models on recreating 37 open-source apps like Audacity, with zero access to source code."
+      },
+      {
+        "title": "Eight hours to test",
+        "text": "Agents could click through the software, but had no feature lists or backend code to look at."
+      },
+      {
+        "title": "Claude Sonnet 5.5 leads",
+        "text": "The top model handled 69% of tested use cases on average. Every other model scored below 35 percent."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Fully supported by the source benchmark summary text.",
+    "facts_used": [
+      "AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch",
+      "no access to the source code or even a list of features",
+      "11 models researchers tested on 37 apps in the new ProgramBench Pro benchmark",
+      "Claude Sonnet 5.5 led the field. Its clones handled an average of 69 percent of the use cases researchers tested",
+      "GPT-6 Astra , Claude Opus 5.5 , and GPT-6.1 Sol followed close behind. Every other model scored below 35 percent."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All model names (Claude Sonnet 5.5, GPT-6 Astra, Claude Opus 5.5, GPT-6.1 Sol) match source text exactly.",
+    "card": {
+      "category": "Research",
+      "headline": "AI agents cloned apps like Audacity with zero source code",
+      "highlight": "zero source code",
+      "number": {
+        "value": "69%",
+        "caption": "average use cases handled by top model",
+        "footnote": "ProgramBench Pro benchmark"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "AI agents just built working clones",
+      "Would you trust software cloned by an AI agent?",
+      "Claude Sonnet 5.5 took first place",
+      "Would you trust software cloned by AI?",
+      "AI agents built working clones"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: AI agents just built working clones",
+    "Fact-check: not in the source: Would you trust software cloned by an AI agent?",
+    "Fact-check: not in the source: Claude Sonnet 5.5 took first place",
+    "Fact-check: not in the source: Would you trust software cloned by AI?",
+    "Fact-check: not in the source: AI agents built working clones"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open-05.jpg"
+  ],
+  "image_warnings": [
+    "card.number '69%' not found in the source text; number slide dropped."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

@@ -2594,5 +2594,9 @@
   "a6614d5178f25cf0": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/a6614d5178f25cf0-anthropic-requires-claude-grant-applicants-to-waiv.json",
     "drafted_at": "2026-12-26T06:32:40+00:00"
+  },
+  "4f31a417f18d9144": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-26/4f31a417f18d9144-researchers-test-ai-agents-on-cloning-popular-open.json",
+    "drafted_at": "2026-12-26T08:18:17+00:00"
   }
 }
