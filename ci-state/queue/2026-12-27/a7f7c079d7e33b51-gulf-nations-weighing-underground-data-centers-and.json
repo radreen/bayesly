@@ -1,0 +1,105 @@
+{
+  "id": "a7f7c079d7e33b51",
+  "status": "held",
+  "created_at": "2026-12-27T14:03:46+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share",
+    "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+    "published": "2026-12-27T13:00:13+00:00",
+    "text": "Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech."
+  },
+  "score": 0.77,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Gulf nations are considering underground data centers and anti-drone tech after Iranian strikes, while facing tighter U.S. chip controls.",
+    "threads_post": "Gulf nations are considering underground data centers to protect their AI ambitions from military strikes.\n\nFollowing Iranian strikes, the UAE and neighboring countries are weighing underground facilities and anti-drone tech to defend emerging AI infrastructure. At the same time, tighter U.S. chip controls threaten to restrict their access to key technology.\n\nWill stricter U.S. chip controls slow down AI development in the Gulf?",
+    "x_post": "Gulf nations are looking at underground data centers after Iranian strikes.\n\nThe UAE is weighing underground builds and anti-drone tech to protect AI hubs, just as tighter U.S. chip controls threaten access.\n\nWill U.S. chip controls stop regional AI growth?",
+    "instagram_caption": "Gulf nations are considering underground data centers and anti-drone tech to protect their AI infrastructure after recent Iranian strikes.\n\nThe war is forcing countries like the United Arab Emirates to defend their emerging AI hardware hubs. But physical defense is only half the battle—newly tightened U.S. chip controls now threaten their AI ambitions.\n\nShould the U.S. restrict AI chip access to foreign allies?\n\n#ai #chips #datacenter #techpolicy",
+    "question": "Should the U.S. restrict AI chip access to foreign allies?",
+    "topic_tag": "AI Policy",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Gulf nations are weighing underground data centers following Iranian strikes.",
+      "The UAE is considering anti-drone technology to protect emerging AI infrastructure.",
+      "Tighter U.S. chip controls are threatening access to key technology in the region."
+    ],
+    "slides": [
+      {
+        "title": "Underground AI Data Centers",
+        "text": "Gulf nations are weighing underground facilities to protect AI infrastructure after Iranian strikes."
+      },
+      {
+        "title": "Defending Hardware Hubs",
+        "text": "The UAE and others are considering anti-drone technology to defend emerging AI sites during ongoing conflict."
+      },
+      {
+        "title": "New U.S. Export Restrictions",
+        "text": "Tighter U.S. chip controls now threaten their AI ambitions across the region."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Source snippet contains main facts, but specific policy details are brief.",
+    "facts_used": [
+      "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes",
+      "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure",
+      "now face tighter US chip controls, threatening their AI ambitions"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a short NYT blurb; check full NYT report for specific export control rules or chip models if expanding.",
+    "card": {
+      "category": "Policy",
+      "headline": "Gulf Nations Weigh Underground Data Centers Amid U.S. Chip Controls",
+      "highlight": "Underground Data Centers",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Instagram caption claims newly tightened U.S. chip controls 'now threaten their AI ambitions' specifically, whereas the source text states tighter U.S. chip controls threaten their AI ambitions genera"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption claims newly tightened U.S. chip controls 'now threaten their AI ambitions' specifically, whereas the source text states tighter U.S. chip controls threaten their AI ambitions genera"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

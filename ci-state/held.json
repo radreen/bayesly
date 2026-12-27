@@ -2822,5 +2822,23 @@
     ],
     "held_at": "2026-12-27T13:03:44+00:00",
     "message_id": 955
+  },
+  "weekly-2026-w52": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/weekly-2026-w52-ai-this-week-in-5-facts-2026-w52.json",
+    "reasons": [
+      "weekly recap: new format, the owner approves it"
+    ],
+    "held_at": "2026-12-27T14:04:21+00:00",
+    "message_id": 957
+  },
+  "a7f7c079d7e33b51": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/a7f7c079d7e33b51-gulf-nations-weighing-underground-data-centers-and.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claims newly tightened U.S. chip controls 'now threaten their AI ambitions' specifically, whereas the source text states tighter U.S. chip controls threaten their AI ambitions genera"
+    ],
+    "held_at": "2026-12-27T14:04:22+00:00",
+    "message_id": 958
   }
 }
