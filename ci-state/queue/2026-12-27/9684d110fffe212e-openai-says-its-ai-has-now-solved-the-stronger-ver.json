@@ -1,0 +1,132 @@
+{
+  "id": "9684d110fffe212e",
+  "status": "held",
+  "created_at": "2026-12-27T13:03:07+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+    "published": "2026-12-27T10:45:24+00:00",
+    "text": "OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of mathematics' seven Millennium Prize Problems. The company published its latest results on GitHub just days after proposing a proof of the weaker form on December 19 . Both proposed proofs still need to be independently reviewed and verified .\nFor Abhishek Saha, a math professor in London , OpenAI's progress is \"the clearest sign yet of something RSI-like going on internally.\" He's referring to recursive self-improvement, the idea that an AI can keep improving itself .\nSaha finds the breakthroughs \"incredible from a mathematical perspective.\" What's \"truly astonishing,\" he says, is how quickly they're coming. It took OpenAI just six days to go from the weaker proof to the stronger one. Along the way, the model developed two new mathematical theories, one of which alone spans four lengthy companion papers. Written out in full, each theory could fill one or more hefty books, Saha estimates. The model appears to have done it all in a matter of weeks. Ad Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "OpenAI says its AI solved the stronger version of a Millennium Prize Problem in just six days.",
+    "threads_post": "OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of math's seven Millennium Prize Problems. Posted on GitHub six days after a weaker proof. OpenAI claims the model also created two new math theories, one spanning four companion papers. London math professor Abhishek Saha called the pace incredible. Both proofs still need independent verification.\n\nDo you think AI proofs will pass human peer review?",
+    "x_post": "OpenAI says its AI solved the stronger version of a Millennium Prize Problem.\n\nIt took just six days after proposing the weaker proof on Dec 19. Both proposed proofs are on GitHub awaiting independent review.\n\nWill AI soon outpace human mathematicians?",
+    "instagram_caption": "OpenAI claims its AI solved the stronger version of the Birch and Swinnerton-Dyer conjecture, one of mathematics' seven Millennium Prize Problems.\n\nHere is what the company published:\n• It took six days to go from the weaker proof on Dec 19 to the stronger one.\n• OpenAI says the model developed two new math theories along the way.\n• London math professor Abhishek Saha called it the clearest sign yet of recursive self-improvement.\n• Both proposed proofs are on GitHub awaiting independent verification.\n\nDo you trust AI to write complex math proofs?\n\n#ai #openai #mathematics #tech #research",
+    "question": "Do you trust AI to write complex math proofs?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "chalkboard math equations",
+    "facts": [
+      "OpenAI says AI proved the stronger Birch and Swinnerton-Dyer conjecture.",
+      "The model moved from weaker to stronger proof in just six days.",
+      "The AI developed two new math theories spanning multiple papers.",
+      "Both proposed proofs are on GitHub awaiting independent verification."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI Claims Math Breakthrough",
+        "text": "OpenAI says its AI solved the stronger form of the Birch and Swinnerton-Dyer conjecture, a famous Millennium Prize Problem."
+      },
+      {
+        "title": "Six Days Between Proofs",
+        "text": "The model progressed from proposing the weaker proof on Dec 19 to the stronger version just six days later."
+      },
+      {
+        "title": "New Theories Created",
+        "text": "OpenAI says the model developed two new math theories, one spanning four lengthy companion papers."
+      },
+      {
+        "title": "Human Verification Next",
+        "text": "A London math professor called it a sign of recursive self-improvement. Both proofs are on GitHub awaiting independent review."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear source details with explicit quotes, dates, and vendor claims.",
+    "facts_used": [
+      "OpenAI says its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture",
+      "one of mathematics' seven Millennium Prize Problems",
+      "published its latest results on GitHub just days after proposing a proof of the weaker form on December 19",
+      "Both proposed proofs still need to be independently reviewed and verified",
+      "took OpenAI just six days to go from the weaker proof to the stronger one",
+      "model developed two new mathematical theories, one of which alone spans four lengthy companion papers",
+      "Abhishek Saha ... progress is the clearest sign yet of something RSI-like going on internally"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that both proofs are claims by OpenAI posted to GitHub and still await independent human verification. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Research",
+      "headline": "OpenAI says AI proved stronger Millennium Prize math conjecture",
+      "highlight": "Millennium Prize math conjecture",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The model moved from weaker to stronger proof in just six days (Source states it took six days to go from the weaker proof to the stronger one, but does not explicitly state the model moved/progressed"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: The model moved from weaker to stronger proof in just six days (Source states it took six days to go from the weaker proof to the stronger one, but does not explicitly state the model moved/progressed"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}

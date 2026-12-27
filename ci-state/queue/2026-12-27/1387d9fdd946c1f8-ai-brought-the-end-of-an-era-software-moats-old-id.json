@@ -1,6 +1,6 @@
 {
   "id": "1387d9fdd946c1f8",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-27T07:49:16+00:00",
   "model": "gemini-3-flash-preview",
   "source": {
@@ -120,5 +120,7 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/1387d9fdd946c1f8-ai-brought-the-end-of-an-era-software-moats-old-id.page.jpg",
+  "video_skipped": "no live footage"
 }

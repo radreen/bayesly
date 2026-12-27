@@ -2813,5 +2813,14 @@
     ],
     "held_at": "2026-12-27T07:21:39+00:00",
     "message_id": 952
+  },
+  "9684d110fffe212e": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/9684d110fffe212e-openai-says-its-ai-has-now-solved-the-stronger-ver.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: The model moved from weaker to stronger proof in just six days (Source states it took six days to go from the weaker proof to the stronger one, but does not explicitly state the model moved/progressed"
+    ],
+    "held_at": "2026-12-27T13:03:44+00:00",
+    "message_id": 955
   }
 }
