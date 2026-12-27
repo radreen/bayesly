@@ -1,0 +1,106 @@
+{
+  "id": "581a492b1c0d3bd4",
+  "status": "published",
+  "created_at": "2026-12-27T06:33:27+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+    "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+    "published": "2026-12-27T06:30:45+00:00",
+    "text": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan — Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China …"
+  },
+  "score": 0.86,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Hackers used AI tools to attack over 50 Chinese payment institutions.",
+    "threads_post": "Hackers used AI tools to attack over 50 third-party payment institutions in China. The attacks targeted settlement accounts. One company alone reportedly lost several million yuan in the breach.",
+    "x_post": "Hackers used AI tools to hit over 50 Chinese payment institutions.\n\nThe attack targeted settlement accounts, with one firm losing several million yuan.",
+    "instagram_caption": "Hackers used AI tools to attack over 50 third-party payment institutions in China. The attacks targeted settlement accounts. According to Caixin, one company alone lost several million yuan.\n\n#cybersecurity #ai #fintech #hacking #china",
+    "question": "Is AI making cyberattacks too cheap to stop?",
+    "topic_tag": "Cybersecurity",
+    "footage_query": "",
+    "broll_query": "hacker typing code",
+    "facts": [
+      "AI tools were used to attack 50+ Chinese third-party payment institutions.",
+      "One company lost several million yuan in the settlement account breach.",
+      "The hackers specifically targeted settlement accounts across multiple firms."
+    ],
+    "slides": [
+      {
+        "title": "AI tools attack 50+ payment firms",
+        "text": "Hackers used AI to target settlement accounts at dozens of Chinese third-party institutions."
+      },
+      {
+        "title": "Millions of yuan stolen",
+        "text": "One firm reportedly lost several million yuan in the attack, according to Caixin."
+      },
+      {
+        "title": "Settlement accounts targeted",
+        "text": "The hackers focused on settlement accounts linked to more than 50 institutions."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides clear numbers for the companies hit and the financial loss.",
+    "facts_used": [
+      "hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions",
+      "one company losing several million yuan"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The date in the source is 2026-12-27, so the 'Christmas Eve' context in the URL is relevant but the post sticks to the specific facts provided in the snippet.",
+    "card": {
+      "category": "Safety",
+      "headline": "Hackers use AI to attack 50+ payment firms",
+      "highlight": "50+ payment firms",
+      "number": {
+        "value": "50+",
+        "caption": "Third-party payment institutions attacked in China",
+        "footnote": "Caixin via Bloomberg"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/581a492b1c0d3bd4-caixin-hackers-used-ai-tools-to-attack-settlement-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 79 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
