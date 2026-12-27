@@ -2840,5 +2840,14 @@
     ],
     "held_at": "2026-12-27T14:04:22+00:00",
     "message_id": 958
+  },
+  "0f101249020fb28f": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/0f101249020fb28f-ai-models-think-gpt-6-2-astra-is-hilarious-humans.json",
+    "reasons": [
+      "image: card.number '74%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-27T15:19:02+00:00",
+    "message_id": 960
   }
 }
