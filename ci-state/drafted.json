@@ -2670,5 +2670,13 @@
   "22f3acf175fb44c9": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g.json",
     "drafted_at": "2026-12-27T19:03:01+00:00"
+  },
+  "ee7dbe58634772cf": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-27T19:46:43+00:00"
+  },
+  "1048b4170192570a": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/1048b4170192570a-asia-pacific-ends-2026-on-high-cyber-alert.json",
+    "drafted_at": "2026-12-27T19:47:25+00:00"
   }
 }

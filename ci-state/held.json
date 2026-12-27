@@ -2849,5 +2849,14 @@
     ],
     "held_at": "2026-12-27T15:19:02+00:00",
     "message_id": 960
+  },
+  "1048b4170192570a": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/1048b4170192570a-asia-pacific-ends-2026-on-high-cyber-alert.json",
+    "reasons": [
+      "image: Some text was too long to fit a slide even after shrinking. Shorten it."
+    ],
+    "held_at": "2026-12-27T19:48:02+00:00",
+    "message_id": 964
   }
 }
