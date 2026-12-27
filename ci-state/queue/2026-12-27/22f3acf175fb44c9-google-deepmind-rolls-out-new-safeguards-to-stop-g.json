@@ -1,0 +1,130 @@
+{
+  "id": "22f3acf175fb44c9",
+  "status": "published",
+  "created_at": "2026-12-27T19:03:01+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+    "published": "2026-12-27T18:35:03+00:00",
+    "text": "Google Deepmind is restricting the use of Gemini to break encryption. The company has begun rolling out safeguards for its latest models, Carbon and Neon, and plans to update its usage policy accordingly.\nSome common encryption methods are \"not as secure as previously thought\" against attackers using AI or quantum computers, according to Google Deepmind . The risk is rising particularly quickly as attackers bring AI to cryptanalysis, the practice of trying to break encryption, the company says. The safeguards are designed to prevent people from using Gemini to break widely used cryptographic schemes or undermine the mathematical assumptions those schemes rely on.\nDevelopers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs, as well as to help with the transition to quantum-resistant cryptography, Google DeepMind says. The company expects the safeguards to affect only \"a limited number of very specific requests,\" though it acknowledges that Gemini may \"occasionally\" turn down legitimate ones. Ad\nUS agencies including the NSA and CISA have already urged a faster transition to quantum-resistant encryption, likely prompted in part by findings from Anthropic and OpenAI. Back in December, the two companies issued a joint statement announcing stricter safeguards for cryptanalysis . Ad\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.06,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google DeepMind is rolling out safeguards to stop Gemini from being used to break encryption.",
+    "threads_post": "Google DeepMind is locking down Gemini so it can't be used to break encryption.\n\nThe new safeguards apply to its Carbon and Neon models. DeepMind says AI and quantum tech are making common encryption methods not as secure as previously thought. The rules block prompts aimed at cracking common encryption or undermining math assumptions.\n\nDefensive research, teaching, and quantum-resistant math are still allowed.\n\nShould AI block code that cracks encryption, or does it hurt security research?",
+    "x_post": "Google DeepMind is locking down Gemini so it can't be used to break encryption.\n\nNew safeguards on its Carbon and Neon models block AI-driven cryptanalysis. Defensive work and teaching are still allowed.\n\nShould AI block code that cracks encryption?",
+    "instagram_caption": "Google DeepMind is locking down Gemini so it can't be used to break encryption.\n\nThe company is rolling out new safeguards for its Carbon and Neon models. Google DeepMind warned that common encryption methods are not as secure as previously thought against AI and quantum computing attacks.\n\nThe restriction targets cryptanalysis—using AI to crack encryption schemes or undermine their math foundations. Google DeepMind says the rule will only block a limited number of specific requests, but valid security work, teaching, and quantum-resistant math proofs are still allowed.\n\nThis follows similar moves by Anthropic and OpenAI, while US agencies like the NSA urge a faster shift to quantum-resistant security.\n\nShould AI models block code that breaks encryption, or does it hurt security research?\n\n#ai #cybersecurity #google #cryptography #tech",
+    "question": "Should AI models block code that breaks encryption, or does it hurt security research?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "cybersecurity code screen",
+    "facts": [
+      "Google DeepMind is adding safeguards to stop Gemini from breaking encryption.",
+      "The restriction applies to Google's latest models, Carbon and Neon.",
+      "DeepMind says common encryption methods are not as secure as previously thought against AI and quantum attacks.",
+      "Defensive security work, teaching, and mathematical proofs are still allowed."
+    ],
+    "slides": [
+      {
+        "title": "Google blocks Gemini encryption cracking",
+        "text": "Google DeepMind is adding safeguards to stop people from using Gemini models to break encryption."
+      },
+      {
+        "title": "AI targets encryption",
+        "text": "DeepMind says common encryption methods are not as secure as previously thought against AI and quantum attacks."
+      },
+      {
+        "title": "Carbon and Neon models updated",
+        "text": "The rules apply to Carbon and Neon, targeting requests that undermine cryptographic math."
+      },
+      {
+        "title": "Defensive work still allowed",
+        "text": "Researchers can still use Gemini for teaching, math proofs, and defensive security work."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides clear facts, model names, and context direct from DeepMind.",
+    "facts_used": [
+      "Google DeepMind is restricting the use of Gemini to break encryption.",
+      "The company has begun rolling out safeguards for its latest models, Carbon and Neon",
+      "Some common encryption methods are 'not as secure as previously thought' against attackers using AI or quantum computers",
+      "Developers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs",
+      "US agencies including the NSA and CISA have already urged a faster transition to quantum-resistant encryption",
+      "Back in December, the two companies [Anthropic and OpenAI] issued a joint statement announcing stricter safeguards for cryptanalysis"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Safety",
+      "headline": "Google DeepMind restricts Gemini from breaking encryption",
+      "highlight": "restricts Gemini from breaking",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/22f3acf175fb44c9-google-deepmind-rolls-out-new-safeguards-to-stop-g-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}

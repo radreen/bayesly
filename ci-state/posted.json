@@ -8466,5 +8466,36 @@
       "attempts": 1,
       "at": "2026-12-27T14:35:54+00:00"
     }
+  },
+  "22f3acf175fb44c9": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "18053474600827187",
+      "url": "https://www.threads.com/@bayesly.ai/post/DhdorldGds1",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-27T19:04:52+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": false,
+      "skipped": "daily cap 4",
+      "attempts": 3,
+      "at": "2026-12-27T19:04:52+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2137263466461171859",
+      "url": "https://x.com/bayesly_ai/status/2137263466461171859",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2026-12-27T19:04:53+00:00"
+    }
   }
 }
