@@ -1,0 +1,112 @@
+{
+  "id": "cd99c02870ef8c67",
+  "status": "pending_review",
+  "created_at": "2026-12-27T07:21:09+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share",
+    "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+    "published": "2026-12-27T07:01:41+00:00",
+    "text": "Dylan Freedman / New York Times : A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release — Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents."
+  },
+  "score": 1.28,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI models hit 100% on the ARC-AGI-3 reasoning benchmark",
+    "threads_post": "AI models have reached a 100% score on the ARC-AGI-3 benchmark.\n\nGPT-6 Astra is the model that achieved a 100% score. When the test launched in March, the high score was just 0.5%. Researcher François Chollet designed these puzzle games to test the problem-solving skills of AI agents.\n\nIs a 100% score proof of reasoning, or just better training?",
+    "x_post": "AI models just hit a 100% score on the ARC-AGI-3 puzzle benchmark.\n\nIn March, the high score was only 0.5%. GPT-6 Astra achieved a 100% score on the test designed by researcher François Chollet.\n\nIs 100% on ARC-AGI-3 the end of the reasoning debate?",
+    "instagram_caption": "AI models reached a 100% score on the ARC-AGI-3 benchmark.\n\nThe test consists of puzzle games designed by researcher François Chollet to test the problem-solving skills of AI agents. GPT-6 Astra achieved a 100% score, marking a change from the high scores seen when the test was unveiled in March.\n\nDoes a perfect score mean AI has finally solved general reasoning?\n\n#ai #gpt6 #reasoning #artificialintelligence #tech",
+    "question": "Is a perfect score proof of human-level reasoning or just better training?",
+    "topic_tag": "AI reasoning",
+    "footage_query": "ARC-AGI-3 puzzle games demo",
+    "broll_query": "logic puzzle blocks",
+    "facts": [
+      "GPT-6 Astra achieved a 100% score on the ARC-AGI-3 reasoning benchmark.",
+      "Benchmark high scores were only 0.5% when the test was unveiled in March.",
+      "Researcher François Chollet designed the puzzles to test AI problem-solving."
+    ],
+    "slides": [
+      {
+        "title": "100% on the reasoning test",
+        "text": "AI models have reached a 100% score on the ARC-AGI-3 benchmark."
+      },
+      {
+        "title": "From zero to perfect",
+        "text": "In March, the high score was just 0.5%. GPT-6 Astra achieved a 100% score."
+      },
+      {
+        "title": "The Chollet Challenge",
+        "text": "Researcher François Chollet created these puzzle games to test the problem-solving skills of AI agents."
+      },
+      {
+        "title": "What it means for agents",
+        "text": "Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific names, dates, and percentages.",
+    "facts_used": [
+      "high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3",
+      "designed to test the problem-solving skills of A.I. agents"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "GPT-6 Astra is a specific model name mentioned in the source context of the NYT article.",
+    "card": {
+      "category": "Research",
+      "headline": "GPT-6 Astra hits 100% on ARC-AGI-3",
+      "highlight": "100% on ARC-AGI-3",
+      "number": {
+        "value": "100%",
+        "caption": "GPT-6 Astra score on ARC-AGI-3",
+        "footnote": "New York Times report"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/cd99c02870ef8c67-a-look-at-ai-models-progress-on-the-arc-agi-3-benc-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
