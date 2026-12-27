@@ -1,0 +1,104 @@
+{
+  "id": "c7780d4bd5f9f28c",
+  "status": "pending_review",
+  "created_at": "2026-12-27T06:03:44+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+    "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
+    "published": "2026-12-27T05:50:01+00:00",
+    "text": "Bloomberg : SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies — SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "SK Hynix has started mass-producing its 32GB HBM4E chips ahead of schedule.",
+    "threads_post": "SK Hynix just started mass-producing its next-gen 32GB HBM4E chips ahead of schedule. The new high-bandwidth memory uses an eight-layer design. The company says it is moving faster as competition with Samsung intensifies.\n\nIs production speed or raw capacity more important for the next wave of AI?",
+    "x_post": "SK Hynix is mass-producing its 32GB HBM4E chips ahead of schedule.\n\nThe new memory uses an eight-layer design. Production is ramping up early as the race against Samsung heats up.\n\nIs production speed or raw capacity more important for AI chips?",
+    "instagram_caption": "SK Hynix just started mass-producing its next-gen 32GB HBM4E chips ahead of schedule. The company says this new high-bandwidth memory uses an eight-layer design. This early rollout comes as competition with Samsung intensifies.\n\nIs production speed or raw capacity more important for the next wave of AI?\n\n#ai #chips #skhynix #semiconductors #hardware",
+    "question": "Is production speed or raw capacity more important for the next wave of AI?",
+    "topic_tag": "AI Chips",
+    "footage_query": "SK Hynix HBM4E memory",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "SK Hynix started mass-producing its 32GB HBM4E chips ahead of schedule.",
+      "The new high-bandwidth memory features an eight-layer design.",
+      "Production is accelerating as competition with Samsung intensifies."
+    ],
+    "slides": [
+      {
+        "title": "SK Hynix hits HBM4E early",
+        "text": "Mass production of next-gen high-bandwidth memory has started ahead of schedule."
+      },
+      {
+        "title": "32GB on eight layers",
+        "text": "The new version of HBM4E packs 32GB into an eight-layer design."
+      },
+      {
+        "title": "The race against Samsung",
+        "text": "SK Hynix is moving fast as competition with its rival intensifies."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct reporting on a company announcement from Bloomberg/Techmeme.",
+    "facts_used": [
+      "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E",
+      "ahead of schedule",
+      "competition with Samsung intensifies"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "None.",
+    "card": {
+      "category": "Chips",
+      "headline": "SK Hynix starts mass-producing 32GB HBM4E early",
+      "highlight": "32GB HBM4E early",
+      "number": {
+        "value": "32GB",
+        "caption": "Capacity of the new eight-layer HBM4E chips",
+        "footnote": "SK Hynix company claim"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-27/c7780d4bd5f9f28c-sk-hynix-says-it-has-started-mass-producing-an-eig-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
