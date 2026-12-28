@@ -2858,5 +2858,15 @@
     ],
     "held_at": "2026-12-27T19:48:02+00:00",
     "message_id": 964
+  },
+  "a2afe7469b2a67b6": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/a2afe7469b2a67b6-your-job-is-safe-for-now-only-because-ai-is-still.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Researchers say AI still struggles with coordination in complex markets.",
+      "lint: Fact-check: not in the source: Researchers define intelligence as achieving goals. In real economies, companies must compete and coordinate."
+    ],
+    "held_at": "2026-12-28T11:17:53+00:00",
+    "message_id": 975
   }
 }
