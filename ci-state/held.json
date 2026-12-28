@@ -2868,5 +2868,18 @@
     ],
     "held_at": "2026-12-28T11:17:53+00:00",
     "message_id": 975
+  },
+  "cf374adc35b2becc": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cf374adc35b2becc-claude-opus-5-6-is-highly-capable-but-users-report.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Reviewers call the model \"highly capable\" for basic tasks (X post)",
+      "lint: Fact-check: not in the source: Reviewers say Opus 5.6 is still an \"excellent\" model (Instagram caption)",
+      "lint: Fact-check: not in the source: Reviewer noted it is hard to go wrong with Opus 5.6 for standard use (Threads post)",
+      "lint: Fact-check: not in the source: Reviewers say Opus 5.6 remains highly capable and \"excellent\" for standard work (Slides)",
+      "lint: Fact-check: not in the source: Reviewers say it is hard to go wrong with Opus 5.6 if you aren't pushing the model's limits (Slides)"
+    ],
+    "held_at": "2026-12-28T14:03:49+00:00",
+    "message_id": 979
   }
 }

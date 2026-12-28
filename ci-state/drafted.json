@@ -2694,5 +2694,9 @@
   "a2afe7469b2a67b6": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/a2afe7469b2a67b6-your-job-is-safe-for-now-only-because-ai-is-still.json",
     "drafted_at": "2026-12-28T11:17:22+00:00"
+  },
+  "cf374adc35b2becc": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cf374adc35b2becc-claude-opus-5-6-is-highly-capable-but-users-report.json",
+    "drafted_at": "2026-12-28T14:03:20+00:00"
   }
 }
