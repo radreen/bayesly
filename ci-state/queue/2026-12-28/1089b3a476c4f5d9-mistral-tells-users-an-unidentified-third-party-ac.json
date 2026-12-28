@@ -1,0 +1,103 @@
+{
+  "id": "1089b3a476c4f5d9",
+  "status": "published",
+  "created_at": "2026-12-28T00:17:51+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+    "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+    "published": "2026-12-27T23:05:00+00:00",
+    "text": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories — Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup's so-called sandboxes, Agence France-Presse reported."
+  },
+  "score": 0.82,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Mistral AI tells users an unidentified third party accessed some Vibe sandboxes created Nov. 3-4, potentially exposing source code, files, and session histories.",
+    "threads_post": "An unidentified third party accessed some Mistral AI Vibe sandboxes created on Nov. 3–4, potentially exposing source code, files, and session histories.\n\nMistral tells users about the incident, which Agence France-Presse reported.\n\nWould a security slip like this stop you from uploading proprietary code to AI tools?",
+    "x_post": "An unidentified third party accessed some Mistral AI Vibe sandboxes.\n\nThe incident hit sandboxes created Nov. 3–4, potentially exposing source code, files, and session histories.\n\nWould a breach like this change where you host your code?",
+    "instagram_caption": "An unidentified third party accessed Mistral AI Vibe sandboxes, potentially exposing source code, files, and session histories.\n\nMistral tells users about the incident affecting its Vibe sandboxes created on Nov. 3–4. The incident was reported by Agence France-Presse.\n\nMistral tells users the incident may have exposed source code, files, and session histories.\n\nWould a security incident like this stop you from running sensitive code in cloud AI sandboxes?\n\n#ai #mistral #cybersecurity #tech",
+    "question": "Would a sandbox breach stop you from putting sensitive code in cloud AI tools?",
+    "topic_tag": "Mistral AI",
+    "footage_query": "",
+    "broll_query": "cybersecurity server code",
+    "facts": [
+      "An unidentified party accessed Mistral AI's Vibe sandboxes created Nov. 3-4.",
+      "The incident potentially exposed source code, files, and session histories.",
+      "Mistral AI is a French artificial intelligence startup."
+    ],
+    "slides": [
+      {
+        "title": "Mistral AI Sandboxes Accessed",
+        "text": "An unidentified third party accessed Vibe sandboxes created on Nov. 3-4, Mistral tells users."
+      },
+      {
+        "title": "Source Code Potentially Exposed",
+        "text": "The incident may have exposed source code, files, and session histories in those sandboxes."
+      },
+      {
+        "title": "November Breach Disclosed",
+        "text": "Agence France-Presse reported the incident affecting the French artificial intelligence startup."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct facts from Bloomberg / AFP reporting on Mistral's user notice.",
+    "facts_used": [
+      "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4",
+      "potentially exposing source code, files, and session histories",
+      "Mistral AI suffered a 'security incident' in November",
+      "impacted some of the French artificial intelligence startup's so-called sandboxes",
+      "Agence France-Presse reported"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief (single summary line from Bloomberg/AFP), but all details are covered accurately.",
+    "card": {
+      "category": "Safety",
+      "headline": "Mistral AI Sandboxes Breached, Exposing Source Code",
+      "highlight": "Exposing Source Code",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/1089b3a476c4f5d9-mistral-tells-users-an-unidentified-third-party-ac-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
