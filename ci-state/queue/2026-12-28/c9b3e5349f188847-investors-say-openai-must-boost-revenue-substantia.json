@@ -1,0 +1,105 @@
+{
+  "id": "c9b3e5349f188847",
+  "status": "published",
+  "created_at": "2026-12-28T16:18:12+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1",
+    "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+    "published": "2026-12-28T13:25:01+00:00",
+    "text": "Financial Times : Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips — ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say — NEW"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "OpenAI plans to sell custom chips to help boost revenue ahead of a potential $1T+ IPO next year.",
+    "threads_post": "OpenAI plans to sell custom chips to bring in fresh revenue.\n\nInvestors say the ChatGPT maker must substantially increase its revenue to justify what could be a trillion-dollar-plus IPO next year. Sources say selling custom hardware is one key strategy to reach those targets.\n\nCan OpenAI make real money on hardware, or is chipmaking too crowded?",
+    "x_post": "OpenAI plans to sell custom chips to boost its revenue.\n\nInvestors say the ChatGPT maker needs a major revenue boost to justify a $1T+ IPO next year.\n\nCan OpenAI succeed in selling hardware?",
+    "instagram_caption": "OpenAI plans to sell custom chips as it looks for major new revenue streams.\n\nAccording to sources cited by the Financial Times, selling custom hardware is part of the company's plan to grow revenue. Investors say the ChatGPT maker must boost its revenue substantially to justify what could be a $1T+ IPO next year.\n\nCan OpenAI compete in hardware, or should it stick to software?\n\n#openai #ai #semiconductors #tech #ipo",
+    "question": "Can OpenAI compete in hardware, or should it stick to software?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "semiconductor chip manufacturing",
+    "facts": [
+      "OpenAI plans to sell custom chips to grow its revenue.",
+      "Investors say OpenAI needs a major revenue boost for a $1T+ IPO next year.",
+      "The ChatGPT maker is turning to custom hardware to meet revenue expectations."
+    ],
+    "slides": [
+      {
+        "title": "OpenAI plans custom chip sales",
+        "text": "Sources say the ChatGPT maker plans to grow revenue in part by selling custom chips."
+      },
+      {
+        "title": "Aiming for a $1T+ IPO",
+        "text": "Investors say OpenAI must boost its revenue substantially to justify a trillion-dollar-plus IPO next year."
+      },
+      {
+        "title": "The hardware push",
+        "text": "Adding custom chip sales is one strategy to build the massive revenue base required by investors."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Directly supported by Financial Times report in source text.",
+    "facts_used": [
+      "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year",
+      "OpenAI plans to grow revenue including by selling custom chips",
+      "OpenAI is the ChatGPT maker"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that chip sales and $1T+ IPO timelines are reported by sources/investors via FT, so attribution is preserved.",
+    "card": {
+      "category": "Business",
+      "headline": "OpenAI plans custom chip sales ahead of a potential $1T+ IPO",
+      "highlight": "custom chip sales",
+      "number": {
+        "value": "$1T+",
+        "caption": "Valuation investors say OpenAI must justify for an IPO next year",
+        "footnote": "Financial Times report"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/c9b3e5349f188847-investors-say-openai-must-boost-revenue-substantia-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
