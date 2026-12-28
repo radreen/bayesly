@@ -1,0 +1,105 @@
+{
+  "id": "cef9a373d0353aa5",
+  "status": "published",
+  "created_at": "2026-12-28T05:32:45+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+    "title": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+    "published": "2026-12-28T05:10:00+00:00",
+    "text": "Sangmi Cha / Bloomberg : Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater — Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings …"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nine of Hong Kong's 10 largest listings this year are trading underwater as AI hype fades.",
+    "threads_post": "Nine of Hong Kong’s 10 largest listings this year are now trading underwater.\n\nThe city’s $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows. Despite the slowdown, chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading the latest pack of initial public offerings.\n\nAre AI tech stocks facing a temporary slump or a longer correction?",
+    "x_post": "Nine of Hong Kong’s 10 largest listings this year are trading underwater.\n\nThe city’s $52.8B IPO boom is slowing as AI exuberance fades and scrutiny grows. Chip makers Alkaidsemi and XTX are leading new listings.\n\nIs the AI stock boom cooling down?",
+    "instagram_caption": "Nine of Hong Kong’s 10 largest listings this year are now trading underwater.\n\nThe city’s massive $52.8B IPO boom is losing momentum as initial AI exuberance fades and regulatory scrutiny increases.\n\nDespite the headwinds, chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading the latest wave of initial public offerings.\n\nAre AI stock valuations due for a reality check?\n\n#ai #tech #finance #hongkong #ipos",
+    "question": "Are AI stock valuations due for a reality check, or is this temporary?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "hong kong financial district stock market",
+    "facts": [
+      "Nine of Hong Kong's 10 largest listings this year are trading underwater.",
+      "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades.",
+      "Regulatory scrutiny is growing alongside the market slowdown.",
+      "Chip suppliers Alkaidsemi and XTX Technology are leading new IPOs."
+    ],
+    "slides": [
+      {
+        "title": "The IPO downturn",
+        "text": "Nine of Hong Kong's 10 largest listings this year are now trading underwater."
+      },
+      {
+        "title": "Fading AI exuberance",
+        "text": "Hong Kong's $52.8B IPO boom is losing steam as AI enthusiasm fades and regulatory scrutiny grows."
+      },
+      {
+        "title": "Chipmakers push forward",
+        "text": "Chip suppliers Alkaidsemi Technologies and XTX Technology are leading the latest pack of Hong Kong listings."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct summary of Bloomberg report via Techmeme source text.",
+    "facts_used": [
+      "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows",
+      "nine of this year's 10 largest listings are trading underwater",
+      "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief; stick strictly to the stated numbers ($52.8B IPO boom, 9 of 10 listings underwater).",
+    "card": {
+      "category": "Business",
+      "headline": "Nine of Hong Kong's 10 largest listings are trading underwater",
+      "highlight": "are trading underwater",
+      "number": {
+        "value": "$52.8B",
+        "caption": "Hong Kong IPO boom losing steam as AI hype fades",
+        "footnote": "Bloomberg"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cef9a373d0353aa5-hong-kong-s-52-8b-ipo-boom-is-losing-steam-as-ai-e-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
