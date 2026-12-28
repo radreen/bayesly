@@ -2881,5 +2881,15 @@
     ],
     "held_at": "2026-12-28T14:03:49+00:00",
     "message_id": 979
+  },
+  "4c2bf6d81e16ba60": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/4c2bf6d81e16ba60-anthropic-faces-criticism-over-hidden-data-collect.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Security tester (threads_post)",
+      "lint: Fact-check: not in the source: offline test (slides)"
+    ],
+    "held_at": "2026-12-28T16:03:59+00:00",
+    "message_id": 981
   }
 }

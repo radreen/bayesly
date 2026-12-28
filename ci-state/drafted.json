@@ -2698,5 +2698,9 @@
   "cf374adc35b2becc": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/cf374adc35b2becc-claude-opus-5-6-is-highly-capable-but-users-report.json",
     "drafted_at": "2026-12-28T14:03:20+00:00"
+  },
+  "4c2bf6d81e16ba60": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-28/4c2bf6d81e16ba60-anthropic-faces-criticism-over-hidden-data-collect.json",
+    "drafted_at": "2026-12-28T16:03:13+00:00"
   }
 }
