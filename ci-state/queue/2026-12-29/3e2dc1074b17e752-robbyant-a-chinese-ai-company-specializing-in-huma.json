@@ -1,0 +1,105 @@
+{
+  "id": "3e2dc1074b17e752",
+  "status": "published",
+  "created_at": "2026-12-29T03:47:30+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+    "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+    "published": "2026-12-29T03:45:01+00:00",
+    "text": "Kane Wu / Reuters : Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A — Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing."
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Ant Group-founded AI startup RobbyAnt says it raised $840 million in a Series A funding round.",
+    "threads_post": "Chinese humanoid robotics startup RobbyAnt says it raised $840 million in a Series A round.\n\nThe key details:\n• Founded in 2024 by fintech giant Ant Group\n• Specializes in AI for humanoid robotics\n• Secured 6 billion yuan ($840M) in Series A funding, according to the company\n\nCan humanoid robotics startups justify these massive early funding rounds?",
+    "x_post": "RobbyAnt just raised $840 million in Series A funding for humanoid robotics.\n\nFounded by Ant Group in 2024, the Chinese AI firm says it secured 6 billion yuan for its humanoid robots.\n\nCan humanoid robotics live up to this level of early investment?",
+    "instagram_caption": "Chinese humanoid robotics startup RobbyAnt says it raised $840 million in a Series A round.\n\nThe company was founded in 2024 by fintech giant Ant Group and specializes in AI for humanoid robots. RobbyAnt says it secured 6 billion yuan ($840 million) in a Series A financing.\n\nIs early funding this huge justified for humanoid robotics right now?\n\n#ai #robotics #humanoidrobotics #fintech #tech",
+    "question": "Is early funding this huge justified for humanoid robotics right now?",
+    "topic_tag": "Robotics",
+    "footage_query": "",
+    "broll_query": "humanoid robot assembly",
+    "facts": [
+      "RobbyAnt says it raised 6 billion yuan ($840 million) in Series A funding.",
+      "The Chinese AI firm was founded by fintech giant Ant Group in 2024.",
+      "The startup specializes in AI for humanoid robotics."
+    ],
+    "slides": [
+      {
+        "title": "RobbyAnt raises $840M Series A",
+        "text": "Chinese AI company RobbyAnt says it secured 6 billion yuan ($840 million) in Series A financing."
+      },
+      {
+        "title": "Backed by Ant Group",
+        "text": "The humanoid robotics firm was founded in 2024 by Chinese fintech giant Ant Group."
+      },
+      {
+        "title": "Focus on humanoid robots",
+        "text": "RobbyAnt specializes in AI and humanoid robotics."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Core facts fully supported by the Reuters report snippet.",
+    "facts_used": [
+      "RobbyAnt was founded by Ant Group in 2024",
+      "RobbyAnt specializes in AI for humanoid robotics",
+      "RobbyAnt said it raised 6 billion yuan ($840 million) in Series A financing"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Funding announcement based on company statement reported by Reuters.",
+    "card": {
+      "category": "Business",
+      "headline": "Ant Group robotics startup RobbyAnt raises $840M Series A",
+      "highlight": "raises $840M Series A",
+      "number": {
+        "value": "$840M",
+        "caption": "raised by RobbyAnt in Series A financing",
+        "footnote": "Company-reported statement"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/3e2dc1074b17e752-robbyant-a-chinese-ai-company-specializing-in-huma-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
