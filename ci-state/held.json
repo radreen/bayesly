@@ -2900,5 +2900,14 @@
     ],
     "held_at": "2026-12-28T18:48:21+00:00",
     "message_id": 983
+  },
+  "02098b1a61cb41f2": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/02098b1a61cb41f2-anthropic-removes-a-claude-desktop-fraud-preventio.json",
+    "reasons": [
+      "image: card.number '<10%' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-29T02:48:22+00:00",
+    "message_id": 988
   }
 }
