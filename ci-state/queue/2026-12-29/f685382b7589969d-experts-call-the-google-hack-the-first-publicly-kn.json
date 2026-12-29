@@ -1,0 +1,101 @@
+{
+  "id": "f685382b7589969d",
+  "status": "published",
+  "created_at": "2026-12-29T19:04:52+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+    "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+    "published": "2026-12-29T18:55:01+00:00",
+    "text": "Reuters : Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a “security incident” — A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon …"
+  },
+  "score": 1.14,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A hacker stole software code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon AI models.",
+    "threads_post": "A hacker just stole software code from two of Google's Gemini 4 AI models.\n\nExperts say the breach of Gemini 4 Hydrogen and Gemini 4 Carbon is the first publicly known code theft from a top AI company. It was disclosed just days after Mistral announced a security incident.\n\nAre major AI companies doing enough to keep their core model code secure?",
+    "x_post": "A hacker just stole code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models.\n\nExperts call it the first publicly known code theft from a leading AI firm. It comes days after Mistral reported a security incident.\n\nAre major AI companies doing enough to secure their code?",
+    "instagram_caption": "A hacker stole software code from two of Google's widely available AI models: Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nExperts call it the first publicly known code theft from a leading AI company. The disclosure comes just days after Mistral announced its own security incident.\n\nAre major AI companies doing enough to keep their core model code secure?\n\n#ai #google #gemini #cybersecurity #tech",
+    "question": "Are major AI companies doing enough to keep their core model code secure?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "computer code security",
+    "facts": [
+      "A hacker stole software code from Google's Gemini 4 Hydrogen and Carbon models.",
+      "Experts call it the first publicly known code theft from a leading AI firm.",
+      "The breach was disclosed days after Mistral reported a security incident."
+    ],
+    "slides": [
+      {
+        "title": "Google hit by code theft",
+        "text": "A hacker stole software code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon AI models."
+      },
+      {
+        "title": "A first for leading AI labs",
+        "text": "Experts say this is the first publicly known code theft from a major AI company."
+      },
+      {
+        "title": "Mistral incident disclosed",
+        "text": "The news broke just days after AI startup Mistral announced its own security incident."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear statements from Reuters on Google hack and Mistral disclosure.",
+    "facts_used": [
+      "A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon",
+      "Experts call the Google hack the first publicly known code theft from a leading AI company",
+      "it was disclosed days after Mistral announced a 'security incident'"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify details of the testing environment breach if full Reuters article updates.",
+    "card": {
+      "category": "Safety",
+      "headline": "Hacker steals code from Google's Gemini 4 AI models",
+      "highlight": "steals code from Google's",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/f685382b7589969d-experts-call-the-google-hack-the-first-publicly-kn-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
