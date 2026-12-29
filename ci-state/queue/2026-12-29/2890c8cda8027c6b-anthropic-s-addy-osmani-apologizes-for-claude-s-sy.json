@@ -1,0 +1,103 @@
+{
+  "id": "2890c8cda8027c6b",
+  "status": "published",
+  "created_at": "2026-12-29T16:05:54+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/addyosmani/status/2137782466043654191",
+    "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+    "published": "2026-12-29T15:50:26+00:00",
+    "text": "Addy Osmani / @addyosmani : Anthropic's Addy Osmani apologizes for Claude's “system fingerprinting”, says its code was “broader than it needed to be”, and vows stronger pre-release reviews — I want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were. People have every right to be upset..."
+  },
+  "score": 0.97,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic executive Addy Osmani apologized for 'system fingerprinting' code in Claude apps.",
+    "threads_post": "Anthropic just apologized after Claude apps were found running 'system fingerprinting' checks.\n\nAnthropic executive Addy Osmani admitted the code was \"broader than it needed to be\" and said the company should have been way more transparent about it. He added that users have every right to be upset, whatever Anthropic's reasons were. The company vows stronger pre-release reviews.\n\nShould AI apps disclose all background system checks up front?",
+    "x_post": "Anthropic apologized for broad system fingerprinting code inside Claude apps.\n\nExec Addy Osmani admitted the code was broader than needed and said the team should have been far more transparent.\n\nIs a public apology enough to restore trust in AI apps?",
+    "instagram_caption": "Anthropic is apologizing after Claude apps were found running broad 'system fingerprinting' checks.\n\nAnthropic executive Addy Osmani stated the code was \"broader than it needed to be\" and admitted the team should have been much more transparent. He acknowledged that users have every right to be upset, regardless of the internal reasons for the check.\n\nOsmani vows stronger pre-release reviews.\n\nIs an executive apology enough to maintain your trust, or should system checks be disclosed before release?\n\n#anthropic #claude #aisafety #tech #privacy",
+    "question": "Is an executive apology enough to maintain your trust in AI apps?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "computer code screen",
+    "facts": [
+      "Anthropic's Addy Osmani apologized for system fingerprinting in Claude apps.",
+      "Osmani admitted the fingerprinting code was broader than it needed to be.",
+      "Anthropic vowed stronger pre-release reviews."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic Issues Apology",
+        "text": "Anthropic's Addy Osmani publicly apologized for system fingerprinting checks inside Claude apps."
+      },
+      {
+        "title": "Code Was Too Broad",
+        "text": "Osmani admitted the fingerprinting code was broader than needed and lacked transparency."
+      },
+      {
+        "title": "Stronger Reviews Promised",
+        "text": "Anthropic vows stronger pre-release reviews."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct statements and quote from Anthropic executive Addy Osmani.",
+    "facts_used": [
+      "Anthropic's Addy Osmani apologizes for Claude's 'system fingerprinting'",
+      "says its code was 'broader than it needed to be'",
+      "vows stronger pre-release reviews",
+      "should have been way more transparent about",
+      "People have every right to be upset"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a brief social statement from an Anthropic exec acknowledging system fingerprinting in Claude apps; specific technical details of what the code collected were not disclosed in the snippet.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic Apologizes for Claude System Fingerprinting Code",
+      "highlight": "Claude System Fingerprinting",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
