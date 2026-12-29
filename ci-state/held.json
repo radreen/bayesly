@@ -2909,5 +2909,14 @@
     ],
     "held_at": "2026-12-29T02:48:22+00:00",
     "message_id": 988
+  },
+  "1634b31904c77959": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/1634b31904c77959-a-look-at-ohio-state-s-bet-on-an-ai-first-curricul.json",
+    "reasons": [
+      "lint: X post is 284 chars (> 280)."
+    ],
+    "held_at": "2026-12-29T09:03:14+00:00",
+    "message_id": 991
   }
 }
