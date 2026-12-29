@@ -2742,5 +2742,13 @@
   "2890c8cda8027c6b": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/2890c8cda8027c6b-anthropic-s-addy-osmani-apologizes-for-claude-s-sy.json",
     "drafted_at": "2026-12-29T16:05:54+00:00"
+  },
+  "c5195e41b26a11e3": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-29T16:54:58+00:00"
+  },
+  "47e54d783ed1e6b7": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h.json",
+    "drafted_at": "2026-12-29T16:55:32+00:00"
   }
 }

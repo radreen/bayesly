@@ -1,0 +1,100 @@
+{
+  "id": "47e54d783ed1e6b7",
+  "status": "published",
+  "created_at": "2026-12-29T16:55:32+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+    "published": "2026-12-29T16:05:00+00:00",
+    "text": "Jeff Stone / Bloomberg : Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data — Alphabet Inc.'s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models …"
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A hacker breached a Google cloud-testing environment hosting Gemini AI models over Christmas.",
+    "threads_post": "A hacker breached a Google cloud-testing environment hosting Gemini AI models over Christmas.\n\nGoogle says there is no sign that the AI models were tampered with. The company also claims there was no unauthorized access to user data or training data.\n\nAre cloud test environments too risky for frontier AI models?",
+    "x_post": "A hacker breached a Google cloud environment hosting Gemini models over Christmas.\n\nGoogle says there is no sign of model tampering or access to user data.\n\nShould AI labs keep test models entirely offline?",
+    "instagram_caption": "A hacker breached a Google cloud-testing environment hosting Gemini AI models over Christmas.\n\nGoogle says there is no sign of model tampering following the incident. The company also reported no unauthorized access to user data or training data.\n\nAre cloud test environments too risky for frontier AI models?\n\n#ai #google #gemini #cybersecurity #tech",
+    "question": "Are cloud test environments too risky for frontier AI models?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "cloud server racks",
+    "facts": [
+      "A hacker breached a Google cloud environment hosting Gemini AI models.",
+      "Google says the cloud-testing breach occurred over Christmas.",
+      "Google reports no sign of model tampering or access to user data."
+    ],
+    "slides": [
+      {
+        "title": "Google cloud environment breached",
+        "text": "A hacker breached a Google cloud-testing environment hosting Gemini AI models over Christmas."
+      },
+      {
+        "title": "No model tampering detected",
+        "text": "Google says there is no sign that the hosted Gemini models were tampered with."
+      },
+      {
+        "title": "User data reportedly safe",
+        "text": "The company claims there was no unauthorized access to user data or training data."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Fully supported by the Bloomberg source snippet.",
+    "facts_used": [
+      "Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models",
+      "breach happened over Christmas",
+      "there is no sign of model tampering or unauthorized access to user or training data"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source snippet is concise; all details are directly referenced.",
+    "card": {
+      "category": "Safety",
+      "headline": "Hacker breaches Google cloud-testing environment hosting Gemini AI",
+      "highlight": "Google cloud-testing environment",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/47e54d783ed1e6b7-google-says-its-cloud-testing-environment-breach-h-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
