@@ -2928,5 +2928,14 @@
     ],
     "held_at": "2026-12-29T09:50:09+00:00",
     "message_id": 993
+  },
+  "fcab18344ffcb6e4": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/fcab18344ffcb6e4-ai-coding-agents-work-better-and-cheaper-when-you.json",
+    "reasons": [
+      "lint: X post is 292 chars (> 280)."
+    ],
+    "held_at": "2026-12-29T10:33:32+00:00",
+    "message_id": 997
   }
 }
