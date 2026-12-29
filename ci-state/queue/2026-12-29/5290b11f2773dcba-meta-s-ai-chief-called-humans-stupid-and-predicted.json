@@ -1,0 +1,128 @@
+{
+  "id": "5290b11f2773dcba",
+  "status": "published",
+  "created_at": "2026-12-29T22:47:20+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "published": "2026-12-29T22:44:41+00:00",
+    "text": "Alexandr Wang, chief AI officer of Meta, during the Bloomberg Tech conference in San Francisco, California, US, on Thursday, June 4, 2026. | Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"Everyone will have powerful t … Read the full story at The Verge."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Meta’s 29-year-old AI chief Alexandr Wang said AI will outrun human capabilities and build businesses better than humans.",
+    "threads_post": "\"Humans are so stupid,\" Meta's 29-year-old AI chief Alexandr Wang told a room of startup founders at a private event.\n\nIn a recording obtained by The New York Times, Wang said AI will obviously outrun human capabilities and build businesses better than people can. The private comments contrast with Mark Zuckerberg’s public stance that AI will empower human entrepreneurs.\n\nWill AI build and run companies better than humans?",
+    "x_post": "Meta’s AI chief told startup founders that \"humans are so stupid\" at a private event.\n\nIn a leaked recording, 29-year-old Alexandr Wang said AI will outrun human skills and build businesses better than people.\n\nWill AI run companies better than humans?",
+    "instagram_caption": "\"Humans are so stupid,\" Meta's 29-year-old AI chief Alexandr Wang told founders at a private event.\n\nAccording to a recording obtained by The New York Times, Wang said AI being developed by Meta and others will obviously outrun human capabilities. He added that AI is definitely going to be better at building businesses than humans.\n\nThe private remarks contrast with how Meta and Mark Zuckerberg portray AI goals in public, where Zuckerberg recently wrote about AI empowering everyone to build.\n\nWill AI build and run businesses better than humans?\n\n#ai #meta #tech #startups #business",
+    "question": "Will AI build and run businesses better than humans?",
+    "topic_tag": "Meta AI",
+    "footage_query": "",
+    "broll_query": "startup founders meeting",
+    "facts": [
+      "Alexandr Wang, Meta's 29-year-old AI chief, called humans stupid in a private recording.",
+      "The NYT obtained a recording of Wang speaking to startup founders at a private event.",
+      "Wang said AI will obviously outrun human capabilities at some point.",
+      "Wang claimed AI is definitely going to be better at building businesses than humans."
+    ],
+    "slides": [
+      {
+        "title": "Meta AI chief's leaked remarks",
+        "text": "Alexandr Wang told startup founders at a private event that humans are stupid."
+      },
+      {
+        "title": "Outrunning human skills",
+        "text": "In a recording obtained by the NYT, Wang said AI will obviously outrun human capabilities."
+      },
+      {
+        "title": "Building businesses",
+        "text": "Wang said AI is definitely going to be better at building businesses than humans."
+      },
+      {
+        "title": "Public vs private stance",
+        "text": "The comments contrast with Mark Zuckerberg's public posts about AI empowering entrepreneurs."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Direct quotes and report details sourced straight from text.",
+    "facts_used": [
+      "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event",
+      "In a recording obtained by the paper, he said... Humans are so stupid. AI is definitely going to be better at building businesses than humans.",
+      "The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify date of the private event if needed; source notes recording obtained by NYT.",
+    "card": {
+      "category": "Business",
+      "headline": "Meta's AI chief says AI will build businesses better than humans",
+      "highlight": "build businesses better",
+      "number": {
+        "value": "29",
+        "caption": "Age of Meta AI chief Alexandr Wang",
+        "footnote": "The Verge / NYT report"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/5290b11f2773dcba-meta-s-ai-chief-called-humans-stupid-and-predicted-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
