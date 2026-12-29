@@ -1,0 +1,108 @@
+{
+  "id": "04c06a1901af206b",
+  "status": "published",
+  "created_at": "2026-12-29T10:48:03+00:00",
+  "model": "gemini-3.8-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+    "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+    "published": "2026-12-29T10:45:02+00:00",
+    "text": "Bloomberg : Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content — Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round …"
+  },
+  "score": 0.98,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Chinese AI companion app Tipsy Chat reached a $1B+ valuation despite an Apple ban.",
+    "threads_post": "Apple kicked AI companion app Tipsy Chat off the App Store in October over sexual content. Investors just valued it at over $1 billion anyway.\n\nThe two-year-old Chinese app raised $30 million in a new round led by 5Y Capital, Bloomberg reports. The deal doubled the startup's valuation.\n\nCan AI companion apps survive long-term without access to Apple's App Store?",
+    "x_post": "Apple removed Tipsy Chat in October over sexual content. Now it's worth $1B+.\n\nThe 2-year-old Chinese AI companion app raised $30M led by 5Y Capital, doubling its valuation, Bloomberg reports.\n\nCan an AI app thrive long-term without the App Store?",
+    "instagram_caption": "Apple removed AI companion app Tipsy Chat in October over sexual content. Now investors just valued it at over $1 billion.\n\nThe two-year-old Chinese startup raised $30 million in a funding round led by 5Y Capital, according to Bloomberg. The new round doubled Tipsy Chat's valuation to more than $1 billion.\n\nCan AI companion apps survive long-term without access to the App Store?\n\n#ai #artificialintelligence #startups #venturecapital",
+    "question": "Can AI companion apps thrive without access to the App Store?",
+    "topic_tag": "AI apps",
+    "footage_query": "",
+    "broll_query": "smartphone chatting screen",
+    "facts": [
+      "Tipsy Chat raised $30M in a funding round led by 5Y Capital.",
+      "The round doubled Tipsy Chat's valuation to more than $1B.",
+      "Apple removed the app in October over sexual content.",
+      "The Chinese AI companion startup is two years old."
+    ],
+    "slides": [
+      {
+        "title": "Banned by Apple, valued at $1B",
+        "text": "Chinese companion app Tipsy Chat doubled its valuation to over $1 billion, Bloomberg reports."
+      },
+      {
+        "title": "A $30M funding round",
+        "text": "The two-year-old startup secured $30 million in a deal led by 5Y Capital."
+      },
+      {
+        "title": "Pulled over sexual content",
+        "text": "Apple removed the companion app in October, but investors still bought into the platform."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Based on a short Bloomberg report citing anonymous sources.",
+    "facts_used": [
+      "Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital",
+      "doubling its valuation to $1B+ / more than $1 billion",
+      "Apple removed the app in October over sexual content",
+      "Tipsy Chat is two years old"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a short Bloomberg snippet via Techmeme based on anonymous sources.",
+    "card": {
+      "category": "Business",
+      "headline": "Tipsy Chat hits $1B+ valuation after Apple ban",
+      "highlight": "$1B+ valuation",
+      "number": {
+        "value": "$1B+",
+        "caption": "New valuation for AI companion app Tipsy Chat",
+        "footnote": "Reported by Bloomberg sources"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-29/04c06a1901af206b-sources-chinese-ai-companion-app-tipsy-chat-raised-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
