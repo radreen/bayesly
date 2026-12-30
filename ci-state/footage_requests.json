@@ -1,17 +1,7 @@
 {
-  "c320a21070cd5407": {
-    "query": "Blue Origin rocket launch",
-    "subject": "Amazon Leo has ~431 satellites in space compared to SpaceX Starlink's 11,000+ active satellites.",
-    "at": "2026-12-26T06:05:51+00:00"
-  },
-  "c7780d4bd5f9f28c": {
-    "query": "SK Hynix HBM4E memory",
-    "subject": "SK Hynix has started mass-producing its 32GB HBM4E chips ahead of schedule.",
-    "at": "2026-12-27T06:04:14+00:00"
-  },
-  "cd99c02870ef8c67": {
-    "query": "ARC-AGI-3 puzzle games demo",
-    "subject": "AI models hit 100% on the ARC-AGI-3 reasoning benchmark",
-    "at": "2026-12-27T07:21:29+00:00"
+  "485fb1d35ab3eb06": {
+    "query": "ASML DUV lithography machine cleanroom",
+    "subject": "SK Hynix plans to spend ~$7B over two years on ASML deep ultraviolet lithography gear to boost AI chip production in 2027.",
+    "at": "2026-12-30T10:22:34+00:00"
   }
 }

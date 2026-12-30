@@ -1,0 +1,103 @@
+{
+  "id": "485fb1d35ab3eb06",
+  "status": "pending_review",
+  "created_at": "2026-12-30T10:22:14+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+    "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+    "published": "2026-12-30T09:35:02+00:00",
+    "text": "Mark Anderson / Bloomberg : Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 — SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion …"
+  },
+  "score": 0.93,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "SK Hynix plans to spend ~$7B over two years on ASML deep ultraviolet lithography gear to boost AI chip production in 2027.",
+    "threads_post": "SK Hynix plans to spend ~$7 billion over two years on ASML deep ultraviolet (DUV) lithography gear, according to a regulatory filing.\n\nThe memory maker will pay per machine acquired as it expands capacity to boost AI chip production in 2027.\n\nWill DUV equipment be enough for 2027 AI demand?",
+    "x_post": "SK Hynix plans to spend ~$7B on ASML chipmaking gear over two years.\n\nA filing shows the company will pay per machine to boost AI chip production in 2027.\n\nWill DUV gear be enough for 2027 AI demand?",
+    "instagram_caption": "SK Hynix plans to spend ~$7 billion over two years on ASML deep ultraviolet (DUV) lithography gear.\n\nAccording to a regulatory filing, the company will pay ASML Holding NV per machine acquired. The equipment expansion is aimed at boosting AI chip production in 2027.\n\nWill DUV equipment be enough to keep up with 2027 AI chip demand?\n\n#aichips #skhynix #asml #semiconductors #tech",
+    "question": "Will DUV gear be enough for 2027 AI chip demand?",
+    "topic_tag": "AI chips",
+    "footage_query": "ASML DUV lithography machine cleanroom",
+    "broll_query": "semiconductor wafer manufacturing",
+    "facts": [
+      "SK Hynix plans to spend ~$7 billion on ASML DUV lithography gear over two years.",
+      "The deal is structured as pay per machine acquired.",
+      "The equipment expansion aims to boost AI chip production in 2027."
+    ],
+    "slides": [
+      {
+        "title": "SK Hynix's $7B Chip Deal",
+        "text": "SK Hynix plans to spend about $7 billion over two years on ASML deep ultraviolet (DUV) lithography equipment."
+      },
+      {
+        "title": "Pay-Per-Machine Plan",
+        "text": "A regulatory filing shows SK Hynix will pay ASML Holding NV for each machine acquired during the expansion."
+      },
+      {
+        "title": "Targeting 2027 AI Demand",
+        "text": "The massive equipment purchase is aimed at boosting AI chip production in 2027."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from Bloomberg regulatory filing report.",
+    "facts_used": [
+      "SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment",
+      "paying per machine acquired",
+      "boost AI chip production in 2027"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is a short Bloomberg snippet based on a regulatory filing. All numbers and details are accurate to the source.",
+    "card": {
+      "category": "Chips",
+      "headline": "SK Hynix spending ~$7B on ASML equipment",
+      "highlight": "spending ~$7B on",
+      "number": {
+        "value": "$7B",
+        "caption": "SK Hynix spending on ASML DUV equipment over two years",
+        "footnote": "Source: Regulatory filing reported by Bloomberg"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}
