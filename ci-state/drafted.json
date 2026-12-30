@@ -2838,5 +2838,13 @@
   "040b37c7df04a017": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all.json",
     "drafted_at": "2026-12-30T14:03:13+00:00"
+  },
+  "c4e853704fb4e415": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-30T14:32:21+00:00"
+  },
+  "1adcce28acd4d0f7": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen.json",
+    "drafted_at": "2026-12-30T14:33:28+00:00"
   }
 }

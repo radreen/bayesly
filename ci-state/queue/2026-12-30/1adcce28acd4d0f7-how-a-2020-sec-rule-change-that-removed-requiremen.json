@@ -1,0 +1,110 @@
+{
+  "id": "1adcce28acd4d0f7",
+  "status": "held",
+  "created_at": "2026-12-30T14:33:28+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
+    "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+    "published": "2026-12-30T14:10:14+00:00",
+    "text": "Jonathan Weil / Wall Street Journal : How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks — Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess"
+  },
+  "score": 0.85,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A 2020 SEC rule change removed requirements to name major customers, obscuring AI financing risks.",
+    "threads_post": "A 2020 SEC rule change removed requirements for companies to name customers accounting for 10%+ of revenue.\n\nAccording to the Wall Street Journal, hiding these names obscures AI circular financing and concentration risks. Circular deals and chip-smuggling probes have made customer names vital, yet investors are left guessing who is actually buying.\n\nShould regulators force AI companies to reveal their biggest customers?",
+    "x_post": "A 2020 SEC rule change removed requirements to name 10%+ revenue customers.\n\nThe WSJ reports this hides AI circular financing and concentration risks.\n\nCircular deals and chip probes make customer names vital, leaving investors to guess.\n\nShould SEC bring back naming rules?",
+    "instagram_caption": "A 2020 SEC rule change removed requirements for companies to name customers accounting for 10%+ of revenue.\n\nAccording to a report by the Wall Street Journal, dropping this rule has obscured AI circular financing and concentration risks.\n\nCircular deals and chip-smuggling probes have made customer identities vital, yet current corporate disclosures force investors to guess who major buyers are.\n\nShould regulators force AI companies to disclose their major buyers?\n\n#ai #sec #finance #tech #wallstreet",
+    "question": "Should regulators force AI companies to disclose their major buyers?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "financial audit documents",
+    "facts": [
+      "A 2020 SEC rule removed requirements to name customers making 10%+ of revenue.",
+      "The rule change is hiding AI circular financing and concentration risks from investors.",
+      "Circular deals and chip-smuggling probes make knowing AI customer names vital."
+    ],
+    "slides": [
+      {
+        "title": "The SEC rule hiding AI deals",
+        "text": "In 2020, the SEC dropped a rule requiring companies to name customers accounting for 10%+ of revenue."
+      },
+      {
+        "title": "Hidden concentration risks",
+        "text": "The Wall Street Journal reports that missing customer names obscures AI circular financing risks."
+      },
+      {
+        "title": "Investors left guessing",
+        "text": "Despite chip-smuggling probes and circular deals, current disclosures force investors to guess major buyers."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is only a short headline summary of a WSJ report.",
+    "facts_used": [
+      "A 2020 SEC rule change removed requirements to name customers accounting for 10%+ of revenue.",
+      "The change obscured AI circular financing and concentration risks.",
+      "Circular deals and chip-smuggling probes make customer names vital, yet disclosures force investors to guess."
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source text is only a Techmeme headline/subhead snippet referencing a WSJ article. Full WSJ article should be reviewed before publication to verify details.",
+    "card": {
+      "category": "Business",
+      "headline": "A 2020 SEC rule change hides key AI customer names",
+      "highlight": "SEC rule change",
+      "number": {
+        "value": "10%+",
+        "caption": "customer revenue share that used to require disclosure",
+        "footnote": "Wall Street Journal report on SEC rule change"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "The rule change is hiding AI circular financing and concentration risks from investors.",
+      "Circular deals and chip-smuggling probes make knowing AI customer names vital."
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting.",
+    "Fact-check: not in the source: The rule change is hiding AI circular financing and concentration risks from investors.",
+    "Fact-check: not in the source: Circular deals and chip-smuggling probes make knowing AI customer names vital."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/1adcce28acd4d0f7-how-a-2020-sec-rule-change-that-removed-requiremen-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

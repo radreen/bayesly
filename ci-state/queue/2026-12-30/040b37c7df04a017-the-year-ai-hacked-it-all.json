@@ -1,6 +1,6 @@
 {
   "id": "040b37c7df04a017",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-30T14:03:13+00:00",
   "model": "gemini-3.5-flash",
   "source": {
@@ -71,7 +71,7 @@
   "clips": [],
   "clips_credit": "",
   "article_images": [],
-  "page_shot": null,
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all.page.jpg",
   "slide_media": [
     {
       "kind": "image",
@@ -106,5 +106,6 @@
   ],
   "image_warnings": [],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }
