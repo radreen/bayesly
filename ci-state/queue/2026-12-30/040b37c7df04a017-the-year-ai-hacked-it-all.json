@@ -1,0 +1,110 @@
+{
+  "id": "040b37c7df04a017",
+  "status": "pending_review",
+  "created_at": "2026-12-30T14:03:13+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "title": "The year AI hacked it all",
+    "published": "2026-12-30T12:00:00+00:00",
+    "text": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, … Read the full story at The Verge."
+  },
+  "score": 0.79,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Anthropic built an AI model that found security flaws in every major operating system before leaking to unauthorized users",
+    "threads_post": "Anthropic rolled out an AI model that found security vulnerabilities in every major operating system and web browser.\n\nThen things broke down. The model fell into the hands of unauthorized users, and a few months later was briefly pulled offline due to national security concerns.\n\nShould AI tools that find OS vulnerabilities be restricted?",
+    "x_post": "Anthropic built an AI that found security flaws in every major OS and browser.\n\nIt leaked to unauthorized users and was later pulled offline over national security concerns.\n\nShould vulnerability-finding AI be restricted?",
+    "instagram_caption": "Anthropic rolled out an AI model that found security vulnerabilities in every major operating system and web browser.\n\nSoon after, the model fell into the hands of unauthorized users. A couple of months later, it was briefly pulled offline due to national security concerns.\n\nShould AI tools that scan for major system vulnerabilities be built?\n\n#ai #anthropic #cybersecurity #tech",
+    "question": "Should AI tools that scan for system vulnerabilities be restricted?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "cybersecurity server room",
+    "facts": [
+      "Anthropic built an AI that found flaws in every major OS and web browser.",
+      "The vulnerability-scanning model fell into unauthorized hands.",
+      "It was briefly pulled offline due to national security concerns."
+    ],
+    "slides": [
+      {
+        "title": "AI found flaws in every major OS",
+        "text": "Anthropic rolled out a model that discovered security vulnerabilities in every major operating system and web browser."
+      },
+      {
+        "title": "Unauthorized users got access",
+        "text": "The powerful vulnerability-finding model fell into the hands of unauthorized users."
+      },
+      {
+        "title": "Pulled offline over security",
+        "text": "Months later, the tool was briefly pulled offline due to national security concerns."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Post strictly reflects facts provided in the Anthropic incident text.",
+    "facts_used": [
+      "Anthropic carefully rolled out a model that found vulnerabilities in 'every major operating system and web browser'",
+      "fall into the hands of unauthorized users",
+      "briefly pulled offline due to national security concerns"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text ends in an ellipsis, but the details about Anthropic's model leak and offline pull are clear and fully grounded.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic model found security flaws in every major operating system",
+      "highlight": "every major operating system",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/040b37c7df04a017-the-year-ai-hacked-it-all-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
