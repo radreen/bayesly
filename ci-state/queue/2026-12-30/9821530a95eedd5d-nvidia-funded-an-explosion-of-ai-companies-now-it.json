@@ -1,0 +1,127 @@
+{
+  "id": "9821530a95eedd5d",
+  "status": "pending_review",
+  "created_at": "2026-12-30T13:17:20+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "published": "2026-12-30T13:00:00+00:00",
+    "text": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge."
+  },
+  "score": 0.99,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Nvidia was AI cloud provider CoreWeave's fourth-biggest customer at its IPO while also acting as a primary investor",
+    "threads_post": "Nvidia was an investor in AI cloud provider CoreWeave—and its fourth-biggest customer when it went public.\n\nNvidia even stepped in to rescue CoreWeave's IPO when it was in danger of failing. Neoclouds buy Nvidia chips and rent compute to AI developers.\n\nPitchbook data shows Nvidia has funded several neoclouds, including Crusoe, Lambda, Nebius, and IREN.\n\nWill these AI cloud startups survive if Nvidia cuts back its support?",
+    "x_post": "Nvidia was the fourth-biggest customer of CoreWeave during its IPO.\n\nIt even stepped in to rescue the IPO when it almost failed. Pitchbook data shows Nvidia backed neoclouds like Lambda, Nebius, and Crusoe.\n\nIs Nvidia propping up the AI cloud market too much?",
+    "instagram_caption": "Nvidia didn't just invest in AI cloud provider CoreWeave—it was also the company's fourth-biggest customer at the time of its IPO.\n\nWhen CoreWeave's IPO was in danger of failing, Nvidia stepped in to rescue it.\n\nNeoclouds buy Nvidia chips and rent out compute to companies building AI models. According to Pitchbook data, Nvidia has funded a long list of them, including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN.\n\nNow, neoclouds are poised for a tumultuous 2027 as the industry faces potential shifts in Nvidia's support.\n\nIs it risky for AI cloud startups to rely heavily on Nvidia?\n\n#ai #nvidia #neocloud #tech #cloudcomputing",
+    "question": "Is it risky for AI cloud startups to rely heavily on Nvidia?",
+    "topic_tag": "Nvidia",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Nvidia was CoreWeave's fourth-biggest customer at its IPO while also being an investor.",
+      "Nvidia stepped in to rescue CoreWeave's IPO when it was in danger of failing.",
+      "Pitchbook data shows Nvidia invested in neoclouds like Lambda, Nebius, and Crusoe.",
+      "Neoclouds buy Nvidia chips and rent compute to companies running AI models."
+    ],
+    "slides": [
+      {
+        "title": "Nvidia's Hidden AI Cloud Web",
+        "text": "Nvidia didn't just invest in AI cloud firm CoreWeave. It was also CoreWeave's fourth-biggest customer at its IPO."
+      },
+      {
+        "title": "Rescuing the CoreWeave IPO",
+        "text": "When CoreWeave's IPO was in danger of failing, investor Nvidia swooped in to rescue it."
+      },
+      {
+        "title": "Funding the Neocloud Market",
+        "text": "Pitchbook data shows Nvidia invested in neoclouds like Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN."
+      },
+      {
+        "title": "A Tumultuous Road Ahead",
+        "text": "Neoclouds buy Nvidia chips to rent compute to AI developers, but face a tumultuous 2027."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides clear facts about Nvidia's investments and customer status.",
+    "facts_used": [
+      "Nvidia was CoreWeave's fourth-biggest customer at the time of its IPO.",
+      "Nvidia swooped in to rescue CoreWeave's IPO when it was in danger of failing.",
+      "Pitchbook data shows Nvidia invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN.",
+      "Neoclouds buy Nvidia chips and rent compute to companies developing and running AI models.",
+      "Neoclouds are poised for a tumultuous 2027."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All details are grounded directly in the Verge report extract.",
+    "card": {
+      "category": "Business",
+      "headline": "Nvidia rescued CoreWeave's IPO and was its 4th-biggest customer",
+      "highlight": "rescued CoreWeave's IPO",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}

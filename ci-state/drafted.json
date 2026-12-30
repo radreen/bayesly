@@ -2814,5 +2814,13 @@
   "00ee56af0f8f072c": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation.json",
     "drafted_at": "2026-12-30T12:47:13+00:00"
+  },
+  "124e8a9ddc1dcc52": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-30T13:16:52+00:00"
+  },
+  "9821530a95eedd5d": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it.json",
+    "drafted_at": "2026-12-30T13:17:20+00:00"
   }
 }
