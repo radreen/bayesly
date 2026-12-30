@@ -1,0 +1,115 @@
+{
+  "id": "4284a76a871d6c48",
+  "status": "published",
+  "created_at": "2026-12-30T00:17:48+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
+    "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+    "published": "2026-12-30T00:05:00+00:00",
+    "text": "Laura Bratton / The Information : Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic now stores Opus 5.6 API data for 30 days by default.",
+    "threads_post": "Anthropic is now keeping Opus 5.6 API usage data for 30 days by default. This policy shift is reportedly sparking backlash from some companies using the model. Anthropic was already facing criticism over limits it introduced with its newest AI model.\n\nShould AI companies store API data by default for safety, or is privacy more important?",
+    "x_post": "Anthropic is now keeping Opus 5.6 API usage data for 30 days by default.\n\nSome companies are reportedly pushing back on the change.\n\nIs 30 days of data storage a dealbreaker for your team?",
+    "instagram_caption": "Anthropic is now keeping Opus 5.6 API usage data for 30 days by default.\n\nThe new default policy is causing backlash among some companies. Anthropic is also facing heat for limits it introduced with its newest AI model.\n\nIs a 30-day data storage policy a dealbreaker for corporate privacy, or is it a fair trade-off?\n\n#ai #anthropic #llm #claude #dataprivacy",
+    "question": "Is a 30-day data storage policy a dealbreaker, or is it a fair trade-off?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "data center servers",
+    "facts": [
+      "Anthropic now keeps Opus 5.6 API usage data for 30 days by default.",
+      "The change is sparking backlash from some companies.",
+      "Anthropic is also facing criticism for limits it introduced with its newest AI model."
+    ],
+    "slides": [
+      {
+        "title": "30 days of data",
+        "text": "Anthropic now keeps Opus 5.6 API usage data by default."
+      },
+      {
+        "title": "The old rule",
+        "text": ""
+      },
+      {
+        "title": "Corporate backlash",
+        "text": "Some companies are pushing back on the data storage change."
+      },
+      {
+        "title": "Usage limits",
+        "text": "The company is also facing heat for limits introduced with its newest AI model."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific details on the model name, retention period, and previous policy.",
+    "facts_used": [
+      "Anthropic now keeps Opus 5.6 API usage data for 30 days by default",
+      "widely offering zero data retention for Opus",
+      "sparking backlash from some companies",
+      "Anthropic is already under fire from some users over limits it introduced with its newest AI model"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source is a single-sentence summary of a longer article by The Information; post focuses on the reported facts available.",
+    "card": {
+      "category": "Policy",
+      "headline": "Anthropic now keeps Opus 5.6 API data for 30 days",
+      "highlight": "30 days",
+      "number": {
+        "value": "30",
+        "caption": "days of default API data retention",
+        "footnote": "Anthropic-reported via The Information"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 94 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
