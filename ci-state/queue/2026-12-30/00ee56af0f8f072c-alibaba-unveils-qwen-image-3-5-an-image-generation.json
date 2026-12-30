@@ -1,0 +1,116 @@
+{
+  "id": "00ee56af0f8f072c",
+  "status": "pending_review",
+  "created_at": "2026-12-30T12:47:13+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+    "published": "2026-12-30T12:35:01+00:00",
+    "text": "Qwen : Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images — · QwenTeam丨Translations:.体中文 — Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing."
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Alibaba introduced Qwen-Image-3.5, claiming it keeps details intact across 100+ image edits.",
+    "threads_post": "Alibaba says its new image model can handle over 100 edits on a single picture without losing detail.\n\nThe company just introduced Qwen-Image-3.5 for image generation and editing. Alongside long edit chains, Alibaba claims the model natively generates transparent images.\n\nWould native transparent image generation change your design workflow?",
+    "x_post": "Alibaba says its new Qwen-Image-3.5 model can handle 100+ edits without losing detail.\n\nIt handles image generation and editing, and Alibaba claims it natively creates transparent images.\n\nWould native transparent image generation change your workflow?",
+    "instagram_caption": "Alibaba says its new Qwen-Image-3.5 model keeps image details intact across more than 100 edits.\n\nThe company introduced the model for both generating and editing images. Beyond long edit chains, Alibaba claims Qwen-Image-3.5 can natively output transparent images.\n\nWould native transparent output change your workflow?\n\n#ai #alibaba #qwen #imageediting #tech",
+    "question": "Would native transparent image generation change your workflow?",
+    "topic_tag": "Alibaba",
+    "footage_query": "Qwen-Image-3.5 image editing demo",
+    "broll_query": "graphic designer photo editing",
+    "facts": [
+      "Alibaba unveiled Qwen-Image-3.5 for image generation and editing.",
+      "Alibaba says the model keeps details intact across 100+ edits.",
+      "The company claims it natively generates transparent images."
+    ],
+    "slides": [
+      {
+        "title": "100+ edits without detail loss",
+        "text": "Alibaba claims its new Qwen-Image-3.5 model keeps original image details intact even through long edit chains."
+      },
+      {
+        "title": "Native transparent output",
+        "text": "The company says the model natively generates transparent images alongside standard generation and editing."
+      },
+      {
+        "title": "Alibaba's new image model",
+        "text": "Qwen-Image-3.5 is designed specifically for combined image generation and editing tasks."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Clear product announcement facts and explicit claims from Alibaba.",
+    "facts_used": [
+      "Alibaba unveils Qwen-Image-3.5, an image generation and editing model",
+      "it says keeps details intact across 100+ edits",
+      "natively generates transparent images"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief but contains clear product claims from Alibaba.",
+    "card": {
+      "category": "Models",
+      "headline": "Qwen-Image-3.5 keeps details intact across 100+ edits",
+      "highlight": "across 100+ edits",
+      "number": {
+        "value": "100+",
+        "caption": "edits supported while keeping details intact, according to Alibaba",
+        "footnote": "Company-reported claim by Alibaba"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/00ee56af0f8f072c-alibaba-unveils-qwen-image-3-5-an-image-generation-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
