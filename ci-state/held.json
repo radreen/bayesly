@@ -2947,5 +2947,14 @@
     ],
     "held_at": "2026-12-30T05:33:19+00:00",
     "message_id": 1017
+  },
+  "7d42b8514393e493": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claim that Oracle is putting $15.7 billion into OpenAI's custom silicon future (the source states Oracle is borrowing the funds to buy the chips, and the total purchase could exceed "
+    ],
+    "held_at": "2026-12-30T13:49:58+00:00",
+    "message_id": 1029
   }
 }

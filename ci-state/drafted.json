@@ -2826,5 +2826,13 @@
   "7d42b8514393e493": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.json",
     "drafted_at": "2026-12-30T13:38:26+00:00"
+  },
+  "fb83fdaf1b309466": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-30T13:46:52+00:00"
+  },
+  "283df2699becc441": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/283df2699becc441-us-ai-labs-remain-vulnerable-to-ip-exfiltration-in.json",
+    "drafted_at": "2026-12-30T13:49:01+00:00"
   }
 }
