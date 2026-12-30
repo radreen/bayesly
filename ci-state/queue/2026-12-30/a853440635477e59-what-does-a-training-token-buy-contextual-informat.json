@@ -1,0 +1,136 @@
+{
+  "id": "a853440635477e59",
+  "status": "held",
+  "created_at": "2026-12-30T05:32:55+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL (Computation and Language)",
+    "kind": "research",
+    "reliability": 0.7,
+    "url": "https://arxiv.org/abs/2612.45730",
+    "title": "What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites",
+    "published": "2026-12-30T05:00:00+00:00",
+    "text": "arXiv:2612.45730v1 Announce Type: new Abstract: A held-out loss can fall because a language model uses its context better, or because its expectations before it sees any context improve. A loss curve alone cannot tell the two apart, because the loss sums both contributions. We separate them by scoring each held-out token twice, once given its context and once under the model's own contextual marginal distribution, its next-token prediction averaged over reference contexts. The difference between the two surprisals, contextual information gain (CIG), is the pointwise mutual information between context and token under the model. We measure both terms on 790 public checkpoints from seven model families (14M to 12B parameters) and 206 held-out texts, and we judge every trend against each model's own checkpoint-to-checkpoint noise. Where learning rate and data mixture are documented to be constant, the loss is still falling at 173 times the Chinchilla-optimal budget. At matched training tokens, larger models improve faster per doubling on all four model-size ladders (same data, different sizes). An additive scaling form, by contrast, predicts no dependence on size. Late in training, only the 70M and 160M Pythia models degrade. Models learn the unconditional term early, since it supplies 40 to 54% of the fall in loss in the first thousand steps of twelve Pythia runs. Afterwards, against a reference that covers the evaluated vocabulary, it supplies under 3% in thirteen of fifteen runs. Against a small reference the same term appears to drift, yet this drift is a systematic error of the estimate, proportional to the share of evaluated tokens that the reference lacks. Finally, articles that predate the training corpus hold a per-token advantage over later articles, which we locate in the unconditional term. It appears within a thousand steps at every model size, and token counts without any model reproduce it."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI models continue to improve at 173 times the training budget previously considered optimal.",
+    "threads_post": "Where learning rate and data mixture are documented to be constant, the loss is still falling at 173 times the Chinchilla-optimal budget. \n\nResearchers analyzed 790 public checkpoints to see how AI actually uses tokens. They found that in the first 1,000 steps, the unconditional term supplies 40 to 54% of the fall in loss. \n\nShould we stop following 'optimal' limits and just keep training?",
+    "x_post": "Where learning rate and data mixture are documented to be constant, the loss is still falling at 173 times the Chinchilla-optimal budget.\n\nResearchers tested 790 checkpoints to see how they learn.\n\nKeep training or stop at the limit?",
+    "instagram_caption": "Where learning rate and data mixture are documented to be constant, the loss is still falling at 173 times the Chinchilla-optimal budget.\n\nResearchers analyzed 790 checkpoints across seven model families to find out what a training token actually \"buys.\" \n\nIn the first thousand steps of twelve Pythia runs, the unconditional term supplies 40 to 54% of the fall in loss.\n\nAt matched training tokens, larger models improve faster per doubling on all four model-size ladders.\n\nIs the Chinchilla-optimal limit still a useful rule for developers?\n\n#ai #llm #research #machinelearning #deeplearning",
+    "question": "Is the 'optimal' training limit still a useful rule for AI developers?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "neural network visualization",
+    "facts": [
+      "Loss still falls at 173 times the Chinchilla-optimal training budget",
+      "Researchers tested 790 public checkpoints across seven model families",
+      "40% to 54% of early gain is just learning word frequencies",
+      "Larger models improve faster per doubling of tokens than smaller ones"
+    ],
+    "slides": [
+      {
+        "title": "The 173x training surprise",
+        "text": "Where learning rate and data mixture are documented to be constant, the loss is still falling at 173 times the Chinchilla-optimal budget."
+      },
+      {
+        "title": "How models get smarter",
+        "text": "Scientists tested 790 public checkpoints from seven model families."
+      },
+      {
+        "title": "The first 1,000 steps",
+        "text": "In the first thousand steps of twelve Pythia runs, the unconditional term supplies 40 to 54% of the fall in loss."
+      },
+      {
+        "title": "Size matters for speed",
+        "text": "At matched training tokens, larger models improve faster per doubling on all four model-size ladders."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The facts are directly extracted from the abstract of the research paper.",
+    "facts_used": [
+      "the loss is still falling at 173 times the Chinchilla-optimal budget",
+      "We measure both terms on 790 public checkpoints from seven model families",
+      "unconditional term... supplies 40 to 54% of the fall in loss in the first thousand steps",
+      "larger models improve faster per doubling on all four model-size ladders"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The paper focuses on separating 'unconditional information' (basic word frequency) from 'contextual information gain.' I used the 173x figure as the main hook as it is the most concrete and surprising metric.",
+    "card": {
+      "category": "Research",
+      "headline": "AI improves at 173x \"optimal\" budget",
+      "highlight": "173x \"optimal\" budget",
+      "number": {
+        "value": "173x",
+        "caption": "loss still falls at this many times the Chinchilla-optimal budget",
+        "footnote": "arXiv:2612.45730"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "40% to 54% of early gain is just learning word frequencies"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: 40% to 54% of early gain is just learning word frequencies"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '173x' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 73 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

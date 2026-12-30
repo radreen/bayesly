@@ -2778,5 +2778,13 @@
   "4284a76a871d6c48": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/4284a76a871d6c48-anthropic-now-keeps-opus-5-6-api-usage-data-for-30.json",
     "drafted_at": "2026-12-30T00:17:48+00:00"
+  },
+  "ad0e1f7fe1a80c9c": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-30T05:32:18+00:00"
+  },
+  "a853440635477e59": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.json",
+    "drafted_at": "2026-12-30T05:32:55+00:00"
   }
 }

@@ -2937,5 +2937,15 @@
     ],
     "held_at": "2026-12-29T10:33:32+00:00",
     "message_id": 997
+  },
+  "a853440635477e59": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/a853440635477e59-what-does-a-training-token-buy-contextual-informat.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: 40% to 54% of early gain is just learning word frequencies",
+      "image: card.number '173x' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2026-12-30T05:33:19+00:00",
+    "message_id": 1017
   }
 }
