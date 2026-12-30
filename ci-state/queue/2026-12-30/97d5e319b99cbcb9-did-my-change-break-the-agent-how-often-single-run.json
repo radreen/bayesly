@@ -1,0 +1,143 @@
+{
+  "id": "97d5e319b99cbcb9",
+  "status": "published",
+  "created_at": "2026-12-30T05:47:35+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL (Computation and Language)",
+    "kind": "research",
+    "reliability": 0.7,
+    "url": "https://arxiv.org/abs/2612.45641",
+    "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+    "published": "2026-12-30T05:00:00+00:00",
+    "text": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after comparison called 52-73% of do-nothing changes a gain or a loss. A larger threshold made fewer such errors but missed most small real gains. Comparing totals also misses regressions confined to one task type, and more runs do not help. In simulations calibrated to our runs, a test on totals caught such regressions about 5% of the time, which is its false-alarm rate. We evaluate a sequential gate that tests every task type after each run. In the larger types it caught large planted regressions 96-100% of the time, and its detection limit depends more on the number of tasks per type than on the number of runs. One of the changes helped one model and hurt the other. We release all conversations, per-task results, estimated effects, and code as a testbed for change-testing methods."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18,
+    "niche_research_penalty": -0.15
+  },
+  "draft": {
+    "headline": "Single before-and-after benchmark tests misjudge unchanged AI agents 52-73% of the time, according to research on 28,500 graded runs.",
+    "threads_post": "Single before-and-after benchmark tests call unchanged AI agents a gain or loss 52-73% of the time, according to new research.\n\nResearchers evaluated LLM agents across 28,500 graded conversations on tau-bench 2.0. They found that standard total score comparisons caught specific task regressions just 5% of the time. Sequential testing by task type caught large regressions up to 100% of the time.\n\nDo you trust single-run AI benchmark scores?",
+    "x_post": "Single benchmark tests misjudge unchanged AI agents 52-73% of the time, research shows.\n\nAcross 28,500 runs, total benchmark scores missed most task breakages. Testing each task sequentially caught up to 100%.\n\nDo you trust single-run AI benchmarks?",
+    "instagram_caption": "Single before-and-after benchmark tests wrongly call unchanged AI agents a gain or a loss 52-73% of the time.\n\nA new research paper analyzed 28,500 graded conversations across tau-bench 2.0 retail to evaluate how prompt, tool, and model changes impact performance.\n\nKey findings from the study:\n- Comparing overall benchmark totals caught task-specific regressions only about 5% of the time.\n- A sequential gate testing every task type caught large regressions 96-100% of the time in larger task categories.\n- One prompt or tool change helped one model while actively hurting another.\n\nDo you trust single-run benchmarks when evaluating AI models?\n\n#ai #llm #aiagents #softwareengineering #machinelearning",
+    "question": "Do you trust single-run benchmarks when evaluating AI models?",
+    "topic_tag": "AI agents",
+    "footage_query": "",
+    "broll_query": "software developer writing code",
+    "facts": [
+      "Single before/after tests called unchanged AI agents a gain or loss 52-73% of the time.",
+      "Researchers evaluated 28,500 graded conversations across Tau-bench 2.0 retail.",
+      "Comparing total scores caught task-specific regressions only about 5% of the time.",
+      "Sequential testing per task caught large regressions 96-100% of the time in large groups."
+    ],
+    "slides": [
+      {
+        "title": "Single-Run AI Benchmarks Lie",
+        "text": "Running a benchmark once before and after a change misjudged unchanged AI agents 52-73% of the time in a new study."
+      },
+      {
+        "title": "28,500 Graded Runs",
+        "text": "Researchers ran LLM agents through 28,500 conversations on tau-bench 2.0 with 13 realistic prompt and tool changes."
+      },
+      {
+        "title": "Total Scores Miss Breakages",
+        "text": "Comparing overall benchmark totals caught regressions on specific task types only about 5% of the time."
+      },
+      {
+        "title": "A Better Testing Method",
+        "text": "A sequential gate testing every task type after each run caught large regressions 96-100% of the time."
+      },
+      {
+        "title": "One Fix Doesn't Fit All",
+        "text": "The study showed one prompt or tool change helped one AI model while hurting a second model."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source abstract contains exact metrics, clear experimental setup, and specific percentages.",
+    "facts_used": [
+      "With a 2-point threshold, a single before/after comparison called 52-73% of do-nothing changes a gain or a loss.",
+      "On Tau-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each: 28,500 graded conversations in all.",
+      "In simulations calibrated to our runs, a test on totals caught such regressions about 5% of the time.",
+      "In the larger types it caught large planted regressions 96-100% of the time.",
+      "One of the changes helped one model and hurt the other."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that tau-bench is written in latex notation as $\\tau$-bench 2.0 retail in the source.",
+    "card": {
+      "category": "Research",
+      "headline": "Single benchmark runs misjudge unchanged AI agents up to 73% of the time",
+      "highlight": "misjudge unchanged AI agents",
+      "number": {
+        "value": "52-73%",
+        "caption": "of do-nothing changes wrongly called a gain or loss in single-run tests",
+        "footnote": "Source: arXiv paper 2612.45641"
+      }
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-06.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-07.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-06.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/97d5e319b99cbcb9-did-my-change-break-the-agent-how-often-single-run-07.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 91 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
