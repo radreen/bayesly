@@ -1,6 +1,6 @@
 {
   "id": "9821530a95eedd5d",
-  "status": "pending_review",
+  "status": "published",
   "created_at": "2026-12-30T13:17:20+00:00",
   "model": "gemini-3.5-flash",
   "source": {
@@ -79,7 +79,7 @@
   "clips": [],
   "clips_credit": "",
   "article_images": [],
-  "page_shot": null,
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/9821530a95eedd5d-nvidia-funded-an-explosion-of-ai-companies-now-it.page.jpg",
   "slide_media": [
     {
       "kind": "image",
@@ -123,5 +123,6 @@
     "card.confidence_reason trimmed from 75 to 70 chars."
   ],
   "palette": "lime",
-  "layout": "photo"
+  "layout": "photo",
+  "video_skipped": "no live footage"
 }

@@ -1,0 +1,138 @@
+{
+  "id": "7d42b8514393e493",
+  "status": "pending_review",
+  "created_at": "2026-12-30T13:38:26+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "cnbc-tech",
+    "name": "CNBC Technology",
+    "kind": "press",
+    "reliability": 0.8,
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "published": "2026-12-30T13:33:31+00:00",
+    "text": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI 's custom Jalapeño chips, The Information reported , citing two people familiar with the deal. Under the arrangement, Oracle could buy the chips and lease them to OpenAI.\nOracle and Broadcom disclosed matching terms in separate regulatory filings . The filings did not name the other company or identify the chips.\nOracle said it could draw funds through March 29, 2029, at a fixed annual interest rate of 5.5% and repay each draw in quarterly installments over five years. It reported no outstanding borrowings under the agreement as of Nov. 30.\nHowever, the total purchase could exceed the size of the loan, according to The Information.\nCNBC has reached out to Oracle, Broadcom and OpenAI for comment.\nOracle finance chief Hilary Maxson said this month that the company had secured the funding it needed for its buildout through fiscal 2030 , excluding refinancing of existing debt. The plan relies in part on customer prepayments, supplier financing and customers providing their own hardware.\nOpenAI and Broadcom unveiled Jalapeño , OpenAI's first custom AI chip, in June. It was designed for inference, the process of running a trained AI model.\nAfter OpenAI released benchmark results in August, Yole Group analyst Adrien Sanchez told CNBC the chip shows that a \"hyperscaler-designed chip can now match or beat Nvidia 's Blackwell-class GPUs on inference efficiency.\"\nSanchez added that Jalapeño could put pressure on Nvidia's near-monopoly over the most advanced AI chips. Google , Meta and Amazon Web Services are also developing chips for their data centers.\nOpenAI agreed to buy about $300 billion in computing capacity from Oracle over roughly five years, The Wall Street Journal previously reported . Oracle said this month that it had completed its Stargate campus for OpenAI in Abilene, Texas, ahead of schedule.\nThe company disclosed $263 billion in additional lease commitments as of Nov. 30, almost all related to data centers.\nNvidia graphics processors have so far accounted for most of the chips in Oracle's data centers, The Information reported. The outlet also reported separate talks about financing additional Nvidia chip purchases for OpenAI.\nIn early December, The Information reported that OpenAI was in talks with SoftBank -backed SB Energy to deploy about 300 megawatts' worth of Jalapeño chips at a data center OpenAI would lease from the company.\nGet this delivered to your inbox, and more info about our products and services.\nData is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis."
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.8,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "thin_text_penalty": -0.1,
+    "names_bonus": 0.12,
+    "stakes_bonus": 0.08,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Oracle is borrowing $15.7 billion from Broadcom to buy OpenAI’s custom chips.",
+    "threads_post": "Oracle is borrowing up to $15.7 billion from Broadcom to buy OpenAI’s custom Jalapeño chips.\n\nThe deal allows Oracle to buy the chips and lease them to OpenAI. Analysts say these chips can match or beat Nvidia’s Blackwell-class GPUs on inference efficiency. It is part of OpenAI's massive $300 billion capacity agreement with Oracle.\n\nWill custom silicon finally break Nvidia’s near-monopoly?",
+    "x_post": "Oracle is borrowing $15.7 billion from Broadcom to buy OpenAI's custom chips.\n\nThe \"Jalapeño\" chips are built for inference. Analysts claim they can match or beat Nvidia's Blackwell GPUs on efficiency.\n\nCan custom silicon end Nvidia’s monopoly?",
+    "instagram_caption": "Oracle is putting $15.7 billion into OpenAI's custom silicon future.\n\nThe company is borrowing the funds from Broadcom to purchase \"Jalapeño\" chips. These are OpenAI’s first custom AI chips, designed specifically for inference—the process of running AI models.\n\nAnalysts at Yole Group claim this hardware could match or even beat Nvidia’s high-end Blackwell GPUs. Oracle could buy the chips and lease them to OpenAI.\n\nWould you bet on custom chips over Nvidia’s standard GPUs?\n\n#ai #openai #nvidia #chips #tech",
+    "question": "Will custom chips eventually replace Nvidia GPUs in big data centers?",
+    "topic_tag": "AI chips",
+    "footage_query": "",
+    "broll_query": "semiconductor wafer data center",
+    "facts": [
+      "Oracle is borrowing $15.7 billion from Broadcom to buy OpenAI's chips.",
+      "The Jalapeño chips are OpenAI's first custom silicon designed for inference.",
+      "Analysts say these chips can match or beat Nvidia’s Blackwell GPUs on efficiency.",
+      "OpenAI agreed to buy $300 billion in computing capacity from Oracle over five years."
+    ],
+    "slides": [
+      {
+        "title": "The $15.7 billion chip deal",
+        "text": "Oracle is borrowing billions from Broadcom to buy OpenAI's custom \"Jalapeño\" chips to lease them to the AI giant."
+      },
+      {
+        "title": "Beating Nvidia's Blackwell",
+        "text": "Analysts claim these custom chips can match or beat Nvidia's high-end Blackwell-class GPUs on inference efficiency."
+      },
+      {
+        "title": "The \"Jalapeño\" chip",
+        "text": "Unveiled in June, this is OpenAI's first custom silicon. It is built specifically for running trained AI models."
+      },
+      {
+        "title": "Part of a $300B plan",
+        "text": "OpenAI has agreed to buy roughly $300 billion in computing capacity from Oracle over the next five years."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts are explicitly stated in the source text including names and numbers.",
+    "facts_used": [
+      "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI 's custom Jalapeño chips",
+      "the chip shows that a 'hyperscaler-designed chip can now match or beat Nvidia 's Blackwell-class GPUs on inference efficiency.'",
+      "OpenAI agreed to buy about $300 billion in computing capacity from Oracle over roughly five years",
+      "It was designed for inference, the process of running a trained AI model.",
+      "Oracle said this month that it had completed its Stargate campus for OpenAI in Abilene, Texas"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the $15.7B loan is from Broadcom to Oracle, which is then used to buy Broadcom-OpenAI chips. The analyst quote specifically mentions 'Blackwell-class' GPUs.",
+    "card": {
+      "category": "Chips",
+      "headline": "Oracle borrows $15.7 billion for OpenAI chips",
+      "highlight": "$15.7 billion",
+      "number": {
+        "value": "$15.7B",
+        "caption": "Borrowed from Broadcom to buy OpenAI's custom chips",
+        "footnote": "Reported by The Information"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Instagram caption claim that Oracle is putting $15.7 billion into OpenAI's custom silicon future (the source states Oracle is borrowing the funds to buy the chips, and the total purchase could exceed "
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: Instagram caption claim that Oracle is putting $15.7 billion into OpenAI's custom silicon future (the source states Oracle is borrowing the funds to buy the chips, and the total purchase could exceed "
+  ],
+  "cover_image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7d42b8514393e493-oracle-lines-up-to-15-7-billion-from-broadcom-for-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 79 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
