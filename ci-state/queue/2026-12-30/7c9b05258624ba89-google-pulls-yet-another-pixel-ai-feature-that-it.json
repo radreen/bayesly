@@ -1,0 +1,128 @@
+{
+  "id": "7c9b05258624ba89",
+  "status": "published",
+  "created_at": "2026-12-30T11:17:08+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "published": "2026-12-30T11:00:48+00:00",
+    "text": "After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email as to why Cam … Read the full story at The Verge."
+  },
+  "score": 1.02,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google is scrapping its AI Camera Coach feature from Pixel 10 and Pixel 11 devices.",
+    "threads_post": "Google is removing its Camera Coach feature from Pixel 10 and Pixel 11 devices on January 31st, 2027.\n\nCamera Coach is the second AI-powered Pixel 10 launch feature to be pulled, following Daily Hub last September. Google notified users via email about the change, but gave no reason for removing the feature.\n\nWould you miss AI photo coaching, or do you turn those tools off?",
+    "x_post": "Google is scrapping AI Camera Coach on Pixel 10 and 11 devices on January 31st, 2027.\n\nIt’s the second Pixel 10 AI launch feature pulled, after Daily Hub. Google gave no reason.\n\nWould you miss AI camera coaching on your phone?",
+    "instagram_caption": "Google is removing its Camera Coach feature from Pixel 10 and Pixel 11 devices on January 31st, 2027.\n\nThe tool debuted on the Pixel 10 last year. It is now the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub last September.\n\nGoogle notified Pixel owners about the removal in an email, but gave no explanation for why Camera Coach is being retired.\n\nDo you actually use AI photo coaching, or do you turn those features off?\n\n#google #pixel #tech #smartphone #ai",
+    "question": "Would you miss AI photo coaching, or do you turn those tools off?",
+    "topic_tag": "Google Pixel",
+    "footage_query": "Google Pixel 10 camera app",
+    "broll_query": "person taking smartphone photo",
+    "facts": [
+      "Google is scrapping Camera Coach on Pixel 10 and 11 devices on January 31st, 2027.",
+      "Camera Coach is the second AI launch feature pulled from the Pixel 10.",
+      "Google notified Pixel users by email but gave no reason for removing the feature."
+    ],
+    "slides": [
+      {
+        "title": "Google pulls another Pixel AI tool",
+        "text": "Google is scrapping Camera Coach from Pixel 10 and Pixel 11 devices on January 31st, 2027."
+      },
+      {
+        "title": "Designed to help take better photos",
+        "text": "Camera Coach debuted on the Pixel 10 last year and is designed to help you take better photos."
+      },
+      {
+        "title": "Second feature removed so far",
+        "text": "Daily Hub was pulled last September. Camera Coach is now the second Pixel 10 AI feature shut down."
+      },
+      {
+        "title": "No reason given in email",
+        "text": "Google notified Pixel owners by email about the January 2027 removal, but offered no explanation."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides explicit details on the feature, removal date, and context.",
+    "facts_used": [
+      "Google is scrapping the Camera Coach feature that's designed to help you take better photos.",
+      "Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.",
+      "It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year",
+      "it makes no mention in its email as to why"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Verify if Google provides an updated statement on why Camera Coach is being removed.",
+    "card": {
+      "category": "Tools",
+      "headline": "Google is scrapping Pixel Camera Coach AI feature",
+      "highlight": "Pixel Camera Coach",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/7c9b05258624ba89-google-pulls-yet-another-pixel-ai-feature-that-it-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 75 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
