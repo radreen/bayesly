@@ -2798,5 +2798,13 @@
   "485fb1d35ab3eb06": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/485fb1d35ab3eb06-filing-sk-hynix-plans-to-spend-7b-over-two-years-o.json",
     "drafted_at": "2026-12-30T10:22:14+00:00"
+  },
+  "be5f1199f1dc8cb6": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2026-12-30T10:46:58+00:00"
+  },
+  "66c9181689de926c": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-30/66c9181689de926c-claude-s-office-suite-is-a-logical-step-toward-wor.json",
+    "drafted_at": "2026-12-30T10:47:24+00:00"
   }
 }
