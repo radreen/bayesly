@@ -1,0 +1,133 @@
+{
+  "id": "6e058d1e3a1edfed",
+  "status": "published",
+  "created_at": "2026-12-31T21:46:59+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://artificialanalysis.ai/articles/grok-5",
+    "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+    "published": "2026-12-31T21:40:01+00:00",
+    "text": "Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n➤ Availability: Grok 5 is currently available upon request on the SpaceX platform\nAt low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\nGrok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in presentation quality (+325 Elo)\nGrok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)\nGrok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\nClaude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\nWe’re launching VIALS-AA v2 in collaboration with Handshake AI, adding 50 private tasks to our benchmark for visual reasoning in life sciences research.\nAA-InboxBench gives a model ten minutes to respond to a busy day’s worth of messages across email, chat, texts and voicemail. We run each scenario three times to measure how well models can consistently manage an inbox."
+  },
+  "score": 1.11,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Artificial Analysis ranks Grok 5 fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra.",
+    "threads_post": "Grok 5 jumped to 79% on science terminal tasks, up from 13% on Grok 4.7.\n\n It took 1st place on AA-Briefcase for agentic knowledge work with an 1822 Elo score. The testing shows a 6% hallucination rate on AA-Omniscience and up to an 89% lower cost per task.\n\nWould you rely on Grok 5 for coding and agent work?",
+    "x_post": "Grok 5 jumped from 13% to 79% on science terminal tasks compared to Grok 4.7.\n\n It took 1st place on AA-Briefcase for agentic knowledge work.\n\nWould you use this over Claude or GPT?",
+    "instagram_caption": "Grok 5 jumped from 13% to 79% on Terminal-Bench-Science compared to Grok 4.7.\n\n\nKey benchmark details from the report:\n- Ranks #1 for agentic knowledge work on AA-Briefcase (1822 Elo)\n- 68% on Terminal-Bench 4.1 (up from 25%)\n- Costs 52% to 89% less per task than Grok 4.7\n- 6% hallucination rate on AA-Omniscience\n- Available upon request on the SpaceX platform\n\nWould you switch to Grok 5 for heavy coding and research?\n\n#ai #grok #llm #tech",
+    "question": "Would you rely on Grok 5 for heavy coding and research?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "developer coding on terminal",
+    "facts": [
+      "Grok 5 scored 79% on Terminal-Bench-Science, up from 13% on Grok 4.7.",
+      "It ranks #1 on AA-Briefcase for agentic knowledge work with 1822 Elo.",
+      "",
+      "Cost per task is 52% to 89% lower than Grok 4.7, with a 6% hallucination rate."
+    ],
+    "slides": [
+      {
+        "title": "",
+        "text": ""
+      },
+      {
+        "title": "Massive jump in terminal coding",
+        "text": "Grok 5 max scored 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% on Grok 4.7."
+      },
+      {
+        "title": "Takes #1 spot on AA-Briefcase",
+        "text": "The model scored 1822 Elo on AA-Briefcase for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 max."
+      },
+      {
+        "title": "Lower costs and hallucination rates",
+        "text": "Cost per task fell 52% to 89% compared to Grok 4.7, while scoring a 6% hallucination rate on AA-Omniscience."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source provides detailed benchmark scores, pricing, and index rankings.",
+    "facts_used": [
+      "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra",
+      "Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)",
+      "Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase",
+      "Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7",
+      "achieves one of the lowest hallucination rates on AA-Omniscience at 6%",
+      "Grok 5 is currently available upon request on the SpaceX platform"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All figures are directly from Artificial Analysis benchmarking reported in the text.",
+    "card": {
+      "category": "Models",
+      "headline": "Grok 5 scores 79% on science terminal benchmark",
+      "highlight": "scores 79%",
+      "number": {
+        "value": "79%",
+        "caption": "Terminal-Bench-Science score for Grok 5 (max)",
+        "footnote": "Artificial Analysis benchmark report"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.sanity.io/images/6vfeftx9/articles/be0de024d4d39ddbae0b07b1afd0ac58fe266c0f-1254x1254.png?w=1200&auto=format",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.sanity.io/images/6vfeftx9/articles/eea4ef9143fcff2943d1383c103f3d9443b7f36f-2232x1036.png?w=1600&amp;auto=format",
+    "https://cdn.sanity.io/images/6vfeftx9/articles/2048b9006ef88d9217229fdbbc70fd2cfe573d1a-2224x2212.png?w=1600&amp;auto=format",
+    "https://cdn.sanity.io/images/6vfeftx9/articles/d0fa7fbc7c2dc0432d66014028b5bc1755d72056-2256x1020.png?w=1600&amp;auto=format",
+    "https://cdn.sanity.io/images/6vfeftx9/articles/1890241aa96415e06f2ee594816fe513a3c6e15a-2066x1944.png?w=1600&amp;auto=format",
+    "https://cdn.sanity.io/images/6vfeftx9/articles/d1e72191b0b8c0340461bab2ea3a145326712b6c-2022x2366.png?w=1600&amp;auto=format"
+  ],
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/6vfeftx9/articles/eea4ef9143fcff2943d1383c103f3d9443b7f36f-2232x1036.png?w=1600&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/6vfeftx9/articles/2048b9006ef88d9217229fdbbc70fd2cfe573d1a-2224x2212.png?w=1600&amp;auto=format",
+      "credit": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://cdn.sanity.io/images/6vfeftx9/articles/d0fa7fbc7c2dc0432d66014028b5bc1755d72056-2256x1020.png?w=1600&amp;auto=format",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it-05.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 71 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo",
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it.page.jpg",
+  "video_skipped": "no live footage"
+}
