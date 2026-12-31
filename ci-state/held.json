@@ -2980,5 +2980,14 @@
     ],
     "held_at": "2026-12-31T18:18:30+00:00",
     "message_id": 1046
+  },
+  "bf63ea3e0bc63a71": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/bf63ea3e0bc63a71-spacexsi-launches-grok-5-beta-for-coding-engineeri.json",
+    "reasons": [
+      "lint: X post is 284 chars (> 280)."
+    ],
+    "held_at": "2026-12-31T21:22:02+00:00",
+    "message_id": 1052
   }
 }
