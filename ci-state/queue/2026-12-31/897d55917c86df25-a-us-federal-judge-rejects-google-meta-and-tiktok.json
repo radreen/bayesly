@@ -1,0 +1,101 @@
+{
+  "id": "897d55917c86df25",
+  "status": "published",
+  "created_at": "2026-12-31T00:25:42+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+    "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)",
+    "published": "2026-12-30T23:50:00+00:00",
+    "text": "Jonathan Stempel / Reuters : A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 — A federal judge on Wednesday rejected requests by Google (GOOGL.O), Meta Platforms (META.O) and TikTok to block California …"
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "A US federal judge rejected bids by Google, Meta, and TikTok to block California's youth social media law.",
+    "threads_post": "California's law limiting addictive social media features for under-16s is set to take effect on January 1.\n\nA US federal judge rejected requests from Google, Meta, and TikTok to block the regulation. The decision allows the state's restrictions to move forward as planned.\n\nShould states restrict social media features for teens, or leave it to parents?",
+    "x_post": "Google, Meta, and TikTok just failed to block California's new tech law.\n\nA federal judge rejected their bid to stop rules limiting addictive features for under-16s, which take effect January 1.\n\nShould states regulate social media for teens?",
+    "instagram_caption": "California is moving forward with limits on addictive social media features for under-16s starting January 1.\n\nA US federal judge has rejected legal bids by Google, Meta, and TikTok to block the state law. The decision clears the way for the new restrictions to take effect as scheduled.\n\nShould states regulate social media features for teens, or leave it to parents?\n\n#techpolicy #california #socialmedia #tech",
+    "question": "Should states regulate social media for teens, or leave it to parents?",
+    "topic_tag": "Tech policy",
+    "footage_query": "",
+    "broll_query": "teenager using smartphone",
+    "facts": [
+      "A US federal judge rejected bids by Google, Meta, and TikTok to block a California law.",
+      "The California law limits addictive features for users under 16.",
+      "The new restrictions are set to take effect on January 1."
+    ],
+    "slides": [
+      {
+        "title": "California law stands",
+        "text": "A US federal judge rejected bids by Google, Meta, and TikTok to block a new California state law."
+      },
+      {
+        "title": "Targeting under-16s",
+        "text": "The law places restrictions on addictive features on social media platforms for users under 16."
+      },
+      {
+        "title": "Takes effect Jan 1",
+        "text": "Following Wednesday's court ruling, the regulations are set to go into effect on January 1."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source explicitly states all core details of the legal decision.",
+    "facts_used": [
+      "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law",
+      "limiting addictive features for under-16s",
+      "set to take effect on January 1",
+      "A federal judge on Wednesday rejected requests"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source report is brief; keep facts strictly to the legal decision, companies involved, age limit (under 16), and January 1 effective date.",
+    "card": {
+      "category": "Policy",
+      "headline": "Federal judge allows California youth social media law for Jan 1",
+      "highlight": "allows California youth",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/897d55917c86df25-a-us-federal-judge-rejects-google-meta-and-tiktok-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
