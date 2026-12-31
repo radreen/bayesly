@@ -2862,5 +2862,9 @@
   "3c8f64f39899ec39": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl.json",
     "drafted_at": "2026-12-31T13:03:12+00:00"
+  },
+  "a30f5604b063bb96": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha.json",
+    "drafted_at": "2026-12-31T18:17:29+00:00"
   }
 }

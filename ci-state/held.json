@@ -2969,5 +2969,16 @@
     ],
     "held_at": "2026-12-30T14:33:44+00:00",
     "message_id": 1032
+  },
+  "a30f5604b063bb96": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha.json",
+    "reasons": [
+      "lint: Threads post contains a hashtag (rule: none on Threads).",
+      "lint: Instagram caption has more than 5 hashtags.",
+      "lint: Fact-check: not in the source: Claims in the posts/slides stating that the AI 'ignored', 'missed', or 'failed to consider' protein locations in a cell (the source text states that a new analysis argues Claude 'overlooked' them, but"
+    ],
+    "held_at": "2026-12-31T18:18:30+00:00",
+    "message_id": 1046
   }
 }

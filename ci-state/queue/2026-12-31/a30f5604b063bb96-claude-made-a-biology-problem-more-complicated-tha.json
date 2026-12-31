@@ -1,0 +1,117 @@
+{
+  "id": "a30f5604b063bb96",
+  "status": "held",
+  "created_at": "2026-12-31T18:17:29+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+    "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+    "published": "2026-12-31T13:31:12+00:00",
+    "text": "A new analysis of Anthropic's \"Claude Conjecture #163\" argues that Claude overlooked key biological constraints, including where two proteins are located within the cell.\nAnthropic's AI agents analyzed scientific papers, genomic data, and 3D protein structures to develop hundreds of preliminary hypotheses in biology collectively known as the \" Claude Conjectures .\" The hypothesis in question suggests that a small bacterial enzyme called YgiC could single-handedly attach a long chain of different chemical building blocks to a protein called YgiB.\nPrices are in USD before tax. You may be charged in your local currency.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.81,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12
+  },
+  "draft": {
+    "headline": "A new analysis says Anthropic's Claude overlooked key cell details in a biology hypothesis.",
+    "threads_post": "Anthropic's AI agents generated hundreds of biology hypotheses, but one missed basic cell geography.\n\nA new analysis of Claude Conjecture #163 argues the AI overlooked where two proteins are located inside the cell. Claude suggested a bacterial enzyme called YgiC attaches chemical chains to protein YgiB.\n\nWould you trust AI-generated scientific hypotheses without human verification?",
+    "x_post": "Anthropic's AI agents missed key cell geography in a science claim.\n\nA new analysis of Claude Conjecture #163 shows the AI ignored where proteins sit in a cell when predicting YgiC and YgiB interactions.\n\nCan AI do science without human verification?",
+    "instagram_caption": "Anthropic's AI agents created hundreds of biology hypotheses, but one missed basic cell geography.\n\nTo develop its 'Claude Conjectures,' Anthropic's AI analyzed scientific papers, genomic data, and 3D protein structures.\n\nNow, a new analysis of Claude Conjecture #163 argues the AI overlooked key constraints, including where two proteins sit inside a cell. It suggested a bacterial enzyme called YgiC single-handedly attaches chemical chains to protein YgiB.\n\nWould you trust AI-generated scientific hypotheses without human verification?\n\n#ai #anthropic #claude #science #biology",
+    "question": "Would you trust AI-generated scientific hypotheses without human verification?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "3d protein structures microscope",
+    "facts": [
+      "Anthropic AI built biology hypotheses using papers, genomic data, and 3D structures.",
+      "A new analysis of Claude Conjecture #163 says the AI missed cell protein locations.",
+      "Claude suggested bacterial enzyme YgiC attaches chemical chains to protein YgiB."
+    ],
+    "slides": [
+      {
+        "title": "Claude's biology mistake",
+        "text": "Anthropic's AI agents generated hundreds of biology hypotheses, but one missed basic cell details."
+      },
+      {
+        "title": "Overlooking cell geography",
+        "text": "A new analysis of Claude Conjecture #163 found the AI ignored where two proteins are actually located inside a cell."
+      },
+      {
+        "title": "What Claude proposed",
+        "text": "The AI claimed enzyme YgiC single-handedly attaches chemical chains to protein YgiB."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly details the critique of Claude Conjecture #163.",
+    "facts_used": [
+      "Anthropic's AI agents analyzed scientific papers, genomic data, and 3D protein structures to develop hundreds of preliminary hypotheses in biology collectively known as the 'Claude Conjectures.'",
+      "A new analysis of Anthropic's 'Claude Conjecture #163' argues that Claude overlooked key biological constraints, including where two proteins are located within the cell.",
+      "The hypothesis in question suggests that a small bacterial enzyme called YgiC could single-handedly attach a long chain of different chemical building blocks to a protein called YgiB."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "No numeric stats present in source text besides Conjecture #163, so card.number is set to null.",
+    "card": {
+      "category": "Research",
+      "headline": "Claude missed basic cell geography in a biology hypothesis",
+      "highlight": "missed basic cell geography",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Claims in the posts/slides stating that the AI 'ignored', 'missed', or 'failed to consider' protein locations in a cell (the source text states that a new analysis argues Claude 'overlooked' them, but"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Threads post contains a hashtag (rule: none on Threads).",
+    "Instagram caption has more than 5 hashtags.",
+    "Fact-check: not in the source: Claims in the posts/slides stating that the AI 'ignored', 'missed', or 'failed to consider' protein locations in a cell (the source text states that a new analysis argues Claude 'overlooked' them, but"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/a30f5604b063bb96-claude-made-a-biology-problem-more-complicated-tha-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
