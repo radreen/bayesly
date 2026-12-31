@@ -1,0 +1,133 @@
+{
+  "id": "c45e795b8936faed",
+  "status": "published",
+  "created_at": "2026-12-31T05:32:27+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL (Computation and Language)",
+    "kind": "research",
+    "reliability": 0.7,
+    "url": "https://arxiv.org/abs/2612.47240",
+    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "published": "2026-12-31T05:00:00+00:00",
+    "text": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters, while reducing output length by 44%. To improve inference efficiency, we apply last-loop KV caching, which keeps attention KV memory at its one-loop size, and self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding using the same checkpoint. We release Dory2.0 weights in BF16, NVFP4, and GGUF formats."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 1.0,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18,
+    "niche_research_penalty": -0.15
+  },
+  "draft": {
+    "headline": "Dory2.0 4B uses recurrent looping to raise test scores from 43.3 to 58.6, matching models nearly 9x its size.",
+    "threads_post": "Running this 4B AI model through 4 processing loops instead of 1 boosts its average benchmark score from 43.3 to 58.6.\n\nResearchers say Dory2.0 matches the performance of models almost 9x its size while cutting output length by 44%. A single checkpoint adapts to different compute budgets without adding parameters, and weights are open in GGUF, NVFP4, and BF16.\n\nWould you prefer smaller AI models that loop more, or fixed large models?",
+    "x_post": "A new 4B model named Dory2.0 uses recurrent looping to boost test scores from 43.3 to 58.6.\n\nThe paper reports it matches models almost 9x its size, cutting output length by 44%. Weights are out in GGUF.\n\nWould you trade inference speed for smaller model sizes?",
+    "instagram_caption": "Running a 4B AI model through 4 loops instead of 1 raises its average benchmark score from 43.3 to 58.6.\n\nResearchers introduced Dory2.0, a looped language model that uses depth distillation—teaching itself at lower loop counts using its higher loop runs. Across 13 benchmarks, the paper reports it matches performance with models almost 9x larger while cutting output length by 44%.\n\nIt uses last-loop KV caching to keep memory low, and self-speculative decoding achieves up to 1.78x the decode throughput of standard four-loop decoding. The open weights are available now in BF16, NVFP4, and GGUF formats.\n\nWill recursive looping become standard for lightweight local models?\n\n#ai #llm #machinelearning #deeplearning #research",
+    "question": "Would you trade inference speed for smaller model sizes?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "computer code screen",
+    "facts": [
+      "Dory2.0 4B raises benchmark score from 43.3 to 58.6 by looping tokens 1 to 4 times.",
+      "Researchers say it matches performance of models with almost 9x more parameters.",
+      "Self-speculative decoding boosts 4-loop decode throughput by up to 1.78x.",
+      "Weights are released in BF16, NVFP4, and GGUF formats."
+    ],
+    "slides": [
+      {
+        "title": "A 4B AI model that loops",
+        "text": "Dory2.0 runs a shared block 1 to 4 times per token, scaling performance without extra parameters."
+      },
+      {
+        "title": "9x bigger model results",
+        "text": "Increasing loops from 1 to 4 boosts score from 43.3 to 58.6, matching models nearly 9x larger."
+      },
+      {
+        "title": "Teaches itself to be fast",
+        "text": "Using depth distillation, the model at higher loops trains its own lower-loop state, while increasing loops cuts output length by 44%."
+      },
+      {
+        "title": "Available formats",
+        "text": "The team released weights in BF16, NVFP4, and GGUF formats alongside self-speculative decoding achieving up to 1.78x decode throughput."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All numbers, benchmark gains, and architectural claims strictly match the paper.",
+    "facts_used": [
+      "Dory2.0 is a 4B-parameter looped language model",
+      "Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6",
+      "on par with a model that has almost 9x as many total parameters, while reducing output length by 44%",
+      "self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding",
+      "We release Dory2.0 weights in BF16, NVFP4, and GGUF formats."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "All claims sourced directly from paper arXiv:2612.47240 abstract.",
+    "card": {
+      "category": "Research",
+      "headline": "Looped 4B model matches AI nearly 9x its size",
+      "highlight": "matches AI nearly 9x",
+      "number": {
+        "value": "9x",
+        "caption": "larger parameter size matched by 4B Dory2.0 at 4 loops",
+        "footnote": "Paper arXiv:2612.47240"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/c45e795b8936faed-dory2-0-4b-a-looped-language-model-that-teaches-it-06.jpg"
+  ],
+  "image_warnings": [
+    "card.confidence_reason trimmed from 80 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
