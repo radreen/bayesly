@@ -1,0 +1,102 @@
+{
+  "id": "31b9323df0ae84dc",
+  "status": "published",
+  "created_at": "2026-12-31T07:48:17+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
+    "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+    "published": "2026-12-31T07:35:01+00:00",
+    "text": "Tim Bradshaw / Financial Times : OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world — A deluge of new AI-powered devices …"
+  },
+  "score": 1.0,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.2,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Apple, OpenAI, and others are set to launch new AI-powered devices in 2027.",
+    "threads_post": "Apple, OpenAI, and others are set to launch new AI-powered devices in 2027.\n\nAccording to a Financial Times report, both companies and a range of start-ups are set to unveil devices that bring AI assistants into the physical world. The new gadget wave is expected to feature prominently at CES 2027.\n\nWould you buy a standalone AI device, or keep AI inside software?",
+    "x_post": "Apple, OpenAI, and others are set to launch new AI-powered devices in 2027.\n\nA Financial Times report says start-ups, OpenAI, and Apple are set to unveil devices that bring AI assistants into the physical world.\n\nWould you buy a standalone AI device, or keep AI inside software?",
+    "instagram_caption": "Apple, OpenAI, and others are set to launch new AI-powered devices in 2027.\n\nA Financial Times report reveals that OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world. This new wave of gadgets is expected to feature prominently at CES 2027.\n\nWould you buy a standalone AI device, or keep AI inside software?\n\n#ai #tech #openai #apple #hardware",
+    "question": "Would you buy a standalone AI device, or keep AI inside software?",
+    "topic_tag": "AI hardware",
+    "footage_query": "",
+    "broll_query": "consumer electronics device",
+    "facts": [
+      "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027.",
+      "They are set to unveil devices that bring AI assistants into the physical world.",
+      "AI gadgets are expected to feature prominently at CES 2027."
+    ],
+    "slides": [
+      {
+        "title": "AI devices coming in 2027",
+        "text": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027."
+      },
+      {
+        "title": "Into the physical world",
+        "text": "OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world."
+      },
+      {
+        "title": "Big reveal at CES 2027",
+        "text": "AI gadgets are expected to feature prominently at CES 2027."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Directly supported by the FT report summary in the source text.",
+    "facts_used": [
+      "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027",
+      "AI gadgets expected to feature prominently at CES 2027",
+      "unveil devices that bring AI assistants into the physical world"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a brief FT report summary via Techmeme; no specific device specs or form factors were named.",
+    "card": {
+      "category": "Business",
+      "headline": "Apple and OpenAI plan physical AI devices for 2027",
+      "highlight": "physical AI devices",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/31b9323df0ae84dc-openai-apple-and-others-are-set-to-launch-new-ai-p-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
