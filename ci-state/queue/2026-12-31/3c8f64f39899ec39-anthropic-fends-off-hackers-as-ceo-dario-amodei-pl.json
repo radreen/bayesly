@@ -1,0 +1,126 @@
+{
+  "id": "3c8f64f39899ec39",
+  "status": "published",
+  "created_at": "2026-12-31T13:03:12+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+    "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+    "published": "2026-12-31T11:07:55+00:00",
+    "text": "Anthropic may have gotten lucky this week, CEO Dario Amodei says. Amodei confirmed on X that attackers failed to break into Anthropic, unlike at Google . But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anthropic needs much stronger security, he said.\nThe company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year.\nAmodei was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models. Ad\nAmodei agreed that a lead over autocracies is worthless to democracies if rivals can simply steal their models and intellectual property. He urged the entire industry to invest far more in security, even if it slows down model development. Ad\nIt's still unclear whether the attacker who breached Google stole enough to replicate its AI models. Google says the attacker took code for Gemini 4 Hydrogen and Carbon but hasn't officially said whether they also got the model weights. However, Google's silence might be telling. If the company could rule out the theft of the model weights, it would likely have said so by now.\nPrices are in USD before tax. You may be charged in your local currency.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 0.91,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "Attackers failed to break into Anthropic this week, but CEO Dario Amodei says resisting the breach involved a lot of luck.",
+    "threads_post": "Attackers tried to break into Anthropic this week, but failed. CEO Dario Amodei says staying safe came down to \"a lot of luck.\"\n\nWhile hackers breached Google and took code for Gemini 4 Hydrogen and Carbon, Anthropic held the line. Now Amodei says security will be Anthropic's top priority starting in January, even if shifting top developers to security roles slows down model development.\n\nShould AI labs slow down development to focus on security?",
+    "x_post": "Attackers tried breaking into Anthropic this week and failed.\n\nCEO Dario Amodei says staying safe took \"a lot of luck.\" In January, security becomes Anthropic's top priority, even if it slows progress.\n\nShould AI labs slow down development for security?",
+    "instagram_caption": "Attackers tried to break into Anthropic this week, but failed. CEO Dario Amodei confirmed the attack and admitted that keeping hackers out came down to \"a lot of luck.\"\n\nUnlike Anthropic, Google suffered a breach where attackers took code for Gemini 4 Hydrogen and Carbon. Amodei warned that a lead in AI is worthless if rivals can simply steal frontier models and intellectual property.\n\nTo fix this, Anthropic has been reassigning top developers to security roles and will make security its top priority starting in January—even if that slows down model development.\n\nShould AI companies slow down model releases to focus on cybersecurity?\n\n#ai #anthropic #cybersecurity #tech #google",
+    "question": "Should AI labs slow down model development to focus on security?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "cybersecurity code screen",
+    "facts": [
+      "Attackers failed to breach Anthropic, unlike a recent breach at Google.",
+      "CEO Dario Amodei says staying safe from the attack involved \"a lot of luck.\"",
+      "Anthropic is making security its top priority starting in January.",
+      "Amodei urged AI labs to prioritize security even if it slows development."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic fends off hackers",
+        "text": "Attackers targeted Anthropic this week but failed to breach it. CEO Dario Amodei says resisting the attack involved a lot of luck."
+      },
+      {
+        "title": "Google hit by breach",
+        "text": "Unlike Anthropic, Google suffered a breach where attackers stole code for Gemini 4 Hydrogen and Carbon."
+      },
+      {
+        "title": "Security as top priority",
+        "text": "Anthropic has been moving top developers to security roles and will make security its top focus starting in January."
+      },
+      {
+        "title": "Slowing down progress?",
+        "text": "Amodei urged the entire AI industry to invest far more in security, even if it slows down AI model development."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from CEO statement on Anthropic attack.",
+    "facts_used": [
+      "attackers failed to break into Anthropic, unlike at Google",
+      "who resists an attack and who falls prey to one can involve a lot of luck",
+      "moving some of its best developers into security roles... making security its 'top priority' for the new year",
+      "urged the entire industry to invest far more in security, even if it slows down model development",
+      "attacker took code for Gemini 4 Hydrogen and Carbon"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Confirm if Google released any further statements regarding Gemini 4 model weight theft.",
+    "card": {
+      "category": "Safety",
+      "headline": "Attackers failed to break into Anthropic, but CEO says it took luck",
+      "highlight": "failed to break into",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/3c8f64f39899ec39-anthropic-fends-off-hackers-as-ceo-dario-amodei-pl-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
