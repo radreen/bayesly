@@ -1,0 +1,102 @@
+{
+  "id": "d281249b8abb1cde",
+  "status": "held",
+  "created_at": "2027-01-01T00:05:24+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
+    "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+    "published": "2026-12-31T23:50:01+00:00",
+    "text": "Bloomberg : How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Google Labs relies on small teams and quick pivots to build products like Gemini Notebook, Flow, and household AI agent CC.",
+    "threads_post": "Google Labs relies on small teams and quick pivots to hunt for its next big AI product.\n\nThe experimental unit is behind projects like Gemini Notebook, Flow, and household AI agent CC. Executive Simon Tokumine is a senior product executive at Google.\n\nAre small, fast teams the best way for giant tech companies to build AI products?",
+    "x_post": "Google Labs relies on small teams and quick pivots to find its next AI hit.\n\nThe experimental group is behind Gemini Notebook, Flow, and household AI agent CC.\n\nAre small fast teams the best way for tech giants to build AI?",
+    "instagram_caption": "Google Labs relies on small teams and quick pivots to hunt for its next big AI product.\n\nThe experimental unit is behind projects like Gemini Notebook, Flow, and household AI agent CC. Senior product executive Simon Tokumine is a senior product executive at Google.\n\nAre small, fast teams the best way for big tech companies to build AI tools?\n\n#google #ai #aiagents #tech #innovation",
+    "question": "Are small fast teams the best way for tech giants to build AI?",
+    "topic_tag": "Google Labs",
+    "footage_query": "",
+    "broll_query": "person typing laptop",
+    "facts": [
+      "Google Labs uses small teams and quick pivots to hunt for AI hits.",
+      "The experimental unit built Gemini Notebook, Flow, and AI agent CC.",
+      "Simon Tokumine is a senior product executive at Google."
+    ],
+    "slides": [
+      {
+        "title": "Inside Google Labs",
+        "text": "Google's experimental unit relies on small teams and quick pivots to find its next big AI hit."
+      },
+      {
+        "title": "Products in development",
+        "text": "The group is behind Gemini Notebook, Flow, and a household AI agent named CC."
+      },
+      {
+        "title": "Fast iteration",
+        "text": "Senior executive Simon Tokumine is a senior product executive at Google."
+      }
+    ],
+    "confidence": "low",
+    "confidence_reason": "Source text is limited to a single headline teaser sentence.",
+    "facts_used": [
+      "Google Labs is the experimental unit behind Gemini Notebook, Flow, and household AI agent CC",
+      "Uses small teams and quick pivots to seek its next AI hit",
+      "Simon Tokumine, a senior product executive at Google"
+    ],
+    "insufficient_source": true,
+    "editor_notes": "Source snippet is very short; verify full Bloomberg article details once available.",
+    "card": {
+      "category": "Business",
+      "headline": "Google Labs uses small teams and quick pivots to build AI tools",
+      "highlight": "small teams and quick pivots",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Model flagged the source text as insufficient. Check the source before posting."
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text"
+}

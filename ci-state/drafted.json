@@ -2878,5 +2878,13 @@
   "6e058d1e3a1edfed": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2026-12-31/6e058d1e3a1edfed-artificial-analysis-says-grok-5-ranks-fourth-on-it.json",
     "drafted_at": "2026-12-31T21:46:59+00:00"
+  },
+  "bb7dd75a9b4b2ef7": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2027-01-01T00:03:12+00:00"
+  },
+  "d281249b8abb1cde": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/d281249b8abb1cde-how-google-labs-the-experimental-unit-behind-gemin.json",
+    "drafted_at": "2027-01-01T00:05:24+00:00"
   }
 }
