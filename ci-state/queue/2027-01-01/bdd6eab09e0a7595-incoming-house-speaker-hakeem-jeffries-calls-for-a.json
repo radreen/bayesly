@@ -1,0 +1,99 @@
+{
+  "id": "bdd6eab09e0a7595",
+  "status": "published",
+  "created_at": "2027-01-01T17:05:01+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+    "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+    "published": "2027-01-01T16:45:31+00:00",
+    "text": "Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity” — Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’"
+  },
+  "score": 0.92,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Incoming House Speaker Hakeem Jeffries is calling for a pause on advanced AI model development.",
+    "threads_post": "Incoming House Speaker Hakeem Jeffries wants to pause advanced AI model development.\n\nIn an interview with the Financial Times, Jeffries said development should hold until safety is centered. He stated that the main priority must be the safety of the American people and humanity.\n\nShould governments have the power to freeze AI development?",
+    "x_post": "Incoming House Speaker Hakeem Jeffries is calling for a pause on advanced AI development.\n\nHe told the Financial Times that the top priority must be the safety of the American people and humanity.\n\nShould politicians be able to pause AI research?",
+    "instagram_caption": "Incoming House Speaker Hakeem Jeffries is calling for a pause on advanced AI model development.\n\nSpeaking to the Financial Times, the incoming US House speaker said progress should stop until safety can be put first. He stated that the primary focus needs to be protecting the American people and humanity before moving forward with advanced models.\n\nShould regulators freeze advanced AI models, or will that hurt progress?\n\n#ai #aisafety #aipolicy #tech #government",
+    "question": "Should governments have the power to pause advanced AI research?",
+    "topic_tag": "AI safety",
+    "footage_query": "",
+    "broll_query": "us capitol building",
+    "facts": [
+      "Incoming House Speaker Hakeem Jeffries called for a pause on advanced AI development.",
+      "Jeffries told the Financial Times safety must be centered before advancing models.",
+      "He stated the priority should be the safety of the American people and humanity."
+    ],
+    "slides": [
+      {
+        "title": "House Speaker calls to pause AI",
+        "text": "Incoming US House Speaker Hakeem Jeffries is calling for a pause on advanced AI model development."
+      },
+      {
+        "title": "Safety as top priority",
+        "text": "Jeffries told the Financial Times that the priority must be the safety of the American people and humanity."
+      },
+      {
+        "title": "Condition for development",
+        "text": "He wants advanced model development paused until safety can be centered."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The short source text explicitly states Jeffries' call for a pause.",
+    "facts_used": [
+      "Incoming US House Speaker Hakeem Jeffries called for a pause on advanced AI model development.",
+      "Jeffries told the Financial Times that priority should be safety.",
+      "He stated development should pause until safety of the American people and humanity is centered."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is brief (Financial Times report via Techmeme). Double-check the full FT interview for specific model thresholds or timeline proposals if details emerge.",
+    "card": {
+      "category": "Policy",
+      "headline": "Incoming House Speaker calls to pause advanced AI model development",
+      "highlight": "pause advanced AI",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/bdd6eab09e0a7595-incoming-house-speaker-hakeem-jeffries-calls-for-a-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
