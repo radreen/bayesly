@@ -1,0 +1,102 @@
+{
+  "id": "892084e7a6028271",
+  "status": "published",
+  "created_at": "2027-01-01T04:18:10+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://x.com/anthropicai/status/2138823724597948788",
+    "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+    "published": "2027-01-01T04:15:02+00:00",
+    "text": "@anthropicai : Anthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices — Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes. I feel those deeply as the head of engi..."
+  },
+  "score": 0.83,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.0,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Anthropic's head of engineering apologized for two privacy incidents and announced vendor audits.",
+    "threads_post": "Anthropic's head of engineering Rahul Patil just apologized for \"two privacy incidents.\"\n\nAfter reviewing questions around user privacy and anti-fraud systems, the company found mistakes in its operations. Anthropic says it is now taking privacy measures, including audits of outside vendors and its own data collection practices.\n\nDo vendor audits go far enough to fix user privacy concerns?",
+    "x_post": "Anthropic's engineering head Rahul Patil apologized for \"two privacy incidents.\"\n\nAnthropic found mistakes in its user privacy and anti-fraud systems. It is now auditing vendors and data collection.\n\nCan vendor audits solve AI privacy concerns?",
+    "instagram_caption": "Anthropic's head of engineering Rahul Patil has apologized for \"two privacy incidents.\"\n\nAfter going deep on questions around user privacy and anti-fraud systems, Anthropic says it discovered mistakes. The company is now rolling out privacy measures, which include auditing its vendors and reviewing its own data collection practices.\n\nDo vendor audits go far enough to protect user data, or should AI labs change how they collect data?\n\n#ai #anthropic #privacy #tech",
+    "question": "Do vendor audits go far enough to protect AI user privacy?",
+    "topic_tag": "Anthropic",
+    "footage_query": "",
+    "broll_query": "cybersecurity data audit",
+    "facts": [
+      "Anthropic's head of engineering Rahul Patil apologized for two privacy incidents.",
+      "The company says it found mistakes in its user privacy and anti-fraud systems.",
+      "Anthropic is auditing outside vendors and its own data collection practices."
+    ],
+    "slides": [
+      {
+        "title": "Anthropic Apologizes",
+        "text": "Rahul Patil, Anthropic's head of engineering, apologized for 'two privacy incidents'."
+      },
+      {
+        "title": "Mistakes Found",
+        "text": "The company says it discovered mistakes while reviewing user privacy and anti-fraud systems."
+      },
+      {
+        "title": "Audits Announced",
+        "text": "Anthropic is rolling out privacy measures, including audits of vendors and its own data collection practices."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Source clearly reports Rahul Patil's statement and privacy measures.",
+    "facts_used": [
+      "Rahul Patil leads engineering at Anthropic",
+      "Patil apologized for 'two privacy incidents'",
+      "Anthropic found mistakes while looking into user privacy and anti-fraud systems",
+      "Anthropic is taking privacy measures including audits of vendors and data collection practices"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source text is brief (excerpt of a statement); specific details of the two incidents are not detailed in the snippet.",
+    "card": {
+      "category": "Safety",
+      "headline": "Anthropic engineering head apologizes for two privacy incidents",
+      "highlight": "two privacy incidents",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/892084e7a6028271-anthropic-s-rahul-patil-apologizes-for-two-privacy-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
