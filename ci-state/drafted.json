@@ -2910,5 +2910,13 @@
   "5085c481458e89d5": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/5085c481458e89d5-physical-ai-s-big-year-came-with-warning-signs-of.json",
     "drafted_at": "2027-01-01T14:47:21+00:00"
+  },
+  "c4373aa06eaec792": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2027-01-01T15:02:31+00:00"
+  },
+  "84c7dd9ab1ca228f": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/84c7dd9ab1ca228f-tokendsp-training-free-prompt-compression-via-spec.json",
+    "drafted_at": "2027-01-01T15:05:52+00:00"
   }
 }

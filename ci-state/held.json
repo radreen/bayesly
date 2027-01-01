@@ -3031,5 +3031,16 @@
     ],
     "held_at": "2027-01-01T14:48:23+00:00",
     "message_id": 1069
+  },
+  "84c7dd9ab1ca228f": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/84c7dd9ab1ca228f-tokendsp-training-free-prompt-compression-via-spec.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: It uses Fourier transforms to identify locally important words in the prompt signal.",
+      "lint: Fact-check: not in the source: It treats prompt embeddings like an audio signal.",
+      "image: card.number '15x' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2027-01-01T15:07:02+00:00",
+    "message_id": 1070
   }
 }
