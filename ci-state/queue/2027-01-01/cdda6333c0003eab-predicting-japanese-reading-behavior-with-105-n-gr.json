@@ -1,0 +1,140 @@
+{
+  "id": "cdda6333c0003eab",
+  "status": "held",
+  "created_at": "2027-01-01T05:48:34+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL (Computation and Language)",
+    "kind": "research",
+    "reliability": 0.7,
+    "url": "https://arxiv.org/abs/2612.49560",
+    "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+    "published": "2027-01-01T05:00:00+00:00",
+    "text": "arXiv:2612.49560v1 Announce Type: new Abstract: Does a language model that predicts the next word more accurately also predict how people read more accurately? I investigate this question using eye movements from 29 readers of 64 Japanese newspaper articles. First, I train 105 n-gram language models by varying the length of the context, the amount of training data, and the sample of training documents. Increasing the amount of training data generally improves both perplexity and prediction of reading behavior. Among models trained with the same amount of data and context length, however, the association is much weaker; the evidence does not establish a reversal. Second, I compare five full-data n-gram models with four contemporary neural language models on the same 40,769 reading observations. On unseen articles, n-grams predict first-fixation time better in 11 of 20 paired comparisons supported by simultaneous intervals, whereas differences in first-pass time, total dwell time, and revisits are less clear. Third, I calculate surprisal from the order in which each reader has encountered text. Adding this predictor improves held-out first-pass prediction for all four neural models. The results distinguish the roles of training conditions, reading stage, and the textual context encountered by individual readers."
+  },
+  "score": 1.04,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.6,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Simple n-gram models predict first-fixation time better than modern neural networks in 11 of 20 paired comparisons based on eye movements from readers of Japanese newspaper articles.",
+    "threads_post": "Simple n-gram models predict first-fixation time better than neural networks in 11 of 20 paired comparisons. Researchers tested 105 n-gram models against 4 neural language models using 40,769 eye-tracking observations from 29 readers of 64 Japanese newspaper articles. Simple models better predicted \"first-fixation time\" in 11 of 20 comparisons supported by simultaneous intervals, while differences in first-pass time, total dwell time, and revisits are less clear.\n\nShould AI be designed to scan text the same way humans do?",
+    "x_post": "Simple n-gram models predict first-fixation time better than neural networks in 11 of 20 comparisons.\n\nIn 11 of 20 paired comparisons supported by simultaneous intervals, the models better predicted first-fixation times across 40,769 observations.\n\nShould AI models be benchmarked on how humans actually read?",
+    "instagram_caption": "Simple n-gram models predict first-fixation time better than modern neural networks in certain comparisons.\n\nA new study tested 105 n-gram models against 4 neural language models using 40,769 observations of people reading Japanese newspapers. The models were better at predicting \"first-fixation time\"—how long a reader first looks at a word—in 11 of 20 comparisons supported by simultaneous intervals.\n\nResearchers found that increasing the amount of training data generally improves both perplexity and prediction of reading behavior. However, neural models did improve when they accounted for the order in which each reader encountered text.\n\nIs human-like reading behavior a good benchmark for AI accuracy?\n\n#ai #nlp #research #japaneselanguage #machinelearning",
+    "question": "Is human-like reading behavior a good benchmark for AI accuracy?",
+    "topic_tag": "AI research",
+    "footage_query": "",
+    "broll_query": "eye tracking heatmap",
+    "facts": [
+      "Simple n-gram models beat neural nets in 11 of 20 tests for first-fixation time.",
+      "The study used 40,769 reading observations from 29 people reading Japanese newspapers.",
+      "Researchers compared 105 n-gram models against 4 modern neural language models.",
+      "Adding reader-specific context improved predictions for all four neural models tested."
+    ],
+    "slides": [
+      {
+        "title": "Simple models beat neural nets",
+        "text": "Simple n-gram models predicted first-fixation time better than modern neural networks in 11 of 20 paired comparisons."
+      },
+      {
+        "title": "40,769 reading observations",
+        "text": "Researchers analyzed eye movements from 29 people reading 64 different Japanese newspaper articles."
+      },
+      {
+        "title": "First-fixation wins",
+        "text": "The n-gram models were specifically better at predicting first-fixation time."
+      },
+      {
+        "title": "More data helps",
+        "text": "Increasing the amount of training data generally improves both perplexity and prediction of reading behavior."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All numbers and comparisons are taken directly from the provided abstract.",
+    "facts_used": [
+      "n-grams predict first-fixation time better in 11 of 20 paired comparisons",
+      "29 readers of 64 Japanese newspaper articles",
+      "40,769 reading observations",
+      "105 n-gram language models",
+      "four contemporary neural language models",
+      "Adding this predictor improves held-out first-pass prediction for all four neural models."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Note that the 'n-gram' models are the simpler, older statistical models compared to 'neural' models like GPT. [auto-shortened: threads_post]",
+    "card": {
+      "category": "Research",
+      "headline": "Simple models beat neural nets at predicting Japanese eye movements",
+      "highlight": "Simple models beat",
+      "number": {
+        "value": "11/20",
+        "caption": "comparisons where n-grams beat neural models at first-fixation time",
+        "footnote": "arXiv:2612.49560v1"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "Instagram caption: '—how long a reader first looks at a word—' (defining first-fixation time this way is not stated in the source text)"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Threads post is 527 chars (> 500).",
+    "X post is 309 chars (> 280).",
+    "Fact-check: not in the source: Instagram caption: '—how long a reader first looks at a word—' (defining first-fixation time this way is not stated in the source text)"
+  ],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number '11/20' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 74 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "text"
+}

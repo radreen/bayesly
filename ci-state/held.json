@@ -3000,5 +3000,17 @@
     ],
     "held_at": "2027-01-01T00:06:23+00:00",
     "message_id": 1056
+  },
+  "cdda6333c0003eab": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/cdda6333c0003eab-predicting-japanese-reading-behavior-with-105-n-gr.json",
+    "reasons": [
+      "lint: Threads post is 527 chars (> 500).",
+      "lint: X post is 309 chars (> 280).",
+      "lint: Fact-check: not in the source: Instagram caption: '—how long a reader first looks at a word—' (defining first-fixation time this way is not stated in the source text)",
+      "image: card.number '11/20' not found in the source text; number slide dropped."
+    ],
+    "held_at": "2027-01-01T05:49:04+00:00",
+    "message_id": 1061
   }
 }
