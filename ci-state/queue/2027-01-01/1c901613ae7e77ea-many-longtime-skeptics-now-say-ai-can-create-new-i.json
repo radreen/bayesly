@@ -1,0 +1,100 @@
+{
+  "id": "1c901613ae7e77ea",
+  "status": "published",
+  "created_at": "2027-01-01T09:32:29+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
+    "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+    "published": "2027-01-01T07:30:01+00:00",
+    "text": "Cade Metz / New York Times : Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems — - - 1.2k — This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science."
+  },
+  "score": 0.89,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "names_bonus": 0.12,
+    "fresh_bonus": 0.1
+  },
+  "draft": {
+    "headline": "OpenAI agents used a new concept called tensor geometry to solve the Riemann hypothesis",
+    "threads_post": "OpenAI's agents used a concept called \"tensor geometry\" to solve the Riemann hypothesis and other math problems.\n\nThis fall, researchers inside OpenAI changed how they explore some of the biggest questions in math and computer science. The results have convinced many longtime skeptics that AI can actually create new ideas.\n\nCan AI truly create original ideas?",
+    "x_post": "OpenAI agents used \"tensor geometry\" to solve the Riemann hypothesis.\n\nResearchers inside OpenAI changed how they explore big math questions this fall. Longtime skeptics now say AI can create new ideas.\n\nCan AI truly create original concepts?",
+    "instagram_caption": "OpenAI's agents used a concept called \"tensor geometry\" to solve the Riemann hypothesis and other math problems.\n\nThis fall, researchers inside OpenAI changed how they explore major questions in math and computer science. The progress has led many longtime skeptics to admit AI can create genuinely new ideas.\n\nCan AI truly create original ideas?\n\n#ai #openai #mathematics #tech #science",
+    "question": "Can AI truly create original ideas?",
+    "topic_tag": "OpenAI",
+    "footage_query": "",
+    "broll_query": "math equations chalkboard",
+    "facts": [
+      "OpenAI agents used tensor geometry to solve the Riemann hypothesis.",
+      "Longtime skeptics now say AI can create genuinely new ideas.",
+      "OpenAI researchers changed how they explore math questions this fall."
+    ],
+    "slides": [
+      {
+        "title": "AI Solves Math Problem",
+        "text": "OpenAI agents used a concept called tensor geometry to solve the Riemann hypothesis and other problems."
+      },
+      {
+        "title": "A New Research Approach",
+        "text": "This fall, researchers inside OpenAI changed how they explore big questions in math and computer science."
+      },
+      {
+        "title": "Skeptics Shift Minds",
+        "text": "Many longtime skeptics now say AI is capable of creating genuinely new ideas."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_reason": "Based on a short news summary snippet referencing NYT reporting.",
+    "facts_used": [
+      "Many longtime skeptics now say AI can create new ideas, like 'tensor geometry'",
+      "OpenAI's agents used to solve the Riemann hypothesis and other problems",
+      "This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "Source is a short snippet summarizing a NYT article. Double-check full article for specific details if needed.",
+    "card": {
+      "category": "Research",
+      "headline": "OpenAI agents used tensor geometry to solve the Riemann hypothesis",
+      "highlight": "solve the Riemann hypothesis",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": null,
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": null,
+  "slide_media": [
+    null,
+    null,
+    null
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "text",
+  "video_skipped": "no live footage"
+}
