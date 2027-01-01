@@ -3021,5 +3021,15 @@
     ],
     "held_at": "2027-01-01T13:33:41+00:00",
     "message_id": 1068
+  },
+  "5085c481458e89d5": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/5085c481458e89d5-physical-ai-s-big-year-came-with-warning-signs-of.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: Instagram caption claim that self-driving trucks were 'guided' by autonomous robots and drones",
+      "lint: Fact-check: not in the source: Facts list claim that fixed-wing drones flew hundreds or thousands of miles 'on military strike missions' (source states they flew to strike supply lines and cities, but does not explicitly label them"
+    ],
+    "held_at": "2027-01-01T14:48:23+00:00",
+    "message_id": 1069
   }
 }
