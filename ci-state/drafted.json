@@ -2898,5 +2898,13 @@
   "1c901613ae7e77ea": {
     "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1c901613ae7e77ea-many-longtime-skeptics-now-say-ai-can-create-new-i.json",
     "drafted_at": "2027-01-01T09:32:29+00:00"
+  },
+  "ba52a75102842098": {
+    "path": "skipped: duplicate of a recent story",
+    "drafted_at": "2027-01-01T13:31:56+00:00"
+  },
+  "1f48316b6bed3d0f": {
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027.json",
+    "drafted_at": "2027-01-01T13:32:53+00:00"
   }
 }

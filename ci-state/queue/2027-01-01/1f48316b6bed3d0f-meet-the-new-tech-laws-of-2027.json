@@ -1,0 +1,130 @@
+{
+  "id": "1f48316b6bed3d0f",
+  "status": "held",
+  "created_at": "2027-01-01T13:32:53+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "verge-ai",
+    "name": "The Verge AI",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "title": "Meet the new tech laws of 2027",
+    "published": "2027-01-01T13:00:00+00:00",
+    "text": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects. Ca … Read the full story at The Verge."
+  },
+  "score": 0.87,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Several states are now banning algorithmic social media feeds for kids to curb mental health risks.",
+    "threads_post": "Starting today, many states are banning algorithmic social media feeds for kids.\n\nNew rules also include transparency demands for frontier AI model companies and restrict how chatbots interact with children. Most laws took effect January 1st, while New York’s feed ban starts January 25th.\n\nShould social media algorithms be banned for everyone, or just for kids?",
+    "x_post": "Many states just banned algorithmic social media feeds for kids.\n\nNew laws starting today also include transparency demands for frontier AI model companies and limit how chatbots talk to children.\n\nAre these rules enough to protect kids online?",
+    "instagram_caption": "Algorithmic social media feeds for kids are now banned in several states.\n\nAs of January 1st, new tech laws are targeting mental health hazards, rising energy costs, and undisclosed deepfakes. There are demands for transparency for frontier AI model companies, and there are new restrictions on how AI chatbots can interact with children. Most rules are live now, but New York's algorithmic feed ban kicks in on January 25th.\n\nShould social media algorithms be banned for everyone, or just for kids?\n\n#ai #socialmedia #techpolicy #deepfakes #internetlaws",
+    "question": "Should social media algorithms be banned for everyone, or just for kids?",
+    "topic_tag": "AI policy",
+    "footage_query": "",
+    "broll_query": "smartphone scrolling feed",
+    "facts": [
+      "Many states are banning algorithmic social media feeds for kids.",
+      "New rules restrict how AI chatbots can interact with children."
+    ],
+    "slides": [
+      {
+        "title": "The New Internet Laws are Here",
+        "text": "As of today, several states have launched new rules to target AI deepfakes and social media mental health hazards."
+      },
+      {
+        "title": "Banning Algorithmic Feeds",
+        "text": "States are now banning algorithmic social media feeds for kids. New York's version of the rule kicks in on January 25th."
+      },
+      {
+        "title": "Frontier AI Transparency",
+        "text": "The laws include demands for transparency for frontier AI model companies."
+      },
+      {
+        "title": "Chatbot Restrictions",
+        "text": "New laws restrict how AI chatbots can interact with children to limit potential mental health risks."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "The source provides specific dates, types of regulations, and the targets of the new laws.",
+    "facts_used": [
+      "bans on algorithmic social media feeds for kids",
+      "demands for transparency for frontier AI model companies",
+      "restrictions on how AI chatbots can interact with kids",
+      "New York's new social media rules for algorithmic feeds kick in on January 25th",
+      "the rest of those on this list took effect January 1st"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The laws mentioned are state-level; the source does not list every specific state by name other than New York.",
+    "card": {
+      "category": "Policy",
+      "headline": "States ban algorithmic social media feeds for kids",
+      "highlight": "algorithmic social media feeds",
+      "number": {
+        "value": "Jan 25",
+        "caption": "When New York's ban on algorithmic feeds for kids begins",
+        "footnote": "The Verge"
+      }
+    },
+    "fact_repaired": true,
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-01/1f48316b6bed3d0f-meet-the-new-tech-laws-of-2027-06.jpg"
+  ],
+  "image_warnings": [
+    "card.number 'Jan 25' not found in the source text; number slide dropped.",
+    "card.confidence_reason trimmed from 90 to 70 chars."
+  ],
+  "palette": "lime",
+  "layout": "photo"
+}
