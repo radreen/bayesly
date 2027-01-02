@@ -3042,5 +3042,18 @@
     ],
     "held_at": "2027-01-01T15:07:02+00:00",
     "message_id": 1070
+  },
+  "4344a7263e5d7e44": {
+    "status": "pending",
+    "path": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th.json",
+    "reasons": [
+      "lint: Fact-check: not in the source: threads_post: Researchers analyzed (the text states it was a Vanderbilt University study, but does not explicitly state that the researchers themselves analyzed them in the phrasing of the post)",
+      "lint: Fact-check: not in the source: x_post: Vanderbilt researchers analyzed nearly half a million AI-generated ideas (source states a Vanderbilt University study of nearly half a million ideas, but does not name 'Vanderbilt researchers'",
+      "lint: Fact-check: not in the source: x_post: They found the scope shrinks further when models build on their own work (source says 'shrink dramatically once models start building on their own suggestions', not necessarily 'their own work",
+      "lint: Fact-check: not in the source: slides: title 'AI is narrowing science'",
+      "lint: Fact-check: not in the source: slides: slide 4 text says 'Scientists warn' instead of specifying political scientists James Bisbee and Joshua D. Clinton"
+    ],
+    "held_at": "2027-01-02T15:17:57+00:00",
+    "message_id": 1083
   }
 }

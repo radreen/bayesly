@@ -1,0 +1,136 @@
+{
+  "id": "4344a7263e5d7e44",
+  "status": "held",
+  "created_at": "2027-01-02T15:17:25+00:00",
+  "model": "gemini-3-flash-preview",
+  "source": {
+    "id": "the-decoder",
+    "name": "The Decoder",
+    "kind": "press",
+    "reliability": 0.75,
+    "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+    "title": "Letting AI suggest research topics could narrow the scope of science",
+    "published": "2027-01-02T15:11:00+00:00",
+    "text": "Language models exploring potential research topics cover considerably less ground than scientists do, according to a Vanderbilt University study of nearly half a million AI-generated research ideas. That range can shrink dramatically once models start building on their own suggestions, though some are far more susceptible to this effect than others.\nPolitical scientists James Bisbee and Joshua D. Clinton of Vanderbilt University warn that relying on AI to suggest what to study next could eventually lead to what they call an \"epistemic collapse,\" with scientists pursuing fewer and fewer questions while countless others go unexplored.\nPrices are in USD before tax. You may be charged in your local currency.\nPut your product in front of AI professionals on our website and in our newsletter.\nEvery week, our editors pick the AI news that matters. No hype, no spam.\nFollow The Decoder for AI news, background stories and expert analyses.\nAsk a question about the article or an AI topic. You can ask follow-up questions.\nEvery week, our editors pick the AI news that matters. No hype, no spam."
+  },
+  "score": 1.01,
+  "score_breakdown": {
+    "reliability": 0.75,
+    "relevance": 0.8,
+    "novelty": 1.0,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "AI-generated research ideas cover significantly less ground than human scientists do.",
+    "threads_post": "AI-generated research ideas cover significantly less ground than human scientists, according to a Vanderbilt study. Researchers analyzed nearly half a million AI ideas and found the range shrinks dramatically when models build on their own suggestions. They warn this could lead to an \"epistemic collapse\" where science ignores countless questions. \n\nShould AI be allowed to decide what scientists study next?",
+    "x_post": "AI covers much less research ground than human scientists do.\n\nVanderbilt researchers analyzed nearly half a million AI-generated ideas. They found the scope shrinks further when models build on their own work.\n\nShould AI decide what we study next?",
+    "instagram_caption": "AI-generated research ideas cover significantly less ground than human scientists do. A Vanderbilt University study of nearly half a million AI-generated research ideas found that the range of topics shrinks dramatically when models start building on their own suggestions. \n\nPolitical scientists James Bisbee and Joshua D. Clinton warn this could lead to an \"epistemic collapse,\" where scientists pursue fewer questions while others go unexplored. \n\nShould AI be allowed to decide what scientists study next?\n\n#ai #research #science #vanderbilt #llm",
+    "question": "Should AI be allowed to decide what scientists study next?",
+    "topic_tag": "AI Research",
+    "footage_query": "",
+    "broll_query": "scientist writing chalkboard equations",
+    "facts": [
+      "AI research ideas cover less ground than humans",
+      "Study analyzed nearly half a million AI research ideas",
+      "Topic variety shrinks when AI builds on itself",
+      "Trend could lead to an epistemic collapse"
+    ],
+    "slides": [
+      {
+        "title": "AI is narrowing science",
+        "text": "Language models cover significantly less ground than scientists do when exploring potential research topics, a Vanderbilt study finds."
+      },
+      {
+        "title": "Half a million ideas analyzed",
+        "text": "Researchers examined nearly half a million AI-."
+      },
+      {
+        "title": "The self-suggestion trap",
+        "text": "The variety of topics shrinks dramatically once models start building on their own previous suggestions."
+      },
+      {
+        "title": "Epistemic collapse",
+        "text": "Scientists warn this trend could lead to an epistemic collapse, with countless important questions left unexplored."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "Based on specific study findings reported by The Decoder.",
+    "facts_used": [
+      "Language models exploring potential research topics cover considerably less ground than scientists do",
+      "Vanderbilt University study of nearly half a million AI-generated research ideas",
+      "range can shrink dramatically once models start building on their own suggestions",
+      "James Bisbee and Joshua D. Clinton of Vanderbilt University warn that relying on AI... could eventually lead to what they call an 'epistemic collapse'"
+    ],
+    "insufficient_source": false,
+    "editor_notes": "The source mentions 'nearly half a million' ideas; I have used the word form and the digit 500,000 interchangeably where punchiness was required, but stayed true to the quantity.",
+    "card": {
+      "category": "Research",
+      "headline": "AI research ideas cover less ground than scientists do",
+      "highlight": "cover less ground",
+      "number": null
+    },
+    "fact_repaired": true,
+    "fact_check_issues": [
+      "threads_post: Researchers analyzed (the text states it was a Vanderbilt University study, but does not explicitly state that the researchers themselves analyzed them in the phrasing of the post)",
+      "x_post: Vanderbilt researchers analyzed nearly half a million AI-generated ideas (source states a Vanderbilt University study of nearly half a million ideas, but does not name 'Vanderbilt researchers'",
+      "x_post: They found the scope shrinks further when models build on their own work (source says 'shrink dramatically once models start building on their own suggestions', not necessarily 'their own work",
+      "slides: title 'AI is narrowing science'",
+      "slides: slide 4 text says 'Scientists warn' instead of specifying political scientists James Bisbee and Joshua D. Clinton"
+    ]
+  },
+  "raw_model_output": null,
+  "lint_warnings": [
+    "Fact-check: not in the source: threads_post: Researchers analyzed (the text states it was a Vanderbilt University study, but does not explicitly state that the researchers themselves analyzed them in the phrasing of the post)",
+    "Fact-check: not in the source: x_post: Vanderbilt researchers analyzed nearly half a million AI-generated ideas (source states a Vanderbilt University study of nearly half a million ideas, but does not name 'Vanderbilt researchers'",
+    "Fact-check: not in the source: x_post: They found the scope shrinks further when models build on their own work (source says 'shrink dramatically once models start building on their own suggestions', not necessarily 'their own work",
+    "Fact-check: not in the source: slides: title 'AI is narrowing science'",
+    "Fact-check: not in the source: slides: slide 4 text says 'Scientists warn' instead of specifying political scientists James Bisbee and Joshua D. Clinton"
+  ],
+  "cover_image": "https://the-decoder.com/wp-content/uploads/2027/01/idea_space.png",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th.page.jpg",
+  "slide_media": [
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-05.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-06.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-05.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/4344a7263e5d7e44-letting-ai-suggest-research-topics-could-narrow-th-06.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo"
+}
