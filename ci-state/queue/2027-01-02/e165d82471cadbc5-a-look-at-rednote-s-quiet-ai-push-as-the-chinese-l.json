@@ -1,0 +1,116 @@
+{
+  "id": "e165d82471cadbc5",
+  "status": "published",
+  "created_at": "2027-01-02T07:33:03+00:00",
+  "model": "gemini-3.5-flash",
+  "source": {
+    "id": "techmeme",
+    "name": "Techmeme",
+    "kind": "press",
+    "reliability": 0.7,
+    "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+    "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+    "published": "2027-01-02T06:35:00+00:00",
+    "text": "Rednote’s biggest traction has come from optical character recognition models – text-reading tools favoured by developers and content creators\nRednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race.\nRather than chasing the frontier performance of domestic and foreign rivals, Rednote is pitching its models as practical tools for “everyday life”. Since August, Dots Studio has offered one of its smaller models, dots3-note Preview, free to use via an official application programming interface (API)."
+  },
+  "score": 0.95,
+  "score_breakdown": {
+    "reliability": 0.7,
+    "relevance": 0.4,
+    "novelty": 1.0,
+    "news_signal_bonus": 0.1,
+    "fresh_bonus": 0.18
+  },
+  "draft": {
+    "headline": "Rednote's open-source AI models hit nearly 11 million downloads on Hugging Face.",
+    "threads_post": "Rednote's open-source AI models have reached nearly 11 million downloads on Hugging Face.\n\nThe Shanghai-based firm is best known for its lifestyle app covering travel, health, and shopping inspiration. But its AI tools are gaining traction—especially optical character recognition models favoured by developers.\n\nRather than chasing top performance, Rednote targets everyday tools. Dots Studio offers its dots3-note Preview model free via API.\n\nWould you use open AI models built by a lifestyle app?",
+    "x_post": "Rednote's open AI models have reached nearly 11 million downloads on Hugging Face.\n\nIts biggest hits are OCR text-reading tools. Dots Studio also gives away its dots3-note Preview model via API.\n\nWould you use open AI models from a lifestyle app?",
+    "instagram_caption": "Rednote's open-source AI models have quietly reached nearly 11 million downloads on Hugging Face.\n\nThe Shanghai-based company is best known as a lifestyle app for travel itineraries, health tips, and shopping inspiration. But it has become an unexpected player in open-source AI.\n\nIts biggest traction comes from optical character recognition (OCR) models—text-reading tools favoured by developers and content creators. Rather than chasing frontier performance against rivals, Rednote pitches practical tools for everyday life. Its Dots Studio offers the dots3-note Preview model free to use via an official API.\n\nWould you use open AI models built by a lifestyle platform?\n\n#ai #opensource #rednote #huggingface",
+    "question": "Would you use open AI models built by a lifestyle app?",
+    "topic_tag": "AI",
+    "footage_query": "",
+    "broll_query": "scanning text document",
+    "facts": [
+      "Rednote's open AI models reached nearly 11 million Hugging Face downloads.",
+      "Its biggest traction comes from optical character recognition text-reading tools.",
+      "Dots Studio offers the dots3-note Preview model free via an official API."
+    ],
+    "slides": [
+      {
+        "title": "Rednote's quiet AI surge",
+        "text": "The Chinese lifestyle app maker has racked up nearly 11 million open-source AI model downloads on Hugging Face."
+      },
+      {
+        "title": "OCR tools lead the way",
+        "text": "Rednote's biggest traction comes from text-reading optical character recognition models favoured by developers and creators."
+      },
+      {
+        "title": "Everyday AI over benchmarks",
+        "text": "Rather than chasing frontier performance, Rednote pitches everyday tools. Dots Studio offers dots3-note Preview free via API."
+      }
+    ],
+    "confidence": "high",
+    "confidence_reason": "All facts directly sourced from South China Morning Post article text.",
+    "facts_used": [
+      "on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads",
+      "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration.",
+      "Rednote’s biggest traction has come from optical character recognition models – text-reading tools favoured by developers and content creators",
+      "Rather than chasing the frontier performance of domestic and foreign rivals, Rednote is pitching its models as practical tools for “everyday life”.",
+      "Since August, Dots Studio has offered one of its smaller models, dots3-note Preview, free to use via an official application programming interface (API)."
+    ],
+    "insufficient_source": false,
+    "editor_notes": "",
+    "card": {
+      "category": "Models",
+      "headline": "Rednote AI models hit nearly 11 million Hugging Face downloads",
+      "highlight": "11 million Hugging Face downloads",
+      "number": null
+    },
+    "fact_check_issues": []
+  },
+  "raw_model_output": null,
+  "lint_warnings": [],
+  "cover_image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=4zWQ2sH1&v=1798709392",
+  "clips": [],
+  "clips_credit": "",
+  "article_images": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=MTqGxgJj&amp;v=1798709392"
+  ],
+  "page_shot": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l.page.jpg",
+  "slide_media": [
+    {
+      "kind": "image",
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=MTqGxgJj&amp;v=1798709392",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l.page.jpg",
+      "credit": ""
+    },
+    {
+      "kind": "shot",
+      "src": "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l.page.jpg",
+      "credit": ""
+    }
+  ],
+  "slide_videos": {},
+  "images": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-01.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-02.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-03.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-04.png",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-05.png"
+  ],
+  "images_jpg": [
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-01.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-02.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-03.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-04.jpg",
+    "/home/runner/work/bayesly/bayesly/ci-state/queue/2027-01-02/e165d82471cadbc5-a-look-at-rednote-s-quiet-ai-push-as-the-chinese-l-05.jpg"
+  ],
+  "image_warnings": [],
+  "palette": "lime",
+  "layout": "photo",
+  "video_skipped": "no live footage"
+}
