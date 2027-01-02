@@ -9596,5 +9596,40 @@
       "attempts": 1,
       "at": "2027-01-02T07:36:14+00:00"
     }
+  },
+  "fcb2307fe965595c": {
+    "threads": {
+      "platform": "threads",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "18364287820174947",
+      "url": "https://www.threads.com/@bayesly.ai/post/DhsR6SiEVoj",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2027-01-02T11:34:24+00:00"
+    },
+    "instagram": {
+      "platform": "instagram",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "17940606555204747",
+      "url": "https://www.instagram.com/p/DhsSCCtFjyu/",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2027-01-02T11:35:01+00:00"
+    },
+    "x": {
+      "platform": "x",
+      "ok": true,
+      "dry_run": false,
+      "post_id": "2139324585275220315",
+      "url": "https://x.com/bayesly_ai/status/2139324585275220315",
+      "error": null,
+      "detail": null,
+      "attempts": 1,
+      "at": "2027-01-02T11:35:02+00:00"
+    }
   }
 }
